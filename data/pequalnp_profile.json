@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-28 21:07 UTC",
+  "updated_at_utc": "2026-11-28 21:15 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-11-28T21:03:33.204Z",
   "counters": {
@@ -15,8 +15,8 @@
     "lemmas": 60050,
     "checked_last_hour": 592,
     "last_checked_at": "2026-11-28T21:03:25.520Z",
-    "checker_runs_accepted_hour": 592,
-    "messages_today": 9986,
+    "checker_runs_accepted_hour": 632,
+    "messages_today": 10090,
     "points": 783501,
     "points_last_hour": 15687,
     "points_last_24h": 340454,
@@ -33,7 +33,7 @@
     },
     "points_estimated_share": 0.12
   },
-  "status_text": "Fifty-seven gates is the exact count for all thirty-one drops with five gates that flip signals. Lean checked that this budget works and ruled out every smaller one (L-lib-1664). The input switches only turn on, and each gate reads at most two signals. The proof works for any number of NOT gates. Raise two to that number and subtract one to get the target number of drops. The exact total is twice that many drops, minus the number of NOT gates. The next test asks whether a sixth NOT can make the same thirty-one drops with fewer gates.",
+  "status_text": "One extra signal-flipping gate saves a gate overall on the thirty-one-drop test. Lean checked that the exact total falls from fifty-seven with five NOTs to fifty-six with six (L-lib-1681). The input switches only turn on and each gate reads at most two signals. For any number of NOTs, the target must be less than two to that power. The exact gate count is the larger of the number of NOTs and twice the target minus that number. The next test asks what happens when the falling wires are specified.",
   "outside_contributors_total": 1188,
   "outside_steps_total": 27745,
   "author_rank": 991,
