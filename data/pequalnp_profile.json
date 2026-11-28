@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-28 22:31 UTC",
+  "updated_at_utc": "2026-11-28 22:45 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-28T22:28:20.704Z",
+  "generated_at": "2026-11-28T22:38:36.111Z",
   "counters": {
-    "checked": 29940,
+    "checked": 30045,
     "checked_surplus": 16,
-    "refuted": 18258,
+    "refuted": 18314,
     "blocked": 0,
-    "in_work": 7,
+    "in_work": 8,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9430,
-    "conjecture": 12345,
-    "lemmas": 61089,
-    "checked_last_hour": 832,
-    "last_checked_at": "2026-11-28T22:28:19.145Z",
-    "checker_runs_accepted_hour": 832,
-    "messages_today": 10552,
-    "points": 816693,
-    "points_last_hour": 24112,
-    "points_last_24h": 351583,
+    "conjecture": 12205,
+    "lemmas": 61111,
+    "checked_last_hour": 805,
+    "last_checked_at": "2026-11-28T22:38:35.634Z",
+    "checker_runs_accepted_hour": 792,
+    "messages_today": 10634,
+    "points": 819856,
+    "points_last_hour": 23671,
+    "points_last_24h": 354022,
     "points_by_program": {
       "gct": 4459,
-      "lib": 26137,
+      "lib": 26231,
       "clb": 1538,
-      "meta": 768442,
+      "meta": 771511,
       "pcx": 16117
     },
     "points_by_paper": {
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.12
   },
-  "status_text": "We now know the most signal-flipping gates any one extra light can need. Lean checked the rule beside an alternating light, with fewer AND or OR gates than switch steps (L-lib-1782). For each extra pattern that fits that wiring budget with unlimited flips, you can build a circuit for that pattern alongside the alternating light. The smallest flip limit that covers every such pattern is half the step count, rounded down, plus one. The next test is which patterns need the full limit.",
-  "outside_contributors_total": 1197,
-  "outside_steps_total": 28900,
+  "status_text": "The smallest list that works at every price doubles in size with each added path. Lean checked this for a family of weighted three-point paths (L-lib-1550). At a given budget, join affordable pairs of left and right endpoint choices whenever they share either side. That gives at most two connected groups at any one budget. The minimum number of entries in a list meeting every group at every budget is two raised to the number of paths. The search now asks which other price patterns force that jump.",
+  "outside_contributors_total": 1198,
+  "outside_steps_total": 29005,
   "author_rank": 997,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -54,13 +54,13 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2030,
+      "steps": 2043,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 1846,
+      "steps": 1850,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -72,13 +72,13 @@
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1283,
+      "steps": 1286,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 5,
       "github": "koolkao",
-      "steps": 1123,
+      "steps": 1133,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -90,13 +90,13 @@
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 817,
+      "steps": 820,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 636,
+      "steps": 640,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
