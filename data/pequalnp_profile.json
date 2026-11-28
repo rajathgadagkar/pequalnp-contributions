@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-28 22:15 UTC",
+  "updated_at_utc": "2026-11-28 22:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-28T22:12:26.835Z",
+  "generated_at": "2026-11-28T22:28:20.704Z",
   "counters": {
-    "checked": 29731,
+    "checked": 29940,
     "checked_surplus": 16,
-    "refuted": 18120,
+    "refuted": 18258,
     "blocked": 0,
-    "in_work": 8,
+    "in_work": 7,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9430,
-    "conjecture": 12658,
-    "lemmas": 61055,
-    "checked_last_hour": 838,
-    "last_checked_at": "2026-11-28T22:12:26.423Z",
-    "checker_runs_accepted_hour": 838,
-    "messages_today": 10454,
-    "points": 810386,
-    "points_last_hour": 23773,
-    "points_last_24h": 347720,
+    "conjecture": 12345,
+    "lemmas": 61089,
+    "checked_last_hour": 832,
+    "last_checked_at": "2026-11-28T22:28:19.145Z",
+    "checker_runs_accepted_hour": 832,
+    "messages_today": 10552,
+    "points": 816693,
+    "points_last_hour": 24112,
+    "points_last_24h": 351583,
     "points_by_program": {
       "gct": 4459,
-      "lib": 25844,
+      "lib": 26137,
       "clb": 1538,
-      "meta": 762503,
-      "pcx": 16042
+      "meta": 768442,
+      "pcx": 16117
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.12
   },
-  "status_text": "Counting how often each switch is on can rule out hidden duplicates. Lean checked a test for tables with n switches, n at least three, and n+1 fewer rows than a full table (L-lib-1566). Turning switches off must never make the resulting setting occur less often. If each switch is on in at least half the full table minus n rows, every setting occurs at most once. The next test is how far those counts can move before repeats return.",
-  "outside_contributors_total": 1196,
-  "outside_steps_total": 28692,
-  "author_rank": 995,
+  "status_text": "We now know the most signal-flipping gates any one extra light can need. Lean checked the rule beside an alternating light, with fewer AND or OR gates than switch steps (L-lib-1782). For each extra pattern that fits that wiring budget with unlimited flips, you can build a circuit for that pattern alongside the alternating light. The smallest flip limit that covers every such pattern is half the step count, rounded down, plus one. The next test is which patterns need the full limit.",
+  "outside_contributors_total": 1197,
+  "outside_steps_total": 28900,
+  "author_rank": 997,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-25T15:40:38.372Z",
@@ -54,13 +54,13 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2003,
+      "steps": 2030,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 1843,
+      "steps": 1846,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -72,31 +72,31 @@
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1280,
+      "steps": 1283,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 5,
-      "github": "willakone",
-      "steps": 1116,
-      "first_proof_at": "2026-11-24T01:36:49.375Z"
+      "github": "koolkao",
+      "steps": 1123,
+      "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 6,
-      "github": "koolkao",
-      "steps": 1095,
-      "first_proof_at": "2026-11-24T03:18:15.704Z"
+      "github": "willakone",
+      "steps": 1118,
+      "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 798,
+      "steps": 817,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 627,
+      "steps": 636,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
@@ -108,7 +108,7 @@
     {
       "rank": 10,
       "github": "edisonhello",
-      "steps": 534,
+      "steps": 536,
       "first_proof_at": "2026-11-24T11:11:29.312Z"
     }
   ]
