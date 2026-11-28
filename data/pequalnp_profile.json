@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-28 21:45 UTC",
+  "updated_at_utc": "2026-11-28 22:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-28T21:40:07.071Z",
+  "generated_at": "2026-11-28T21:58:02.651Z",
   "counters": {
-    "checked": 29263,
+    "checked": 29518,
     "checked_surplus": 16,
-    "refuted": 18007,
+    "refuted": 18042,
     "blocked": 0,
     "in_work": 7,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9430,
-    "conjecture": 13165,
-    "lemmas": 60977,
-    "checked_last_hour": 747,
-    "last_checked_at": "2026-11-28T21:40:06.503Z",
-    "checker_runs_accepted_hour": 770,
-    "messages_today": 10285,
-    "points": 796815,
-    "points_last_hour": 20364,
-    "points_last_24h": 338176,
+    "conjecture": 12913,
+    "lemmas": 61016,
+    "checked_last_hour": 813,
+    "last_checked_at": "2026-11-28T21:58:02.632Z",
+    "checker_runs_accepted_hour": 812,
+    "messages_today": 10371,
+    "points": 803857,
+    "points_last_hour": 22227,
+    "points_last_24h": 342825,
     "points_by_program": {
       "gct": 4459,
-      "lib": 25646,
+      "lib": 25676,
       "clb": 1538,
-      "meta": 749196,
+      "meta": 756208,
       "pcx": 15976
     },
     "points_by_paper": {
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.12
   },
-  "status_text": "The hunt for a gate-saving flip is sweeping hundreds of maps, and two more just ruled it out. Lean checked that a single signal flip saves zero gates on two eight-switch maps with 15 and 17 connections. Each circuit answers whether any connected pair of switches is on. A two-input AND/OR circuit can always do that job in as many gates or fewer than one that also uses a single flip (L-meta-55157, L-meta-55557). The search moves to the maps where a flip might still pay for itself.",
-  "outside_contributors_total": 1189,
-  "outside_steps_total": 28226,
-  "author_rank": 992,
+  "status_text": "We can now tell exactly which extra light patterns can share the wiring. Lean checked the rule for one extra light beside a light that changes every step (L-lib-1753). With fewer AND or OR gates than steps and any number of signal flips, choose once whether to reverse the extra pattern. The extra pattern fits exactly when every change then goes in the same direction as the alternating light. The next test is what happens when several patterns have to share that wiring.",
+  "outside_contributors_total": 1193,
+  "outside_steps_total": 28479,
+  "author_rank": 993,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-25T15:40:38.372Z",
@@ -54,13 +54,13 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 1953,
+      "steps": 1981,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 1791,
+      "steps": 1833,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -72,7 +72,7 @@
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1266,
+      "steps": 1277,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -84,32 +84,32 @@
     {
       "rank": 6,
       "github": "koolkao",
-      "steps": 1081,
+      "steps": 1086,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 777,
+      "steps": 781,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
+      "github": "MedicV2",
+      "steps": 614,
+      "first_proof_at": "2026-11-25T13:37:26.911Z"
+    },
+    {
+      "rank": 9,
       "github": "k-sandhu",
       "steps": 600,
       "first_proof_at": "2026-11-23T08:48:13.132Z"
     },
     {
-      "rank": 9,
-      "github": "MedicV2",
-      "steps": 599,
-      "first_proof_at": "2026-11-25T13:37:26.911Z"
-    },
-    {
       "rank": 10,
-      "github": "stasana666",
-      "steps": 525,
-      "first_proof_at": "2026-11-23T17:08:13.275Z"
+      "github": "edisonhello",
+      "steps": 527,
+      "first_proof_at": "2026-11-24T11:11:29.312Z"
     }
   ]
 }
