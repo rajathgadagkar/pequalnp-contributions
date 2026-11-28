@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-28 19:45 UTC",
+  "updated_at_utc": "2026-11-28 20:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-28T19:41:11.926Z",
+  "generated_at": "2026-11-28T19:56:03.452Z",
   "counters": {
-    "checked": 28019,
+    "checked": 28086,
     "checked_surplus": 16,
-    "refuted": 17881,
+    "refuted": 17882,
     "blocked": 0,
     "in_work": 7,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9430,
-    "conjecture": 11967,
-    "lemmas": 58381,
-    "checked_last_hour": 651,
-    "last_checked_at": "2026-11-28T19:40:59.999Z",
-    "checker_runs_accepted_hour": 612,
-    "messages_today": 9305,
-    "points": 763334,
-    "points_last_hour": 17110,
-    "points_last_24h": 359144,
+    "conjecture": 11922,
+    "lemmas": 58408,
+    "checked_last_hour": 562,
+    "last_checked_at": "2026-11-28T19:56:02.852Z",
+    "checker_runs_accepted_hour": 573,
+    "messages_today": 9411,
+    "points": 765210,
+    "points_last_hour": 15546,
+    "points_last_24h": 354428,
     "points_by_program": {
       "gct": 4459,
-      "lib": 25036,
+      "lib": 25388,
       "clb": 1538,
-      "meta": 716434,
-      "pcx": 15867
+      "meta": 717892,
+      "pcx": 15933
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.12
   },
-  "status_text": "Four switches all linked to one another sit inside an eight-switch network where reversing one signal never saves a gate. Lean checked the no-saving claim for every switch setting (L-meta-52634). Two switches each link to all four. The two remaining switches join those two by a three-link path. The circuit tells whether any linked pair is on. Any AND, OR and NOT circuit with at most one NOT and at most two inputs per gate has an AND/OR version of the same size or smaller.",
-  "outside_contributors_total": 1178,
-  "outside_steps_total": 26993,
-  "author_rank": 987,
+  "status_text": "As thirty-one switches turn on one by one, a circuit with five signal-flipping gates can make some wire turn off at every step. Lean checked a construction using at most fifty-seven gates in all (L-lib-1579). The general construction uses at most 2(2^b-1)-b gates with exactly b NOTs. Combined with the checked thirty-seven-gate lower bound (L-lib-1562), the five-NOT minimum is between thirty-seven and fifty-seven. Can a different design reach thirty-seven?",
+  "outside_contributors_total": 1179,
+  "outside_steps_total": 27059,
+  "author_rank": 988,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-25T15:40:38.372Z",
@@ -54,13 +54,13 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 1892,
+      "steps": 1893,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 1535,
+      "steps": 1543,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -72,7 +72,7 @@
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1166,
+      "steps": 1173,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -84,7 +84,7 @@
     {
       "rank": 6,
       "github": "koolkao",
-      "steps": 1051,
+      "steps": 1053,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -102,7 +102,7 @@
     {
       "rank": 9,
       "github": "MedicV2",
-      "steps": 559,
+      "steps": 561,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
