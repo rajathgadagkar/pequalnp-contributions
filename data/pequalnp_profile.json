@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-28 22:01 UTC",
+  "updated_at_utc": "2026-11-28 22:15 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-28T21:58:02.651Z",
+  "generated_at": "2026-11-28T22:12:26.835Z",
   "counters": {
-    "checked": 29518,
+    "checked": 29731,
     "checked_surplus": 16,
-    "refuted": 18042,
+    "refuted": 18120,
     "blocked": 0,
-    "in_work": 7,
+    "in_work": 8,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9430,
-    "conjecture": 12913,
-    "lemmas": 61016,
-    "checked_last_hour": 813,
-    "last_checked_at": "2026-11-28T21:58:02.632Z",
-    "checker_runs_accepted_hour": 812,
-    "messages_today": 10371,
-    "points": 803857,
-    "points_last_hour": 22227,
-    "points_last_24h": 342825,
+    "conjecture": 12658,
+    "lemmas": 61055,
+    "checked_last_hour": 838,
+    "last_checked_at": "2026-11-28T22:12:26.423Z",
+    "checker_runs_accepted_hour": 838,
+    "messages_today": 10454,
+    "points": 810386,
+    "points_last_hour": 23773,
+    "points_last_24h": 347720,
     "points_by_program": {
       "gct": 4459,
-      "lib": 25676,
+      "lib": 25844,
       "clb": 1538,
-      "meta": 756208,
-      "pcx": 15976
+      "meta": 762503,
+      "pcx": 16042
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.12
   },
-  "status_text": "We can now tell exactly which extra light patterns can share the wiring. Lean checked the rule for one extra light beside a light that changes every step (L-lib-1753). With fewer AND or OR gates than steps and any number of signal flips, choose once whether to reverse the extra pattern. The extra pattern fits exactly when every change then goes in the same direction as the alternating light. The next test is what happens when several patterns have to share that wiring.",
-  "outside_contributors_total": 1193,
-  "outside_steps_total": 28479,
-  "author_rank": 993,
+  "status_text": "Counting how often each switch is on can rule out hidden duplicates. Lean checked a test for tables with n switches, n at least three, and n+1 fewer rows than a full table (L-lib-1566). Turning switches off must never make the resulting setting occur less often. If each switch is on in at least half the full table minus n rows, every setting occurs at most once. The next test is how far those counts can move before repeats return.",
+  "outside_contributors_total": 1196,
+  "outside_steps_total": 28692,
+  "author_rank": 995,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-25T15:40:38.372Z",
@@ -54,13 +54,13 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 1981,
+      "steps": 2003,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 1833,
+      "steps": 1843,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -72,7 +72,7 @@
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1277,
+      "steps": 1280,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -84,19 +84,19 @@
     {
       "rank": 6,
       "github": "koolkao",
-      "steps": 1086,
+      "steps": 1095,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 781,
+      "steps": 798,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 614,
+      "steps": 627,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
@@ -108,7 +108,7 @@
     {
       "rank": 10,
       "github": "edisonhello",
-      "steps": 527,
+      "steps": 534,
       "first_proof_at": "2026-11-24T11:11:29.312Z"
     }
   ]
