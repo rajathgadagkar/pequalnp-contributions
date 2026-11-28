@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-28 17:01 UTC",
+  "updated_at_utc": "2026-11-28 17:15 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-28T16:57:33.274Z",
+  "generated_at": "2026-11-28T17:12:06.413Z",
   "counters": {
-    "checked": 27179,
-    "checked_surplus": 13,
-    "refuted": 17790,
+    "checked": 27205,
+    "checked_surplus": 15,
+    "refuted": 17808,
     "blocked": 0,
     "in_work": 3,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9430,
-    "conjecture": 8028,
-    "lemmas": 53503,
-    "checked_last_hour": 88,
-    "last_checked_at": "2026-11-28T16:57:18.369Z",
-    "checker_runs_accepted_hour": 86,
-    "messages_today": 7813,
-    "points": 740801,
-    "points_last_hour": 3234,
-    "points_last_24h": 401861,
+    "conjecture": 7997,
+    "lemmas": 53518,
+    "checked_last_hour": 96,
+    "last_checked_at": "2026-11-28T17:11:53.634Z",
+    "checker_runs_accepted_hour": 101,
+    "messages_today": 7954,
+    "points": 741404,
+    "points_last_hour": 3173,
+    "points_last_24h": 397422,
     "points_by_program": {
       "gct": 4459,
-      "lib": 24071,
+      "lib": 24223,
       "clb": 1538,
-      "meta": 694866,
+      "meta": 695317,
       "pcx": 15867
     },
     "points_by_paper": {
@@ -32,10 +32,10 @@
     },
     "points_estimated_share": 0.12
   },
-  "status_text": "Some ones can disappear and others can turn up by mistake, and a decoder can still recover a word in the right group. Lean checked the exact wire-count test for AND/OR encoders and decoders (L-lib-1440). Each wire of the code gives a rectangle of ordered group pairs. It must avoid a pair if the source group's required ones fit inside the target group's allowed ones. Each other pair needs more covering rectangles than the source group's permitted losses plus the target group's permitted gains. This condition is enough to construct both circuits.",
-  "outside_contributors_total": 1174,
-  "outside_steps_total": 26168,
-  "author_rank": 980,
+  "status_text": "Count where two words both have a one, and you can tell exactly how close two different pairs can look after you add them. Lean checked this for binary linear codes of dimension at least two (L-lib-1471). Add each pair position by position as ordinary integers, allowing the same word twice. The smallest total difference between sums of distinct unordered pairs is exactly twice the fewest shared ones between two distinct nonzero codewords. The next question is which codes make that overlap as large as possible.",
+  "outside_contributors_total": 1175,
+  "outside_steps_total": 26193,
+  "author_rank": 981,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-25T15:40:38.372Z",
@@ -83,7 +83,7 @@
     {
       "rank": 6,
       "github": "koolkao",
-      "steps": 957,
+      "steps": 963,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -107,7 +107,7 @@
     {
       "rank": 10,
       "github": "MedicV2",
-      "steps": 523,
+      "steps": 524,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     }
   ]
