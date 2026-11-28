@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-28 22:45 UTC",
+  "updated_at_utc": "2026-11-28 23:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-28T22:38:36.111Z",
+  "generated_at": "2026-11-28T22:57:05.059Z",
   "counters": {
-    "checked": 30045,
+    "checked": 30304,
     "checked_surplus": 16,
-    "refuted": 18314,
+    "refuted": 18444,
     "blocked": 0,
     "in_work": 8,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9430,
-    "conjecture": 12205,
-    "lemmas": 61111,
-    "checked_last_hour": 805,
-    "last_checked_at": "2026-11-28T22:38:35.634Z",
-    "checker_runs_accepted_hour": 792,
-    "messages_today": 10634,
-    "points": 819856,
-    "points_last_hour": 23671,
-    "points_last_24h": 354022,
+    "conjecture": 11943,
+    "lemmas": 61244,
+    "checked_last_hour": 802,
+    "last_checked_at": "2026-11-28T22:57:03.874Z",
+    "checker_runs_accepted_hour": 807,
+    "messages_today": 10712,
+    "points": 828043,
+    "points_last_hour": 24613,
+    "points_last_24h": 360634,
     "points_by_program": {
       "gct": 4459,
-      "lib": 26231,
+      "lib": 26644,
       "clb": 1538,
-      "meta": 771511,
-      "pcx": 16117
+      "meta": 779246,
+      "pcx": 16156
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.12
   },
-  "status_text": "The smallest list that works at every price doubles in size with each added path. Lean checked this for a family of weighted three-point paths (L-lib-1550). At a given budget, join affordable pairs of left and right endpoint choices whenever they share either side. That gives at most two connected groups at any one budget. The minimum number of entries in a list meeting every group at every budget is two raised to the number of paths. The search now asks which other price patterns force that jump.",
-  "outside_contributors_total": 1198,
-  "outside_steps_total": 29005,
-  "author_rank": 997,
+  "status_text": "One more gate that flips a signal cuts the whole circuit from nine gates to eight. Lean checked the exact costs on six settings reached by turning five switches on in order (L-lib-1821). Number the settings from zero. One light alternates. The other two are on at settings 1 through 3 and 2 through 4. With a limit of two NOT gates, seven AND or OR gates are needed. With a limit of three, five is the exact minimum. The next test is which other patterns can swap two AND or OR gates for one flip.",
+  "outside_contributors_total": 1201,
+  "outside_steps_total": 29263,
+  "author_rank": 999,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-25T15:40:38.372Z",
@@ -54,13 +54,13 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2043,
+      "steps": 2067,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 1850,
+      "steps": 1862,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -72,13 +72,13 @@
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1286,
+      "steps": 1294,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 5,
       "github": "koolkao",
-      "steps": 1133,
+      "steps": 1160,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -90,13 +90,13 @@
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 820,
+      "steps": 839,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 640,
+      "steps": 650,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
@@ -108,7 +108,7 @@
     {
       "rank": 10,
       "github": "edisonhello",
-      "steps": 536,
+      "steps": 540,
       "first_proof_at": "2026-11-24T11:11:29.312Z"
     }
   ]
