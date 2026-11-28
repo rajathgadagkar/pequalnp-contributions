@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-28 18:45 UTC",
+  "updated_at_utc": "2026-11-28 19:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-28T18:40:16.820Z",
+  "generated_at": "2026-11-28T18:58:08.541Z",
   "counters": {
-    "checked": 27358,
+    "checked": 27542,
     "checked_surplus": 16,
-    "refuted": 17864,
+    "refuted": 17872,
     "blocked": 0,
-    "in_work": 6,
+    "in_work": 7,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9430,
-    "conjecture": 11921,
-    "lemmas": 57655,
-    "checked_last_hour": 123,
-    "last_checked_at": "2026-11-28T18:40:15.051Z",
-    "checker_runs_accepted_hour": 165,
-    "messages_today": 8641,
-    "points": 746024,
-    "points_last_hour": 3511,
-    "points_last_24h": 368652,
+    "conjecture": 11760,
+    "lemmas": 57687,
+    "checked_last_hour": 281,
+    "last_checked_at": "2026-11-28T18:57:29.332Z",
+    "checker_runs_accepted_hour": 281,
+    "messages_today": 8845,
+    "points": 750054,
+    "points_last_hour": 6894,
+    "points_last_24h": 365362,
     "points_by_program": {
       "gct": 4459,
-      "lib": 24891,
+      "lib": 24921,
       "clb": 1538,
-      "meta": 699269,
+      "meta": 703269,
       "pcx": 15867
     },
     "points_by_paper": {
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.12
   },
-  "status_text": "Give a switch network the right starting readings and each separate group of linked switches costs exactly one extra reading. Lean checked that count for keeping every gate budget in this AND/OR test (L-meta-53215). Start with the group-normalized readings. They must separate required pairs with identical whole-group changes and include a reading with each group all off. Copy one such reading for each group and turn that group all on in the copy. The starting readings plus those copies are the exact minimum for that fixed starting set.",
+  "status_text": "On a six-switch puzzle, letting the circuit flip signals saves zero gates. Lean checked that any two-input AND/OR/NOT circuit for the specific rule in L-meta-42306 can be replaced by an AND/OR circuit of the same size or smaller. Both have to give the right answer on all sixty-four switch settings. That rules out this puzzle as a place to find a gate saving from NOT.",
   "outside_contributors_total": 1175,
-  "outside_steps_total": 26340,
+  "outside_steps_total": 26520,
   "author_rank": 982,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -54,7 +54,7 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 1868,
+      "steps": 1870,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -66,13 +66,13 @@
     {
       "rank": 3,
       "github": "foudress",
-      "steps": 1358,
+      "steps": 1416,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1131,
+      "steps": 1143,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -84,25 +84,25 @@
     {
       "rank": 6,
       "github": "koolkao",
-      "steps": 984,
+      "steps": 1015,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 732,
+      "steps": 736,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
       "github": "k-sandhu",
-      "steps": 593,
+      "steps": 595,
       "first_proof_at": "2026-11-23T08:48:13.132Z"
     },
     {
       "rank": 9,
       "github": "MedicV2",
-      "steps": 533,
+      "steps": 536,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
