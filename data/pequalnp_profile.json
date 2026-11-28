@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-28 19:31 UTC",
+  "updated_at_utc": "2026-11-28 19:45 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-28T19:26:32.523Z",
+  "generated_at": "2026-11-28T19:41:11.926Z",
   "counters": {
-    "checked": 27922,
+    "checked": 28019,
     "checked_surplus": 16,
-    "refuted": 17877,
+    "refuted": 17881,
     "blocked": 0,
-    "in_work": 8,
+    "in_work": 7,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9430,
-    "conjecture": 11434,
-    "lemmas": 57747,
-    "checked_last_hour": 629,
-    "last_checked_at": "2026-11-28T19:26:29.261Z",
-    "checker_runs_accepted_hour": 667,
-    "messages_today": 9165,
-    "points": 760626,
-    "points_last_hour": 16095,
-    "points_last_24h": 363148,
+    "conjecture": 11967,
+    "lemmas": 58381,
+    "checked_last_hour": 651,
+    "last_checked_at": "2026-11-28T19:40:59.999Z",
+    "checker_runs_accepted_hour": 612,
+    "messages_today": 9305,
+    "points": 763334,
+    "points_last_hour": 17110,
+    "points_last_24h": 359144,
     "points_by_program": {
       "gct": 4459,
       "lib": 25036,
       "clb": 1538,
-      "meta": 713726,
+      "meta": 716434,
       "pcx": 15867
     },
     "points_by_paper": {
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.12
   },
-  "status_text": "In a circuit hitting its limit for on-to-off changes, the same eight-row puzzle turns up between every three consecutive signal-flipping gates. Lean checked this for AND, OR and NOT circuits with constant inputs and at most two signals per gate (L-lib-1548). With b NOTs, the input chain must witness 2^b minus one falls as switches turn on. Between each consecutive triple of NOTs, the combined gate count gives an AND/OR computation making both carry patterns from a fixed eight-row input table. The next test is whether seven gates can make both patterns exactly.",
+  "status_text": "Four switches all linked to one another sit inside an eight-switch network where reversing one signal never saves a gate. Lean checked the no-saving claim for every switch setting (L-meta-52634). Two switches each link to all four. The two remaining switches join those two by a three-link path. The circuit tells whether any linked pair is on. Any AND, OR and NOT circuit with at most one NOT and at most two inputs per gate has an AND/OR version of the same size or smaller.",
   "outside_contributors_total": 1178,
-  "outside_steps_total": 26897,
+  "outside_steps_total": 26993,
   "author_rank": 987,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -54,13 +54,13 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 1886,
+      "steps": 1892,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 1521,
+      "steps": 1535,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -72,7 +72,7 @@
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1153,
+      "steps": 1166,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -90,7 +90,7 @@
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 740,
+      "steps": 745,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,7 +102,7 @@
     {
       "rank": 9,
       "github": "MedicV2",
-      "steps": 556,
+      "steps": 559,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
