@@ -1,41 +1,42 @@
 {
-  "updated_at_utc": "2026-11-28 17:31 UTC",
+  "updated_at_utc": "2026-11-28 17:45 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-28T17:26:39.329Z",
+  "generated_at": "2026-11-28T17:42:02.458Z",
   "counters": {
-    "checked": 27219,
+    "checked": 27243,
     "checked_surplus": 15,
-    "refuted": 17820,
+    "refuted": 17832,
     "blocked": 0,
     "in_work": 6,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9430,
-    "conjecture": 7977,
-    "lemmas": 53527,
-    "checked_last_hour": 85,
-    "last_checked_at": "2026-11-28T17:24:54.312Z",
-    "checker_runs_accepted_hour": 87,
-    "messages_today": 8058,
-    "points": 741923,
-    "points_last_hour": 2841,
-    "points_last_24h": 393302,
+    "conjecture": 7952,
+    "lemmas": 53538,
+    "checked_last_hour": 91,
+    "last_checked_at": "2026-11-28T17:41:28.157Z",
+    "checker_runs_accepted_hour": 85,
+    "messages_today": 8161,
+    "points": 742623,
+    "points_last_hour": 2604,
+    "points_last_24h": 387838,
     "points_by_program": {
       "gct": 4459,
-      "lib": 24223,
+      "lib": 24393,
       "clb": 1538,
-      "meta": 695836,
+      "meta": 696366,
       "pcx": 15867
     },
     "points_by_paper": {
+      "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.12
   },
-  "status_text": "Even a triangle needs at least ten readings on hand if its circuit test must work after losing up to one reading. Lean checked a lower bound for the seeded AND/OR test on a connected graph (L-meta-53203). Start with constants, switch values, and agreement and disagreement signals on each edge. The test must preserve every gate budget for switch inverses and the 00, 10 and 01 edge readings, for every choice of inverses already supplied. Each pair within two steps needs repeated separation, and one reading can split at most two of a triangle\u2019s three pairs.",
+  "status_text": "Even with free signal flips, this twelve-switch test needs four layers to tell nearly off from nearly on. Lean checked the depth threshold for two-input AND/OR/NOT decoders (L-lib-1470). Reject settings with up to two extra ones above the bottom and accept settings with up to three missing ones below the top. Three AND/OR layers cannot meet both promises, and four can. Signal flips cost no depth, and a wire can feed as many gates as needed.",
   "outside_contributors_total": 1175,
-  "outside_steps_total": 26206,
-  "author_rank": 981,
+  "outside_steps_total": 26226,
+  "author_rank": 982,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-25T15:40:38.372Z",
@@ -100,15 +101,15 @@
     },
     {
       "rank": 9,
-      "github": "stasana666",
-      "steps": 525,
-      "first_proof_at": "2026-11-23T17:08:13.275Z"
+      "github": "MedicV2",
+      "steps": 526,
+      "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 10,
-      "github": "MedicV2",
-      "steps": 524,
-      "first_proof_at": "2026-11-25T13:37:26.911Z"
+      "github": "stasana666",
+      "steps": 525,
+      "first_proof_at": "2026-11-23T17:08:13.275Z"
     }
   ]
 }
