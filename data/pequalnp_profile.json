@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-11-28 23:01 UTC",
+  "updated_at_utc": "2026-11-28 23:15 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-28T22:57:05.059Z",
+  "generated_at": "2026-11-28T23:11:48.170Z",
   "counters": {
-    "checked": 30304,
+    "checked": 30515,
     "checked_surplus": 16,
-    "refuted": 18444,
+    "refuted": 18502,
     "blocked": 0,
     "in_work": 8,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9430,
-    "conjecture": 11943,
-    "lemmas": 61244,
-    "checked_last_hour": 802,
-    "last_checked_at": "2026-11-28T22:57:03.874Z",
-    "checker_runs_accepted_hour": 807,
-    "messages_today": 10712,
-    "points": 828043,
-    "points_last_hour": 24613,
-    "points_last_24h": 360634,
+    "conjecture": 11721,
+    "lemmas": 61294,
+    "checked_last_hour": 795,
+    "last_checked_at": "2026-11-28T23:11:46.846Z",
+    "checker_runs_accepted_hour": 788,
+    "messages_today": 10809,
+    "points": 834505,
+    "points_last_hour": 24460,
+    "points_last_24h": 366026,
     "points_by_program": {
       "gct": 4459,
-      "lib": 26644,
+      "lib": 26954,
       "clb": 1538,
-      "meta": 779246,
-      "pcx": 16156
+      "meta": 785362,
+      "pcx": 16192
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
-    "points_estimated_share": 0.12
+    "points_estimated_share": 0.11
   },
-  "status_text": "One more gate that flips a signal cuts the whole circuit from nine gates to eight. Lean checked the exact costs on six settings reached by turning five switches on in order (L-lib-1821). Number the settings from zero. One light alternates. The other two are on at settings 1 through 3 and 2 through 4. With a limit of two NOT gates, seven AND or OR gates are needed. With a limit of three, five is the exact minimum. The next test is which other patterns can swap two AND or OR gates for one flip.",
-  "outside_contributors_total": 1201,
-  "outside_steps_total": 29263,
-  "author_rank": 999,
+  "status_text": "We can now count exactly how many readings a tight circuit must miss. Lean checked the rule for one extra light beside an exact alternating light (L-lib-1870). Use fewer AND or OR gates than steps, with a flip budget of at least half the step count rounded down plus one. Sort observed readings by whether they match the alternating light. In each group find the largest set of disjoint pairs on neighboring settings. The smaller count is the fewest readings the extra light must miss. The next test is what happens with two extra lights.",
+  "outside_contributors_total": 1206,
+  "outside_steps_total": 29473,
+  "author_rank": 1001,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-25T15:40:38.372Z",
@@ -54,13 +54,13 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2067,
+      "steps": 2082,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 1862,
+      "steps": 1867,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -72,13 +72,13 @@
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1294,
+      "steps": 1314,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 5,
       "github": "koolkao",
-      "steps": 1160,
+      "steps": 1173,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -90,13 +90,13 @@
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 839,
+      "steps": 842,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 650,
+      "steps": 661,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
@@ -108,7 +108,7 @@
     {
       "rank": 10,
       "github": "edisonhello",
-      "steps": 540,
+      "steps": 543,
       "first_proof_at": "2026-11-24T11:11:29.312Z"
     }
   ]
