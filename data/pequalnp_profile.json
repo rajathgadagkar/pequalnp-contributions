@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-28 21:31 UTC",
+  "updated_at_utc": "2026-11-28 21:45 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-28T21:27:57.619Z",
+  "generated_at": "2026-11-28T21:40:07.071Z",
   "counters": {
-    "checked": 29102,
+    "checked": 29263,
     "checked_surplus": 16,
-    "refuted": 17970,
+    "refuted": 18007,
     "blocked": 0,
     "in_work": 7,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9430,
-    "conjecture": 13334,
-    "lemmas": 60947,
-    "checked_last_hour": 695,
-    "last_checked_at": "2026-11-28T21:27:55.178Z",
-    "checker_runs_accepted_hour": 695,
-    "messages_today": 10171,
-    "points": 792400,
-    "points_last_hour": 18791,
-    "points_last_24h": 337433,
+    "conjecture": 13165,
+    "lemmas": 60977,
+    "checked_last_hour": 747,
+    "last_checked_at": "2026-11-28T21:40:06.503Z",
+    "checker_runs_accepted_hour": 770,
+    "messages_today": 10285,
+    "points": 796815,
+    "points_last_hour": 20364,
+    "points_last_24h": 338176,
     "points_by_program": {
       "gct": 4459,
-      "lib": 25546,
+      "lib": 25646,
       "clb": 1538,
-      "meta": 744881,
+      "meta": 749196,
       "pcx": 15976
     },
     "points_by_paper": {
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.12
   },
-  "status_text": "Three hundred thirty-nine gates are enough to read a map with 2,401 line-and-point choices. Lean checked the circuit for 49 points and 49 nonvertical lines over seven elements (L-meta-59390). Pick one of each and it answers whether the point is on the line. It gets all 343 incidences and all other pairs right using at most 339 two-input AND or OR gates. The circuit gives the search a concrete test for the next lower bound.",
-  "outside_contributors_total": 1188,
-  "outside_steps_total": 28066,
+  "status_text": "The hunt for a gate-saving flip is sweeping hundreds of maps, and two more just ruled it out. Lean checked that a single signal flip saves zero gates on two eight-switch maps with 15 and 17 connections. Each circuit answers whether any connected pair of switches is on. A two-input AND/OR circuit can always do that job in as many gates or fewer than one that also uses a single flip (L-meta-55157, L-meta-55557). The search moves to the maps where a flip might still pay for itself.",
+  "outside_contributors_total": 1189,
+  "outside_steps_total": 28226,
   "author_rank": 992,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -54,13 +54,13 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 1939,
+      "steps": 1953,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 1767,
+      "steps": 1791,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -72,7 +72,7 @@
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1262,
+      "steps": 1266,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -84,25 +84,25 @@
     {
       "rank": 6,
       "github": "koolkao",
-      "steps": 1071,
+      "steps": 1081,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 768,
+      "steps": 777,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
       "github": "k-sandhu",
-      "steps": 599,
+      "steps": 600,
       "first_proof_at": "2026-11-23T08:48:13.132Z"
     },
     {
       "rank": 9,
       "github": "MedicV2",
-      "steps": 592,
+      "steps": 599,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
