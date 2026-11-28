@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-28 17:45 UTC",
+  "updated_at_utc": "2026-11-28 18:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-28T17:42:02.458Z",
+  "generated_at": "2026-11-28T17:58:45.028Z",
   "counters": {
-    "checked": 27243,
-    "checked_surplus": 15,
-    "refuted": 17832,
+    "checked": 27262,
+    "checked_surplus": 16,
+    "refuted": 17847,
     "blocked": 0,
-    "in_work": 6,
+    "in_work": 7,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9430,
-    "conjecture": 7952,
-    "lemmas": 53538,
-    "checked_last_hour": 91,
-    "last_checked_at": "2026-11-28T17:41:28.157Z",
-    "checker_runs_accepted_hour": 85,
-    "messages_today": 8161,
-    "points": 742623,
-    "points_last_hour": 2604,
-    "points_last_24h": 387838,
+    "conjecture": 7922,
+    "lemmas": 53544,
+    "checked_last_hour": 86,
+    "last_checked_at": "2026-11-28T17:58:15.606Z",
+    "checker_runs_accepted_hour": 86,
+    "messages_today": 8242,
+    "points": 743199,
+    "points_last_hour": 2398,
+    "points_last_24h": 382034,
     "points_by_program": {
       "gct": 4459,
-      "lib": 24393,
+      "lib": 24512,
       "clb": 1538,
-      "meta": 696366,
+      "meta": 696823,
       "pcx": 15867
     },
     "points_by_paper": {
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.12
   },
-  "status_text": "Even with free signal flips, this twelve-switch test needs four layers to tell nearly off from nearly on. Lean checked the depth threshold for two-input AND/OR/NOT decoders (L-lib-1470). Reject settings with up to two extra ones above the bottom and accept settings with up to three missing ones below the top. Three AND/OR layers cannot meet both promises, and four can. Signal flips cost no depth, and a wire can feed as many gates as needed.",
+  "status_text": "For a fixed network, every test that survives lost readings can be built from a finite list of basic tests. Lean checked this for seeded AND/OR gate budgets for switch inverses and the 00, 10 and 01 edge readings (L-meta-53206). Inputs include switch values, constants and both edge equality signs. A test at margin D preserves all budget answers after any loss of fewer than D copies. Combining tests adds their margins and keeps every copy. The basic entries are exactly the nonzero valid pairs of a margin and a list that cannot split into two nonzero valid pairs.",
   "outside_contributors_total": 1175,
-  "outside_steps_total": 26226,
+  "outside_steps_total": 26246,
   "author_rank": 982,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -84,7 +84,7 @@
     {
       "rank": 6,
       "github": "koolkao",
-      "steps": 965,
+      "steps": 969,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -102,7 +102,7 @@
     {
       "rank": 9,
       "github": "MedicV2",
-      "steps": 526,
+      "steps": 529,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
