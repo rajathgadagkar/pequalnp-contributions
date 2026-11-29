@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-29 04:01 UTC",
+  "updated_at_utc": "2026-11-29 04:15 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T03:56:57.424Z",
+  "generated_at": "2026-11-29T04:11:06.046Z",
   "counters": {
-    "checked": 33668,
+    "checked": 33699,
     "checked_surplus": 16,
-    "refuted": 19707,
+    "refuted": 19731,
     "blocked": 0,
     "in_work": 7,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9430,
-    "conjecture": 8756,
-    "lemmas": 62739,
-    "checked_last_hour": 217,
-    "last_checked_at": "2026-11-29T03:56:44.215Z",
-    "checker_runs_accepted_hour": 209,
-    "messages_today": 1802,
-    "points": 931870,
-    "points_last_hour": 6348,
-    "points_last_24h": 397421,
+    "conjecture": 8751,
+    "lemmas": 62792,
+    "checked_last_hour": 201,
+    "last_checked_at": "2026-11-29T04:11:01.703Z",
+    "checker_runs_accepted_hour": 176,
+    "messages_today": 1882,
+    "points": 933397,
+    "points_last_hour": 6714,
+    "points_last_24h": 394213,
     "points_by_program": {
       "gct": 4459,
-      "lib": 35826,
+      "lib": 36018,
       "clb": 2881,
-      "meta": 870980,
-      "pcx": 17724
+      "meta": 872088,
+      "pcx": 17951
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.11
   },
-  "status_text": "Move thirteen labels around one grid and you can get more than sixteen billion different sets of answers. Applying Lean's checked bound to a thirteen-by-thirteen mesh gives at least 9!*(3!)^6 = 16,930,529,280 distinct winding relations (L-lib-2343). Each relation lists the attainable patterns of color turns around the labeled holes. The border stays fixed, other holes have zero winding, and the labels occupy distinct rows and columns. Next we ask how many yes-or-no questions can tell these relations apart.",
+  "status_text": "Two rules can agree on more than half their answers and still demand nearly the full budget to wire them together. Lean checked that almost every sufficiently long answer table has exponentially many equal-cost partners sharing such a suffix (L-lib-1955). For k entries, t address bits and d at least 16, each pair needs more than floor(3k/(2t))-floor(k/(dt)) AND, OR or NOT gates with at most two inputs each. Sharing one wire for the padded common suffix fits floor(3k/(2t)) gates. Next we ask which other kinds of agreement save gates.",
   "outside_contributors_total": 1235,
-  "outside_steps_total": 32594,
-  "author_rank": 1025,
+  "outside_steps_total": 32625,
+  "author_rank": 1026,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-25T15:40:38.372Z",
@@ -54,7 +54,7 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2416,
+      "steps": 2419,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -90,7 +90,7 @@
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 898,
+      "steps": 899,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
