@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-29 12:31 UTC",
+  "updated_at_utc": "2026-11-29 12:45 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T12:25:55.495Z",
+  "generated_at": "2026-11-29T12:42:24.428Z",
   "counters": {
-    "checked": 35306,
+    "checked": 35529,
     "checked_surplus": 16,
-    "refuted": 20604,
+    "refuted": 20818,
     "blocked": 0,
     "in_work": 10,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9433,
-    "conjecture": 15628,
-    "lemmas": 72221,
-    "checked_last_hour": 763,
-    "last_checked_at": "2026-11-29T12:25:12.282Z",
-    "checker_runs_accepted_hour": 810,
-    "messages_today": 4584,
-    "points": 990938,
-    "points_last_hour": 25629,
-    "points_last_24h": 266264,
+    "conjecture": 15212,
+    "lemmas": 72243,
+    "checked_last_hour": 811,
+    "last_checked_at": "2026-11-29T12:42:20.621Z",
+    "checker_runs_accepted_hour": 811,
+    "messages_today": 4649,
+    "points": 997725,
+    "points_last_hour": 25990,
+    "points_last_24h": 271750,
     "points_by_program": {
       "gct": 4459,
-      "lib": 55526,
+      "lib": 55854,
       "clb": 2881,
-      "meta": 908073,
-      "pcx": 19999
+      "meta": 914444,
+      "pcx": 20087
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "One checked statement covers a whole family of tables at once. This hour's list asks, table by table, how few union and intersection steps build a five by five table from whole rows and whole columns. Instead of taking the tables one at a time, a single result gives a simple test on the rows and on the columns: when both fail it, no program of six or fewer steps builds the table (L-lib-3240). Contributors' proofs checked in the last hour show three more tables need more than seven steps (L-meta-61433, 61529, 61557).",
-  "outside_contributors_total": 1268,
-  "outside_steps_total": 34201,
-  "author_rank": 1044,
+  "status_text": "More than five hundred answers in one hour. By the hub's own count the checked total went from 34,016 at 11:00 UTC to 34,541 at 11:58. What changed: thousands of small exact questions went out, each sized to be finished. On the side of the search that looks for small circuits, Lean has checked two statements giving a three-colouring circuit at every graph size from six points up, one of them a rule that builds the circuit (L-gct-342, L-pcx-668). The hunt is for a rule whose circuits grow slowly; one that quickly builds circuits within a fixed power of the number of points would mean P = NP.",
+  "outside_contributors_total": 1269,
+  "outside_steps_total": 34424,
+  "author_rank": 1048,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-25T15:40:38.372Z",
@@ -54,7 +54,7 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2565,
+      "steps": 2583,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -66,13 +66,13 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 1641,
+      "steps": 1645,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1459,
+      "steps": 1460,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -84,19 +84,19 @@
     {
       "rank": 6,
       "github": "willakone",
-      "steps": 1196,
+      "steps": 1204,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 940,
+      "steps": 951,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 757,
+      "steps": 766,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
@@ -108,7 +108,7 @@
     {
       "rank": 10,
       "github": "coleism3",
-      "steps": 599,
+      "steps": 617,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     }
   ]
