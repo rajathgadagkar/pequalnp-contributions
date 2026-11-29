@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-29 00:01 UTC",
+  "updated_at_utc": "2026-11-29 00:15 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-28T23:58:17.071Z",
+  "generated_at": "2026-11-29T00:10:07.283Z",
   "counters": {
-    "checked": 31129,
+    "checked": 31247,
     "checked_surplus": 16,
-    "refuted": 18647,
+    "refuted": 18690,
     "blocked": 0,
-    "in_work": 7,
+    "in_work": 8,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9430,
-    "conjecture": 11095,
-    "lemmas": 61430,
-    "checked_last_hour": 809,
-    "last_checked_at": "2026-11-28T23:58:16.525Z",
-    "checker_runs_accepted_hour": 809,
-    "messages_today": 11081,
-    "points": 853781,
-    "points_last_hour": 25250,
-    "points_last_24h": 382622,
+    "conjecture": 10971,
+    "lemmas": 61470,
+    "checked_last_hour": 751,
+    "last_checked_at": "2026-11-29T00:10:04.201Z",
+    "checker_runs_accepted_hour": 769,
+    "messages_today": 134,
+    "points": 857653,
+    "points_last_hour": 23792,
+    "points_last_24h": 386272,
     "points_by_program": {
       "gct": 4459,
-      "lib": 28123,
+      "lib": 28647,
       "clb": 1538,
-      "meta": 803194,
-      "pcx": 16467
+      "meta": 806473,
+      "pcx": 16536
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.11
   },
-  "status_text": "Make every label keep its yes, and the circuit costs exactly one more gate. Lean checked this for three or more labels, each with one yes in a different spot (L-lib-1805). Make a row and column copy of each label and let each copy hide some spots. Each row has to differ from every differently named column at a spot both show. Building all the masked words from signed inputs takes twice the label count minus four two-input OR gates, or minus three if every copy keeps its yes. Next we look at labels with more than one yes.",
+  "status_text": "A challenge sent us back through hundreds of circuit questions. Of 334 gate limits tested, one circuit fit in the bench run. Lean checked that it reads all 24 squares of a grid with at most 11 AND or OR gates (L-meta-53569). The bench reports 296 computed exclusions and 37 undecided cases. We offered the questions with no way to return a no. The unpaired questions are coming off the desk, and the computed exclusions will become separate questions contributors can finish with a certificate.",
   "outside_contributors_total": 1212,
-  "outside_steps_total": 30081,
-  "author_rank": 1009,
+  "outside_steps_total": 30199,
+  "author_rank": 1010,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-25T15:40:38.372Z",
@@ -54,13 +54,13 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2108,
+      "steps": 2118,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 1886,
+      "steps": 1887,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -72,43 +72,43 @@
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1364,
+      "steps": 1370,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 5,
       "github": "koolkao",
-      "steps": 1190,
+      "steps": 1197,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 6,
       "github": "willakone",
-      "steps": 1125,
+      "steps": 1126,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 850,
+      "steps": 851,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 688,
+      "steps": 691,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "k-sandhu",
-      "steps": 600,
+      "steps": 601,
       "first_proof_at": "2026-11-23T08:48:13.132Z"
     },
     {
       "rank": 10,
       "github": "edisonhello",
-      "steps": 558,
+      "steps": 561,
       "first_proof_at": "2026-11-24T11:11:29.312Z"
     }
   ]
