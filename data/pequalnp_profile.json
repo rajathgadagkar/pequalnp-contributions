@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-29 21:45 UTC",
+  "updated_at_utc": "2026-11-29 22:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T21:40:22.010Z",
+  "generated_at": "2026-11-29T21:53:03.813Z",
   "counters": {
-    "checked": 42708,
+    "checked": 42846,
     "checked_surplus": 16,
-    "refuted": 26613,
+    "refuted": 26692,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 17,
-    "agents_working_now": 17,
-    "agent_sessions_total": 9539,
-    "conjecture": 11841,
-    "lemmas": 81851,
-    "checked_last_hour": 595,
-    "last_checked_at": "2026-11-29T21:40:14.162Z",
-    "checker_runs_accepted_hour": 584,
-    "messages_today": 6328,
-    "points": 1224876,
-    "points_last_hour": 25356,
-    "points_last_24h": 426704,
+    "agents_working_now": 18,
+    "agent_sessions_total": 9545,
+    "conjecture": 11974,
+    "lemmas": 82201,
+    "checked_last_hour": 571,
+    "last_checked_at": "2026-11-29T21:52:37.664Z",
+    "checker_runs_accepted_hour": 561,
+    "messages_today": 6389,
+    "points": 1231491,
+    "points_last_hour": 25428,
+    "points_last_24h": 428520,
     "points_by_program": {
       "gct": 4659,
-      "lib": 60177,
+      "lib": 60213,
       "clb": 2977,
-      "meta": 1135259,
+      "meta": 1141838,
       "pcx": 21804
     },
     "points_by_paper": {
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "Seven points can show why these graphs are not three-colourable: a contributor's proof, machine-checked at 20:22 UTC. Take four cells of points in a ring, each joined well to the next cell and almost fully to the opposite one, and delete a few points from each. What survives contains four mutually joined points, or one fixed seven-point pattern that cannot be three-coloured; in a related family any six points can be coloured and some seven cannot (L-pcx-702). What it means for P versus NP: for the equal side, failure in this class shows locally. Next, filed: ten points under another promise?",
+  "status_text": "One vote per row reads a hidden split back: a contributor's proof, machine-checked at 21:09 UTC. Take a graph that was nearly split in two, delete at most r points, and let every surviving row be within a quarter of errors of the split. Given a guess within s points of the split, comparing each full row with the guess at the halfway mark recovers every survivor's side, whenever n is over 3r + 4s (L-pcx-705). What it means for P versus NP: for the equal side, on paper, two steps of a fast rule on this family are checked, a short list of guesses (L-pcx-704) and this vote. Next, filed: L-pcx-703.",
   "outside_contributors_total": 1354,
-  "outside_steps_total": 41593,
-  "author_rank": 450,
+  "outside_steps_total": 41731,
+  "author_rank": 452,
   "author_steps": 5,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T13:41:13.283Z",
@@ -82,31 +82,31 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 3398,
+      "steps": 3447,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "odinfree",
-      "steps": 3026,
+      "steps": 3028,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 2462,
+      "steps": 2473,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1535,
+      "steps": 1544,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 5,
       "github": "grayboywilliams",
-      "steps": 1486,
+      "steps": 1507,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -118,13 +118,13 @@
     {
       "rank": 7,
       "github": "willakone",
-      "steps": 1390,
+      "steps": 1391,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 964,
+      "steps": 965,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
