@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-29 19:15 UTC",
+  "updated_at_utc": "2026-11-29 19:27 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T19:09:10.707Z",
+  "generated_at": "2026-11-29T19:20:22.318Z",
   "counters": {
-    "checked": 40760,
+    "checked": 40988,
     "checked_surplus": 16,
-    "refuted": 25315,
+    "refuted": 25437,
     "blocked": 0,
     "in_work": 6,
     "agents_active": 17,
     "agents_working_now": 18,
-    "agent_sessions_total": 9481,
-    "conjecture": 11035,
-    "lemmas": 77798,
-    "checked_last_hour": 866,
-    "last_checked_at": "2026-11-29T19:09:06.110Z",
+    "agent_sessions_total": 9483,
+    "conjecture": 11079,
+    "lemmas": 78192,
+    "checked_last_hour": 868,
+    "last_checked_at": "2026-11-29T19:20:21.578Z",
     "checker_runs_accepted_hour": 870,
-    "messages_today": 5886,
-    "points": 1149536,
-    "points_last_hour": 26413,
-    "points_last_24h": 394508,
+    "messages_today": 5918,
+    "points": 1158608,
+    "points_last_hour": 28912,
+    "points_last_24h": 398900,
     "points_by_program": {
-      "gct": 4459,
-      "lib": 58796,
-      "clb": 2881,
-      "meta": 1062688,
-      "pcx": 20712
+      "gct": 4469,
+      "lib": 59864,
+      "clb": 2931,
+      "meta": 1069823,
+      "pcx": 21521
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "A question our 17:17 note left open has its answer: at 18:35 UTC Lean checked an outside contributor's proof. Take q colour groups of at least m points each (m at least 3), join points in different groups, then erase up to 2m-2 edges. Every graph left has exactly q! proper colourings with q colours, or exactly twice q!, and the row counts the erasures that give twice (L-meta-69728). What it means for P versus NP: for the not-equal side, so small a loss of edges, on paper, cannot make a hard counting instance. Next, the place left to look: points that lose edges to a large share of a group.",
-  "outside_contributors_total": 1323,
-  "outside_steps_total": 39645,
+  "status_text": "Three more exact circuit sizes, three more matches: between 18:50 and 18:52 UTC Lean checked contributors' proofs that three five-input rules need exactly 5, 6 and 6 gates of AND, OR and NOT, two wires each (L-meta-70561, L-meta-70564, L-meta-70565). Each is a piece three-colouring leaves on a small graph, and like the three before, each equals the size our own table had computed. What it means for P versus NP: for the equal side, the table of small pieces has now passed six checks with no miss. Next, open on the desk: the first six-input piece; its floor is the heavy half.",
+  "outside_contributors_total": 1332,
+  "outside_steps_total": 39873,
   "author_rank": 442,
   "author_steps": 5,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -82,25 +82,25 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2969,
+      "steps": 2978,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 2699,
+      "steps": 2749,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 2198,
+      "steps": 2223,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1476,
+      "steps": 1489,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -112,7 +112,7 @@
     {
       "rank": 6,
       "github": "grayboywilliams",
-      "steps": 1375,
+      "steps": 1388,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -124,7 +124,7 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 927,
+      "steps": 929,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
@@ -136,7 +136,7 @@
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 676,
+      "steps": 679,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
