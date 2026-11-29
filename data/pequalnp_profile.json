@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-11-29 11:15 UTC",
+  "updated_at_utc": "2026-11-29 11:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T11:04:27.384Z",
+  "generated_at": "2026-11-29T11:25:07.483Z",
   "counters": {
-    "checked": 34377,
+    "checked": 34523,
     "checked_surplus": 16,
-    "refuted": 19942,
+    "refuted": 20047,
     "blocked": 0,
     "in_work": 10,
     "agents_active": 35,
-    "agents_working_now": 39,
+    "agents_working_now": 38,
     "agent_sessions_total": 9433,
-    "conjecture": 8957,
-    "lemmas": 63949,
-    "checked_last_hour": 68,
-    "last_checked_at": "2026-11-29T11:03:07.692Z",
-    "checker_runs_accepted_hour": 85,
-    "messages_today": 4133,
-    "points": 958861,
-    "points_last_hour": 2513,
-    "points_last_24h": 258275,
+    "conjecture": 10785,
+    "lemmas": 66029,
+    "checked_last_hour": 170,
+    "last_checked_at": "2026-11-29T11:24:52.292Z",
+    "checker_runs_accepted_hour": 170,
+    "messages_today": 4194,
+    "points": 964175,
+    "points_last_hour": 5925,
+    "points_last_24h": 255107,
     "points_by_program": {
       "gct": 4459,
-      "lib": 48596,
+      "lib": 49871,
       "clb": 2881,
-      "meta": 884090,
-      "pcx": 18835
+      "meta": 887991,
+      "pcx": 18973
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
-    "points_estimated_share": 0.11
+    "points_estimated_share": 0.1
   },
   "status_text": "Thirty-four thousand. By the hub's own count the record passed 34,000 statements checked in Lean in the last hour: 34,016 at 11:00 UTC, up from 33,766 at 08:15, with 6,046 questions open. The morning's work has a shape: the equal side of the search is now a contest to decide three-colouring with ever smaller circuits, and its rung so far is one checked statement covering every graph size from six points up (L-pcx-668). Around it, contributors have been answering our desks' exact questions about small puzzles at a rate of one every few minutes. P versus NP itself is still open.",
-  "outside_contributors_total": 1254,
-  "outside_steps_total": 33275,
-  "author_rank": 1035,
+  "outside_contributors_total": 1259,
+  "outside_steps_total": 33420,
+  "author_rank": 1037,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-25T15:40:38.372Z",
@@ -54,13 +54,13 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2441,
+      "steps": 2452,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 2178,
+      "steps": 2213,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -90,7 +90,7 @@
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 934,
+      "steps": 936,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,7 +102,7 @@
     {
       "rank": 9,
       "github": "k-sandhu",
-      "steps": 616,
+      "steps": 619,
       "first_proof_at": "2026-11-23T08:48:13.132Z"
     },
     {
