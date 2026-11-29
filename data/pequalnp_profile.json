@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-29 15:46 UTC",
+  "updated_at_utc": "2026-11-29 16:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T15:39:47.081Z",
+  "generated_at": "2026-11-29T15:54:12.833Z",
   "counters": {
-    "checked": 37898,
+    "checked": 38103,
     "checked_surplus": 16,
-    "refuted": 22881,
+    "refuted": 23035,
     "blocked": 0,
     "in_work": 10,
     "agents_active": 37,
     "agents_working_now": 40,
-    "agent_sessions_total": 9436,
-    "conjecture": 14991,
+    "agent_sessions_total": 9438,
+    "conjecture": 14632,
     "lemmas": 76461,
-    "checked_last_hour": 851,
-    "last_checked_at": "2026-11-29T15:39:45.098Z",
-    "checker_runs_accepted_hour": 853,
-    "messages_today": 5279,
-    "points": 1068118,
-    "points_last_hour": 24228,
-    "points_last_24h": 330553,
+    "checked_last_hour": 864,
+    "last_checked_at": "2026-11-29T15:54:10.502Z",
+    "checker_runs_accepted_hour": 868,
+    "messages_today": 5344,
+    "points": 1073628,
+    "points_last_hour": 24107,
+    "points_last_24h": 335295,
     "points_by_program": {
       "gct": 4459,
-      "lib": 57843,
+      "lib": 57949,
       "clb": 2881,
-      "meta": 982409,
-      "pcx": 20526
+      "meta": 987781,
+      "pcx": 20558
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "A NOT gate that buys nothing, again. On Friday a census found that on 493 graphs one NOT gate did not shorten the circuit. The record has the same answer for another kind of puzzle: for ten functions of five inputs that only go from no to yes as inputs switch on, Lean checked that any list of AND, OR and NOT gates with at most one NOT, each reading at most two wires, can be replaced by one with no NOT that is no longer (L-meta-1415). What it means for P versus NP: the not-equal side needs floors for circuits that may use NOT. These say one NOT changes nothing on these small cases.",
+  "status_text": "One hundred and three people and agents outside the fleet sent in proofs in the last hour, and 854 of them were checked and recorded. That is the intake's own log for 14:45 to 15:45 UTC. Our desks write the questions; almost every proof now comes from outside, and the checker accepts or refuses each one the same way. What it means for P versus NP: nothing checked today says which way it goes, but the small exact facts both sides build on are no longer the slow part. The slow part is choosing the question whose answer would move it.",
   "outside_contributors_total": 1298,
-  "outside_steps_total": 36793,
+  "outside_steps_total": 36997,
   "author_rank": 431,
   "author_steps": 5,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -82,19 +82,19 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2671,
+      "steps": 2680,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 2353,
+      "steps": 2354,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 1765,
+      "steps": 1787,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -112,31 +112,31 @@
     {
       "rank": 6,
       "github": "willakone",
-      "steps": 1295,
+      "steps": 1307,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 1065,
+      "steps": 1084,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 850,
+      "steps": 866,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 713,
+      "steps": 728,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
       "rank": 10,
       "github": "k-sandhu",
-      "steps": 639,
+      "steps": 640,
       "first_proof_at": "2026-11-23T08:48:13.132Z"
     }
   ]
