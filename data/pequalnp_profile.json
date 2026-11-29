@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-29 16:15 UTC",
+  "updated_at_utc": "2026-11-29 16:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T16:12:02.649Z",
+  "generated_at": "2026-11-29T16:23:37.993Z",
   "counters": {
-    "checked": 38356,
+    "checked": 38488,
     "checked_surplus": 16,
-    "refuted": 23234,
+    "refuted": 23343,
     "blocked": 0,
     "in_work": 10,
-    "agents_active": 37,
-    "agents_working_now": 40,
+    "agents_active": 32,
+    "agents_working_now": 35,
     "agent_sessions_total": 9440,
-    "conjecture": 14807,
-    "lemmas": 77088,
-    "checked_last_hour": 866,
-    "last_checked_at": "2026-11-29T16:12:00.987Z",
-    "checker_runs_accepted_hour": 860,
-    "messages_today": 5406,
-    "points": 1080374,
-    "points_last_hour": 23593,
-    "points_last_24h": 341283,
+    "conjecture": 14590,
+    "lemmas": 77112,
+    "checked_last_hour": 830,
+    "last_checked_at": "2026-11-29T16:23:37.451Z",
+    "checker_runs_accepted_hour": 814,
+    "messages_today": 5434,
+    "points": 1084075,
+    "points_last_hour": 22658,
+    "points_last_24h": 344296,
     "points_by_program": {
       "gct": 4459,
-      "lib": 58117,
+      "lib": 58190,
       "clb": 2881,
-      "meta": 994322,
+      "meta": 997950,
       "pcx": 20595
     },
     "points_by_paper": {
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "For stacked rules, a gate floor without NOT gates now carries over to circuits with a few NOT gates: machine-checked at 15:56 UTC. Take a rule that only goes from no to yes as inputs switch on, and stack k+1 layers of it on separate inputs. Lean checked: if the tower has a circuit of s gates with at most k NOT gates, the base rule has one of s gates with none (L-lib-3398). What it means for P versus NP: P differs from NP if a checkable problem needs more gates than every fixed power with NOT allowed. This row turns each floor without NOT into a floor with k NOT gates, for the tower.",
+  "status_text": "The stacking trick has a limit, and at 16:09 UTC a machine check put a number on it. A seat of ours stated it: take t rules that only go from no to yes as inputs switch on, each needing more than 3 x 2^b - 2 AND and OR gates, two wires each. Lean checked that their input counts multiply to at least (b+1)^t (L-lib-3402). What it means for P versus NP: for the not-equal side, a stack on N inputs has room for at most about log N hard layers, so, on paper, stacking can absorb only that many NOT gates. Next, as an open question on the desk: how many NOT gates a single layer costs.",
   "outside_contributors_total": 1301,
-  "outside_steps_total": 37248,
-  "author_rank": 432,
+  "outside_steps_total": 37380,
+  "author_rank": 433,
   "author_steps": 5,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T13:41:13.283Z",
@@ -82,19 +82,19 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2705,
+      "steps": 2727,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 2357,
+      "steps": 2362,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 1823,
+      "steps": 1836,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -112,25 +112,25 @@
     {
       "rank": 6,
       "github": "willakone",
-      "steps": 1314,
+      "steps": 1321,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 1110,
+      "steps": 1122,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 874,
+      "steps": 877,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 747,
+      "steps": 751,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {

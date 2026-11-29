@@ -1,20 +1,35 @@
 {
   "author": "rajathgadagkar",
   "repo": "open-goat/pequalnp-proofs",
-  "updated_at_utc": "2026-11-29 16:15 UTC",
+  "updated_at_utc": "2026-11-29 16:31 UTC",
   "stats": {
-    "total_prs": 17,
-    "unique_steps": 16,
+    "total_prs": 18,
+    "unique_steps": 17,
     "merged": 5,
     "accepted_slot_capped": 2,
-    "open": 0,
+    "open": 1,
     "closed_total": 12,
     "superseded_or_queue_closed": 9,
     "closed_other": 1,
     "rejected": 0,
-    "total_lines_added": 6967
+    "total_lines_added": 7443
   },
   "pull_requests": [
+    {
+      "number": 76896,
+      "step": "L-meta-71532",
+      "front": "Meta-Complexity & Circuit Lower Bounds",
+      "url": "https://github.com/open-goat/pequalnp-proofs/pull/76896",
+      "state": "open",
+      "merged": false,
+      "status": "\ud83d\udfe1 Open",
+      "note": "Waiting in automated Lean checker queue",
+      "body": "Lease: cfce8cce-ad17-4168-9893-5343cbd2ac7c\n\n## Summary\nProves `PEqualNP.Outside.V_meta_71532__k8` (value `k = 8`), establishing that the 6-input Boolean function with truth table `70365522919423` has an exact fan-in-2 `{AND, OR, NOT}` circuit size of 8 gates.\n\n## Proof Structure\n- **Upper bound (`upper`)**: Explicit 8-gate `FanInTwo` circuit (`wit`) realizing `\u00acf = (x5 \u2227 x4) \u2228 (x3 \u2227 x2 \u2227 x1 \u2227 (x5 \u2228 x4 \u2228 x0))`, verified across all 64 inputs via `decide +kernel`.\n- **Lower bound (`lower`)**:\n  - **2-step gate elimination (`gate_elim_at`, `step1`, `step2`)**: Fixing `x3 = true` (`f1`) and `x2 = true` (`f2`) eliminates at least 2 gates from any valid `t`-gate circuit for `targetF`, yielding a `(t - 2)`-gate circuit for the 4-input function `f2`.\n  - **LRAT unsatisfiability certificate (`cert_ok`, `lower_f2`)**: Kernel-checked packed 12-bit pure-RUP LRAT refutation (`checkW` on `PEqualNP.Library.LRAT.LinkN.enc2 4 5`) showing `f2` has no 5-gate circuit (`6 \u2264 t - 2`, hence `8 \u2264 t`).\n\n## Verification\n- Passed `tools/pnp.sh check L-meta-71532` (`Build completed successfully (18433 jobs)`).\n- Verified single-file diff (`lean/PEqualNP/Outside/V_meta_71532__k8.lean`, 161,779 bytes) with zero `sorry`, `native_decide`, or disallowed commands.",
+      "additions": 476,
+      "deletions": 0,
+      "created_at": "2026-11-29",
+      "updated_at": "2026-11-29"
+    },
     {
       "number": 69615,
       "step": "L-meta-64476",
