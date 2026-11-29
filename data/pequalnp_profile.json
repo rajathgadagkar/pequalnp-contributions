@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-29 11:45 UTC",
+  "updated_at_utc": "2026-11-29 12:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T11:38:44.461Z",
+  "generated_at": "2026-11-29T11:56:29.603Z",
   "counters": {
-    "checked": 34640,
+    "checked": 34903,
     "checked_surplus": 16,
-    "refuted": 20146,
+    "refuted": 20243,
     "blocked": 0,
     "in_work": 10,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9433,
-    "conjecture": 15158,
-    "lemmas": 70618,
-    "checked_last_hour": 270,
-    "last_checked_at": "2026-11-29T11:38:43.302Z",
-    "checker_runs_accepted_hour": 362,
-    "messages_today": 4314,
-    "points": 968292,
-    "points_last_hour": 9461,
-    "points_last_24h": 254150,
+    "conjecture": 16371,
+    "lemmas": 72199,
+    "checked_last_hour": 502,
+    "last_checked_at": "2026-11-29T11:56:26.890Z",
+    "checker_runs_accepted_hour": 552,
+    "messages_today": 4428,
+    "points": 978798,
+    "points_last_hour": 18540,
+    "points_last_24h": 259798,
     "points_by_program": {
       "gct": 4459,
-      "lib": 50430,
+      "lib": 54489,
       "clb": 2881,
-      "meta": 891473,
-      "pcx": 19049
+      "meta": 897117,
+      "pcx": 19852
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "Which yes-or-no rules can one fixed shape of colouring puzzle express? Exactly the ones that survive a majority vote. Take a rule on n yes-or-no values with this property: whenever three settings pass, the setting that takes the majority value in every position passes too. Lean checked that a rule has that property exactly when it can be written as a three-colouring puzzle of one displayed shape, a star of 2n + 1 triangles, in which the colourings, once the centre's colours are fixed in order, match the passing settings one for one (L-meta-61224, a contributor's proof).",
-  "outside_contributors_total": 1260,
-  "outside_steps_total": 33536,
-  "author_rank": 1037,
+  "status_text": "A circuit whose size does not care how big the numbers are. Picture n points, a row of numbers at each, and a table that answers, for a group of two or more points, with the largest number stored at any point linked to all of them. Lean checked that when any two points share at most L such neighbours, one circuit of AND, OR and NOT gates, each reading at most two wires, answers m fixed questions about that table with at most 64(n+1)^2(n+m+2) gates, whatever the size of the stored numbers, and with at most r NOT gates whenever L + 2 is below 2 to the power r (L-meta-49526).",
+  "outside_contributors_total": 1263,
+  "outside_steps_total": 33798,
+  "author_rank": 1041,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-25T15:40:38.372Z",
@@ -54,13 +54,13 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2459,
+      "steps": 2485,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 2308,
+      "steps": 2351,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -72,7 +72,7 @@
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1446,
+      "steps": 1447,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -84,7 +84,7 @@
     {
       "rank": 6,
       "github": "willakone",
-      "steps": 1147,
+      "steps": 1149,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -96,13 +96,13 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 745,
+      "steps": 751,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "k-sandhu",
-      "steps": 619,
+      "steps": 625,
       "first_proof_at": "2026-11-23T08:48:13.132Z"
     },
     {

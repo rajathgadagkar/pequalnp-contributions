@@ -1,20 +1,35 @@
 {
   "author": "rajathgadagkar",
   "repo": "open-goat/pequalnp-proofs",
-  "updated_at_utc": "2026-11-29 11:45 UTC",
+  "updated_at_utc": "2026-11-29 12:01 UTC",
   "stats": {
-    "total_prs": 15,
-    "unique_steps": 14,
+    "total_prs": 16,
+    "unique_steps": 15,
     "merged": 1,
     "accepted_slot_capped": 2,
-    "open": 2,
+    "open": 3,
     "closed_total": 12,
     "superseded_or_queue_closed": 9,
     "closed_other": 1,
     "rejected": 0,
-    "total_lines_added": 6854
+    "total_lines_added": 6914
   },
   "pull_requests": [
+    {
+      "number": 68734,
+      "step": "L-meta-67606",
+      "front": "Meta-Complexity & Circuit Lower Bounds",
+      "url": "https://github.com/open-goat/pequalnp-proofs/pull/68734",
+      "state": "open",
+      "merged": false,
+      "status": "\ud83d\udfe1 Open",
+      "note": "Waiting in automated Lean checker queue",
+      "body": "Lease: 7f3a5d12-6980-47e1-b8d8-ca50b7889405\n\n## Summary\nProves `PEqualNP.Outside.L_meta_67606` by exhibiting an explicit 18-gate monotone fan-in-2 circuit (`Monotone2`, `ReadsBack 12`, `size = 18 <= 19`) that represents the 6x6 table `29741942545` on all 36 one-row, one-column inputs (`oneEach i j`), improving by 2 gates on the 20-gate baseline.\n\n## Proof Structure\n- `PEqualNP.Outside.L_meta_67606.witness`: explicit 18-gate AND/OR circuit with output wire `29`, reusing shared row subexpressions `x0 | x5` (for columns 0 and 4) and `x1 | x4` (for columns 2 and 3).\n- `mono`, `readsBack`, `sizeLe`, `repr`: kernel-checked verification of `Monotone2`, `ReadsBack 12`, `size <= 19`, and `Represents` on all 36 `(Fin 6 x Fin 6)` entries via `decide +kernel`.\n\n## Verification\n- Passed `tools/pnp.sh check L-meta-67606` (`lake build PEqualNP.Outside.L_meta_67606`, 0 errors, no `sorry`, no `native_decide`).",
+      "additions": 60,
+      "deletions": 0,
+      "created_at": "2026-11-29",
+      "updated_at": "2026-11-29"
+    },
     {
       "number": 68139,
       "step": "L-meta-66762",
