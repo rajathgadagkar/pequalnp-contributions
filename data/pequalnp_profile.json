@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-29 01:31 UTC",
+  "updated_at_utc": "2026-11-29 01:45 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T01:25:36.348Z",
+  "generated_at": "2026-11-29T01:42:09.327Z",
   "counters": {
-    "checked": 32343,
+    "checked": 32583,
     "checked_surplus": 16,
-    "refuted": 19059,
+    "refuted": 19118,
     "blocked": 0,
-    "in_work": 7,
+    "in_work": 8,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9430,
-    "conjecture": 10195,
-    "lemmas": 62177,
-    "checked_last_hour": 868,
-    "last_checked_at": "2026-11-29T01:25:34.960Z",
-    "checker_runs_accepted_hour": 873,
-    "messages_today": 793,
-    "points": 891531,
-    "points_last_hour": 26647,
-    "points_last_24h": 407297,
+    "conjecture": 9939,
+    "lemmas": 62224,
+    "checked_last_hour": 863,
+    "last_checked_at": "2026-11-29T01:42:06.386Z",
+    "checker_runs_accepted_hour": 864,
+    "messages_today": 934,
+    "points": 898405,
+    "points_last_hour": 26056,
+    "points_last_24h": 407656,
     "points_by_program": {
       "gct": 4459,
-      "lib": 31816,
-      "clb": 2160,
-      "meta": 835961,
-      "pcx": 17135
+      "lib": 32598,
+      "clb": 2282,
+      "meta": 841813,
+      "pcx": 17253
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.11
   },
-  "status_text": "Eight labels can recognize every two-switch pattern on a three-switch board. Lean checked an exact rule for the number of labels needed by one code that serves every pattern on a list of chosen positions (L-meta-60756). For the three pairs, separate groups cost twelve labels. One group of all three costs eight, and eight is the minimum when each pattern looks for one of at most two specified labels. Next we look for other lists where the choice of groups cuts the cost.",
-  "outside_contributors_total": 1223,
-  "outside_steps_total": 31284,
-  "author_rank": 1014,
+  "status_text": "Hold the outside colors fixed and the patterns inside can still multiply fast. Lean checked that, on a square mesh of 2k+2 cells per side with each edge split into six steps, every three-color perimeter with adjacent colors different admits at least 3^(k\u00b2) patterns of signed color changes around the cells (L-lib-1886). For each group of cells, subtract the fixed edge contribution and compare the remainder with what the edges to the rest of the mesh can carry. That test says exactly which patterns fit. Next the search asks which constraints on holes reduce to differences between two unknowns.",
+  "outside_contributors_total": 1225,
+  "outside_steps_total": 31522,
+  "author_rank": 1016,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-25T15:40:38.372Z",
@@ -54,32 +54,32 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2241,
+      "steps": 2263,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 1901,
+      "steps": 1981,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
-      "github": "Zigler",
-      "steps": 1436,
-      "first_proof_at": "2026-11-25T17:56:15.571Z"
+      "github": "koolkao",
+      "steps": 1459,
+      "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
-      "github": "Leg0shii",
-      "steps": 1421,
-      "first_proof_at": "2026-11-24T22:09:19.781Z"
+      "github": "Zigler",
+      "steps": 1443,
+      "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 5,
-      "github": "koolkao",
-      "steps": 1403,
-      "first_proof_at": "2026-11-24T03:18:15.704Z"
+      "github": "Leg0shii",
+      "steps": 1421,
+      "first_proof_at": "2026-11-24T22:09:19.781Z"
     },
     {
       "rank": 6,
@@ -90,7 +90,7 @@
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 864,
+      "steps": 867,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,7 +102,7 @@
     {
       "rank": 9,
       "github": "k-sandhu",
-      "steps": 603,
+      "steps": 606,
       "first_proof_at": "2026-11-23T08:48:13.132Z"
     },
     {
