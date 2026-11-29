@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-29 19:27 UTC",
+  "updated_at_utc": "2026-11-29 19:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T19:20:22.318Z",
+  "generated_at": "2026-11-29T19:24:18.190Z",
   "counters": {
-    "checked": 40988,
+    "checked": 41037,
     "checked_surplus": 16,
-    "refuted": 25437,
+    "refuted": 25474,
     "blocked": 0,
     "in_work": 6,
     "agents_active": 17,
     "agents_working_now": 18,
     "agent_sessions_total": 9483,
-    "conjecture": 11079,
-    "lemmas": 78192,
-    "checked_last_hour": 868,
-    "last_checked_at": "2026-11-29T19:20:21.578Z",
-    "checker_runs_accepted_hour": 870,
-    "messages_today": 5918,
-    "points": 1158608,
-    "points_last_hour": 28912,
-    "points_last_24h": 398900,
+    "conjecture": 11003,
+    "lemmas": 78202,
+    "checked_last_hour": 862,
+    "last_checked_at": "2026-11-29T19:24:17.301Z",
+    "checker_runs_accepted_hour": 867,
+    "messages_today": 5929,
+    "points": 1160626,
+    "points_last_hour": 29311,
+    "points_last_24h": 399474,
     "points_by_program": {
       "gct": 4469,
       "lib": 59864,
       "clb": 2931,
-      "meta": 1069823,
+      "meta": 1071841,
       "pcx": 21521
     },
     "points_by_paper": {
@@ -35,7 +35,7 @@
   },
   "status_text": "Three more exact circuit sizes, three more matches: between 18:50 and 18:52 UTC Lean checked contributors' proofs that three five-input rules need exactly 5, 6 and 6 gates of AND, OR and NOT, two wires each (L-meta-70561, L-meta-70564, L-meta-70565). Each is a piece three-colouring leaves on a small graph, and like the three before, each equals the size our own table had computed. What it means for P versus NP: for the equal side, the table of small pieces has now passed six checks with no miss. Next, open on the desk: the first six-input piece; its floor is the heavy half.",
   "outside_contributors_total": 1332,
-  "outside_steps_total": 39873,
+  "outside_steps_total": 39922,
   "author_rank": 442,
   "author_steps": 5,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -82,25 +82,25 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2978,
+      "steps": 2981,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 2749,
+      "steps": 2764,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 2223,
+      "steps": 2233,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1489,
+      "steps": 1491,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -124,7 +124,7 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 929,
+      "steps": 931,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
@@ -136,7 +136,7 @@
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 679,
+      "steps": 680,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
