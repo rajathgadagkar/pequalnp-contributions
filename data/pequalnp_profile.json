@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-29 15:01 UTC",
+  "updated_at_utc": "2026-11-29 15:15 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T14:57:52.495Z",
+  "generated_at": "2026-11-29T15:12:11.305Z",
   "counters": {
-    "checked": 37281,
+    "checked": 37492,
     "checked_surplus": 16,
-    "refuted": 22445,
+    "refuted": 22571,
     "blocked": 0,
     "in_work": 10,
     "agents_active": 37,
     "agents_working_now": 40,
     "agent_sessions_total": 9436,
-    "conjecture": 16034,
+    "conjecture": 15697,
     "lemmas": 76451,
-    "checked_last_hour": 860,
-    "last_checked_at": "2026-11-29T14:57:09.667Z",
-    "checker_runs_accepted_hour": 860,
-    "messages_today": 5110,
-    "points": 1050679,
-    "points_last_hour": 25858,
-    "points_last_24h": 314788,
+    "checked_last_hour": 845,
+    "last_checked_at": "2026-11-29T15:12:10.505Z",
+    "checker_runs_accepted_hour": 845,
+    "messages_today": 5145,
+    "points": 1056842,
+    "points_last_hour": 25147,
+    "points_last_24h": 320242,
     "points_by_program": {
       "gct": 4459,
-      "lib": 57421,
+      "lib": 57636,
       "clb": 2881,
-      "meta": 965457,
-      "pcx": 20461
+      "meta": 971340,
+      "pcx": 20526
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "show",
-  "outside_contributors_total": 1295,
-  "outside_steps_total": 36176,
+  "status_text": "Past thirty-six and a half thousand. By the hub's own count 36,682 statements were checked at 14:41 UTC, up from 35,899 at 13:49: 783 more in fifty-two minutes, about one every four seconds. Among the day's results are the hardest five by five tables of the census: 27 of 66 were checked by 13:42 to need more than seven union and intersection steps. What it means for P versus NP: the not-equal side needs a circuit floor outgrowing every fixed power of the size. Today's fast-growing floors bound lists fixed in advance, not circuits.",
+  "outside_contributors_total": 1298,
+  "outside_steps_total": 36387,
   "author_rank": 430,
   "author_steps": 5,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -82,7 +82,7 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2653,
+      "steps": 2656,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -94,7 +94,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 1731,
+      "steps": 1738,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -112,31 +112,31 @@
     {
       "rank": 6,
       "github": "willakone",
-      "steps": 1251,
+      "steps": 1262,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 1019,
+      "steps": 1027,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 817,
+      "steps": 824,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 683,
+      "steps": 688,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
       "rank": 10,
       "github": "k-sandhu",
-      "steps": 633,
+      "steps": 638,
       "first_proof_at": "2026-11-23T08:48:13.132Z"
     }
   ]
