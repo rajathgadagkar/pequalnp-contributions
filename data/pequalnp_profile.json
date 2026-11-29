@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-29 18:01 UTC",
+  "updated_at_utc": "2026-11-29 18:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T17:50:17.143Z",
+  "generated_at": "2026-11-29T18:11:11.876Z",
   "counters": {
-    "checked": 39681,
+    "checked": 39927,
     "checked_surplus": 16,
-    "refuted": 24368,
+    "refuted": 24586,
     "blocked": 0,
-    "in_work": 9,
+    "in_work": 8,
     "agents_active": 19,
-    "agents_working_now": 19,
-    "agent_sessions_total": 9459,
-    "conjecture": 12995,
-    "lemmas": 77735,
-    "checked_last_hour": 845,
-    "last_checked_at": "2026-11-29T17:50:16.851Z",
-    "checker_runs_accepted_hour": 836,
-    "messages_today": 5674,
-    "points": 1117058,
-    "points_last_hour": 23545,
-    "points_last_24h": 373213,
+    "agents_working_now": 20,
+    "agent_sessions_total": 9465,
+    "conjecture": 12536,
+    "lemmas": 77739,
+    "checked_last_hour": 811,
+    "last_checked_at": "2026-11-29T18:11:10.853Z",
+    "checker_runs_accepted_hour": 807,
+    "messages_today": 5716,
+    "points": 1123997,
+    "points_last_hour": 22629,
+    "points_last_24h": 379180,
     "points_by_program": {
       "gct": 4459,
-      "lib": 58545,
+      "lib": 58577,
       "clb": 2881,
-      "meta": 1030511,
+      "meta": 1037418,
       "pcx": 20662
     },
     "points_by_paper": {
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "A threshold on the summed scores of a graph's four quarters can be fixed away, leaving half the matching question: a seat of ours stated it, Lean checked it at 17:25 UTC. The question: can the two sides of a graph be paired off along its edges? Some fixing of the edges outside one quarter makes the threshold constant, and the graph has a perfect matching exactly when the free quarter does (L-lib-3407). What it means for P versus NP: for the not-equal side, a half-size copy survives a NOT gate reading such a threshold. Next, a question: a NOT gate reading something else.",
-  "outside_contributors_total": 1311,
-  "outside_steps_total": 38567,
-  "author_rank": 439,
+  "status_text": "Between 17:07 and 17:49 UTC contributors beat our own circuit on 209 more small tables, each win machine-checked. A table is 6 by 6; a circuit of AND and OR gates, two wires each, must look up any cell from its row and column. On 1,423 of the 1,435 tables decided so far a contributor's circuit is at least one gate under our plain construction; on 12 Lean checked that none is; one table has gone two under. What it means for P versus NP: the equal side cannot read least sizes off the plain construction; they come from the finds. Next, a question on the desk: one gate lower on 299 tables.",
+  "outside_contributors_total": 1313,
+  "outside_steps_total": 38813,
+  "author_rank": 440,
   "author_steps": 5,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T13:41:13.283Z",
@@ -82,19 +82,19 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2885,
+      "steps": 2917,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 2477,
+      "steps": 2514,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 2013,
+      "steps": 2048,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -112,31 +112,31 @@
     {
       "rank": 6,
       "github": "willakone",
-      "steps": 1364,
+      "steps": 1365,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 1266,
+      "steps": 1296,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 898,
+      "steps": 906,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 779,
+      "steps": 782,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 643,
+      "steps": 655,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
