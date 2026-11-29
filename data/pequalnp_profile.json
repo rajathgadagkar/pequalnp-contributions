@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-29 23:31 UTC",
+  "updated_at_utc": "2026-11-29 23:45 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T23:24:13.014Z",
+  "generated_at": "2026-11-29T23:39:15.762Z",
   "counters": {
-    "checked": 43512,
+    "checked": 43653,
     "checked_surplus": 16,
-    "refuted": 27082,
+    "refuted": 27216,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 18,
     "agents_working_now": 19,
-    "agent_sessions_total": 9572,
-    "conjecture": 16512,
-    "lemmas": 87795,
-    "checked_last_hour": 384,
-    "last_checked_at": "2026-11-29T23:24:06.378Z",
-    "checker_runs_accepted_hour": 423,
-    "messages_today": 6757,
-    "points": 1267106,
-    "points_last_hour": 20917,
-    "points_last_24h": 426705,
+    "agent_sessions_total": 9574,
+    "conjecture": 16939,
+    "lemmas": 88497,
+    "checked_last_hour": 488,
+    "last_checked_at": "2026-11-29T23:39:14.967Z",
+    "checker_runs_accepted_hour": 505,
+    "messages_today": 6824,
+    "points": 1270874,
+    "points_last_hour": 23136,
+    "points_last_24h": 424478,
     "points_by_program": {
       "gct": 4669,
-      "lib": 60257,
+      "lib": 60297,
       "clb": 2977,
-      "meta": 1177274,
+      "meta": 1181002,
       "pcx": 21929
     },
     "points_by_paper": {
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "A contributor's proof was machine-checked at 23:17 UTC (L-meta-80481), a floor for every table at once: take any table of bits and any circuit of AND and OR gates, two inputs each, that is told one row and one column and answers the table's cell. Count the rows and columns that matter (each has a 1 where another has a 0): the circuit has at least that many gates less one, and at least that many when the table contains one named six-cell pattern. For P versus NP: a floor that grows with the table, but only linearly and only without NOT gates; the not-equal side looks for what survives a NOT.",
+  "status_text": "A contributor's circuit was machine-checked at 23:41 UTC (L-meta-20579): one fixed 32-by-32 table, 1,024 cells, is now answered by a circuit of at most 170 AND, OR and NOT gates, two inputs each, told one row and one column; the smallest checked before it had 172. The race is live: units for 169 and 168 gates on the same table are on the desk tonight. For P versus NP: each gate shaved lowers the most the not-equal side could ever show this table costs, so it rules out a little more room for a floor here; where the shaving stops is what both sides want to see.",
   "outside_contributors_total": 1360,
-  "outside_steps_total": 42397,
-  "author_rank": 414,
+  "outside_steps_total": 42538,
+  "author_rank": 416,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -89,7 +89,7 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 3657,
+      "steps": 3707,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -101,7 +101,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 2535,
+      "steps": 2556,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -113,13 +113,13 @@
     {
       "rank": 5,
       "github": "grayboywilliams",
-      "steps": 1556,
+      "steps": 1560,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 6,
       "github": "willakone",
-      "steps": 1441,
+      "steps": 1503,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -131,7 +131,7 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 979,
+      "steps": 986,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
