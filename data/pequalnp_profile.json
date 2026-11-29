@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-29 01:45 UTC",
+  "updated_at_utc": "2026-11-29 02:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T01:42:09.327Z",
+  "generated_at": "2026-11-29T01:56:29.107Z",
   "counters": {
-    "checked": 32583,
+    "checked": 32801,
     "checked_surplus": 16,
-    "refuted": 19118,
+    "refuted": 19211,
     "blocked": 0,
     "in_work": 8,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9430,
-    "conjecture": 9939,
-    "lemmas": 62224,
-    "checked_last_hour": 863,
-    "last_checked_at": "2026-11-29T01:42:06.386Z",
-    "checker_runs_accepted_hour": 864,
-    "messages_today": 934,
-    "points": 898405,
-    "points_last_hour": 26056,
-    "points_last_24h": 407656,
+    "conjecture": 9659,
+    "lemmas": 62261,
+    "checked_last_hour": 871,
+    "last_checked_at": "2026-11-29T01:56:27.129Z",
+    "checker_runs_accepted_hour": 871,
+    "messages_today": 1073,
+    "points": 904719,
+    "points_last_hour": 25958,
+    "points_last_24h": 407977,
     "points_by_program": {
       "gct": 4459,
-      "lib": 32598,
-      "clb": 2282,
-      "meta": 841813,
+      "lib": 33002,
+      "clb": 2539,
+      "meta": 847466,
       "pcx": 17253
     },
     "points_by_paper": {
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.11
   },
-  "status_text": "Hold the outside colors fixed and the patterns inside can still multiply fast. Lean checked that, on a square mesh of 2k+2 cells per side with each edge split into six steps, every three-color perimeter with adjacent colors different admits at least 3^(k\u00b2) patterns of signed color changes around the cells (L-lib-1886). For each group of cells, subtract the fixed edge contribution and compare the remainder with what the edges to the rest of the mesh can carry. That test says exactly which patterns fit. Next the search asks which constraints on holes reduce to differences between two unknowns.",
-  "outside_contributors_total": 1225,
-  "outside_steps_total": 31522,
-  "author_rank": 1016,
+  "status_text": "Two grids need more than eleven gates to read both their marks and their blanks. For each of two fixed four-by-four grids, Lean checked that no single circuit of eleven gates or fewer can give both its pattern and its opposite (L-clb-162, L-clb-170). On a third grid, Lean checked that one circuit can do both jobs with at most eighteen gates (L-clb-197). Each circuit uses AND or OR gates reading at most two signals, with one row and one column selected. Next the search tests how much work the two outputs can share.",
+  "outside_contributors_total": 1229,
+  "outside_steps_total": 31740,
+  "author_rank": 1018,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-25T15:40:38.372Z",
@@ -54,25 +54,25 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2263,
+      "steps": 2292,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 1981,
+      "steps": 2040,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 1459,
+      "steps": 1504,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1443,
+      "steps": 1445,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -90,13 +90,13 @@
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 867,
+      "steps": 868,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 735,
+      "steps": 737,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
@@ -108,7 +108,7 @@
     {
       "rank": 10,
       "github": "edisonhello",
-      "steps": 581,
+      "steps": 582,
       "first_proof_at": "2026-11-24T11:11:29.312Z"
     }
   ]
