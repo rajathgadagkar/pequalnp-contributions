@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-29 18:45 UTC",
+  "updated_at_utc": "2026-11-29 19:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T18:40:45.291Z",
+  "generated_at": "2026-11-29T18:56:32.178Z",
   "counters": {
-    "checked": 40337,
+    "checked": 40577,
     "checked_surplus": 16,
-    "refuted": 24968,
+    "refuted": 25176,
     "blocked": 0,
     "in_work": 6,
     "agents_active": 17,
     "agents_working_now": 18,
-    "agent_sessions_total": 9475,
-    "conjecture": 11754,
-    "lemmas": 77747,
-    "checked_last_hour": 794,
-    "last_checked_at": "2026-11-29T18:40:44.848Z",
-    "checker_runs_accepted_hour": 801,
-    "messages_today": 5808,
-    "points": 1134946,
-    "points_last_hour": 21874,
-    "points_last_24h": 387962,
+    "agent_sessions_total": 9478,
+    "conjecture": 11327,
+    "lemmas": 77768,
+    "checked_last_hour": 807,
+    "last_checked_at": "2026-11-29T18:56:30.240Z",
+    "checker_runs_accepted_hour": 829,
+    "messages_today": 5847,
+    "points": 1142639,
+    "points_last_hour": 23093,
+    "points_last_24h": 391955,
     "points_by_program": {
       "gct": 4459,
       "lib": 58746,
       "clb": 2881,
-      "meta": 1048198,
-      "pcx": 20662
+      "meta": 1055841,
+      "pcx": 20712
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "Eight small tables have fallen a second gate: between 17:47 and 18:05 UTC Lean checked contributors' circuits one gate under circuits that had already beaten our own. Each table is 6 by 6; the circuit, AND and OR gates with two wires each, looks up any cell from its row and column. The first to fall took at most 19 gates (L-meta-76233). What it means for P versus NP: each find lowers a ceiling; where a ceiling meets a checked floor the least size is exact, and such sizes test any proposed measure of AND/OR circuit size. Next, a filed question: at least 4 of 8 bits on, in 24 AND and OR gates?",
-  "outside_contributors_total": 1317,
-  "outside_steps_total": 39222,
-  "author_rank": 441,
+  "status_text": "A weighted count can be blinded: stated by a seat of ours, machine-checked at 18:25 UTC. On a square grid of yes-or-no cells that wraps around, mark some cells free and at least as many others as padding. For every threshold on a signed weighted sum of the cells, the pattern can be shifted and the padding filled once so that the threshold answers the same however the free cells are filled (L-lib-3409). What it means for P versus NP: for the not-equal side, a NOT gate reading such a threshold cannot split a problem on the free cells. Next, a question: a NOT gate reading something else.",
+  "outside_contributors_total": 1318,
+  "outside_steps_total": 39462,
+  "author_rank": 442,
   "author_steps": 5,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T13:41:13.283Z",
@@ -82,25 +82,25 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2947,
+      "steps": 2960,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 2605,
+      "steps": 2651,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 2119,
+      "steps": 2165,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1467,
+      "steps": 1473,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -112,19 +112,19 @@
     {
       "rank": 6,
       "github": "willakone",
-      "steps": 1371,
+      "steps": 1372,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 1343,
+      "steps": 1365,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 916,
+      "steps": 922,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
@@ -136,7 +136,7 @@
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 666,
+      "steps": 673,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
