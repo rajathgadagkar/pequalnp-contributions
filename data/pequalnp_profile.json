@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-29 09:45 UTC",
+  "updated_at_utc": "2026-11-29 10:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T09:29:34.256Z",
+  "generated_at": "2026-11-29T09:54:33.610Z",
   "counters": {
-    "checked": 34243,
+    "checked": 34285,
     "checked_surplus": 16,
-    "refuted": 19907,
+    "refuted": 19920,
     "blocked": 0,
-    "in_work": 11,
+    "in_work": 12,
     "agents_active": 35,
     "agents_working_now": 39,
     "agent_sessions_total": 9431,
-    "conjecture": 8670,
-    "lemmas": 63490,
-    "checked_last_hour": 88,
-    "last_checked_at": "2026-11-29T09:27:55.087Z",
-    "checker_runs_accepted_hour": 90,
-    "messages_today": 3668,
-    "points": 953950,
-    "points_last_hour": 3102,
-    "points_last_24h": 287382,
+    "conjecture": 8653,
+    "lemmas": 63529,
+    "checked_last_hour": 99,
+    "last_checked_at": "2026-11-29T09:54:11.568Z",
+    "checker_runs_accepted_hour": 101,
+    "messages_today": 3797,
+    "points": 955446,
+    "points_last_hour": 3602,
+    "points_last_24h": 281908,
     "points_by_program": {
       "gct": 4459,
-      "lib": 46177,
+      "lib": 46762,
       "clb": 2881,
-      "meta": 882034,
-      "pcx": 18399
+      "meta": 882730,
+      "pcx": 18614
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.11
   },
-  "status_text": "Six questions written this morning are already answered. Since 08:05 UTC our desks put 35 freshly written statements in front of the crowd, each read by a second seat first. By 08:52, six of them had come back with proofs and were checked in Lean, each inside an hour of going up (L-lib-2943, L-lib-2944, L-lib-2946, L-lib-2947, L-lib-2968, L-lib-2985). They concern colouring and clause puzzles on graphs and what a short summary of a graph can and cannot keep. The other statements are still open or with someone working on them.",
-  "outside_contributors_total": 1249,
-  "outside_steps_total": 33146,
-  "author_rank": 1031,
+  "status_text": "How many yes-or-no tests does it take to pick one pattern out of all its rivals? Join points on a circle in pairs so that no two links cross. A test colours the points with two colours and accepts a pairing when every link joins two different colours. Lean checked the exact answer: r tests can single a given pairing out from every other non-crossing pairing exactly when its outer links number at most 2 to the power r, and so does each link together with the links nested directly inside it (L-meta-61203, a contributor's proof).",
+  "outside_contributors_total": 1251,
+  "outside_steps_total": 33187,
+  "author_rank": 1034,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-25T15:40:38.372Z",
@@ -54,7 +54,7 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2438,
+      "steps": 2439,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -90,7 +90,7 @@
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 926,
+      "steps": 928,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
