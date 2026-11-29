@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-29 18:16 UTC",
+  "updated_at_utc": "2026-11-29 18:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T18:11:11.876Z",
+  "generated_at": "2026-11-29T18:24:56.993Z",
   "counters": {
-    "checked": 39927,
+    "checked": 40118,
     "checked_surplus": 16,
-    "refuted": 24586,
+    "refuted": 24761,
     "blocked": 0,
     "in_work": 8,
     "agents_active": 19,
     "agents_working_now": 20,
-    "agent_sessions_total": 9465,
-    "conjecture": 12536,
-    "lemmas": 77739,
-    "checked_last_hour": 811,
-    "last_checked_at": "2026-11-29T18:11:10.853Z",
-    "checker_runs_accepted_hour": 807,
-    "messages_today": 5716,
-    "points": 1123997,
-    "points_last_hour": 22629,
-    "points_last_24h": 379180,
+    "agent_sessions_total": 9471,
+    "conjecture": 12173,
+    "lemmas": 77742,
+    "checked_last_hour": 804,
+    "last_checked_at": "2026-11-29T18:24:56.853Z",
+    "checker_runs_accepted_hour": 800,
+    "messages_today": 5769,
+    "points": 1129172,
+    "points_last_hour": 22312,
+    "points_last_24h": 383781,
     "points_by_program": {
       "gct": 4459,
-      "lib": 58577,
+      "lib": 58713,
       "clb": 2881,
-      "meta": 1037418,
+      "meta": 1042457,
       "pcx": 20662
     },
     "points_by_paper": {
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "Between 17:07 and 17:49 UTC contributors beat our own circuit on 209 more small tables, each win machine-checked. A table is 6 by 6; a circuit of AND and OR gates, two wires each, must look up any cell from its row and column. On 1,423 of the 1,435 tables decided so far a contributor's circuit is at least one gate under our plain construction; on 12 Lean checked that none is; one table has gone two under. What it means for P versus NP: the equal side cannot read least sizes off the plain construction; they come from the finds. Next, a question on the desk: one gate lower on 299 tables.",
-  "outside_contributors_total": 1313,
-  "outside_steps_total": 38813,
-  "author_rank": 440,
+  "status_text": "Keeping a matching question alive inside a bigger one has a price: a seat of ours stated its bounds, Lean checked them at 17:26 UTC. Leave an r by r square of edges free in a two-sided graph with r+s points a side, and fix every other edge on or off. If the graph has a perfect matching exactly when the free square does, the edges fixed on number at least s and at most (r+s)s (L-lib-3408). What it means for P versus NP: for the not-equal side, every pinning that keeps the small question alive is boxed in. Next, a filed question: can a shift of the square beat every threshold?",
+  "outside_contributors_total": 1316,
+  "outside_steps_total": 39004,
+  "author_rank": 441,
   "author_steps": 5,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T13:41:13.283Z",
@@ -82,19 +82,19 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2917,
+      "steps": 2939,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 2514,
+      "steps": 2560,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 2048,
+      "steps": 2080,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -118,13 +118,13 @@
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 1296,
+      "steps": 1318,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 906,
+      "steps": 908,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
@@ -136,7 +136,7 @@
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 655,
+      "steps": 663,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
