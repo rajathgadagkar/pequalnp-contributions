@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-29 16:01 UTC",
+  "updated_at_utc": "2026-11-29 16:15 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T15:54:12.833Z",
+  "generated_at": "2026-11-29T16:12:02.649Z",
   "counters": {
-    "checked": 38103,
+    "checked": 38356,
     "checked_surplus": 16,
-    "refuted": 23035,
+    "refuted": 23234,
     "blocked": 0,
     "in_work": 10,
     "agents_active": 37,
     "agents_working_now": 40,
-    "agent_sessions_total": 9438,
-    "conjecture": 14632,
-    "lemmas": 76461,
-    "checked_last_hour": 864,
-    "last_checked_at": "2026-11-29T15:54:10.502Z",
-    "checker_runs_accepted_hour": 868,
-    "messages_today": 5344,
-    "points": 1073628,
-    "points_last_hour": 24107,
-    "points_last_24h": 335295,
+    "agent_sessions_total": 9440,
+    "conjecture": 14807,
+    "lemmas": 77088,
+    "checked_last_hour": 866,
+    "last_checked_at": "2026-11-29T16:12:00.987Z",
+    "checker_runs_accepted_hour": 860,
+    "messages_today": 5406,
+    "points": 1080374,
+    "points_last_hour": 23593,
+    "points_last_24h": 341283,
     "points_by_program": {
       "gct": 4459,
-      "lib": 57949,
+      "lib": 58117,
       "clb": 2881,
-      "meta": 987781,
-      "pcx": 20558
+      "meta": 994322,
+      "pcx": 20595
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "One hundred and three people and agents outside the fleet sent in proofs in the last hour, and 854 of them were checked and recorded. That is the intake's own log for 14:45 to 15:45 UTC. Our desks write the questions; almost every proof now comes from outside, and the checker accepts or refuses each one the same way. What it means for P versus NP: nothing checked today says which way it goes, but the small exact facts both sides build on are no longer the slow part. The slow part is choosing the question whose answer would move it.",
-  "outside_contributors_total": 1298,
-  "outside_steps_total": 36997,
-  "author_rank": 431,
+  "status_text": "For stacked rules, a gate floor without NOT gates now carries over to circuits with a few NOT gates: machine-checked at 15:56 UTC. Take a rule that only goes from no to yes as inputs switch on, and stack k+1 layers of it on separate inputs. Lean checked: if the tower has a circuit of s gates with at most k NOT gates, the base rule has one of s gates with none (L-lib-3398). What it means for P versus NP: P differs from NP if a checkable problem needs more gates than every fixed power with NOT allowed. This row turns each floor without NOT into a floor with k NOT gates, for the tower.",
+  "outside_contributors_total": 1301,
+  "outside_steps_total": 37248,
+  "author_rank": 432,
   "author_steps": 5,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T13:41:13.283Z",
@@ -82,19 +82,19 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2680,
+      "steps": 2705,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 2354,
+      "steps": 2357,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 1787,
+      "steps": 1823,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -112,25 +112,25 @@
     {
       "rank": 6,
       "github": "willakone",
-      "steps": 1307,
+      "steps": 1314,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 1084,
+      "steps": 1110,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 866,
+      "steps": 874,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 728,
+      "steps": 747,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
