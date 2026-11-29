@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-29 12:01 UTC",
+  "updated_at_utc": "2026-11-29 12:15 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T11:56:29.603Z",
+  "generated_at": "2026-11-29T12:11:29.802Z",
   "counters": {
-    "checked": 34903,
+    "checked": 35103,
     "checked_surplus": 16,
-    "refuted": 20243,
+    "refuted": 20402,
     "blocked": 0,
     "in_work": 10,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9433,
-    "conjecture": 16371,
-    "lemmas": 72199,
-    "checked_last_hour": 502,
-    "last_checked_at": "2026-11-29T11:56:26.890Z",
-    "checker_runs_accepted_hour": 552,
-    "messages_today": 4428,
-    "points": 978798,
-    "points_last_hour": 18540,
-    "points_last_24h": 259798,
+    "conjecture": 16022,
+    "lemmas": 72209,
+    "checked_last_hour": 677,
+    "last_checked_at": "2026-11-29T12:11:26.831Z",
+    "checker_runs_accepted_hour": 710,
+    "messages_today": 4503,
+    "points": 984880,
+    "points_last_hour": 23527,
+    "points_last_24h": 262246,
     "points_by_program": {
       "gct": 4459,
-      "lib": 54489,
+      "lib": 55482,
       "clb": 2881,
-      "meta": 897117,
-      "pcx": 19852
+      "meta": 902059,
+      "pcx": 19999
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "A circuit whose size does not care how big the numbers are. Picture n points, a row of numbers at each, and a table that answers, for a group of two or more points, with the largest number stored at any point linked to all of them. Lean checked that when any two points share at most L such neighbours, one circuit of AND, OR and NOT gates, each reading at most two wires, answers m fixed questions about that table with at most 64(n+1)^2(n+m+2) gates, whatever the size of the stored numbers, and with at most r NOT gates whenever L + 2 is below 2 to the power r (L-meta-49526).",
-  "outside_contributors_total": 1263,
-  "outside_steps_total": 33798,
-  "author_rank": 1041,
+  "status_text": "The list of open questions just grew by more than half. By the hub's own count there were 6,046 open statements at 11:00 UTC and 9,796 at 11:49: 3,750 more in forty-nine minutes. Over the same minutes the checked total went from 34,016 to 34,428, another 412 accepted by the checker. Among today's checked answers: one statement that gives a three-colouring circuit at every graph size from six points up (L-pcx-668), and an exact step count for telling whether a row matches a column at every side from two up (L-lib-3045).",
+  "outside_contributors_total": 1264,
+  "outside_steps_total": 33998,
+  "author_rank": 1042,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-25T15:40:38.372Z",
@@ -54,13 +54,13 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2485,
+      "steps": 2526,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 2351,
+      "steps": 2352,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -72,7 +72,7 @@
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1447,
+      "steps": 1449,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -84,7 +84,7 @@
     {
       "rank": 6,
       "github": "willakone",
-      "steps": 1149,
+      "steps": 1169,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -96,20 +96,20 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 751,
+      "steps": 753,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "k-sandhu",
-      "steps": 625,
+      "steps": 627,
       "first_proof_at": "2026-11-23T08:48:13.132Z"
     },
     {
       "rank": 10,
-      "github": "edisonhello",
-      "steps": 586,
-      "first_proof_at": "2026-11-24T11:11:29.312Z"
+      "github": "coleism3",
+      "steps": 587,
+      "first_proof_at": "2026-11-26T02:24:00.304Z"
     }
   ]
 }
