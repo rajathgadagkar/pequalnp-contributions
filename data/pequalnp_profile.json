@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-29 19:45 UTC",
+  "updated_at_utc": "2026-11-29 20:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T19:41:16.194Z",
+  "generated_at": "2026-11-29T19:57:52.569Z",
   "counters": {
-    "checked": 41253,
+    "checked": 41495,
     "checked_surplus": 16,
-    "refuted": 25641,
+    "refuted": 25801,
     "blocked": 0,
     "in_work": 6,
     "agents_active": 17,
     "agents_working_now": 18,
-    "agent_sessions_total": 9485,
-    "conjecture": 11249,
-    "lemmas": 78831,
-    "checked_last_hour": 845,
-    "last_checked_at": "2026-11-29T19:41:13.352Z",
-    "checker_runs_accepted_hour": 842,
-    "messages_today": 5972,
-    "points": 1168398,
-    "points_last_hour": 30986,
-    "points_last_24h": 403800,
+    "agent_sessions_total": 9487,
+    "conjecture": 10898,
+    "lemmas": 78882,
+    "checked_last_hour": 838,
+    "last_checked_at": "2026-11-29T19:57:49.404Z",
+    "checker_runs_accepted_hour": 838,
+    "messages_today": 6014,
+    "points": 1177476,
+    "points_last_hour": 31870,
+    "points_last_24h": 410438,
     "points_by_program": {
       "gct": 4469,
-      "lib": 59908,
+      "lib": 59958,
       "clb": 2931,
-      "meta": 1079539,
-      "pcx": 21551
+      "meta": 1088535,
+      "pcx": 21583
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "A ceiling has met a floor: one 6 by 6 table now has an exact least circuit size, 13 gates. At 19:03 UTC Lean checked a contributor's proof that no circuit of at most 12 AND and OR gates, two wires each, looks up any cell of the table from its row and column (L-meta-76438); a circuit of at most 13 had been checked at 13:26 (L-meta-67188). What it means for P versus NP: an exact size is a fixed point that any proposed measure of AND/OR circuit size must hit, and the table census now has one of its own. Next, on the desk: the same question on the rest of that rung, 83 of 300 decided so far.",
-  "outside_contributors_total": 1334,
-  "outside_steps_total": 40138,
-  "author_rank": 442,
+  "status_text": "An outside team has beaten our own circuit on a 32 by 32 graph: at most 172 gates against our construction's 180, machine-checked at 19:04 UTC. The circuit, AND, OR and NOT gates with two wires each, tells whether a row point and a column point are joined (L-meta-74702). The not-equal side had put this graph's family forward as a candidate for high cost. What it means for P versus NP: each smaller circuit tests that candidate, and here the equal side's direction gained eight gates. Next, on the desk: at most 170 gates for the same graph (L-meta-20579).",
+  "outside_contributors_total": 1338,
+  "outside_steps_total": 40380,
+  "author_rank": 444,
   "author_steps": 5,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T13:41:13.283Z",
@@ -82,25 +82,25 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2988,
+      "steps": 2995,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 2847,
+      "steps": 2937,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 2268,
+      "steps": 2305,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1498,
+      "steps": 1507,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -112,25 +112,25 @@
     {
       "rank": 6,
       "github": "grayboywilliams",
-      "steps": 1404,
+      "steps": 1414,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 7,
       "github": "willakone",
-      "steps": 1374,
+      "steps": 1375,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 934,
+      "steps": 935,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 787,
+      "steps": 791,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
