@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-29 17:01 UTC",
+  "updated_at_utc": "2026-11-29 17:15 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T16:56:39.680Z",
+  "generated_at": "2026-11-29T17:08:19.024Z",
   "counters": {
-    "checked": 38924,
+    "checked": 39077,
     "checked_surplus": 16,
-    "refuted": 23709,
+    "refuted": 23839,
     "blocked": 0,
     "in_work": 9,
     "agents_active": 17,
     "agents_working_now": 18,
-    "agent_sessions_total": 9452,
-    "conjecture": 14396,
-    "lemmas": 77719,
-    "checked_last_hour": 783,
-    "last_checked_at": "2026-11-29T16:56:38.155Z",
-    "checker_runs_accepted_hour": 777,
-    "messages_today": 5495,
-    "points": 1095942,
-    "points_last_hour": 21313,
-    "points_last_24h": 354359,
+    "agent_sessions_total": 9456,
+    "conjecture": 14114,
+    "lemmas": 77720,
+    "checked_last_hour": 778,
+    "last_checked_at": "2026-11-29T17:08:18.744Z",
+    "checker_runs_accepted_hour": 784,
+    "messages_today": 5533,
+    "points": 1100307,
+    "points_last_hour": 21513,
+    "points_last_24h": 358184,
     "points_by_program": {
       "gct": 4459,
       "lib": 58415,
       "clb": 2881,
-      "meta": 1009592,
-      "pcx": 20595
+      "meta": 1013890,
+      "pcx": 20662
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "One extra NOT gate can save a chosen factor in gates at any step of the NOT ladder, wherever NOT gates help enough: stated by a seat of ours, checked by Lean at 16:36 UTC. Pick a step, k NOT gates to k+1. If a rule that only goes from no to yes as inputs turn on is costly enough with k and cheap with a few more, some such rule on a few more inputs fits u gates with k+1 NOT and needs over q times u with k (L-lib-3404). What it means for P versus NP: for the not-equal side, a cliff can sit at any step, so a floor must come from the rule, not the step. Next, an open question: name one.",
-  "outside_contributors_total": 1301,
-  "outside_steps_total": 37813,
-  "author_rank": 433,
+  "status_text": "A single NOT gate can be thrown away at a known price: a seat of ours stated it and Lean checked it at 16:52 UTC. Take a circuit of s gates with one NOT, for a rule that only goes from no to yes as inputs turn on. Look at what it reads: if t border cases pin down where it turns from no to yes, from either side, the rule has a circuit with no NOT of at most s+2+t(s+3) gates (L-lib-3405). What it means for P versus NP: for the not-equal side, a NOT gate pays a lot only when it reads something with many border cases on both sides. Next, an open question: the smallest rule where one pays.",
+  "outside_contributors_total": 1303,
+  "outside_steps_total": 37966,
+  "author_rank": 435,
   "author_steps": 5,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T13:41:13.283Z",
@@ -82,19 +82,19 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2789,
+      "steps": 2808,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 2381,
+      "steps": 2391,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 1897,
+      "steps": 1913,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -112,25 +112,25 @@
     {
       "rank": 6,
       "github": "willakone",
-      "steps": 1341,
+      "steps": 1346,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 1173,
+      "steps": 1188,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 886,
+      "steps": 888,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 762,
+      "steps": 771,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
