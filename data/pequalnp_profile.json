@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-29 07:01 UTC",
+  "updated_at_utc": "2026-11-29 07:15 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T06:57:37.293Z",
+  "generated_at": "2026-11-29T07:10:05.484Z",
   "counters": {
-    "checked": 34005,
+    "checked": 34018,
     "checked_surplus": 16,
-    "refuted": 19828,
+    "refuted": 19835,
     "blocked": 0,
-    "in_work": 10,
+    "in_work": 11,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9430,
-    "conjecture": 8734,
-    "lemmas": 63209,
-    "checked_last_hour": 98,
-    "last_checked_at": "2026-11-29T06:56:56.758Z",
-    "checker_runs_accepted_hour": 100,
-    "messages_today": 2903,
-    "points": 945590,
-    "points_last_hour": 3487,
-    "points_last_24h": 338469,
+    "conjecture": 8733,
+    "lemmas": 63230,
+    "checked_last_hour": 81,
+    "last_checked_at": "2026-11-29T07:09:52.707Z",
+    "checker_runs_accepted_hour": 85,
+    "messages_today": 2967,
+    "points": 946108,
+    "points_last_hour": 2992,
+    "points_last_24h": 333371,
     "points_by_program": {
       "gct": 4459,
-      "lib": 41660,
+      "lib": 41845,
       "clb": 2881,
-      "meta": 878518,
-      "pcx": 18072
+      "meta": 878818,
+      "pcx": 18105
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.11
   },
-  "status_text": "Double the number of pairs and the fastest check needs just one extra round. Lean checked this for the winding puzzle whose rule is that at least one pair has to agree. Use clauses of at most three terms and take all forced deductions in parallel. From a consistent partial assignment with two to the r pairs, r plus one rounds suffice to spot impossibility or recover every forced value on the pairs. With fewer positive rounds, no such rule system can guarantee both. Next is how small the rule system can be. L-lib-2770/run-319142.",
-  "outside_contributors_total": 1242,
-  "outside_steps_total": 32923,
+  "status_text": "Three colours can tell you whether your rules about what comes before what fit together. Lean checked that one fixed network per number of labels handles every set of such rules. Give each possible rule its own point, and connect the chosen points to one shared centre. The network can be coloured with three colours, keeping joined points different, exactly when the chosen rules fit a single order. A before B, B before C and C before A would make the colouring impossible. Next is how few points a network like this can use. L-lib-2764/run-319279.",
+  "outside_contributors_total": 1243,
+  "outside_steps_total": 32936,
   "author_rank": 1029,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -66,7 +66,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 1634,
+      "steps": 1636,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -90,7 +90,7 @@
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 912,
+      "steps": 913,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
