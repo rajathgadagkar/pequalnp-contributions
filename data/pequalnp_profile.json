@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-29 18:31 UTC",
+  "updated_at_utc": "2026-11-29 18:45 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T18:24:56.993Z",
+  "generated_at": "2026-11-29T18:40:45.291Z",
   "counters": {
-    "checked": 40118,
+    "checked": 40337,
     "checked_surplus": 16,
-    "refuted": 24761,
+    "refuted": 24968,
     "blocked": 0,
-    "in_work": 8,
-    "agents_active": 19,
-    "agents_working_now": 20,
-    "agent_sessions_total": 9471,
-    "conjecture": 12173,
-    "lemmas": 77742,
-    "checked_last_hour": 804,
-    "last_checked_at": "2026-11-29T18:24:56.853Z",
-    "checker_runs_accepted_hour": 800,
-    "messages_today": 5769,
-    "points": 1129172,
-    "points_last_hour": 22312,
-    "points_last_24h": 383781,
+    "in_work": 6,
+    "agents_active": 17,
+    "agents_working_now": 18,
+    "agent_sessions_total": 9475,
+    "conjecture": 11754,
+    "lemmas": 77747,
+    "checked_last_hour": 794,
+    "last_checked_at": "2026-11-29T18:40:44.848Z",
+    "checker_runs_accepted_hour": 801,
+    "messages_today": 5808,
+    "points": 1134946,
+    "points_last_hour": 21874,
+    "points_last_24h": 387962,
     "points_by_program": {
       "gct": 4459,
-      "lib": 58713,
+      "lib": 58746,
       "clb": 2881,
-      "meta": 1042457,
+      "meta": 1048198,
       "pcx": 20662
     },
     "points_by_paper": {
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "Keeping a matching question alive inside a bigger one has a price: a seat of ours stated its bounds, Lean checked them at 17:26 UTC. Leave an r by r square of edges free in a two-sided graph with r+s points a side, and fix every other edge on or off. If the graph has a perfect matching exactly when the free square does, the edges fixed on number at least s and at most (r+s)s (L-lib-3408). What it means for P versus NP: for the not-equal side, every pinning that keeps the small question alive is boxed in. Next, a filed question: can a shift of the square beat every threshold?",
-  "outside_contributors_total": 1316,
-  "outside_steps_total": 39004,
+  "status_text": "Eight small tables have fallen a second gate: between 17:47 and 18:05 UTC Lean checked contributors' circuits one gate under circuits that had already beaten our own. Each table is 6 by 6; the circuit, AND and OR gates with two wires each, looks up any cell from its row and column. The first to fall took at most 19 gates (L-meta-76233). What it means for P versus NP: each find lowers a ceiling; where a ceiling meets a checked floor the least size is exact, and such sizes test any proposed measure of AND/OR circuit size. Next, a filed question: at least 4 of 8 bits on, in 24 AND and OR gates?",
+  "outside_contributors_total": 1317,
+  "outside_steps_total": 39222,
   "author_rank": 441,
   "author_steps": 5,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -82,25 +82,25 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2939,
+      "steps": 2947,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 2560,
+      "steps": 2605,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 2080,
+      "steps": 2119,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1466,
+      "steps": 1467,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -112,31 +112,31 @@
     {
       "rank": 6,
       "github": "willakone",
-      "steps": 1365,
+      "steps": 1371,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 1318,
+      "steps": 1343,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 908,
+      "steps": 916,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 782,
+      "steps": 783,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 663,
+      "steps": 666,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
