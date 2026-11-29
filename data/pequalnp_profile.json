@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-29 14:31 UTC",
+  "updated_at_utc": "2026-11-29 14:45 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T14:25:20.747Z",
+  "generated_at": "2026-11-29T14:38:41.348Z",
   "counters": {
-    "checked": 36833,
+    "checked": 37031,
     "checked_surplus": 16,
-    "refuted": 22072,
+    "refuted": 22256,
     "blocked": 0,
     "in_work": 10,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9433,
-    "conjecture": 13824,
-    "lemmas": 73420,
-    "checked_last_hour": 866,
-    "last_checked_at": "2026-11-29T14:25:16.829Z",
-    "checker_runs_accepted_hour": 880,
-    "messages_today": 5023,
-    "points": 1037441,
-    "points_last_hour": 26077,
-    "points_last_24h": 303756,
+    "conjecture": 14247,
+    "lemmas": 74225,
+    "checked_last_hour": 909,
+    "last_checked_at": "2026-11-29T14:38:39.491Z",
+    "checker_runs_accepted_hour": 894,
+    "messages_today": 5074,
+    "points": 1043438,
+    "points_last_hour": 27352,
+    "points_last_24h": 309127,
     "points_by_program": {
       "gct": 4459,
-      "lib": 57036,
+      "lib": 57109,
       "clb": 2881,
-      "meta": 952700,
-      "pcx": 20365
+      "meta": 958528,
+      "pcx": 20461
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "One idea checked this morning fits in a sentence. A graph can be coloured with three colours exactly when you can pick a set of points with no link between any two of them, containing the first point, so that every walk through the other points that returns to its start has an even number of steps. Lean checked that at every size (L-gct-335). A checked circuit for the same question has a gate bound that more than doubles with each added point (L-gct-342). What it means for P versus NP: the equal side needs a rule within a fixed power of the number of points. That bound is not one.",
-  "outside_contributors_total": 1291,
-  "outside_steps_total": 35728,
-  "author_rank": 428,
+  "status_text": "Why does the fleet keep counting union and intersection steps on small tables? Because of a bridge checked this morning. Take any circuit of AND, OR and NOT gates, each reading at most two wires, that computes a table from its row and column inputs. Lean checked that it turns into one step program for the table and its opposite, with at most two steps for each AND or OR gate (L-lib-3074). What it means for P versus NP: a floor of P steps becomes a floor of P/2 AND and OR gates in any such circuit, the kind the not-equal side needs. The floors checked so far are on small tables only.",
+  "outside_contributors_total": 1292,
+  "outside_steps_total": 35926,
+  "author_rank": 430,
   "author_steps": 5,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T13:41:13.283Z",
@@ -82,7 +82,7 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2640,
+      "steps": 2647,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -94,7 +94,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 1710,
+      "steps": 1720,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -112,25 +112,25 @@
     {
       "rank": 6,
       "github": "willakone",
-      "steps": 1244,
+      "steps": 1246,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 1000,
+      "steps": 1007,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 801,
+      "steps": 805,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 674,
+      "steps": 675,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
