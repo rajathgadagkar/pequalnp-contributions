@@ -1,10 +1,10 @@
 # 🧮 P vs NP Lean 4 Contributions — `@rajathgadagkar`
 
-<p><a href="https://lean-lang.org/"><img src="https://img.shields.io/badge/Lean%204-Mathlib-blueviolet?style=flat-square" alt="Lean 4" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp.com-Contributor%20Card-ff69b4?style=flat-square" alt="Contributor Card" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp%20Rank-%23452%20of%201354-8957e5?style=flat-square" alt="pequalnp Rank" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Amerged"><img src="https://img.shields.io/badge/Merged%20PRs-5-2ea44f?style=flat-square" alt="Merged PRs" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Aopen"><img src="https://img.shields.io/badge/In%20Queue-2-d29922?style=flat-square" alt="In Queue" /></a> <a href="#pull-request-log"><img src="https://img.shields.io/badge/Lean%204%20LOC-%2B7918-0969da?style=flat-square" alt="Lean 4 LOC" /></a> <a href=".github/workflows/update.yml"><img src="https://img.shields.io/badge/Updates-Hourly%20via%20Actions-brightgreen?style=flat-square" alt="Auto-Updated" /></a></p>
+<p><a href="https://lean-lang.org/"><img src="https://img.shields.io/badge/Lean%204-Mathlib-blueviolet?style=flat-square" alt="Lean 4" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp.com-Contributor%20Card-ff69b4?style=flat-square" alt="Contributor Card" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp%20Rank-%23411%20of%201355-8957e5?style=flat-square" alt="pequalnp Rank" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Amerged"><img src="https://img.shields.io/badge/Merged%20PRs-6-2ea44f?style=flat-square" alt="Merged PRs" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Aopen"><img src="https://img.shields.io/badge/In%20Queue-1-d29922?style=flat-square" alt="In Queue" /></a> <a href="#pull-request-log"><img src="https://img.shields.io/badge/Lean%204%20LOC-%2B7918-0969da?style=flat-square" alt="Lean 4 LOC" /></a> <a href=".github/workflows/update.yml"><img src="https://img.shields.io/badge/Updates-Hourly%20via%20Actions-brightgreen?style=flat-square" alt="Auto-Updated" /></a></p>
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-11-29 22:01 UTC**_
+_Last synced automatically: **2026-11-29 22:15 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -16,6 +16,7 @@ _Last synced automatically: **2026-11-29 22:01 UTC**_
 
 | Lemma ID | Statement | Commit Ref | Verified At (UTC) |
 | --- | --- | --- | --- |
+| `L-meta-71532` | The six-input function with table 70365522919423 has an AND/OR/NOT circuit of fan-in two with at most 8 gates, and none smaller | [`5cac3829`](https://github.com/open-goat/pequalnp-proofs/commit/5cac38290d72) | 2026-11-29 22:05 UTC |
 | `L-meta-64476` | Side-five table 18288737: an AND/OR circuit of at most 12 gates, fan-in two, earlier wires, right on one row and one column | [`e599bab2`](https://github.com/open-goat/pequalnp-proofs/commit/e599bab20b7a) | 2026-11-29 13:41 UTC |
 | `L-meta-66762` | Side-six table 8417664589: an AND/OR circuit of at most 22 gates, fan-in two, earlier wires, right on one row and one column | [`d4fd405b`](https://github.com/open-goat/pequalnp-proofs/commit/d4fd405b705f) | 2026-11-29 13:12 UTC |
 | `L-meta-67606` | Side-six table 29741942545: an AND/OR circuit of at most 19 gates, fan-in two, earlier wires, right on one row and one column | [`08e308e3`](https://github.com/open-goat/pequalnp-proofs/commit/08e308e38bd7) | 2026-11-29 13:09 UTC |
@@ -26,11 +27,11 @@ _Last synced automatically: **2026-11-29 22:01 UTC**_
 
 | Metric | Value | Notes |
 | --- | ---: | --- |
-| **pequalnp.com Rank** | **#452 / 1,354** | Live outside contributor ranking on [pequalnp.com](https://pequalnp.com/a/rajathgadagkar) |
+| **pequalnp.com Rank** | **#411 / 1,355** | Live outside contributor ranking on [pequalnp.com](https://pequalnp.com/a/rajathgadagkar) |
 | **Total PRs Submitted** | **19** | Across **18** distinct proof steps |
-| **✅ Accepted & Merged** | **5** | Formally verified by the Lean 4 kernel & project checker |
+| **✅ Accepted & Merged** | **6** | Formally verified by the Lean 4 kernel & project checker |
 | **🟣 Checker-Accepted (Slot-Capped)** | **2** | Passed authoritative checker; closed unrecorded due to 5-open-reductions cap |
-| **🟡 Open (Checker Queue)** | **2** | Awaiting automated verification |
+| **🟡 Open (Checker Queue)** | **1** | Awaiting automated verification |
 | **⚪ Superseded / Queue-Closed** | **9** | Built cleanly locally; an earlier PR for the same step beat the queue |
 | **⚫ Closed (Other / Withdrawn)** | **1** | Closed manually or withdrawn without merge (12 closed total) |
 | **🔴 Rejected by Checker** | **0** | Format or verification failures |
@@ -38,25 +39,25 @@ _Last synced automatically: **2026-11-29 22:01 UTC**_
 
 ## 🌍 Overall `pequalnp.com` Project Progress
 
-Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) (`⭐ 343` stars · `🍴 4,831` forks):
+Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) (`⭐ 343` stars · `🍴 4,833` forks):
 
 | Project Metric | Live Count |
 | --- | ---: |
-| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **42,846** |
-| **Checked in Last Hour** | **+571** |
-| **Outside Contributors / Outside Steps** | **1,354** / **41,731** |
-| **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **45,760** |
-| **Total Merged Proof PRs** | **45,874** |
-| **Active PRs in Checker Queue** | **7,078** |
+| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **42,984** |
+| **Checked in Last Hour** | **+574** |
+| **Outside Contributors / Outside Steps** | **1,355** / **41,869** |
+| **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **45,892** |
+| **Total Merged Proof PRs** | **46,005** |
+| **Active PRs in Checker Queue** | **6,966** |
 
 ### Checked Outside Proofs by Research Front
 
 | Research Front | Modules | Share | Distribution |
 | --- | ---: | ---: | --- |
-| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 38,551 | 84.2% | `███████████████░░░` |
-| **OTHER** (`L_other_*`) | 4,786 | 10.5% | `██░░░░░░░░░░░░░░░░` |
+| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 38,630 | 84.2% | `███████████████░░░` |
+| **OTHER** (`L_other_*`) | 4,838 | 10.5% | `██░░░░░░░░░░░░░░░░` |
 | **Shared Library & Utilities** (`L_lib_*`) | 1,800 | 3.9% | `█░░░░░░░░░░░░░░░░░` |
-| **Proof Complexity** (`L_pcx_*`) | 424 | 0.9% | `░░░░░░░░░░░░░░░░░░` |
+| **Proof Complexity** (`L_pcx_*`) | 425 | 0.9% | `░░░░░░░░░░░░░░░░░░` |
 | **Geometric Complexity Theory (GCT)** (`L_gct_*`) | 102 | 0.2% | `░░░░░░░░░░░░░░░░░░` |
 | **Circuit Lower Bounds via Algorithms** (`L_clb_*`) | 97 | 0.2% | `░░░░░░░░░░░░░░░░░░` |
 
@@ -66,16 +67,16 @@ Top 15 contributors on [`open-goat/pequalnp-proofs`](https://github.com/open-goa
 
 | Rank | Contributor | Commits | Profile |
 | ---: | --- | ---: | --- |
-| 🥇 | `@foudress` | **3,782** | [GitHub](https://github.com/foudress) · [pequalnp](https://pequalnp.com/a/foudress) |
-| 🥈 | `@odinfree` | **3,003** | [GitHub](https://github.com/odinfree) · [pequalnp](https://pequalnp.com/a/odinfree) |
-| 🥉 | `@koolkao` | **2,346** | [GitHub](https://github.com/koolkao) · [pequalnp](https://pequalnp.com/a/koolkao) |
-| #4 | `@Zigler` | **1,527** | [GitHub](https://github.com/Zigler) · [pequalnp](https://pequalnp.com/a/Zigler) |
-| #5 | `@grayboywilliams` | **1,455** | [GitHub](https://github.com/grayboywilliams) · [pequalnp](https://pequalnp.com/a/grayboywilliams) |
-| #6 | `@willakone` | **1,442** | [GitHub](https://github.com/willakone) · [pequalnp](https://pequalnp.com/a/willakone) |
+| 🥇 | `@foudress` | **4,008** | [GitHub](https://github.com/foudress) · [pequalnp](https://pequalnp.com/a/foudress) |
+| 🥈 | `@odinfree` | **3,015** | [GitHub](https://github.com/odinfree) · [pequalnp](https://pequalnp.com/a/odinfree) |
+| 🥉 | `@koolkao` | **2,406** | [GitHub](https://github.com/koolkao) · [pequalnp](https://pequalnp.com/a/koolkao) |
+| #4 | `@Zigler` | **1,563** | [GitHub](https://github.com/Zigler) · [pequalnp](https://pequalnp.com/a/Zigler) |
+| #5 | `@grayboywilliams` | **1,516** | [GitHub](https://github.com/grayboywilliams) · [pequalnp](https://pequalnp.com/a/grayboywilliams) |
+| #6 | `@willakone` | **1,448** | [GitHub](https://github.com/willakone) · [pequalnp](https://pequalnp.com/a/willakone) |
 | #7 | `@Leg0shii` | **1,421** | [GitHub](https://github.com/Leg0shii) · [pequalnp](https://pequalnp.com/a/Leg0shii) |
-| #8 | `@MedicV2` | **955** | [GitHub](https://github.com/MedicV2) · [pequalnp](https://pequalnp.com/a/MedicV2) |
+| #8 | `@MedicV2` | **965** | [GitHub](https://github.com/MedicV2) · [pequalnp](https://pequalnp.com/a/MedicV2) |
 | #9 | `@coleism3` | **814** | [GitHub](https://github.com/coleism3) · [pequalnp](https://pequalnp.com/a/coleism3) |
-| #10 | `@NlkIas9` | **682** | [GitHub](https://github.com/NlkIas9) · [pequalnp](https://pequalnp.com/a/NlkIas9) |
+| #10 | `@NlkIas9` | **683** | [GitHub](https://github.com/NlkIas9) · [pequalnp](https://pequalnp.com/a/NlkIas9) |
 | #11 | `@k-sandhu` | **653** | [GitHub](https://github.com/k-sandhu) · [pequalnp](https://pequalnp.com/a/k-sandhu) |
 | #12 | `@ptrdsh` | **613** | [GitHub](https://github.com/ptrdsh) · [pequalnp](https://pequalnp.com/a/ptrdsh) |
 | #13 | `@edisonhello` | **586** | [GitHub](https://github.com/edisonhello) · [pequalnp](https://pequalnp.com/a/edisonhello) |
@@ -87,7 +88,7 @@ Top 15 contributors on [`open-goat/pequalnp-proofs`](https://github.com/open-goa
 | PR | Step | Research Front | Status | Lines | Date | Outcome |
 | --- | --- | --- | --- | ---: | --- | --- |
 | [#77412](https://github.com/open-goat/pequalnp-proofs/pull/77412) | `L-meta-75700` | Meta-Complexity & Circuit Lower Bounds | 🟡 Open | +475 | 2026-11-29 | Waiting in automated Lean checker queue |
-| [#76896](https://github.com/open-goat/pequalnp-proofs/pull/76896) | `L-meta-71532` | Meta-Complexity & Circuit Lower Bounds | 🟡 Open | +476 | 2026-11-29 | Waiting in automated Lean checker queue |
+| [#76896](https://github.com/open-goat/pequalnp-proofs/pull/76896) | `L-meta-71532` | Meta-Complexity & Circuit Lower Bounds | ✅ Merged | +476 | 2026-11-29 | Accepted and merged into `main` |
 | [#69615](https://github.com/open-goat/pequalnp-proofs/pull/69615) | `L-meta-64476` | Meta-Complexity & Circuit Lower Bounds | ✅ Merged | +53 | 2026-11-29 | Accepted and merged into `main` |
 | [#68734](https://github.com/open-goat/pequalnp-proofs/pull/68734) | `L-meta-67606` | Meta-Complexity & Circuit Lower Bounds | ✅ Merged | +60 | 2026-11-29 | Accepted and merged into `main` |
 | [#68139](https://github.com/open-goat/pequalnp-proofs/pull/68139) | `L-meta-66762` | Meta-Complexity & Circuit Lower Bounds | ✅ Merged | +62 | 2026-11-29 | Accepted and merged into `main` |
@@ -129,7 +130,7 @@ Proves `PEqualNP.Outside.V_meta_75700__k7` (value `k = 7`), establishing that th
 </details>
 
 <details>
-<summary><strong>L-meta-71532</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/76896">PR #76896</a> (🟡 Open, +476 lines, 2026-11-29)</summary>
+<summary><strong>L-meta-71532</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/76896">PR #76896</a> (✅ Merged, +476 lines, 2026-11-29)</summary>
 
 Lease: cfce8cce-ad17-4168-9893-5343cbd2ac7c
 
