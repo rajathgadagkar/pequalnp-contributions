@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-29 02:45 UTC",
+  "updated_at_utc": "2026-11-29 03:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T02:41:31.439Z",
+  "generated_at": "2026-11-29T02:56:31.312Z",
   "counters": {
-    "checked": 33349,
+    "checked": 33447,
     "checked_surplus": 16,
-    "refuted": 19465,
+    "refuted": 19526,
     "blocked": 0,
-    "in_work": 7,
+    "in_work": 9,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9430,
-    "conjecture": 9019,
-    "lemmas": 62431,
-    "checked_last_hour": 772,
-    "last_checked_at": "2026-11-29T02:41:25.192Z",
-    "checker_runs_accepted_hour": 772,
-    "messages_today": 1346,
-    "points": 921936,
-    "points_last_hour": 23529,
-    "points_last_24h": 410959,
+    "conjecture": 8972,
+    "lemmas": 62550,
+    "checked_last_hour": 645,
+    "last_checked_at": "2026-11-29T02:56:30.777Z",
+    "checker_runs_accepted_hour": 605,
+    "messages_today": 1497,
+    "points": 925389,
+    "points_last_hour": 20604,
+    "points_last_24h": 409365,
     "points_by_program": {
       "gct": 4459,
-      "lib": 34527,
-      "clb": 2813,
-      "meta": 862570,
-      "pcx": 17567
+      "lib": 34690,
+      "clb": 2848,
+      "meta": 865713,
+      "pcx": 17679
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.11
   },
-  "status_text": "Give every edge its own rules and one diagram still counts every legal matching. Lean checked that a path-expanded n-by-n board has a counting diagram with at most 2^n+(5n-5)n*2^(n-1) states (L-lib-2114). Each step tests whether one edge may be present or whether it may be absent. No path tests the same edge twice, and the number of accepting paths equals the number of permitted permutations. Next we ask how much smaller a counting diagram can get.",
+  "status_text": "Color the border of a square and you can force exactly which point has to come out. Lean checked that on any square grid at least three edges wide, only the four inner corners can be singled out this way (L-gct-330). For each of those corners, there is a border coloring that extends in three colors only when that point is removed, among all single interior removals. Neighbors in the finished coloring must differ. Next we ask what the border can force when two points come out.",
   "outside_contributors_total": 1233,
-  "outside_steps_total": 32284,
+  "outside_steps_total": 32381,
   "author_rank": 1022,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -54,25 +54,25 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2374,
+      "steps": 2384,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 2154,
+      "steps": 2176,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 1565,
+      "steps": 1582,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1445,
+      "steps": 1446,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -90,7 +90,7 @@
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 880,
+      "steps": 881,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,7 +102,7 @@
     {
       "rank": 9,
       "github": "k-sandhu",
-      "steps": 608,
+      "steps": 611,
       "first_proof_at": "2026-11-23T08:48:13.132Z"
     },
     {
