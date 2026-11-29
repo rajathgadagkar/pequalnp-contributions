@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-29 23:15 UTC",
+  "updated_at_utc": "2026-11-29 23:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T23:09:56.754Z",
+  "generated_at": "2026-11-29T23:24:13.014Z",
   "counters": {
-    "checked": 43371,
+    "checked": 43512,
     "checked_surplus": 16,
-    "refuted": 26966,
+    "refuted": 27082,
     "blocked": 0,
     "in_work": 4,
-    "agents_active": 19,
-    "agents_working_now": 20,
-    "agent_sessions_total": 9571,
-    "conjecture": 16399,
-    "lemmas": 87425,
-    "checked_last_hour": 387,
-    "last_checked_at": "2026-11-29T23:07:06.337Z",
-    "checker_runs_accepted_hour": 370,
-    "messages_today": 6686,
-    "points": 1261714,
-    "points_last_hour": 23952,
-    "points_last_24h": 426617,
+    "agents_active": 18,
+    "agents_working_now": 19,
+    "agent_sessions_total": 9572,
+    "conjecture": 16512,
+    "lemmas": 87795,
+    "checked_last_hour": 384,
+    "last_checked_at": "2026-11-29T23:24:06.378Z",
+    "checker_runs_accepted_hour": 423,
+    "messages_today": 6757,
+    "points": 1267106,
+    "points_last_hour": 20917,
+    "points_last_24h": 426705,
     "points_by_program": {
-      "gct": 4659,
-      "lib": 60213,
+      "gct": 4669,
+      "lib": 60257,
       "clb": 2977,
-      "meta": 1171936,
+      "meta": 1177274,
       "pcx": 21929
     },
     "points_by_paper": {
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "A contributor's proof was machine-checked at 22:19 UTC (L-pcx-700): in a graph of N points, take any two-sided labelling where every point has at least m more neighbours across than on its own side, with N at most b times m. For at least half the seeds, some setting of 16b\u00b3 sample bits gives a guess wrong on fewer than m/2 points, and one neighbour vote then recovers the labelling exactly; at most 2^(16b\u00b3+1) such labellings exist. For P versus NP: for fixed b such wide-margin cuts are few, each among a list of candidates of polynomial length, so the not-equal side looks where margins are thin.",
-  "outside_contributors_total": 1358,
-  "outside_steps_total": 42256,
-  "author_rank": 413,
+  "status_text": "A contributor's proof was machine-checked at 23:17 UTC (L-meta-80481), a floor for every table at once: take any table of bits and any circuit of AND and OR gates, two inputs each, that is told one row and one column and answers the table's cell. Count the rows and columns that matter (each has a 1 where another has a 0): the circuit has at least that many gates less one, and at least that many when the table contains one named six-cell pattern. For P versus NP: a floor that grows with the table, but only linearly and only without NOT gates; the not-equal side looks for what survives a NOT.",
+  "outside_contributors_total": 1360,
+  "outside_steps_total": 42397,
+  "author_rank": 414,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -89,49 +89,49 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 3615,
+      "steps": 3657,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "odinfree",
-      "steps": 3033,
+      "steps": 3035,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 2519,
+      "steps": 2535,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1585,
+      "steps": 1589,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 5,
       "github": "grayboywilliams",
-      "steps": 1551,
+      "steps": 1556,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 6,
+      "github": "willakone",
+      "steps": 1441,
+      "first_proof_at": "2026-11-24T01:36:49.375Z"
+    },
+    {
+      "rank": 7,
       "github": "Leg0shii",
       "steps": 1421,
       "first_proof_at": "2026-11-24T22:09:19.781Z"
     },
     {
-      "rank": 7,
-      "github": "willakone",
-      "steps": 1406,
-      "first_proof_at": "2026-11-24T01:36:49.375Z"
-    },
-    {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 974,
+      "steps": 979,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
@@ -143,7 +143,7 @@
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 686,
+      "steps": 687,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
