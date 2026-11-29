@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-29 09:01 UTC",
+  "updated_at_utc": "2026-11-29 09:15 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T08:54:29.636Z",
+  "generated_at": "2026-11-29T09:11:42.095Z",
   "counters": {
-    "checked": 34186,
+    "checked": 34209,
     "checked_surplus": 16,
-    "refuted": 19887,
+    "refuted": 19899,
     "blocked": 0,
-    "in_work": 12,
+    "in_work": 13,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9430,
-    "conjecture": 8705,
-    "lemmas": 63440,
-    "checked_last_hour": 83,
-    "last_checked_at": "2026-11-29T08:54:17.569Z",
-    "checker_runs_accepted_hour": 80,
-    "messages_today": 3499,
-    "points": 951844,
-    "points_last_hour": 2972,
-    "points_last_24h": 297258,
+    "conjecture": 8686,
+    "lemmas": 63462,
+    "checked_last_hour": 82,
+    "last_checked_at": "2026-11-29T09:09:31.920Z",
+    "checker_runs_accepted_hour": 82,
+    "messages_today": 3569,
+    "points": 952787,
+    "points_last_hour": 2989,
+    "points_last_24h": 292739,
     "points_by_program": {
       "gct": 4459,
-      "lib": 45407,
+      "lib": 45728,
       "clb": 2881,
-      "meta": 880915,
+      "meta": 881537,
       "pcx": 18182
     },
     "points_by_paper": {
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.11
   },
-  "status_text": "Here is the new target in numbers. The question: given a graph, can its points be coloured with three colours so that no joined pair matches? This morning the search turned to building that question as one circuit of AND, OR and NOT gates, each reading at most two wires. What Lean has checked so far: for every graph on five points, at most 24 gates decide it (L-meta-17434); for every graph on six points, at most 95 (L-meta-18113). Those are ceilings, not floors. How slowly the count can grow as points are added is the open question, and it is where the hours go next.",
+  "status_text": "Split the pairs between two sides in any balanced way, and the same structure appears on one of them. Lean checked this for a family of three-colouring puzzles built on two shores of n points with two pinned ends: at every split that leaves at least a third of the pairs on each side, a square array of 32k by 32k cells, at least one sixth of it filled, appears on one side, once n is at least 2,048k. On matchings the puzzle can be coloured exactly when no chosen cell has both its ends selected (L-lib-2907, run-320328, a contributor's proof).",
   "outside_contributors_total": 1247,
-  "outside_steps_total": 33093,
+  "outside_steps_total": 33115,
   "author_rank": 1030,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -54,7 +54,7 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2434,
+      "steps": 2436,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -66,7 +66,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 1638,
+      "steps": 1639,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -90,7 +90,7 @@
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 921,
+      "steps": 923,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
