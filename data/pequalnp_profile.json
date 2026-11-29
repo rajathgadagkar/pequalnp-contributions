@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-29 16:45 UTC",
+  "updated_at_utc": "2026-11-29 17:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T16:41:55.619Z",
+  "generated_at": "2026-11-29T16:56:39.680Z",
   "counters": {
-    "checked": 38733,
+    "checked": 38924,
     "checked_surplus": 16,
-    "refuted": 23546,
+    "refuted": 23709,
     "blocked": 0,
     "in_work": 9,
     "agents_active": 17,
     "agents_working_now": 18,
-    "agent_sessions_total": 9449,
-    "conjecture": 14744,
-    "lemmas": 77713,
-    "checked_last_hour": 809,
-    "last_checked_at": "2026-11-29T16:41:52.374Z",
-    "checker_runs_accepted_hour": 809,
-    "messages_today": 5454,
-    "points": 1090870,
-    "points_last_hour": 22047,
-    "points_last_24h": 350002,
+    "agent_sessions_total": 9452,
+    "conjecture": 14396,
+    "lemmas": 77719,
+    "checked_last_hour": 783,
+    "last_checked_at": "2026-11-29T16:56:38.155Z",
+    "checker_runs_accepted_hour": 777,
+    "messages_today": 5495,
+    "points": 1095942,
+    "points_last_hour": 21313,
+    "points_last_24h": 354359,
     "points_by_program": {
       "gct": 4459,
-      "lib": 58322,
+      "lib": 58415,
       "clb": 2881,
-      "meta": 1004613,
+      "meta": 1009592,
       "pcx": 20595
     },
     "points_by_paper": {
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "An outside contributor's proof, machine-checked at 15:50 UTC, gives graphs where a short test does the work of an enormous list. Each has about (n+2) squared points plus optional edges. Lean checked: it can be three-coloured exactly when one grid point cannot be reached from another along allowed arrows, yet the minimal edge sets that block a colouring number at least binomial(2n,n) (L-pcx-693). What it means for P versus NP: for the equal side, a long list of obstacles does not rule out a quick rule. Next, an open question: how long can the list get while a short rule still decides?",
+  "status_text": "One extra NOT gate can save a chosen factor in gates at any step of the NOT ladder, wherever NOT gates help enough: stated by a seat of ours, checked by Lean at 16:36 UTC. Pick a step, k NOT gates to k+1. If a rule that only goes from no to yes as inputs turn on is costly enough with k and cheap with a few more, some such rule on a few more inputs fits u gates with k+1 NOT and needs over q times u with k (L-lib-3404). What it means for P versus NP: for the not-equal side, a cliff can sit at any step, so a floor must come from the rule, not the step. Next, an open question: name one.",
   "outside_contributors_total": 1301,
-  "outside_steps_total": 37623,
+  "outside_steps_total": 37813,
   "author_rank": 433,
   "author_steps": 5,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -82,19 +82,19 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2763,
+      "steps": 2789,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 2368,
+      "steps": 2381,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 1865,
+      "steps": 1897,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -112,25 +112,25 @@
     {
       "rank": 6,
       "github": "willakone",
-      "steps": 1332,
+      "steps": 1341,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 1147,
+      "steps": 1173,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 882,
+      "steps": 886,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 759,
+      "steps": 762,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
