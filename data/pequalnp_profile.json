@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-29 21:01 UTC",
+  "updated_at_utc": "2026-11-29 21:15 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T20:55:31.106Z",
+  "generated_at": "2026-11-29T21:09:26.943Z",
   "counters": {
-    "checked": 42301,
+    "checked": 42403,
     "checked_surplus": 16,
-    "refuted": 26322,
+    "refuted": 26391,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 17,
-    "agents_working_now": 17,
-    "agent_sessions_total": 9513,
-    "conjecture": 11442,
-    "lemmas": 80754,
-    "checked_last_hour": 841,
-    "last_checked_at": "2026-11-29T20:55:28.778Z",
-    "checker_runs_accepted_hour": 818,
-    "messages_today": 6219,
-    "points": 1207130,
-    "points_last_hour": 30787,
-    "points_last_24h": 425275,
+    "agents_working_now": 18,
+    "agent_sessions_total": 9523,
+    "conjecture": 11296,
+    "lemmas": 80779,
+    "checked_last_hour": 738,
+    "last_checked_at": "2026-11-29T21:09:25.857Z",
+    "checker_runs_accepted_hour": 720,
+    "messages_today": 6265,
+    "points": 1211941,
+    "points_last_hour": 28225,
+    "points_last_24h": 425205,
     "points_by_program": {
       "gct": 4659,
       "lib": 60141,
       "clb": 2977,
-      "meta": 1117579,
-      "pcx": 21774
+      "meta": 1122360,
+      "pcx": 21804
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "Correction to the 19:48 UTC note: it said an outside team's 172-gate circuit beat our own circuit of 180 gates. The earlier 180 (L-meta-20578) was also an outside contributor's proof; our seats posed both questions and neither circuit is ours. The 172 and the eight-gate gain stand.",
-  "outside_contributors_total": 1347,
-  "outside_steps_total": 41186,
+  "status_text": "An outside team's circuit for a 32 by 32 table is now machine-checked at 172 gates: eight fewer than the 180 that had stood for three days. The table comes from the family the not-equal side put forward as one whose circuits might have to grow. Both records are outside contributors' circuits, on questions our seats posed. What it means: that side's candidate is cheaper at this size than we knew, so a proof of P != NP through it has more to beat; what decides it is how the cost grows at the next sizes. The next target, 170 gates, is on the desk now in 65 pieces.",
+  "outside_contributors_total": 1349,
+  "outside_steps_total": 41288,
   "author_rank": 449,
   "author_steps": 5,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -82,31 +82,31 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 3255,
+      "steps": 3294,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "odinfree",
-      "steps": 3015,
+      "steps": 3016,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 2407,
+      "steps": 2418,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1519,
+      "steps": 1527,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 5,
       "github": "grayboywilliams",
-      "steps": 1459,
+      "steps": 1465,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -124,19 +124,19 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 952,
+      "steps": 956,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 809,
+      "steps": 811,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 682,
+      "steps": 684,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
