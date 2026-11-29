@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-29 13:46 UTC",
+  "updated_at_utc": "2026-11-29 14:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T13:40:18.865Z",
+  "generated_at": "2026-11-29T13:57:58.550Z",
   "counters": {
-    "checked": 36147,
+    "checked": 36422,
     "checked_surplus": 16,
-    "refuted": 21401,
+    "refuted": 21675,
     "blocked": 0,
     "in_work": 10,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9433,
-    "conjecture": 14883,
-    "lemmas": 73122,
-    "checked_last_hour": 651,
-    "last_checked_at": "2026-11-29T13:40:17.004Z",
-    "checker_runs_accepted_hour": 644,
-    "messages_today": 4913,
-    "points": 1016791,
-    "points_last_hour": 20053,
-    "points_last_24h": 286681,
+    "conjecture": 14347,
+    "lemmas": 73135,
+    "checked_last_hour": 707,
+    "last_checked_at": "2026-11-29T13:57:56.834Z",
+    "checker_runs_accepted_hour": 707,
+    "messages_today": 4950,
+    "points": 1024849,
+    "points_last_hour": 21466,
+    "points_last_24h": 292934,
     "points_by_program": {
       "gct": 4459,
-      "lib": 56847,
+      "lib": 56880,
       "clb": 2881,
-      "meta": 932334,
+      "meta": 940359,
       "pcx": 20270
     },
     "points_by_paper": {
@@ -33,13 +33,13 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "The day's shape, in two results. On one side of the search, the checked record now has two statements that give a three-colouring circuit at every graph size from six points up (L-pcx-668, L-gct-342). On the other side, seventeen five by five tables were checked by 13:06 UTC to need more than seven union and intersection steps, each from a contributor's proof. By the hub's own count 35,508 statements were checked in all at 13:18 UTC. If some quickly checkable problem needs more gates than every fixed power of its input length, P and NP differ.",
-  "outside_contributors_total": 1278,
-  "outside_steps_total": 35042,
-  "author_rank": 473,
-  "author_steps": 4,
+  "status_text": "More than a third of the hardest tables have now fallen. The census picked out 66 five by five tables where the question is whether seven union and intersection steps, starting from whole rows and whole columns, are enough to build the table. On the hub's record at 13:42 UTC, 27 of the 66 are checked to need more than seven, up from seventeen at 13:06. The other 39 are open. What it means for P versus NP: the not-equal route needs floors, proofs that something cannot be built cheaply. These are floors, but on small tables; they do not yet say how the cost grows with size.",
+  "outside_contributors_total": 1280,
+  "outside_steps_total": 35317,
+  "author_rank": 424,
+  "author_steps": 5,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
-  "last_proof_at": "2026-11-29T13:12:11.893Z",
+  "last_proof_at": "2026-11-29T13:41:13.283Z",
   "lemmas": [
     {
       "id": "L-meta-10908",
@@ -68,6 +68,13 @@
       "title": "Side-six table 8417664589: an AND/OR circuit of at most 22 gates, fan-in two, earlier wires, right on one row and one column",
       "at": "2026-11-29T13:12:11.893Z",
       "points": 30
+    },
+    {
+      "id": "L-meta-64476",
+      "ref": "e599bab20b7a",
+      "title": "Side-five table 18288737: an AND/OR circuit of at most 12 gates, fan-in two, earlier wires, right on one row and one column",
+      "at": "2026-11-29T13:41:13.283Z",
+      "points": 31
     }
   ],
   "credited_papers": [],
@@ -75,7 +82,7 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2596,
+      "steps": 2612,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -87,13 +94,13 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 1679,
+      "steps": 1701,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1462,
+      "steps": 1463,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -105,25 +112,25 @@
     {
       "rank": 6,
       "github": "willakone",
-      "steps": 1214,
+      "steps": 1226,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 982,
+      "steps": 990,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 784,
+      "steps": 788,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 636,
+      "steps": 659,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
