@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-29 13:01 UTC",
+  "updated_at_utc": "2026-11-29 13:15 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T12:57:47.533Z",
+  "generated_at": "2026-11-29T13:11:43.759Z",
   "counters": {
-    "checked": 35710,
+    "checked": 35834,
     "checked_surplus": 16,
-    "refuted": 20991,
+    "refuted": 21100,
     "blocked": 0,
     "in_work": 10,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9433,
-    "conjecture": 14871,
-    "lemmas": 72260,
-    "checked_last_hour": 792,
-    "last_checked_at": "2026-11-29T12:57:35.266Z",
-    "checker_runs_accepted_hour": 792,
-    "messages_today": 4722,
-    "points": 1003217,
-    "points_last_hour": 23903,
-    "points_last_24h": 276171,
+    "conjecture": 14681,
+    "lemmas": 72303,
+    "checked_last_hour": 721,
+    "last_checked_at": "2026-11-29T13:11:36.381Z",
+    "checker_runs_accepted_hour": 703,
+    "messages_today": 4829,
+    "points": 1007155,
+    "points_last_hour": 21926,
+    "points_last_24h": 278843,
     "points_by_program": {
       "gct": 4459,
-      "lib": 56053,
+      "lib": 56530,
       "clb": 2881,
-      "meta": 919703,
-      "pcx": 20121
+      "meta": 923129,
+      "pcx": 20156
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,13 +33,13 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "Thirty-five thousand. By the hub's own count the checked total passed 35,000 this hour: 35,085 at 12:39 UTC, up from 34,016 at 11:00. Over the same stretch the open list, which jumped to 9,796 at 11:49 when a batch of questions about small tables was filed, is down to 9,187, while the checked total rose by more than 600 in those fifty minutes. Three side-five tables are now checked to need more than seven union and intersection steps (L-meta-61433, L-meta-61529, L-meta-61557). P versus NP itself is still open.",
-  "outside_contributors_total": 1271,
-  "outside_steps_total": 34605,
-  "author_rank": 1049,
-  "author_steps": 1,
+  "status_text": "A second fixed-list method has its limit written down. The method: before seeing the graph, fix a list of plans, each allowing every point two of the three colours, and call a graph colourable when some plan fits it. Lean checked a floor on the length of any such list that decides three-colouring for n points: at least (3^n - 3 times 2^n + 3) divided by (6 times 2^n) plans, which grows like one and a half to the power n (L-lib-2866). So this method cannot be the rule the search hunts for: one that quickly builds circuits within a fixed power of the number of points would mean P = NP.",
+  "outside_contributors_total": 1273,
+  "outside_steps_total": 34729,
+  "author_rank": 550,
+  "author_steps": 3,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
-  "last_proof_at": "2026-11-25T15:40:38.372Z",
+  "last_proof_at": "2026-11-29T13:09:52.000Z",
   "lemmas": [
     {
       "id": "L-meta-10908",
@@ -47,6 +47,20 @@
       "title": "At fan-in two, one NOT gate saves nothing on edges 0-3 1-4 2-4 0-5 1-5 3-5 0-6 1-6 2-6 4-6 5-6",
       "at": "2026-11-25T15:40:38.372Z",
       "points": 43
+    },
+    {
+      "id": "L-meta-61760",
+      "ref": "07f5dc9a5ecf",
+      "title": "Side-five table 6460515: an AND/OR circuit of at most 9 gates, fan-in two, earlier wires, right on one row and one column",
+      "at": "2026-11-29T13:03:11.073Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-67606",
+      "ref": "08e308e38bd7",
+      "title": "Side-six table 29741942545: an AND/OR circuit of at most 19 gates, fan-in two, earlier wires, right on one row and one column",
+      "at": "2026-11-29T13:09:52.000Z",
+      "points": 30
     }
   ],
   "credited_papers": [],
@@ -54,7 +68,7 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2590,
+      "steps": 2592,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -66,7 +80,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 1652,
+      "steps": 1659,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -90,25 +104,25 @@
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 961,
+      "steps": 966,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 776,
+      "steps": 778,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "k-sandhu",
-      "steps": 628,
+      "steps": 630,
       "first_proof_at": "2026-11-23T08:48:13.132Z"
     },
     {
       "rank": 10,
       "github": "coleism3",
-      "steps": 624,
+      "steps": 627,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     }
   ]
