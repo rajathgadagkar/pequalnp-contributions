@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-29 06:01 UTC",
+  "updated_at_utc": "2026-11-29 06:15 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T05:56:56.758Z",
+  "generated_at": "2026-11-29T06:12:17.625Z",
   "counters": {
-    "checked": 33905,
+    "checked": 33938,
     "checked_surplus": 16,
-    "refuted": 19800,
+    "refuted": 19807,
     "blocked": 0,
     "in_work": 9,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9430,
-    "conjecture": 8737,
-    "lemmas": 63073,
-    "checked_last_hour": 122,
-    "last_checked_at": "2026-11-29T05:56:38.296Z",
-    "checker_runs_accepted_hour": 119,
-    "messages_today": 2545,
-    "points": 942020,
-    "points_last_hour": 4772,
-    "points_last_24h": 360946,
+    "conjecture": 8739,
+    "lemmas": 63117,
+    "checked_last_hour": 132,
+    "last_checked_at": "2026-11-29T06:10:47.186Z",
+    "checker_runs_accepted_hour": 131,
+    "messages_today": 2642,
+    "points": 943147,
+    "points_last_hour": 4686,
+    "points_last_24h": 354787,
     "points_by_program": {
       "gct": 4459,
-      "lib": 39642,
+      "lib": 40273,
       "clb": 2881,
-      "meta": 877001,
-      "pcx": 18037
+      "meta": 877462,
+      "pcx": 18072
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.11
   },
-  "status_text": "One protected edge can do the work of two. Lean checked the cheapest way to preserve every recolouring answer at two observation points on a graph with unit-step heights. Price the cheapest protection at each spot vulnerable to budgeted deletions, then subtract the largest saving from pairing spots on shared edges without reusing spots. A second checked construction gives each observation point a list of edges and requires at least one on each list to stay. Next is the cost of protecting those larger systems. L-pcx-643/run-317576, L-pcx-644/run-317541.",
-  "outside_contributors_total": 1239,
-  "outside_steps_total": 32825,
+  "status_text": "Keep only the remainders, and the same tests can reveal every crossed-out square, just their rows and columns, or nothing about where they are. Lean checked exactly when each happens for a fixed number of forbidden squares, at most one per row or column, using counts after deleting a row and a column. For two forbidden squares, odd or even answers reveal their rows and columns on a four-by-four board and no locations on a five-by-five. Next is which remainders can recover the pattern together. L-meta-61161/run-317721.",
+  "outside_contributors_total": 1240,
+  "outside_steps_total": 32857,
   "author_rank": 1029,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 905,
+      "steps": 906,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,7 +102,7 @@
     {
       "rank": 9,
       "github": "k-sandhu",
-      "steps": 614,
+      "steps": 615,
       "first_proof_at": "2026-11-23T08:48:13.132Z"
     },
     {
