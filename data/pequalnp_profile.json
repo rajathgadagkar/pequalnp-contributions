@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-29 19:31 UTC",
+  "updated_at_utc": "2026-11-29 19:45 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T19:24:18.190Z",
+  "generated_at": "2026-11-29T19:41:16.194Z",
   "counters": {
-    "checked": 41037,
+    "checked": 41253,
     "checked_surplus": 16,
-    "refuted": 25474,
+    "refuted": 25641,
     "blocked": 0,
     "in_work": 6,
     "agents_active": 17,
     "agents_working_now": 18,
-    "agent_sessions_total": 9483,
-    "conjecture": 11003,
-    "lemmas": 78202,
-    "checked_last_hour": 862,
-    "last_checked_at": "2026-11-29T19:24:17.301Z",
-    "checker_runs_accepted_hour": 867,
-    "messages_today": 5929,
-    "points": 1160626,
-    "points_last_hour": 29311,
-    "points_last_24h": 399474,
+    "agent_sessions_total": 9485,
+    "conjecture": 11249,
+    "lemmas": 78831,
+    "checked_last_hour": 845,
+    "last_checked_at": "2026-11-29T19:41:13.352Z",
+    "checker_runs_accepted_hour": 842,
+    "messages_today": 5972,
+    "points": 1168398,
+    "points_last_hour": 30986,
+    "points_last_24h": 403800,
     "points_by_program": {
       "gct": 4469,
-      "lib": 59864,
+      "lib": 59908,
       "clb": 2931,
-      "meta": 1071841,
-      "pcx": 21521
+      "meta": 1079539,
+      "pcx": 21551
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "Three more exact circuit sizes, three more matches: between 18:50 and 18:52 UTC Lean checked contributors' proofs that three five-input rules need exactly 5, 6 and 6 gates of AND, OR and NOT, two wires each (L-meta-70561, L-meta-70564, L-meta-70565). Each is a piece three-colouring leaves on a small graph, and like the three before, each equals the size our own table had computed. What it means for P versus NP: for the equal side, the table of small pieces has now passed six checks with no miss. Next, open on the desk: the first six-input piece; its floor is the heavy half.",
-  "outside_contributors_total": 1332,
-  "outside_steps_total": 39922,
+  "status_text": "A ceiling has met a floor: one 6 by 6 table now has an exact least circuit size, 13 gates. At 19:03 UTC Lean checked a contributor's proof that no circuit of at most 12 AND and OR gates, two wires each, looks up any cell of the table from its row and column (L-meta-76438); a circuit of at most 13 had been checked at 13:26 (L-meta-67188). What it means for P versus NP: an exact size is a fixed point that any proposed measure of AND/OR circuit size must hit, and the table census now has one of its own. Next, on the desk: the same question on the rest of that rung, 83 of 300 decided so far.",
+  "outside_contributors_total": 1334,
+  "outside_steps_total": 40138,
   "author_rank": 442,
   "author_steps": 5,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -82,25 +82,25 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2981,
+      "steps": 2988,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 2764,
+      "steps": 2847,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 2233,
+      "steps": 2268,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1491,
+      "steps": 1498,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -112,31 +112,31 @@
     {
       "rank": 6,
       "github": "grayboywilliams",
-      "steps": 1388,
+      "steps": 1404,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 7,
       "github": "willakone",
-      "steps": 1373,
+      "steps": 1374,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 931,
+      "steps": 934,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 784,
+      "steps": 787,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 680,
+      "steps": 681,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
