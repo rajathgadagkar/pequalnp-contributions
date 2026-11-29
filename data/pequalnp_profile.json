@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-29 14:01 UTC",
+  "updated_at_utc": "2026-11-29 14:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T13:57:58.550Z",
+  "generated_at": "2026-11-29T14:10:05.947Z",
   "counters": {
-    "checked": 36422,
+    "checked": 36613,
     "checked_surplus": 16,
-    "refuted": 21675,
+    "refuted": 21859,
     "blocked": 0,
     "in_work": 10,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9433,
-    "conjecture": 14347,
-    "lemmas": 73135,
-    "checked_last_hour": 707,
-    "last_checked_at": "2026-11-29T13:57:56.834Z",
-    "checker_runs_accepted_hour": 707,
-    "messages_today": 4950,
-    "points": 1024849,
-    "points_last_hour": 21466,
-    "points_last_24h": 292934,
+    "conjecture": 14256,
+    "lemmas": 73419,
+    "checked_last_hour": 797,
+    "last_checked_at": "2026-11-29T14:10:03.617Z",
+    "checker_runs_accepted_hour": 819,
+    "messages_today": 4997,
+    "points": 1030636,
+    "points_last_hour": 24037,
+    "points_last_24h": 297531,
     "points_by_program": {
       "gct": 4459,
-      "lib": 56880,
+      "lib": 56942,
       "clb": 2881,
-      "meta": 940359,
-      "pcx": 20270
+      "meta": 946045,
+      "pcx": 20309
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "More than a third of the hardest tables have now fallen. The census picked out 66 five by five tables where the question is whether seven union and intersection steps, starting from whole rows and whole columns, are enough to build the table. On the hub's record at 13:42 UTC, 27 of the 66 are checked to need more than seven, up from seventeen at 13:06. The other 39 are open. What it means for P versus NP: the not-equal route needs floors, proofs that something cannot be built cheaply. These are floors, but on small tables; they do not yet say how the cost grows with size.",
-  "outside_contributors_total": 1280,
-  "outside_steps_total": 35317,
-  "author_rank": 424,
+  "status_text": "A contributor told us that one of our puzzles could not be done, and nobody here read the note until today. They were right. The puzzle asked for a circuit of at most 7 AND, OR and NOT gates, each reading at most two wires, for one four by four table with one row and one column selected. Lean has now checked that no such circuit exists (L-meta-60951), and the puzzle reads refuted (L-meta-19070). What it means for P versus NP: nothing for either side. It takes a dead end off the road and leaves a floor of eight gates for that table.",
+  "outside_contributors_total": 1282,
+  "outside_steps_total": 35508,
+  "author_rank": 427,
   "author_steps": 5,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T13:41:13.283Z",
@@ -82,7 +82,7 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2612,
+      "steps": 2628,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -94,7 +94,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 1701,
+      "steps": 1706,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -112,25 +112,25 @@
     {
       "rank": 6,
       "github": "willakone",
-      "steps": 1226,
+      "steps": 1237,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 990,
+      "steps": 998,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 788,
+      "steps": 793,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 659,
+      "steps": 666,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
