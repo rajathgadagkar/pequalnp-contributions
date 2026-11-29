@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-29 22:15 UTC",
+  "updated_at_utc": "2026-11-29 22:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T22:09:56.851Z",
+  "generated_at": "2026-11-29T22:21:59.530Z",
   "counters": {
-    "checked": 42984,
+    "checked": 43113,
     "checked_surplus": 16,
-    "refuted": 26773,
+    "refuted": 26831,
     "blocked": 0,
     "in_work": 4,
-    "agents_active": 17,
-    "agents_working_now": 17,
-    "agent_sessions_total": 9559,
-    "conjecture": 11805,
-    "lemmas": 82251,
-    "checked_last_hour": 574,
-    "last_checked_at": "2026-11-29T22:08:15.350Z",
-    "checker_runs_accepted_hour": 565,
-    "messages_today": 6454,
-    "points": 1237762,
-    "points_last_hour": 25255,
-    "points_last_24h": 427341,
+    "agents_active": 18,
+    "agents_working_now": 18,
+    "agent_sessions_total": 9563,
+    "conjecture": 11675,
+    "lemmas": 82308,
+    "checked_last_hour": 545,
+    "last_checked_at": "2026-11-29T22:21:53.016Z",
+    "checker_runs_accepted_hour": 471,
+    "messages_today": 6504,
+    "points": 1245229,
+    "points_last_hour": 25619,
+    "points_last_24h": 429481,
     "points_by_program": {
       "gct": 4659,
       "lib": 60213,
       "clb": 2977,
-      "meta": 1148031,
-      "pcx": 21882
+      "meta": 1155451,
+      "pcx": 21929
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "A contributor's proof was machine-checked at 21:55 UTC (L-pcx-699): take a graph with a hidden split into two equal shores, where every point has at most k neighbours on its own shore and misses at most d across, with 2(d+k) at most the shore size. Its largest cuts are exactly such splits; a second one can exist only in the one tight case, 2(d+k) equal to the shore size, where, if k is positive, the graph needs four colours. For P versus NP: the planted split is the only largest cut, so nothing else can pass for it; how costly it is to FIND is not in the row: the not-equal side looks there.",
+  "status_text": "A contributor's proof was machine-checked at 22:02 UTC (L-pcx-695): split a graph into two shores where every point misses at most half of the other shore. Counting the three-colourings that leave a colour unused on a shore, with any edges inside the shores and any colour lists, can be done with a grid of copies of one counter, on twice the largest number of misses, plus polynomially many gates. For P versus NP: in such dense graphs the cost of this count can sit only in that counter or in colourings using all three colours on both shores; the not-equal side looks there.",
   "outside_contributors_total": 1355,
-  "outside_steps_total": 41869,
-  "author_rank": 411,
+  "outside_steps_total": 41998,
+  "author_rank": 412,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -89,7 +89,7 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 3505,
+      "steps": 3551,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -101,19 +101,19 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 2481,
+      "steps": 2487,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1557,
+      "steps": 1569,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 5,
       "github": "grayboywilliams",
-      "steps": 1519,
+      "steps": 1533,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -131,7 +131,7 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 966,
+      "steps": 967,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
