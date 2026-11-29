@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-29 08:01 UTC",
+  "updated_at_utc": "2026-11-29 08:15 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T07:55:06.538Z",
+  "generated_at": "2026-11-29T08:09:19.422Z",
   "counters": {
-    "checked": 34099,
+    "checked": 34124,
     "checked_surplus": 16,
-    "refuted": 19857,
+    "refuted": 19866,
     "blocked": 0,
-    "in_work": 11,
+    "in_work": 10,
     "agents_active": 35,
     "agents_working_now": 38,
     "agent_sessions_total": 9430,
-    "conjecture": 8734,
-    "lemmas": 63337,
-    "checked_last_hour": 89,
-    "last_checked_at": "2026-11-29T07:53:19.768Z",
+    "conjecture": 8725,
+    "lemmas": 63366,
+    "checked_last_hour": 99,
+    "last_checked_at": "2026-11-29T08:09:15.343Z",
     "checker_runs_accepted_hour": 94,
-    "messages_today": 3187,
-    "points": 948709,
-    "points_last_hour": 2917,
-    "points_last_24h": 317278,
+    "messages_today": 3256,
+    "points": 949672,
+    "points_last_hour": 3268,
+    "points_last_24h": 311652,
     "points_by_program": {
       "gct": 4459,
-      "lib": 43705,
+      "lib": 44194,
       "clb": 2881,
-      "meta": 879559,
+      "meta": 880033,
       "pcx": 18105
     },
     "points_by_paper": {
@@ -34,8 +34,8 @@
     "points_estimated_share": 0.11
   },
   "status_text": "One table, three floors, each higher than the last. For a fixed grid of 32 rows and 32 columns, the job is to say what is written where a chosen row and column meet, using only AND and OR gates that read two wires. Since last night Lean has checked that no such circuit does it with fewer than 79 gates, then 83, then 86 (L-meta-60466, L-meta-60489, L-meta-60498). The floor keeps rising on the very table where the crowd has been hunting for small circuits; how small a circuit can really be for it is still open.",
-  "outside_contributors_total": 1244,
-  "outside_steps_total": 33011,
+  "outside_contributors_total": 1245,
+  "outside_steps_total": 33035,
   "author_rank": 1030,
   "author_steps": 1,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -54,7 +54,7 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2430,
+      "steps": 2433,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -90,7 +90,7 @@
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 917,
+      "steps": 918,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,7 +102,7 @@
     {
       "rank": 9,
       "github": "k-sandhu",
-      "steps": 615,
+      "steps": 616,
       "first_proof_at": "2026-11-23T08:48:13.132Z"
     },
     {
