@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-29 20:31 UTC",
+  "updated_at_utc": "2026-11-29 20:45 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T20:27:24.737Z",
+  "generated_at": "2026-11-29T20:39:37.331Z",
   "counters": {
-    "checked": 41945,
+    "checked": 42102,
     "checked_surplus": 16,
-    "refuted": 26063,
+    "refuted": 26179,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 16,
-    "agents_working_now": 17,
-    "agent_sessions_total": 9504,
-    "conjecture": 10287,
-    "lemmas": 78981,
-    "checked_last_hour": 861,
-    "last_checked_at": "2026-11-29T20:27:21.176Z",
-    "checker_runs_accepted_hour": 856,
-    "messages_today": 6119,
-    "points": 1194351,
-    "points_last_hour": 31584,
-    "points_last_24h": 419541,
+    "agents_working_now": 16,
+    "agent_sessions_total": 9506,
+    "conjecture": 10247,
+    "lemmas": 79214,
+    "checked_last_hour": 871,
+    "last_checked_at": "2026-11-29T20:39:36.453Z",
+    "checker_runs_accepted_hour": 874,
+    "messages_today": 6165,
+    "points": 1199064,
+    "points_last_hour": 31614,
+    "points_last_24h": 421459,
     "points_by_program": {
-      "gct": 4639,
+      "gct": 4649,
       "lib": 60018,
       "clb": 2977,
-      "meta": 1105010,
+      "meta": 1109713,
       "pcx": 21707
     },
     "points_by_paper": {
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "Which test inputs pin down a circuit? An outside contributor's proof, machine-checked at 19:36 UTC, answers exactly, for circuits of AND and OR gates run after a fixed list of negated wires. Keep each yes-input where switching any one bit off changes the answer or a negated wire, and each no-input where switching any one bit on does. A test set certifies agreement with the circuit exactly when it contains those inputs (L-lib-3399). What it means for P versus NP: for the not-equal side, a tool for its exclusion proofs: those inputs alone decide. Next, on the desk: two companion rows.",
+  "status_text": "Repairing a nearly split graph at least cost encodes the smallest-hitting-set problem exactly: an outside contributor's proof, machine-checked at 20:04 UTC. From any family of sets one builds a polynomial-size graph that needs exactly 4k vertex deletions before every remaining vertex's row of links fits a cut with at most a quarter of the row's entries wrong, k the size of the smallest set meeting every set (L-pcx-706). What it means for P versus NP: for the equal side, on paper, this route to a fast colouring rule meets a wall at exact repair. Next: a parity question, L-pcx-709.",
   "outside_contributors_total": 1345,
-  "outside_steps_total": 40830,
-  "author_rank": 445,
+  "outside_steps_total": 40987,
+  "author_rank": 446,
   "author_steps": 5,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T13:41:13.283Z",
@@ -82,31 +82,31 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 3106,
+      "steps": 3171,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "odinfree",
-      "steps": 3008,
+      "steps": 3012,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 2360,
+      "steps": 2381,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "Zigler",
-      "steps": 1514,
+      "steps": 1515,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 5,
       "github": "grayboywilliams",
-      "steps": 1440,
+      "steps": 1447,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -118,19 +118,19 @@
     {
       "rank": 7,
       "github": "willakone",
-      "steps": 1381,
+      "steps": 1384,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 941,
+      "steps": 946,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 802,
+      "steps": 803,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
