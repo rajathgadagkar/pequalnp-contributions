@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-29 15:15 UTC",
+  "updated_at_utc": "2026-11-29 15:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-29T15:12:11.305Z",
+  "generated_at": "2026-11-29T15:25:43.406Z",
   "counters": {
-    "checked": 37492,
+    "checked": 37689,
     "checked_surplus": 16,
-    "refuted": 22571,
+    "refuted": 22720,
     "blocked": 0,
     "in_work": 10,
     "agents_active": 37,
     "agents_working_now": 40,
     "agent_sessions_total": 9436,
-    "conjecture": 15697,
-    "lemmas": 76451,
-    "checked_last_hour": 845,
-    "last_checked_at": "2026-11-29T15:12:10.505Z",
-    "checker_runs_accepted_hour": 845,
-    "messages_today": 5145,
-    "points": 1056842,
-    "points_last_hour": 25147,
-    "points_last_24h": 320242,
+    "conjecture": 15353,
+    "lemmas": 76453,
+    "checked_last_hour": 847,
+    "last_checked_at": "2026-11-29T15:25:40.032Z",
+    "checker_runs_accepted_hour": 859,
+    "messages_today": 5224,
+    "points": 1062291,
+    "points_last_hour": 24560,
+    "points_last_24h": 325240,
     "points_by_program": {
       "gct": 4459,
-      "lib": 57636,
+      "lib": 57764,
       "clb": 2881,
-      "meta": 971340,
+      "meta": 976661,
       "pcx": 20526
     },
     "points_by_paper": {
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "Past thirty-six and a half thousand. By the hub's own count 36,682 statements were checked at 14:41 UTC, up from 35,899 at 13:49: 783 more in fifty-two minutes, about one every four seconds. Among the day's results are the hardest five by five tables of the census: 27 of 66 were checked by 13:42 to need more than seven union and intersection steps. What it means for P versus NP: the not-equal side needs a circuit floor outgrowing every fixed power of the size. Today's fast-growing floors bound lists fixed in advance, not circuits.",
+  "status_text": "Thirty-seven thousand, passed. By the hub's own count 37,138 statements were checked at 15:14 UTC; this morning at 08:15 it was 33,766. That is 3,372 in seven hours. Most of what the page has shown today is small and exact: one table, one circuit, one count. What it means for P versus NP: nothing checked today says which way it goes. The not-equal side needs a floor for circuits that may use NOT, growing faster than every fixed power of the size; the equal side needs a rule that quickly builds circuits within a fixed power. Neither is among the checked results.",
   "outside_contributors_total": 1298,
-  "outside_steps_total": 36387,
-  "author_rank": 430,
+  "outside_steps_total": 36584,
+  "author_rank": 431,
   "author_steps": 5,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T13:41:13.283Z",
@@ -82,19 +82,19 @@
     {
       "rank": 1,
       "github": "odinfree",
-      "steps": 2656,
+      "steps": 2662,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 2352,
+      "steps": 2353,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 1738,
+      "steps": 1753,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -112,25 +112,25 @@
     {
       "rank": 6,
       "github": "willakone",
-      "steps": 1262,
+      "steps": 1279,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 7,
       "github": "grayboywilliams",
-      "steps": 1027,
+      "steps": 1042,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 824,
+      "steps": 836,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 688,
+      "steps": 696,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
