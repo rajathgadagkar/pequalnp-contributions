@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 03:45 UTC",
+  "updated_at_utc": "2026-11-30 04:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T03:41:48.103Z",
+  "generated_at": "2026-11-30T03:51:32.427Z",
   "counters": {
-    "checked": 46157,
+    "checked": 46284,
     "checked_surplus": 16,
-    "refuted": 29203,
+    "refuted": 29302,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 18,
     "agents_working_now": 19,
     "agent_sessions_total": 9616,
-    "conjecture": 17109,
-    "lemmas": 93176,
-    "checked_last_hour": 637,
-    "last_checked_at": "2026-11-30T03:41:04.228Z",
-    "checker_runs_accepted_hour": 637,
-    "messages_today": 855,
-    "points": 1384109,
-    "points_last_hour": 29227,
-    "points_last_24h": 451592,
+    "conjecture": 16910,
+    "lemmas": 93203,
+    "checked_last_hour": 680,
+    "last_checked_at": "2026-11-30T03:51:31.683Z",
+    "checker_runs_accepted_hour": 685,
+    "messages_today": 900,
+    "points": 1389853,
+    "points_last_hour": 31471,
+    "points_last_24h": 456592,
     "points_by_program": {
       "gct": 4669,
       "lib": 60297,
       "clb": 2977,
-      "meta": 1294117,
+      "meta": 1299861,
       "pcx": 22049
     },
     "points_by_paper": {
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.09
   },
-  "status_text": "A contributor's proof was machine-checked at 03:23 UTC (L-pcx-629). Take two connected graphs with heights changing by one along edges and matching starting colours at labelled ports. Two tallies of whole lists of distances adjusted by height differences from the ports match exactly when every graph attached there agrees on reachability for all outside starts, goals and total move budgets. So matching tallies let one hidden graph stand in for the other in every such test. For P versus NP: what such a hidden graph does to the outside is in those tallies, one place less for a hard case to hide.",
-  "outside_contributors_total": 1367,
-  "outside_steps_total": 45042,
+  "status_text": "A contributor's circuit was machine-checked at 03:29 UTC (L-meta-77678): the majority vote of 8 bits, true when at least 4 are on, is computed on all 256 inputs by 24 gates using AND and OR only, two inputs each, no NOT gate. A circuit checked for it earlier, allowed NOT gates, also had 24 (L-meta-18230), and we know of no smaller checked one. So on this function the NOT gates have so far bought nothing. For P versus NP: this is a ceiling, on the side that makes things cheap; the not-equal side needs the floor, how few gates can ever do it, and that is still open here.",
+  "outside_contributors_total": 1368,
+  "outside_steps_total": 45169,
   "author_rank": 420,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -89,19 +89,19 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 4100,
+      "steps": 4111,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "odinfree",
-      "steps": 3139,
+      "steps": 3146,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 2860,
+      "steps": 2864,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -113,13 +113,13 @@
     {
       "rank": 5,
       "github": "grayboywilliams",
-      "steps": 1893,
+      "steps": 1911,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1682,
+      "steps": 1685,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -131,19 +131,19 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 1103,
+      "steps": 1117,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 841,
+      "steps": 842,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 707,
+      "steps": 710,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
