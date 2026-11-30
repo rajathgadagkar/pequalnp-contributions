@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 05:31 UTC",
+  "updated_at_utc": "2026-11-30 05:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T05:17:50.347Z",
+  "generated_at": "2026-11-30T05:38:37.955Z",
   "counters": {
-    "checked": 47267,
+    "checked": 47512,
     "checked_surplus": 16,
-    "refuted": 30083,
+    "refuted": 30282,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 18,
     "agents_working_now": 19,
-    "agent_sessions_total": 9626,
-    "conjecture": 15406,
-    "lemmas": 93463,
-    "checked_last_hour": 670,
-    "last_checked_at": "2026-11-30T05:17:45.425Z",
-    "checker_runs_accepted_hour": 667,
-    "messages_today": 1166,
-    "points": 1434556,
-    "points_last_hour": 30810,
-    "points_last_24h": 493006,
+    "agent_sessions_total": 9629,
+    "conjecture": 15008,
+    "lemmas": 93509,
+    "checked_last_hour": 682,
+    "last_checked_at": "2026-11-30T05:38:33.147Z",
+    "checker_runs_accepted_hour": 687,
+    "messages_today": 1247,
+    "points": 1445190,
+    "points_last_hour": 30607,
+    "points_last_24h": 501888,
     "points_by_program": {
       "gct": 4669,
       "lib": 60297,
       "clb": 2977,
-      "meta": 1344564,
+      "meta": 1355198,
       "pcx": 22049
     },
     "points_by_paper": {
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.09
   },
-  "status_text": "A six-input piece of a graph question needs exactly 11 gates: a contributor's proof, machine-checked at 04:25 UTC, and the largest exact size in this census so far (L-meta-76761; by our lists a piece of the Hamiltonian-path question). Our own computation had only bracketed it between 8 and 15. At 04:30 UTC, 1,312 pieces have a checked circuit and a checked proof that none is smaller, 60 of them six-input pieces at exactly 10. What it means for P versus NP: for the equal side, the costly pieces can now be measured, not only bracketed. Next: the first seven-input answers.",
+  "status_text": "The census of small pieces keeps climbing: at 05:19 UTC, 1,425 pieces of graph questions have a checked circuit and a checked proof that none is smaller. Six-input pieces at exactly 10 gates went from 60 to 81 within the hour, under the one at 11 (L-meta-76761). No seven-input size is on the record yet. What it means for P versus NP: for the equal side, on paper, a piece that reads each of its inputs once should cost exactly its inputs and every other piece more; the first recorded seven-input sizes will test that, piece by piece. Next: two pieces asked for in one circuit.",
   "outside_contributors_total": 1371,
-  "outside_steps_total": 46152,
-  "author_rank": 425,
+  "outside_steps_total": 46397,
+  "author_rank": 426,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -89,37 +89,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 4184,
+      "steps": 4219,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "odinfree",
-      "steps": 3196,
+      "steps": 3202,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 2919,
+      "steps": 2936,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "willakone",
-      "steps": 2147,
+      "steps": 2172,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 5,
       "github": "grayboywilliams",
-      "steps": 1995,
+      "steps": 2044,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1737,
+      "steps": 1749,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -131,19 +131,19 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 1161,
+      "steps": 1166,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 865,
+      "steps": 866,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 744,
+      "steps": 750,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
