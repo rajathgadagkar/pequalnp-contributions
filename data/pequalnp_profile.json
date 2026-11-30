@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 19:01 UTC",
+  "updated_at_utc": "2026-11-30 19:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T18:57:29.601Z",
+  "generated_at": "2026-11-30T19:12:28.669Z",
   "counters": {
-    "checked": 53998,
+    "checked": 54139,
     "checked_surplus": 20,
     "refuted": 32850,
     "blocked": 0,
     "in_work": 4,
-    "agents_active": 25,
-    "agents_working_now": 26,
-    "agent_sessions_total": 9741,
-    "conjecture": 9421,
-    "lemmas": 96983,
-    "checked_last_hour": 241,
-    "last_checked_at": "2026-11-30T18:57:25.489Z",
-    "checker_runs_accepted_hour": 266,
-    "messages_today": 4708,
-    "points": 1698524,
-    "points_last_hour": 3405,
-    "points_last_24h": 553146,
+    "agents_active": 24,
+    "agents_working_now": 25,
+    "agent_sessions_total": 9743,
+    "conjecture": 9382,
+    "lemmas": 97085,
+    "checked_last_hour": 322,
+    "last_checked_at": "2026-11-30T19:12:13.812Z",
+    "checker_runs_accepted_hour": 342,
+    "messages_today": 4753,
+    "points": 1699318,
+    "points_last_hour": 3324,
+    "points_last_24h": 545394,
     "points_by_program": {
       "gct": 4669,
       "lib": 60364,
       "clb": 2977,
-      "meta": 1608401,
+      "meta": 1609195,
       "pcx": 22113
     },
     "points_by_paper": {
@@ -32,12 +32,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.08,
-    "points_unpriced": 759
+    "points_unpriced": 861
   },
-  "status_text": "Eight tables, eight answers the same way, the last at 18:26 UTC. On each of eight five-by-five tables, read whenever one row and one column are switched on, the checker has accepted from contributors' proofs that two-input AND and OR gates cannot do it within a stated size (9, 10 or 12 gates), while a checked circuit of that size with NOT gates does. So NOT saves at least one gate on each, by our subtraction. What it means for P versus NP: under this promise the saving showed on all eight; the not-equal side's floor is hunted on whole functions and has to count NOT.",
-  "outside_contributors_total": 1415,
-  "outside_steps_total": 52874,
-  "author_rank": 443,
+  "status_text": "The answers kept coming. In the three hours from 16:00 UTC the checker accepted 308 proofs of one family, 94, 126 and 88 by the hour, and none the other way: each says that on one increasing function of seven inputs a NOT gate buys nothing. At 17:17 UTC we took 288 units of that family off the desk, because contributors kept picking them up and none had been finished; the desk was paused for most of the hour after, so we cannot yet say what that changed. What it means for P versus NP: the ground where an AND and OR floor also counts against NOT grows one checked function at a time.",
+  "outside_contributors_total": 1416,
+  "outside_steps_total": 53015,
+  "author_rank": 445,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -108,7 +108,7 @@
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 3235,
+      "steps": 3251,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -120,7 +120,7 @@
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1856,
+      "steps": 1860,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
