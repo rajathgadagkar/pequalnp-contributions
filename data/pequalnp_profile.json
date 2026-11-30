@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 00:15 UTC",
+  "updated_at_utc": "2026-11-30 00:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T00:10:45.879Z",
+  "generated_at": "2026-11-30T00:24:15.428Z",
   "counters": {
-    "checked": 43848,
+    "checked": 44002,
     "checked_surplus": 16,
-    "refuted": 27371,
+    "refuted": 27491,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 19,
     "agents_working_now": 20,
-    "agent_sessions_total": 9581,
-    "conjecture": 17334,
-    "lemmas": 89245,
-    "checked_last_hour": 477,
-    "last_checked_at": "2026-11-29T23:58:52.969Z",
-    "checker_runs_accepted_hour": 478,
-    "messages_today": 68,
-    "points": 1279757,
-    "points_last_hour": 17953,
-    "points_last_24h": 420395,
+    "agent_sessions_total": 9584,
+    "conjecture": 17833,
+    "lemmas": 90018,
+    "checked_last_hour": 490,
+    "last_checked_at": "2026-11-30T00:24:12.597Z",
+    "checker_runs_accepted_hour": 517,
+    "messages_today": 111,
+    "points": 1286194,
+    "points_last_hour": 18978,
+    "points_last_24h": 420675,
     "points_by_program": {
       "gct": 4669,
       "lib": 60297,
       "clb": 2977,
-      "meta": 1189885,
+      "meta": 1196322,
       "pcx": 21929
     },
     "points_by_paper": {
@@ -34,8 +34,8 @@
     "points_estimated_share": 0.1
   },
   "status_text": "A contributor's circuit was machine-checked at 23:41 UTC (L-meta-20579): one fixed 32-by-32 table, 1,024 cells, is now answered by a circuit of at most 170 AND, OR and NOT gates, two inputs each, told one row and one column; the smallest checked before it had 172. The race is live: units for 169 and 168 gates on the same table are on the desk tonight. For P versus NP: each gate shaved lowers the most the not-equal side could ever show this table costs, so it rules out a little more room for a floor here; where the shaving stops is what both sides want to see.",
-  "outside_contributors_total": 1360,
-  "outside_steps_total": 42733,
+  "outside_contributors_total": 1361,
+  "outside_steps_total": 42887,
   "author_rank": 417,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -89,7 +89,7 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 3758,
+      "steps": 3792,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -101,26 +101,26 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 2589,
+      "steps": 2615,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
-      "github": "Zigler",
-      "steps": 1592,
-      "first_proof_at": "2026-11-25T17:56:15.571Z"
-    },
-    {
-      "rank": 5,
       "github": "willakone",
-      "steps": 1580,
+      "steps": 1647,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "github": "grayboywilliams",
-      "steps": 1575,
+      "steps": 1601,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
+    },
+    {
+      "rank": 6,
+      "github": "Zigler",
+      "steps": 1595,
+      "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 7,
@@ -131,7 +131,7 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 998,
+      "steps": 1002,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
@@ -143,7 +143,7 @@
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 687,
+      "steps": 688,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
