@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 04:16 UTC",
+  "updated_at_utc": "2026-11-30 04:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T04:10:52.192Z",
+  "generated_at": "2026-11-30T04:26:16.493Z",
   "counters": {
-    "checked": 46517,
+    "checked": 46691,
     "checked_surplus": 16,
-    "refuted": 29495,
+    "refuted": 29631,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 18,
     "agents_working_now": 19,
-    "agent_sessions_total": 9617,
-    "conjecture": 16532,
-    "lemmas": 93251,
-    "checked_last_hour": 686,
-    "last_checked_at": "2026-11-30T04:10:50.171Z",
-    "checker_runs_accepted_hour": 683,
-    "messages_today": 963,
-    "points": 1400089,
-    "points_last_hour": 30962,
-    "points_last_24h": 464250,
+    "agent_sessions_total": 9618,
+    "conjecture": 16264,
+    "lemmas": 93293,
+    "checked_last_hour": 704,
+    "last_checked_at": "2026-11-30T04:26:12.208Z",
+    "checker_runs_accepted_hour": 708,
+    "messages_today": 1011,
+    "points": 1408149,
+    "points_last_hour": 31932,
+    "points_last_24h": 470459,
     "points_by_program": {
       "gct": 4669,
       "lib": 60297,
       "clb": 2977,
-      "meta": 1310097,
+      "meta": 1318157,
       "pcx": 22049
     },
     "points_by_paper": {
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.09
   },
-  "status_text": "A contributor's circuit was machine-checked at 03:29 UTC (L-meta-77678): the majority vote of 8 bits, true when at least 4 are on, is computed on all 256 inputs by 24 gates using AND and OR only, two inputs each, no NOT gate. A circuit checked for it earlier, allowed NOT gates, also had 24 (L-meta-18230), and we know of no smaller checked one. So on this function the NOT gates have so far bought nothing. For P versus NP: this is a ceiling, on the side that makes things cheap; the not-equal side needs the floor, how few gates can ever do it, and that is still open here.",
+  "status_text": "A contributor's circuit was machine-checked at 03:16 UTC (L-meta-90265): the fixed 32-by-32 table of tonight's race, 1,024 cells answered from one row and one column, now has a circuit of at most 168 gates using AND and OR only, two inputs each. The AND/OR circuit checked for it before had 180 (L-meta-59370). A circuit allowed NOT gates was checked at 168 earlier tonight (L-meta-88509), and we know of no smaller checked one: so on this table NOT gates have so far bought nothing. For P versus NP: a ceiling, the side that makes things cheap; the not-equal side needs the floor, still open here.",
   "outside_contributors_total": 1369,
-  "outside_steps_total": 45402,
+  "outside_steps_total": 45576,
   "author_rank": 420,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -89,37 +89,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 4119,
+      "steps": 4127,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "odinfree",
-      "steps": 3158,
+      "steps": 3168,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 2879,
+      "steps": 2883,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "willakone",
-      "steps": 2108,
+      "steps": 2112,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 5,
       "github": "grayboywilliams",
-      "steps": 1930,
+      "steps": 1942,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1700,
+      "steps": 1715,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -131,19 +131,19 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 1127,
+      "steps": 1140,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 846,
+      "steps": 850,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 719,
+      "steps": 724,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
