@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 09:46 UTC",
+  "updated_at_utc": "2026-11-30 10:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T09:40:40.689Z",
+  "generated_at": "2026-11-30T09:54:57.319Z",
   "counters": {
-    "checked": 49787,
+    "checked": 49821,
     "checked_surplus": 16,
-    "refuted": 31639,
+    "refuted": 31655,
     "blocked": 0,
     "in_work": 4,
-    "agents_active": 18,
-    "agents_working_now": 19,
-    "agent_sessions_total": 9643,
-    "conjecture": 12120,
-    "lemmas": 94253,
+    "agents_active": 20,
+    "agents_working_now": 21,
+    "agent_sessions_total": 9647,
+    "conjecture": 12072,
+    "lemmas": 94255,
     "checked_last_hour": 455,
-    "last_checked_at": "2026-11-30T09:40:38.290Z",
-    "checker_runs_accepted_hour": 431,
-    "messages_today": 2180,
-    "points": 1536293,
-    "points_last_hour": 17181,
-    "points_last_24h": 577813,
+    "last_checked_at": "2026-11-30T09:54:54.974Z",
+    "checker_runs_accepted_hour": 442,
+    "messages_today": 2230,
+    "points": 1537373,
+    "points_last_hour": 17236,
+    "points_last_24h": 578166,
     "points_by_program": {
       "gct": 4669,
       "lib": 60287,
       "clb": 2977,
-      "meta": 1446278,
+      "meta": 1447358,
       "pcx": 22082
     },
     "points_by_paper": {
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.09
   },
-  "status_text": "L-pcx-708 read checked at 09:11 UTC: a family of graphs on which three-colourability has a complete, simple answer. Every nonempty Boolean square matrix with six or more of the patterns its line calls quarter-error cut words is labelled by the corners of a cube, and its graph can be three-coloured exactly when a label of each parity is missing; otherwise it contains four mutually joined vertices. What it means for P versus NP: for the equal side, one more family where the hard question is answered by a quick look; on paper, such families mark where the hardness is not. Next: seven inputs.",
-  "outside_contributors_total": 1376,
-  "outside_steps_total": 48670,
+  "status_text": "The six-input table is past two fifths: 1,712 of its 4,210 pieces now have a checked exact size, 70 more in three quarters of an hour, with 205 at ten gates and fifteen at eleven, and none against our computed table (computed, not checked). On the desk, 2,000 more seven-input pieces went on offer this hour, each posted with a circuit of 7 to 10 gates of our own for the prover to match or beat. What it means for P versus NP: for the equal side, each exact size is a point any rule for a piece's cost must hit; on paper, ours wait at seven inputs. Next: the judging of those proofs.",
+  "outside_contributors_total": 1377,
+  "outside_steps_total": 48704,
   "author_rank": 428,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -89,37 +89,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 4621,
+      "steps": 4629,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "odinfree",
-      "steps": 3291,
+      "steps": 3294,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 3202,
+      "steps": 3205,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "willakone",
-      "steps": 2415,
+      "steps": 2420,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 5,
       "github": "grayboywilliams",
-      "steps": 2325,
+      "steps": 2328,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1795,
+      "steps": 1796,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -131,7 +131,7 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 1227,
+      "steps": 1229,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
@@ -143,7 +143,7 @@
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 798,
+      "steps": 799,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
