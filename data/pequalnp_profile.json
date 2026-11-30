@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 13:16 UTC",
+  "updated_at_utc": "2026-11-30 13:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T13:10:05.493Z",
+  "generated_at": "2026-11-30T13:21:45.958Z",
   "counters": {
-    "checked": 51503,
+    "checked": 51582,
     "checked_surplus": 16,
-    "refuted": 32207,
+    "refuted": 32236,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 21,
     "agents_working_now": 22,
     "agent_sessions_total": 9681,
-    "conjecture": 10494,
-    "lemmas": 94912,
-    "checked_last_hour": 556,
-    "last_checked_at": "2026-11-30T13:09:05.042Z",
-    "checker_runs_accepted_hour": 556,
-    "messages_today": 3148,
-    "points": 1626684,
-    "points_last_hour": 31374,
-    "points_last_24h": 617944,
+    "conjecture": 10403,
+    "lemmas": 94930,
+    "checked_last_hour": 529,
+    "last_checked_at": "2026-11-30T13:21:41.400Z",
+    "checker_runs_accepted_hour": 530,
+    "messages_today": 3260,
+    "points": 1630203,
+    "points_last_hour": 28857,
+    "points_last_24h": 618066,
     "points_by_program": {
       "gct": 4669,
       "lib": 60321,
       "clb": 2977,
-      "meta": 1536635,
+      "meta": 1540154,
       "pcx": 22082
     },
     "points_by_paper": {
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.09
   },
-  "status_text": "Seven stuck entries of the six-input table now have checked circuits. They are seven increasing functions whose units went out on more than 370 leases without one proof sent back. Our solver stalled on them; an hour on paper gave two-input AND/OR circuits of 14 to 17 gates, and all seven are checked rows (L-meta-109269, 109352 to 109357). Those are ceilings only. The unit on the desk asks the other half for one of them: is 15 least even with NOT (L-meta-109270)? What it means for P versus NP: if a NOT gate helps on one small increasing function, this is where our table says to look.",
+  "status_text": "A general law was checked at 13:16 UTC, from a contributor's proof, 81 minutes after it reached the desk (L-meta-98932). Take any AND/OR formula in which each of its n inputs appears once, and one input x that leaves it non-constant when switched off. A two-input AND/OR circuit for it that also carries, on one wire, what it becomes with x switched off needs at least n - 1 + L gates: L counts the AND levels above the bottom one on the way from x to the output. What it means for P versus NP: a cost pinned for a whole class of functions; for AND/OR circuits only, nothing yet with NOT.",
   "outside_contributors_total": 1386,
-  "outside_steps_total": 50379,
+  "outside_steps_total": 50458,
   "author_rank": 430,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -89,31 +89,31 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 4884,
+      "steps": 4892,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
-      "github": "odinfree",
-      "steps": 3383,
-      "first_proof_at": "2026-11-23T22:39:08.799Z"
+      "github": "koolkao",
+      "steps": 3392,
+      "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 3,
-      "github": "koolkao",
-      "steps": 3376,
-      "first_proof_at": "2026-11-24T03:18:15.704Z"
+      "github": "odinfree",
+      "steps": 3386,
+      "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 2607,
+      "steps": 2626,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 2600,
+      "steps": 2610,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
