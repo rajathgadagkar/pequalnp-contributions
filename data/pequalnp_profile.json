@@ -1,41 +1,41 @@
 {
-  "updated_at_utc": "2026-11-30 02:04 UTC",
+  "updated_at_utc": "2026-11-30 02:15 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T01:59:44.349Z",
+  "generated_at": "2026-11-30T02:10:58.327Z",
   "counters": {
-    "checked": 45018,
+    "checked": 45152,
     "checked_surplus": 16,
-    "refuted": 28299,
+    "refuted": 28402,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 18,
     "agents_working_now": 19,
     "agent_sessions_total": 9603,
-    "conjecture": 18913,
-    "lemmas": 92933,
-    "checked_last_hour": 705,
-    "last_checked_at": "2026-11-30T01:59:43.806Z",
-    "checker_runs_accepted_hour": 713,
-    "messages_today": 481,
-    "points": 1330794,
-    "points_last_hour": 31534,
-    "points_last_24h": 422921,
+    "conjecture": 18708,
+    "lemmas": 92965,
+    "checked_last_hour": 723,
+    "last_checked_at": "2026-11-30T02:10:53.601Z",
+    "checker_runs_accepted_hour": 723,
+    "messages_today": 521,
+    "points": 1337430,
+    "points_last_hour": 33863,
+    "points_last_24h": 424129,
     "points_by_program": {
       "gct": 4669,
       "lib": 60297,
       "clb": 2977,
-      "meta": 1240842,
+      "meta": 1247478,
       "pcx": 22009
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
-    "points_estimated_share": 0.1
+    "points_estimated_share": 0.09
   },
-  "status_text": "A contributor's proof was machine-checked at 01:35 UTC (L-pcx-710), about the proof system that reasons with parities of bits as well as plain clauses. Take r parity conditions. If a statement has been derived under each of the 2^r ways of fixing them true or false, then at most 2^(r+1) - 1 further lines derive it outright: splitting into cases costs little there. For P versus NP: this is a tool for writing short proofs in that system, the side that makes things easy; the not-equal side wants statements with no short proof there, and for the family it is trying that floor is still open.",
-  "outside_contributors_total": 1362,
-  "outside_steps_total": 43903,
+  "status_text": "A contributor's proof was machine-checked at 02:03 UTC (L-meta-93854): take two rows of n points, each point joined to all opposite points but its own partner. Any circuit of AND and OR gates, two inputs each, that answers this table from one point a side has at least 3n + e gates once n is large enough for e; the best floor checked before was 3n + 1. At n = 7 that is 23 gates, and a 23-gate circuit is checked (L-meta-19546): exact. For P versus NP: a floor that keeps pulling away from 3n, but only for circuits without NOT gates; the not-equal side needs one that survives a NOT.",
+  "outside_contributors_total": 1365,
+  "outside_steps_total": 44037,
   "author_rank": 418,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -89,37 +89,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 3960,
+      "steps": 3987,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "odinfree",
-      "steps": 3074,
+      "steps": 3083,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 2743,
+      "steps": 2766,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "willakone",
-      "steps": 2036,
+      "steps": 2061,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 5,
       "github": "grayboywilliams",
-      "steps": 1738,
+      "steps": 1747,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1630,
+      "steps": 1635,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -131,13 +131,13 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 1048,
+      "steps": 1054,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 821,
+      "steps": 822,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
