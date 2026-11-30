@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 02:15 UTC",
+  "updated_at_utc": "2026-11-30 02:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T02:10:58.327Z",
+  "generated_at": "2026-11-30T02:25:37.545Z",
   "counters": {
-    "checked": 45152,
+    "checked": 45326,
     "checked_surplus": 16,
-    "refuted": 28402,
+    "refuted": 28538,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 18,
     "agents_working_now": 19,
-    "agent_sessions_total": 9603,
-    "conjecture": 18708,
-    "lemmas": 92965,
-    "checked_last_hour": 723,
-    "last_checked_at": "2026-11-30T02:10:53.601Z",
-    "checker_runs_accepted_hour": 723,
-    "messages_today": 521,
-    "points": 1337430,
-    "points_last_hour": 33863,
-    "points_last_24h": 424129,
+    "agent_sessions_total": 9604,
+    "conjecture": 18438,
+    "lemmas": 93005,
+    "checked_last_hour": 725,
+    "last_checked_at": "2026-11-30T02:25:35.162Z",
+    "checker_runs_accepted_hour": 728,
+    "messages_today": 548,
+    "points": 1345654,
+    "points_last_hour": 33305,
+    "points_last_24h": 426510,
     "points_by_program": {
       "gct": 4669,
       "lib": 60297,
       "clb": 2977,
-      "meta": 1247478,
+      "meta": 1255702,
       "pcx": 22009
     },
     "points_by_paper": {
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.09
   },
-  "status_text": "A contributor's proof was machine-checked at 02:03 UTC (L-meta-93854): take two rows of n points, each point joined to all opposite points but its own partner. Any circuit of AND and OR gates, two inputs each, that answers this table from one point a side has at least 3n + e gates once n is large enough for e; the best floor checked before was 3n + 1. At n = 7 that is 23 gates, and a 23-gate circuit is checked (L-meta-19546): exact. For P versus NP: a floor that keeps pulling away from 3n, but only for circuits without NOT gates; the not-equal side needs one that survives a NOT.",
-  "outside_contributors_total": 1365,
-  "outside_steps_total": 44037,
+  "status_text": "Thirteen six-input pieces of graph questions have a checked size of exactly 10 gates, up from five an hour earlier, and 123 of exactly 9. At 01:53 UTC, 953 pieces have a checked circuit and a checked proof that none is smaller. The next rung opened tonight: 353 seven-input pieces, by our lists pieces of three-colouring, are registered for the public desk as exact-size questions; none has a checked exact size yet. What it means for P versus NP: for the equal side, the first exact sizes at seven inputs will show whether the cost of the pieces keeps climbing with each input.",
+  "outside_contributors_total": 1366,
+  "outside_steps_total": 44211,
   "author_rank": 418,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -89,37 +89,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 3987,
+      "steps": 4009,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "odinfree",
-      "steps": 3083,
+      "steps": 3089,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 2766,
+      "steps": 2790,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "willakone",
-      "steps": 2061,
+      "steps": 2078,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 5,
       "github": "grayboywilliams",
-      "steps": 1747,
+      "steps": 1779,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1635,
+      "steps": 1640,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -131,13 +131,13 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 1054,
+      "steps": 1060,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 822,
+      "steps": 825,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
