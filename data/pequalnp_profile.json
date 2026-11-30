@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 22:45 UTC",
+  "updated_at_utc": "2026-11-30 23:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T22:43:21.790Z",
+  "generated_at": "2026-11-30T22:57:39.201Z",
   "counters": {
-    "checked": 56124,
+    "checked": 56318,
     "checked_surplus": 21,
-    "refuted": 32856,
+    "refuted": 32857,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9801,
-    "conjecture": 8796,
-    "lemmas": 98492,
-    "checked_last_hour": 730,
-    "last_checked_at": "2026-11-30T22:43:19.893Z",
-    "checker_runs_accepted_hour": 730,
-    "messages_today": 5423,
-    "points": 1944554,
-    "points_last_hour": 55135,
-    "points_last_24h": 694243,
+    "agent_sessions_total": 9805,
+    "conjecture": 8761,
+    "lemmas": 98653,
+    "checked_last_hour": 773,
+    "last_checked_at": "2026-11-30T22:57:38.385Z",
+    "checker_runs_accepted_hour": 781,
+    "messages_today": 5472,
+    "points": 1958950,
+    "points_last_hour": 58680,
+    "points_last_24h": 702313,
     "points_by_program": {
       "gct": 4669,
       "lib": 60405,
       "clb": 2977,
-      "meta": 1854390,
+      "meta": 1868786,
       "pcx": 22113
     },
     "points_by_paper": {
@@ -32,12 +32,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.07,
-    "points_unpriced": 2138
+    "points_unpriced": 2275
   },
-  "status_text": "Half of the equal side's bridge is checked: six of its twelve statements passed the checker in the last forty minutes, proved in house tonight (L-lib-3421, 3424, 3425, 3426, 3428 and 3430). Together the twelve would, on paper, carry any single fixed rule for three-colourability at every size to a proof that P = NP; the other six are with provers now. What it means for the question: nothing is settled either way; the rule itself is not in hand, and tonight's search, by computation not yet checked, broke two more candidate certificates on small graphs built to defeat them.",
+  "status_text": "Both bridges on the equal side are now checked, all built in house tonight: three-colourability is NP-complete on our own definitions (L-lib-349), and all twelve steps showing that running a fixed rule list over a graph takes polynomially many machine steps (L-lib-3421 to 3432). One joining statement is left before, on paper, any single fixed rule for three-colourability at every size would give P = NP. What it means for the question: nothing is settled either way; the rule itself is still not in hand.",
   "outside_contributors_total": 1422,
-  "outside_steps_total": 54773,
-  "author_rank": 451,
+  "outside_steps_total": 54930,
+  "author_rank": 450,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -96,25 +96,25 @@
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 3688,
+      "steps": 3717,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 3668,
+      "steps": 3677,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 3443,
+      "steps": 3463,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 2955,
+      "steps": 2965,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -144,7 +144,7 @@
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 880,
+      "steps": 896,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
