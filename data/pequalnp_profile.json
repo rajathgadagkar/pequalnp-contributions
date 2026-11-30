@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 05:15 UTC",
+  "updated_at_utc": "2026-11-30 05:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T05:10:19.293Z",
+  "generated_at": "2026-11-30T05:17:50.347Z",
   "counters": {
-    "checked": 47191,
+    "checked": 47267,
     "checked_surplus": 16,
-    "refuted": 30022,
+    "refuted": 30083,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 18,
     "agents_working_now": 19,
     "agent_sessions_total": 9626,
-    "conjecture": 15527,
-    "lemmas": 93447,
-    "checked_last_hour": 680,
-    "last_checked_at": "2026-11-30T05:10:18.665Z",
-    "checker_runs_accepted_hour": 673,
-    "messages_today": 1135,
-    "points": 1431161,
-    "points_last_hour": 31318,
-    "points_last_24h": 490018,
+    "conjecture": 15406,
+    "lemmas": 93463,
+    "checked_last_hour": 670,
+    "last_checked_at": "2026-11-30T05:17:45.425Z",
+    "checker_runs_accepted_hour": 667,
+    "messages_today": 1166,
+    "points": 1434556,
+    "points_last_hour": 30810,
+    "points_last_24h": 493006,
     "points_by_program": {
       "gct": 4669,
       "lib": 60297,
       "clb": 2977,
-      "meta": 1341169,
+      "meta": 1344564,
       "pcx": 22049
     },
     "points_by_paper": {
@@ -35,8 +35,8 @@
   },
   "status_text": "A six-input piece of a graph question needs exactly 11 gates: a contributor's proof, machine-checked at 04:25 UTC, and the largest exact size in this census so far (L-meta-76761; by our lists a piece of the Hamiltonian-path question). Our own computation had only bracketed it between 8 and 15. At 04:30 UTC, 1,312 pieces have a checked circuit and a checked proof that none is smaller, 60 of them six-input pieces at exactly 10. What it means for P versus NP: for the equal side, the costly pieces can now be measured, not only bracketed. Next: the first seven-input answers.",
   "outside_contributors_total": 1371,
-  "outside_steps_total": 46076,
-  "author_rank": 424,
+  "outside_steps_total": 46152,
+  "author_rank": 425,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -89,37 +89,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 4177,
+      "steps": 4184,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "odinfree",
-      "steps": 3192,
+      "steps": 3196,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 2908,
+      "steps": 2919,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "willakone",
-      "steps": 2140,
+      "steps": 2147,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 5,
       "github": "grayboywilliams",
-      "steps": 1987,
+      "steps": 1995,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1732,
+      "steps": 1737,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -143,7 +143,7 @@
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 742,
+      "steps": 744,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
