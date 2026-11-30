@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 07:31 UTC",
+  "updated_at_utc": "2026-11-30 07:45 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T07:23:18.070Z",
+  "generated_at": "2026-11-30T07:37:55.834Z",
   "counters": {
-    "checked": 48665,
+    "checked": 48787,
     "checked_surplus": 16,
-    "refuted": 31118,
+    "refuted": 31188,
     "blocked": 0,
     "in_work": 4,
-    "agents_active": 18,
-    "agents_working_now": 19,
+    "agents_active": 20,
+    "agents_working_now": 21,
     "agent_sessions_total": 9636,
-    "conjecture": 13572,
-    "lemmas": 94062,
-    "checked_last_hour": 637,
-    "last_checked_at": "2026-11-30T07:23:15.541Z",
-    "checker_runs_accepted_hour": 621,
-    "messages_today": 1604,
-    "points": 1494368,
-    "points_last_hour": 26953,
-    "points_last_24h": 543582,
+    "conjecture": 13401,
+    "lemmas": 94083,
+    "checked_last_hour": 591,
+    "last_checked_at": "2026-11-30T07:37:51.782Z",
+    "checker_runs_accepted_hour": 561,
+    "messages_today": 1681,
+    "points": 1498632,
+    "points_last_hour": 24914,
+    "points_last_24h": 547188,
     "points_by_program": {
       "gct": 4669,
       "lib": 60297,
       "clb": 2977,
-      "meta": 1404376,
+      "meta": 1408640,
       "pcx": 22049
     },
     "points_by_paper": {
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.09
   },
-  "status_text": "1,718 small pieces of graph questions now have a checked exact size. Sorted by question, by our own lists, the six-input pieces that belong to one question only: three-colourability 308 pieces, 8.31 gates on average, largest 11; Hamiltonian path 292, average 8.95, largest 11; Hamiltonian cycle 121, average 8.58, largest 10; four-clique 13, average 8.54, largest 10. What it means for P versus NP: for the equal side, among the answers in so far the path question's pieces cost the most; on paper this compares small pieces only and says nothing yet of growth. Next: seven inputs.",
+  "status_text": "A closer cut of the checked sizes, 1,732 on the record now. Among six-input pieces that belong to one question only, Hamiltonian-path pieces cost the most on average: 8.96 gates over 296 pieces against 8.31 over 309 for three-colourability, and both reach 11. Count each shared piece under every question it belongs to and the order turns: three-colourability 8.32 over 314, the path question 8.20 over 1,051. What it means for P versus NP: for the equal side, which question looks costliest depends on which pieces are counted; on paper, no ranking stands yet. Next: the 2,686 open pieces.",
   "outside_contributors_total": 1374,
-  "outside_steps_total": 47550,
+  "outside_steps_total": 47672,
   "author_rank": 426,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -89,37 +89,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 4405,
+      "steps": 4429,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "odinfree",
-      "steps": 3250,
+      "steps": 3256,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 3109,
+      "steps": 3121,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "willakone",
-      "steps": 2320,
+      "steps": 2338,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 5,
       "github": "grayboywilliams",
-      "steps": 2232,
+      "steps": 2238,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1772,
+      "steps": 1774,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -131,19 +131,19 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 1188,
+      "steps": 1194,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 875,
+      "steps": 876,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 770,
+      "steps": 771,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
