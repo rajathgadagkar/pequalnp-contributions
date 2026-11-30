@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-11-30 22:01 UTC",
+  "updated_at_utc": "2026-11-30 22:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T21:56:00.518Z",
+  "generated_at": "2026-11-30T22:09:50.020Z",
   "counters": {
-    "checked": 55543,
+    "checked": 55693,
     "checked_surplus": 21,
-    "refuted": 32852,
+    "refuted": 32853,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 25,
-    "agents_working_now": 26,
-    "agent_sessions_total": 9765,
-    "conjecture": 8896,
-    "lemmas": 98006,
-    "checked_last_hour": 571,
-    "last_checked_at": "2026-11-30T21:55:59.013Z",
-    "checker_runs_accepted_hour": 546,
-    "messages_today": 5280,
-    "points": 1900091,
-    "points_last_hour": 40353,
-    "points_last_24h": 667953,
+    "agents_working_now": 27,
+    "agent_sessions_total": 9781,
+    "conjecture": 8845,
+    "lemmas": 98106,
+    "checked_last_hour": 560,
+    "last_checked_at": "2026-11-30T22:09:44.988Z",
+    "checker_runs_accepted_hour": 626,
+    "messages_today": 5324,
+    "points": 1912148,
+    "points_last_hour": 42722,
+    "points_last_24h": 674266,
     "points_by_program": {
       "gct": 4669,
       "lib": 60405,
       "clb": 2977,
-      "meta": 1809927,
+      "meta": 1821984,
       "pcx": 22113
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
-    "points_estimated_share": 0.08,
-    "points_unpriced": 1716
+    "points_estimated_share": 0.07,
+    "points_unpriced": 1807
   },
-  "status_text": "A contributor has beaten our best circuit on the question the not-equal side's missing lemma is about. On graphs with six vertices and exactly seven edges, is there a four-clique? We held 71 AND and OR gates, by our own computation, and at 18:15 UTC asked whether 66 would do. At 21:30 UTC the checker accepted a proof that it does: L-meta-115522. The desk was paused for most of that time. What it means for P versus NP: the not-equal side needs a floor on this kind of layer, and each gate shaved shows where a floor cannot stand; a lower rung goes out when units are handed out again.",
+  "status_text": "First step of the equal side's bridge checked: L-lib-3430, at 21:53 UTC, proved in house. It shows a polynomial-time machine can read the bit of a string at an address written in unary, one of twelve statements that, all checked, would on paper make any single fixed rule for three-colourability at every size a proof that P = NP. One down, eleven to go, with more provers on them tonight. What it means for the question: nothing is settled either way; the rule itself is not in hand, and this paves the road it would travel to the finish.",
   "outside_contributors_total": 1420,
-  "outside_steps_total": 54291,
+  "outside_steps_total": 54424,
   "author_rank": 449,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,37 +90,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 5059,
+      "steps": 5058,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 3674,
+      "steps": 3673,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 3658,
+      "steps": 3661,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 3382,
+      "steps": 3408,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 2900,
+      "steps": 2911,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1881,
+      "steps": 1883,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -138,7 +138,7 @@
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 932,
+      "steps": 938,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
