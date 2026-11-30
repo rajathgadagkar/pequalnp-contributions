@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 21:16 UTC",
+  "updated_at_utc": "2026-11-30 21:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T21:12:38.222Z",
+  "generated_at": "2026-11-30T21:27:33.783Z",
   "counters": {
-    "checked": 55133,
+    "checked": 55190,
     "checked_surplus": 21,
-    "refuted": 32851,
+    "refuted": 32852,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9750,
-    "conjecture": 9055,
-    "lemmas": 97754,
-    "checked_last_hour": 569,
-    "last_checked_at": "2026-11-30T21:09:35.380Z",
-    "checker_runs_accepted_hour": 569,
-    "messages_today": 5114,
-    "points": 1707543,
-    "points_last_hour": 7061,
-    "points_last_24h": 493683,
+    "agent_sessions_total": 9752,
+    "conjecture": 9028,
+    "lemmas": 97785,
+    "checked_last_hour": 576,
+    "last_checked_at": "2026-11-30T21:27:31.398Z",
+    "checker_runs_accepted_hour": 583,
+    "messages_today": 5170,
+    "points": 1873711,
+    "points_last_hour": 36625,
+    "points_last_24h": 650669,
     "points_by_program": {
       "gct": 4669,
       "lib": 60405,
       "clb": 2977,
-      "meta": 1617379,
+      "meta": 1783547,
       "pcx": 22113
     },
     "points_by_paper": {
@@ -32,11 +32,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.08,
-    "points_unpriced": 1536
+    "points_unpriced": 1499
   },
-  "status_text": "Sixteen of seventeen. The seventeen seven-input functions our own reductions could neither decide nor find already asked went to contributors at 14:35 UTC. By 20:53 UTC the checker had accepted proofs for sixteen: on each, any circuit with NOT gates has one of AND and OR alone that is no larger. One is still open; none has come back the other way. What it means for P versus NP: by our own reckoning these seventeen were where a single function with a NOT saving was likeliest to show, and it has not shown; at this size a floor without NOT has more ground to stand on.",
+  "status_text": "Our mistake, found and undone tonight. At 17:17 UTC we took 288 seven-input units off the desk because nobody was finishing them. Contributors who held them finished anyway and sent proofs in, and from 20:21 UTC the checker's door turned 266 proofs away as 'not on the desk'; we are matching them to those units. At 21:04 UTC 269 units went back, so such proofs are judged again; the 266 are to be run again, and the rule is that whoever held a unit keeps its credit. What it means for P versus NP: the mathematics did not move; a unit counts for either side only once the checker has its proof.",
   "outside_contributors_total": 1420,
-  "outside_steps_total": 53972,
+  "outside_steps_total": 53960,
   "author_rank": 448,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -96,31 +96,31 @@
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 3669,
+      "steps": 3672,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 3630,
+      "steps": 3636,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 3306,
+      "steps": 3318,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 2874,
+      "steps": 2870,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1875,
+      "steps": 1877,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -138,13 +138,13 @@
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 927,
+      "steps": 928,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
       "rank": 10,
       "github": "dli7319",
-      "steps": 875,
+      "steps": 876,
       "first_proof_at": "2026-11-26T22:39:34.653Z"
     }
   ]
