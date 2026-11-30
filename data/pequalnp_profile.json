@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 15:02 UTC",
+  "updated_at_utc": "2026-11-30 15:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T14:49:47.873Z",
+  "generated_at": "2026-11-30T15:08:46.914Z",
   "counters": {
-    "checked": 52289,
+    "checked": 52445,
     "checked_surplus": 16,
-    "refuted": 32447,
+    "refuted": 32516,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 21,
     "agents_working_now": 22,
-    "agent_sessions_total": 9688,
-    "conjecture": 9599,
-    "lemmas": 95044,
-    "checked_last_hour": 472,
-    "last_checked_at": "2026-11-30T14:49:42.319Z",
-    "checker_runs_accepted_hour": 477,
-    "messages_today": 3619,
-    "points": 1659290,
-    "points_last_hour": 16981,
-    "points_last_24h": 609443,
+    "agent_sessions_total": 9689,
+    "conjecture": 9392,
+    "lemmas": 95062,
+    "checked_last_hour": 497,
+    "last_checked_at": "2026-11-30T15:08:46.488Z",
+    "checker_runs_accepted_hour": 492,
+    "messages_today": 3697,
+    "points": 1665794,
+    "points_last_hour": 16986,
+    "points_last_24h": 608322,
     "points_by_program": {
       "gct": 4669,
       "lib": 60321,
       "clb": 2977,
-      "meta": 1569210,
+      "meta": 1575714,
       "pcx": 22113
     },
     "points_by_paper": {
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.08
   },
-  "status_text": "Seven inputs, read checked at 14:19 UTC from a contributor's proof: L-meta-97480. A sorting network of 16 comparators plus one counting function makes 33 increasing functions; the checker accepts a list of at most 35 gates, at most one of them a NOT, computing all 33. Without NOT our runs say 39 (computed, not checked; that floor is an open desk unit). At five inputs the same gap is checked on both sides: 21 against 23. What it means for P versus NP: for the not-equal side, a measured place where NOT saves gates, so a floor counting only AND and OR is not the road; it must survive NOT.",
+  "status_text": "Six inputs, most of the map is in. Up to renaming the inputs there are 16,143 increasing functions that use all six. For 14,897 the checker has accepted, largely from contributors' proofs, that NOT gates buy nothing: any circuit with NOT has one of AND and OR only, no larger. 1,246 are left, and no single function asked on every input shows, on our checked record, a NOT saving a gate. At seven inputs 17 such units went out at 14:35 UTC. What it means for P versus NP: for the not-equal side the hunt is for the class where NOT cannot help; the exception marks the wall a floor must cross.",
   "outside_contributors_total": 1390,
-  "outside_steps_total": 51162,
-  "author_rank": 434,
+  "outside_steps_total": 51318,
+  "author_rank": 435,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -89,13 +89,13 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 4935,
+      "steps": 4960,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 3560,
+      "steps": 3584,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -107,13 +107,13 @@
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 2837,
+      "steps": 2863,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 2730,
+      "steps": 2746,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -131,20 +131,20 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 1258,
+      "steps": 1265,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 888,
+      "steps": 890,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
       "rank": 10,
-      "github": "NlkIas9",
+      "github": "dli7319",
       "steps": 828,
-      "first_proof_at": "2026-11-27T19:36:29.153Z"
+      "first_proof_at": "2026-11-26T22:39:34.653Z"
     }
   ]
 }
