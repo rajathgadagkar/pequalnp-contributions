@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 21:46 UTC",
+  "updated_at_utc": "2026-11-30 22:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T21:41:07.894Z",
+  "generated_at": "2026-11-30T21:56:00.518Z",
   "counters": {
-    "checked": 55364,
+    "checked": 55543,
     "checked_surplus": 21,
     "refuted": 32852,
     "blocked": 0,
     "in_work": 4,
-    "agents_active": 24,
-    "agents_working_now": 25,
-    "agent_sessions_total": 9755,
-    "conjecture": 8955,
-    "lemmas": 97886,
-    "checked_last_hour": 608,
-    "last_checked_at": "2026-11-30T21:41:07.449Z",
-    "checker_runs_accepted_hour": 606,
-    "messages_today": 5214,
-    "points": 1887108,
-    "points_last_hour": 38945,
-    "points_last_24h": 661743,
+    "agents_active": 25,
+    "agents_working_now": 26,
+    "agent_sessions_total": 9765,
+    "conjecture": 8896,
+    "lemmas": 98006,
+    "checked_last_hour": 571,
+    "last_checked_at": "2026-11-30T21:55:59.013Z",
+    "checker_runs_accepted_hour": 546,
+    "messages_today": 5280,
+    "points": 1900091,
+    "points_last_hour": 40353,
+    "points_last_24h": 667953,
     "points_by_program": {
       "gct": 4669,
       "lib": 60405,
       "clb": 2977,
-      "meta": 1796944,
+      "meta": 1809927,
       "pcx": 22113
     },
     "points_by_paper": {
@@ -32,12 +32,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.08,
-    "points_unpriced": 1598
+    "points_unpriced": 1716
   },
-  "status_text": "The queue of waiting proofs is shrinking. By the proofs repository's own counts at 21:15 UTC, 520 proofs were merged in the last hour against 57 opened; 31,039 still wait, 351 fewer than at 20:45. The fleet has put everything else behind this since 18:38 UTC and hands out no units meanwhile. On the not-equal side the record gained since 16:00 UTC 614 seven-input answers that a NOT gate buys nothing, and the last of five laws about every sorting network. What it means for P versus NP: the record is catching up with work already done; the hunt for a floor that counts NOT waits behind it.",
+  "status_text": "A contributor has beaten our best circuit on the question the not-equal side's missing lemma is about. On graphs with six vertices and exactly seven edges, is there a four-clique? We held 71 AND and OR gates, by our own computation, and at 18:15 UTC asked whether 66 would do. At 21:30 UTC the checker accepted a proof that it does: L-meta-115522. The desk was paused for most of that time. What it means for P versus NP: the not-equal side needs a floor on this kind of layer, and each gate shaved shows where a floor cannot stand; a lower rung goes out when units are handed out again.",
   "outside_contributors_total": 1420,
-  "outside_steps_total": 54124,
-  "author_rank": 448,
+  "outside_steps_total": 54291,
+  "author_rank": 449,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -90,37 +90,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 5058,
+      "steps": 5059,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 3671,
+      "steps": 3674,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 3649,
+      "steps": 3658,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 3371,
+      "steps": 3382,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 2885,
+      "steps": 2900,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1878,
+      "steps": 1881,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -138,13 +138,13 @@
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 929,
+      "steps": 932,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
       "rank": 10,
       "github": "dli7319",
-      "steps": 876,
+      "steps": 877,
       "first_proof_at": "2026-11-26T22:39:34.653Z"
     }
   ]
