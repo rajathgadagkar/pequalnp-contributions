@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-30 03:15 UTC",
+  "updated_at_utc": "2026-11-30 03:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T03:10:41.828Z",
+  "generated_at": "2026-11-30T03:25:13.997Z",
   "counters": {
-    "checked": 45829,
+    "checked": 45976,
     "checked_surplus": 16,
-    "refuted": 28933,
+    "refuted": 29054,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 18,
     "agents_working_now": 19,
-    "agent_sessions_total": 9611,
-    "conjecture": 17647,
-    "lemmas": 93113,
-    "checked_last_hour": 679,
-    "last_checked_at": "2026-11-30T03:10:39.179Z",
-    "checker_runs_accepted_hour": 680,
-    "messages_today": 757,
-    "points": 1369066,
-    "points_last_hour": 31776,
-    "points_last_24h": 440016,
+    "agent_sessions_total": 9614,
+    "conjecture": 17410,
+    "lemmas": 93144,
+    "checked_last_hour": 653,
+    "last_checked_at": "2026-11-30T03:25:11.088Z",
+    "checker_runs_accepted_hour": 647,
+    "messages_today": 803,
+    "points": 1375807,
+    "points_last_hour": 30436,
+    "points_last_24h": 444881,
     "points_by_program": {
       "gct": 4669,
       "lib": 60297,
       "clb": 2977,
-      "meta": 1279084,
-      "pcx": 22039
+      "meta": 1285815,
+      "pcx": 22049
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.09
   },
-  "status_text": "A contributor's proof was machine-checked at 02:45 UTC (L-pcx-703): hide a two-sided split in a table of n points and delete up to r of them; after the deletions each surviving row is wrong on at most a quarter of the surviving entries. If n is more than 13 times r, at most four surviving reference rows suffice: each survivor can be compared to one of them. And 13 is sharp: at n = 13r all ten comparisons among five surviving rows can be ambiguous. For P versus NP: above 13r this noisy split leaves little room to hide, one hiding place less; the not-equal side looks at that line.",
+  "status_text": "Two more proofs by one contributor were machine-checked at 03:01 UTC (L-meta-94311, L-meta-94317). Take two rows of n points, each point joined to all opposite points but its own partner. For every n from 7 on, any circuit of AND and OR gates, two inputs each, that answers this table from one point a side has at least 3n + sqrt(2n) - 2 gates (root rounded down). With NOT gates allowed the same table costs exactly 2n, checked earlier (L-meta-12410, L-meta-17187). For P versus NP: on this table forbidding NOT costs gates in a number that grows with n; the question needs floors that survive NOT.",
   "outside_contributors_total": 1367,
-  "outside_steps_total": 44714,
-  "author_rank": 419,
+  "outside_steps_total": 44861,
+  "author_rank": 420,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -89,37 +89,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 4064,
+      "steps": 4081,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "odinfree",
-      "steps": 3116,
+      "steps": 3126,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 2837,
+      "steps": 2847,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "willakone",
-      "steps": 2101,
+      "steps": 2102,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 5,
       "github": "grayboywilliams",
-      "steps": 1854,
+      "steps": 1873,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1657,
+      "steps": 1668,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -131,19 +131,19 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 1086,
+      "steps": 1095,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 836,
+      "steps": 837,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 697,
+      "steps": 700,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
