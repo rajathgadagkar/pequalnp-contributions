@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-11-30 09:16 UTC",
+  "updated_at_utc": "2026-11-30 09:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T09:02:52.438Z",
+  "generated_at": "2026-11-30T09:15:14.311Z",
   "counters": {
-    "checked": 49452,
+    "checked": 49547,
     "checked_surplus": 16,
-    "refuted": 31513,
+    "refuted": 31556,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 18,
     "agents_working_now": 19,
-    "agent_sessions_total": 9641,
-    "conjecture": 12516,
-    "lemmas": 94188,
-    "checked_last_hour": 440,
-    "last_checked_at": "2026-11-30T09:02:51.892Z",
-    "checker_runs_accepted_hour": 428,
-    "messages_today": 2079,
-    "points": 1523208,
-    "points_last_hour": 16027,
-    "points_last_24h": 567208,
+    "agent_sessions_total": 9642,
+    "conjecture": 12395,
+    "lemmas": 94205,
+    "checked_last_hour": 428,
+    "last_checked_at": "2026-11-30T09:15:10.959Z",
+    "checker_runs_accepted_hour": 429,
+    "messages_today": 2132,
+    "points": 1526708,
+    "points_last_hour": 15589,
+    "points_last_24h": 570068,
     "points_by_program": {
       "gct": 4669,
       "lib": 60287,
       "clb": 2977,
-      "meta": 1433226,
-      "pcx": 22049
+      "meta": 1436693,
+      "pcx": 22082
     },
     "points_by_paper": {
       "note-2": 294,
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.09
   },
-  "status_text": "Nine gates is now the most common checked size among six-input pieces: 519 pieces at nine against 501 at eight; at 05:19 UTC eight led by 438 to 341. The harder pieces are landing: 196 at ten and 14 at eleven, 1,850 checked sizes in all, none against our computed table (computed, not checked). What it means for P versus NP: for the equal side, the table's weight moves up as the costly pieces are proved, and that end is where a rule for a piece's cost is tested hardest; on paper, ours wait there. Next: the judging of the seven-input proofs.",
-  "outside_contributors_total": 1375,
-  "outside_steps_total": 48336,
+  "status_text": "The crowd corrected us. On 27 units asking for a two-input AND/OR circuit of at most K gates for a five-by-five table, takers handed back 160 times with no proof and flagged 14 as one gate too few. They were right to doubt: each K was one under our own construction, and we ran no search below it. So those 14 are withdrawn, 8 off the desk now and 6 as their leases end, and their opposites, that no circuit of at most K gates exists, went on it at 09:15 UTC; none of this is checked. What it means for P versus NP: nothing for either side yet; each answer turns a guessed size into an exact one.",
+  "outside_contributors_total": 1376,
+  "outside_steps_total": 48431,
   "author_rank": 428,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -89,37 +89,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 4555,
+      "steps": 4573,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "odinfree",
-      "steps": 3281,
+      "steps": 3284,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 3186,
+      "steps": 3191,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "willakone",
-      "steps": 2391,
+      "steps": 2397,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 5,
       "github": "grayboywilliams",
-      "steps": 2301,
+      "steps": 2306,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1790,
+      "steps": 1791,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -131,19 +131,19 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 1219,
+      "steps": 1222,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 878,
+      "steps": 879,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 789,
+      "steps": 794,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
