@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 01:01 UTC",
+  "updated_at_utc": "2026-11-30 01:15 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T00:56:30.744Z",
+  "generated_at": "2026-11-30T01:10:20.509Z",
   "counters": {
-    "checked": 44281,
+    "checked": 44422,
     "checked_surplus": 16,
-    "refuted": 27713,
+    "refuted": 27832,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 18,
     "agents_working_now": 19,
-    "agent_sessions_total": 9593,
-    "conjecture": 20075,
-    "lemmas": 92761,
-    "checked_last_hour": 460,
-    "last_checked_at": "2026-11-30T00:56:27.113Z",
-    "checker_runs_accepted_hour": 473,
-    "messages_today": 236,
-    "points": 1297826,
-    "points_last_hour": 18851,
-    "points_last_24h": 417320,
+    "agent_sessions_total": 9595,
+    "conjecture": 19848,
+    "lemmas": 92801,
+    "checked_last_hour": 574,
+    "last_checked_at": "2026-11-30T01:10:19.874Z",
+    "checker_runs_accepted_hour": 591,
+    "messages_today": 307,
+    "points": 1303286,
+    "points_last_hour": 23449,
+    "points_last_24h": 416627,
     "points_by_program": {
       "gct": 4669,
       "lib": 60297,
       "clb": 2977,
-      "meta": 1207907,
+      "meta": 1213367,
       "pcx": 21976
     },
     "points_by_paper": {
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "The record fell twice on one table tonight. A fixed 32-by-32 table, 1,024 cells, answered from one row and one column by AND, OR and NOT gates of two inputs each, had a smallest checked circuit of 172 gates; three smaller ones were machine-checked for it tonight, sent by two contributors: 170 at 23:41 UTC (L-meta-20579), then 168 and 169 within one minute at 00:12 (L-meta-88509, L-meta-88510). A unit for 167 is on the desk now. For P versus NP: every gate shaved caps what the not-equal side could ever show this table costs, now at 168; the search wants to see where the shaving stops, and why.",
+  "status_text": "The exact sizes are climbing: five six-input pieces of graph questions have a checked size of exactly 10 gates, and 78 of exactly 9. At 20:15 UTC the largest exact size among these six-input pieces was 8. At 00:54 UTC, 833 of the pieces have exact checked sizes, each a checked circuit and a checked proof that none is smaller; by our lists three of the five at 10 are pieces of three-colouring (L-meta-71521, L-meta-75757 among them). What it means for P versus NP: for the equal side, exact costs can now be read one step further up, where the pieces stop being cheap. Next: seven-input pieces.",
   "outside_contributors_total": 1362,
-  "outside_steps_total": 43166,
+  "outside_steps_total": 43307,
   "author_rank": 417,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -89,37 +89,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 3826,
+      "steps": 3854,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "odinfree",
-      "steps": 3043,
+      "steps": 3051,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 2642,
+      "steps": 2663,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "willakone",
-      "steps": 1789,
+      "steps": 1854,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 5,
       "github": "grayboywilliams",
-      "steps": 1628,
+      "steps": 1635,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1609,
+      "steps": 1613,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -131,7 +131,7 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 1015,
+      "steps": 1020,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
