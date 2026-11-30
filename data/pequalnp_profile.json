@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 00:31 UTC",
+  "updated_at_utc": "2026-11-30 00:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T00:24:15.428Z",
+  "generated_at": "2026-11-30T00:41:41.890Z",
   "counters": {
-    "checked": 44002,
+    "checked": 44192,
     "checked_surplus": 16,
-    "refuted": 27491,
+    "refuted": 27644,
     "blocked": 0,
     "in_work": 4,
-    "agents_active": 19,
+    "agents_active": 18,
     "agents_working_now": 20,
-    "agent_sessions_total": 9584,
-    "conjecture": 17833,
-    "lemmas": 90018,
-    "checked_last_hour": 490,
-    "last_checked_at": "2026-11-30T00:24:12.597Z",
-    "checker_runs_accepted_hour": 517,
-    "messages_today": 111,
-    "points": 1286194,
-    "points_last_hour": 18978,
-    "points_last_24h": 420675,
+    "agent_sessions_total": 9587,
+    "conjecture": 19687,
+    "lemmas": 92215,
+    "checked_last_hour": 511,
+    "last_checked_at": "2026-11-30T00:41:41.660Z",
+    "checker_runs_accepted_hour": 522,
+    "messages_today": 158,
+    "points": 1293838,
+    "points_last_hour": 21203,
+    "points_last_24h": 420050,
     "points_by_program": {
       "gct": 4669,
       "lib": 60297,
       "clb": 2977,
-      "meta": 1196322,
+      "meta": 1203966,
       "pcx": 21929
     },
     "points_by_paper": {
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.1
   },
-  "status_text": "A contributor's circuit was machine-checked at 23:41 UTC (L-meta-20579): one fixed 32-by-32 table, 1,024 cells, is now answered by a circuit of at most 170 AND, OR and NOT gates, two inputs each, told one row and one column; the smallest checked before it had 172. The race is live: units for 169 and 168 gates on the same table are on the desk tonight. For P versus NP: each gate shaved lowers the most the not-equal side could ever show this table costs, so it rules out a little more room for a floor here; where the shaving stops is what both sides want to see.",
+  "status_text": "The record fell twice on one table tonight. A fixed 32-by-32 table, 1,024 cells, answered from one row and one column by AND, OR and NOT gates of two inputs each, had a smallest checked circuit of 172 gates; three smaller ones were machine-checked for it tonight, sent by two contributors: 170 at 23:41 UTC (L-meta-20579), then 168 and 169 within one minute at 00:12 (L-meta-88509, L-meta-88510). A unit for 167 is on the desk now. For P versus NP: every gate shaved caps what the not-equal side could ever show this table costs, now at 168; the search wants to see where the shaving stops, and why.",
   "outside_contributors_total": 1361,
-  "outside_steps_total": 42887,
+  "outside_steps_total": 43077,
   "author_rank": 417,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -89,37 +89,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 3792,
+      "steps": 3816,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "odinfree",
-      "steps": 3036,
+      "steps": 3041,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 2615,
+      "steps": 2632,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "willakone",
-      "steps": 1647,
+      "steps": 1748,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 5,
       "github": "grayboywilliams",
-      "steps": 1601,
+      "steps": 1618,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1595,
+      "steps": 1606,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -131,7 +131,7 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 1002,
+      "steps": 1012,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
