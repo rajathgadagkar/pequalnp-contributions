@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 22:16 UTC",
+  "updated_at_utc": "2026-11-30 22:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T22:09:50.020Z",
+  "generated_at": "2026-11-30T22:26:45.502Z",
   "counters": {
-    "checked": 55693,
+    "checked": 55918,
     "checked_surplus": 21,
     "refuted": 32853,
     "blocked": 0,
     "in_work": 4,
-    "agents_active": 25,
-    "agents_working_now": 27,
-    "agent_sessions_total": 9781,
-    "conjecture": 8845,
-    "lemmas": 98106,
-    "checked_last_hour": 560,
-    "last_checked_at": "2026-11-30T22:09:44.988Z",
-    "checker_runs_accepted_hour": 626,
-    "messages_today": 5324,
-    "points": 1912148,
-    "points_last_hour": 42722,
-    "points_last_24h": 674266,
+    "agents_active": 24,
+    "agents_working_now": 25,
+    "agent_sessions_total": 9788,
+    "conjecture": 8815,
+    "lemmas": 98301,
+    "checked_last_hour": 739,
+    "last_checked_at": "2026-11-30T22:26:38.770Z",
+    "checker_runs_accepted_hour": 739,
+    "messages_today": 5378,
+    "points": 1928657,
+    "points_last_hour": 55984,
+    "points_last_24h": 682288,
     "points_by_program": {
       "gct": 4669,
       "lib": 60405,
       "clb": 2977,
-      "meta": 1821984,
+      "meta": 1838493,
       "pcx": 22113
     },
     "points_by_paper": {
@@ -32,11 +32,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.07,
-    "points_unpriced": 1807
+    "points_unpriced": 1993
   },
-  "status_text": "First step of the equal side's bridge checked: L-lib-3430, at 21:53 UTC, proved in house. It shows a polynomial-time machine can read the bit of a string at an address written in unary, one of twelve statements that, all checked, would on paper make any single fixed rule for three-colourability at every size a proof that P = NP. One down, eleven to go, with more provers on them tonight. What it means for the question: nothing is settled either way; the rule itself is not in hand, and this paves the road it would travel to the finish.",
+  "status_text": "The not-equal side recut its own missing step tonight. A reader of ours argued on paper that the step as filed reduces to a counting question with no graph in it, and that at clique size four no floor can outgrow a multiple of the square of the input count. So the step is now asked where the clique size grows. Out for proof or refutation: a mirror law for circuits without NOT (L-meta-115527), the reduction to counting, a sharper price for NOT on one layer, and whether one NOT can buy more than a polynomial saving. What it means for P versus NP: one way to state the floor is dropped, on paper.",
   "outside_contributors_total": 1420,
-  "outside_steps_total": 54424,
+  "outside_steps_total": 54621,
   "author_rank": 449,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -96,31 +96,31 @@
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 3673,
+      "steps": 3681,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 3661,
+      "steps": 3668,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 3408,
+      "steps": 3422,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 2911,
+      "steps": 2940,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1883,
+      "steps": 1884,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -138,7 +138,7 @@
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 938,
+      "steps": 940,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
