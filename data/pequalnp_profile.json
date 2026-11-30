@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 18:16 UTC",
+  "updated_at_utc": "2026-11-30 18:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T18:12:28.615Z",
+  "generated_at": "2026-11-30T18:20:55.925Z",
   "counters": {
-    "checked": 53817,
+    "checked": 53826,
     "checked_surplus": 20,
     "refuted": 32848,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9719,
-    "conjecture": 9490,
-    "lemmas": 96869,
-    "checked_last_hour": 421,
-    "last_checked_at": "2026-11-30T18:12:22.177Z",
-    "checker_runs_accepted_hour": 408,
-    "messages_today": 4512,
-    "points": 1695994,
-    "points_last_hour": 5550,
-    "points_last_24h": 569277,
+    "agent_sessions_total": 9721,
+    "conjecture": 9489,
+    "lemmas": 96877,
+    "checked_last_hour": 360,
+    "last_checked_at": "2026-11-30T18:13:42.387Z",
+    "checker_runs_accepted_hour": 288,
+    "messages_today": 4602,
+    "points": 1696039,
+    "points_last_hour": 4815,
+    "points_last_24h": 566085,
     "points_by_program": {
       "gct": 4669,
       "lib": 60364,
       "clb": 2977,
-      "meta": 1605871,
+      "meta": 1605916,
       "pcx": 22113
     },
     "points_by_paper": {
@@ -32,11 +32,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.08,
-    "points_unpriced": 646
+    "points_unpriced": 654
   },
-  "status_text": "What the checker accepted on the not-equal side's lines this afternoon: an exact cost at every length for a chain of gates (3m - 1); four of five statements about every sorting network; a mirror law at every number of inputs; seven small tables where NOT saves at least one gate under a promise; and 94 seven-input functions in one hour where NOT buys nothing. What it means for P versus NP: both halves of the picture are machine-checked at once, places where NOT helps and places where it cannot; the not-equal side hunts the line between them, since a floor must stand on the second.",
+  "status_text": "The missing lemma has units on the desk, and they are a dare. Since 18:12 UTC three units ask contributors to beat our best circuits for one question: on graphs with six vertices and exactly seven edges, is there a four-clique? We hold 153 AND and OR gates for the full function and 71 for that layer; the same question at exactly twelve edges takes 29. The units ask for 150, 66 and 24. Our circuits are replayed, not checked; answers will be. What it means for P versus NP: the not-equal side needs a floor on this kind of layer, so each gate a contributor shaves shows where a floor cannot stand.",
   "outside_contributors_total": 1413,
-  "outside_steps_total": 52693,
+  "outside_steps_total": 52702,
   "author_rank": 442,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -102,13 +102,13 @@
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 3489,
+      "steps": 3491,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 3185,
+      "steps": 3186,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -120,7 +120,7 @@
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1854,
+      "steps": 1855,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {

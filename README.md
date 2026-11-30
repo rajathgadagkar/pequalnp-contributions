@@ -4,7 +4,7 @@
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-11-30 18:16 UTC**_
+_Last synced automatically: **2026-11-30 18:31 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -39,23 +39,23 @@ _Last synced automatically: **2026-11-30 18:16 UTC**_
 
 ## 🌍 Overall `pequalnp.com` Project Progress
 
-Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) (`⭐ 360` stars · `🍴 4,985` forks):
+Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) (`⭐ 360` stars · `🍴 4,986` forks):
 
 | Project Metric | Live Count |
 | --- | ---: |
-| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **53,817** |
-| **Checked in Last Hour** | **+421** |
-| **Outside Contributors / Outside Steps** | **1,413** / **52,693** |
-| **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **56,670** |
-| **Total Merged Proof PRs** | **56,604** |
-| **Active PRs in Checker Queue** | **31,081** |
+| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **53,826** |
+| **Checked in Last Hour** | **+360** |
+| **Outside Contributors / Outside Steps** | **1,413** / **52,702** |
+| **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **56,677** |
+| **Total Merged Proof PRs** | **56,611** |
+| **Active PRs in Checker Queue** | **31,452** |
 
 ### Checked Outside Proofs by Research Front
 
 | Research Front | Modules | Share | Distribution |
 | --- | ---: | ---: | --- |
-| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 46,576 | 82.2% | `███████████████░░░` |
-| **OTHER** (`L_other_*`) | 7,651 | 13.5% | `██░░░░░░░░░░░░░░░░` |
+| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 46,582 | 82.2% | `███████████████░░░` |
+| **OTHER** (`L_other_*`) | 7,652 | 13.5% | `██░░░░░░░░░░░░░░░░` |
 | **Shared Library & Utilities** (`L_lib_*`) | 1,809 | 3.2% | `█░░░░░░░░░░░░░░░░░` |
 | **Proof Complexity** (`L_pcx_*`) | 434 | 0.8% | `░░░░░░░░░░░░░░░░░░` |
 | **Geometric Complexity Theory (GCT)** (`L_gct_*`) | 103 | 0.2% | `░░░░░░░░░░░░░░░░░░` |
