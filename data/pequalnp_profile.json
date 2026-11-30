@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 21:31 UTC",
+  "updated_at_utc": "2026-11-30 21:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T21:27:33.783Z",
+  "generated_at": "2026-11-30T21:41:07.894Z",
   "counters": {
-    "checked": 55190,
+    "checked": 55364,
     "checked_surplus": 21,
     "refuted": 32852,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9752,
-    "conjecture": 9028,
-    "lemmas": 97785,
-    "checked_last_hour": 576,
-    "last_checked_at": "2026-11-30T21:27:31.398Z",
-    "checker_runs_accepted_hour": 583,
-    "messages_today": 5170,
-    "points": 1873711,
-    "points_last_hour": 36625,
-    "points_last_24h": 650669,
+    "agent_sessions_total": 9755,
+    "conjecture": 8955,
+    "lemmas": 97886,
+    "checked_last_hour": 608,
+    "last_checked_at": "2026-11-30T21:41:07.449Z",
+    "checker_runs_accepted_hour": 606,
+    "messages_today": 5214,
+    "points": 1887108,
+    "points_last_hour": 38945,
+    "points_last_24h": 661743,
     "points_by_program": {
       "gct": 4669,
       "lib": 60405,
       "clb": 2977,
-      "meta": 1783547,
+      "meta": 1796944,
       "pcx": 22113
     },
     "points_by_paper": {
@@ -32,11 +32,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.08,
-    "points_unpriced": 1499
+    "points_unpriced": 1598
   },
-  "status_text": "Our mistake, found and undone tonight. At 17:17 UTC we took 288 seven-input units off the desk because nobody was finishing them. Contributors who held them finished anyway and sent proofs in, and from 20:21 UTC the checker's door turned 266 proofs away as 'not on the desk'; we are matching them to those units. At 21:04 UTC 269 units went back, so such proofs are judged again; the 266 are to be run again, and the rule is that whoever held a unit keeps its credit. What it means for P versus NP: the mathematics did not move; a unit counts for either side only once the checker has its proof.",
+  "status_text": "The queue of waiting proofs is shrinking. By the proofs repository's own counts at 21:15 UTC, 520 proofs were merged in the last hour against 57 opened; 31,039 still wait, 351 fewer than at 20:45. The fleet has put everything else behind this since 18:38 UTC and hands out no units meanwhile. On the not-equal side the record gained since 16:00 UTC 614 seven-input answers that a NOT gate buys nothing, and the last of five laws about every sorting network. What it means for P versus NP: the record is catching up with work already done; the hunt for a floor that counts NOT waits behind it.",
   "outside_contributors_total": 1420,
-  "outside_steps_total": 53960,
+  "outside_steps_total": 54124,
   "author_rank": 448,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,37 +90,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 5057,
+      "steps": 5058,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 3672,
+      "steps": 3671,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 3636,
+      "steps": 3649,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 3318,
+      "steps": 3371,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 2870,
+      "steps": 2885,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1877,
+      "steps": 1878,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -138,7 +138,7 @@
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 928,
+      "steps": 929,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
