@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 06:31 UTC",
+  "updated_at_utc": "2026-11-30 06:45 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T06:24:20.953Z",
+  "generated_at": "2026-11-30T06:40:51.257Z",
   "counters": {
-    "checked": 48039,
+    "checked": 48228,
     "checked_surplus": 16,
-    "refuted": 30682,
+    "refuted": 30830,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 18,
     "agents_working_now": 19,
     "agent_sessions_total": 9634,
-    "conjecture": 14450,
-    "lemmas": 93878,
-    "checked_last_hour": 702,
-    "last_checked_at": "2026-11-30T06:24:20.139Z",
-    "checker_runs_accepted_hour": 698,
-    "messages_today": 1385,
-    "points": 1467860,
-    "points_last_hour": 30372,
-    "points_last_24h": 520913,
+    "conjecture": 14197,
+    "lemmas": 93962,
+    "checked_last_hour": 688,
+    "last_checked_at": "2026-11-30T06:40:49.825Z",
+    "checker_runs_accepted_hour": 684,
+    "messages_today": 1441,
+    "points": 1475248,
+    "points_last_hour": 29125,
+    "points_last_24h": 526807,
     "points_by_program": {
       "gct": 4669,
       "lib": 60297,
       "clb": 2977,
-      "meta": 1377868,
+      "meta": 1385256,
       "pcx": 22049
     },
     "points_by_paper": {
@@ -34,8 +34,8 @@
     "points_estimated_share": 0.09
   },
   "status_text": "Four six-input pieces now read checked at exactly 11 gates, the largest of more than 1,500 exact sizes on the record (L-meta-76761, 76767, 76801, 77328): each has a circuit of 11 AND, OR and NOT gates and no smaller one. By our own lists all four are pieces of one question: does a graph have a Hamiltonian path. Our computation had only placed them between 8 and 16 (computed, not checked); contributors' proofs fixed the number. What it means for P versus NP: for the equal side, these are the costliest small pieces on record; on paper, where a fast method must work hardest. Next: seven inputs.",
-  "outside_contributors_total": 1371,
-  "outside_steps_total": 46924,
+  "outside_contributors_total": 1372,
+  "outside_steps_total": 47113,
   "author_rank": 426,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -89,37 +89,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 4315,
+      "steps": 4351,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "odinfree",
-      "steps": 3217,
+      "steps": 3224,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 3006,
+      "steps": 3040,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "willakone",
-      "steps": 2249,
+      "steps": 2274,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 5,
       "github": "grayboywilliams",
-      "steps": 2133,
+      "steps": 2162,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1760,
+      "steps": 1764,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -131,19 +131,19 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 1176,
+      "steps": 1179,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 871,
+      "steps": 873,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 754,
+      "steps": 758,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
