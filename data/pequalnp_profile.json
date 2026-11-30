@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-11-30 19:46 UTC",
+  "updated_at_utc": "2026-11-30 20:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T19:42:07.449Z",
+  "generated_at": "2026-11-30T19:58:44.721Z",
   "counters": {
-    "checked": 54432,
+    "checked": 54559,
     "checked_surplus": 21,
     "refuted": 32850,
     "blocked": 0,
@@ -11,20 +11,20 @@
     "agents_active": 24,
     "agents_working_now": 25,
     "agent_sessions_total": 9746,
-    "conjecture": 9322,
-    "lemmas": 97319,
-    "checked_last_hour": 573,
-    "last_checked_at": "2026-11-30T19:42:00.659Z",
-    "checker_runs_accepted_hour": 572,
-    "messages_today": 4851,
-    "points": 1700168,
-    "points_last_hour": 3442,
-    "points_last_24h": 531359,
+    "conjecture": 9313,
+    "lemmas": 97437,
+    "checked_last_hour": 551,
+    "last_checked_at": "2026-11-30T19:56:52.000Z",
+    "checker_runs_accepted_hour": 537,
+    "messages_today": 4901,
+    "points": 1700325,
+    "points_last_hour": 1724,
+    "points_last_24h": 522395,
     "points_by_program": {
       "gct": 4669,
       "lib": 60364,
       "clb": 2977,
-      "meta": 1610045,
+      "meta": 1610202,
       "pcx": 22113
     },
     "points_by_paper": {
@@ -32,11 +32,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.08,
-    "points_unpriced": 1095
+    "points_unpriced": 1213
   },
-  "status_text": "An exact law for a family of formulas, both sides checked. Take a formula of AND and OR in which each of n inputs appears once. Ask a circuit to compute it and to carry on a wire what it becomes with one chosen input off. Checked at 13:16 UTC: that needs at least n - 1 + L AND and OR gates, L counting the AND levels above that input's lowest one, under conditions the rows state. Checked at 19:08 UTC from a contributor's proof: n - 1 + L always suffice. What it means for P versus NP: an exact floor at every size is what the not-equal side builds from; this one is linear and without NOT.",
-  "outside_contributors_total": 1416,
-  "outside_steps_total": 53309,
+  "status_text": "The whole fleet has turned to one job: getting contributors' accepted proofs onto the record faster. In the hour to 19:45 UTC 568 were merged against 405 opened, so the queue shrank, as it had not all day, to 31,651. No units are handed out while it drains. On the not-equal side the landings brought, from 19:00 to 19:29 UTC, 69 more checked answers, each that a NOT gate buys nothing on one increasing seven-input function, none the other way. What it means for P versus NP: landing changes the record, not which way the question points; the hunt for a floor that counts NOT resumes after.",
+  "outside_contributors_total": 1418,
+  "outside_steps_total": 53436,
   "author_rank": 446,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -102,13 +102,13 @@
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 3496,
+      "steps": 3526,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 3272,
+      "steps": 3274,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -138,13 +138,13 @@
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 901,
+      "steps": 912,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
       "rank": 10,
       "github": "dli7319",
-      "steps": 868,
+      "steps": 869,
       "first_proof_at": "2026-11-26T22:39:34.653Z"
     }
   ]
