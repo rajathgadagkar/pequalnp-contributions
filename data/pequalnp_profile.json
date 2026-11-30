@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 21:01 UTC",
+  "updated_at_utc": "2026-11-30 21:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T20:57:18.467Z",
+  "generated_at": "2026-11-30T21:12:38.222Z",
   "counters": {
-    "checked": 54988,
+    "checked": 55133,
     "checked_surplus": 21,
     "refuted": 32851,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9749,
-    "conjecture": 9112,
-    "lemmas": 97666,
-    "checked_last_hour": 429,
-    "last_checked_at": "2026-11-30T20:57:17.797Z",
-    "checker_runs_accepted_hour": 473,
-    "messages_today": 5075,
-    "points": 1705900,
-    "points_last_hour": 5645,
-    "points_last_24h": 497648,
+    "agent_sessions_total": 9750,
+    "conjecture": 9055,
+    "lemmas": 97754,
+    "checked_last_hour": 569,
+    "last_checked_at": "2026-11-30T21:09:35.380Z",
+    "checker_runs_accepted_hour": 569,
+    "messages_today": 5114,
+    "points": 1707543,
+    "points_last_hour": 7061,
+    "points_last_24h": 493683,
     "points_by_program": {
       "gct": 4669,
       "lib": 60405,
       "clb": 2977,
-      "meta": 1615736,
+      "meta": 1617379,
       "pcx": 22113
     },
     "points_by_paper": {
@@ -32,11 +32,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.08,
-    "points_unpriced": 1458
+    "points_unpriced": 1536
   },
-  "status_text": "Six inputs is nearly a finished map tonight. By our count of the record at 20:16 UTC, the checker has accepted 15,207 statements of one kind, each from a proof file: on this increasing function of six inputs a NOT gate buys nothing. That is 2,110 more than at 09:45 this morning; 219 are still open. Of their opposites, which say a NOT does save a gate on that function, not one has been accepted. What it means for P versus NP: the not-equal side reads this map for a class of functions on which a floor without NOT is a floor with it.",
+  "status_text": "Sixteen of seventeen. The seventeen seven-input functions our own reductions could neither decide nor find already asked went to contributors at 14:35 UTC. By 20:53 UTC the checker had accepted proofs for sixteen: on each, any circuit with NOT gates has one of AND and OR alone that is no larger. One is still open; none has come back the other way. What it means for P versus NP: by our own reckoning these seventeen were where a single function with a NOT saving was likeliest to show, and it has not shown; at this size a floor without NOT has more ground to stand on.",
   "outside_contributors_total": 1420,
-  "outside_steps_total": 53844,
+  "outside_steps_total": 53972,
   "author_rank": 448,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -96,13 +96,13 @@
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 3673,
+      "steps": 3669,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 3610,
+      "steps": 3630,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -114,13 +114,13 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 2865,
+      "steps": 2874,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1874,
+      "steps": 1875,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -138,13 +138,13 @@
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 918,
+      "steps": 927,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
       "rank": 10,
       "github": "dli7319",
-      "steps": 871,
+      "steps": 875,
       "first_proof_at": "2026-11-26T22:39:34.653Z"
     }
   ]
