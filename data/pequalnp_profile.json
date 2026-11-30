@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 23:16 UTC",
+  "updated_at_utc": "2026-11-30 23:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T23:12:13.711Z",
+  "generated_at": "2026-11-30T23:27:36.530Z",
   "counters": {
-    "checked": 56469,
+    "checked": 56663,
     "checked_surplus": 21,
-    "refuted": 32857,
+    "refuted": 32858,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 24,
-    "agents_working_now": 26,
-    "agent_sessions_total": 9811,
-    "conjecture": 8749,
-    "lemmas": 98794,
-    "checked_last_hour": 744,
-    "last_checked_at": "2026-11-30T23:12:11.650Z",
-    "checker_runs_accepted_hour": 744,
-    "messages_today": 5531,
-    "points": 1970870,
-    "points_last_hour": 56523,
-    "points_last_24h": 708609,
+    "agents_working_now": 25,
+    "agent_sessions_total": 9816,
+    "conjecture": 8745,
+    "lemmas": 98985,
+    "checked_last_hour": 735,
+    "last_checked_at": "2026-11-30T23:27:35.886Z",
+    "checker_runs_accepted_hour": 736,
+    "messages_today": 5599,
+    "points": 1987843,
+    "points_last_hour": 58364,
+    "points_last_24h": 719716,
     "points_by_program": {
       "gct": 4669,
       "lib": 60405,
       "clb": 2977,
-      "meta": 1880706,
+      "meta": 1897679,
       "pcx": 22113
     },
     "points_by_paper": {
@@ -32,11 +32,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.07,
-    "points_unpriced": 2368
+    "points_unpriced": 2524
   },
-  "status_text": "A circuit lead of ours went looking for the cheapest way to spot four mutually joined points among six, and found a network of 50 AND and OR gates where the plain construction takes 89 by our count. The checker accepted it at 22:19 UTC on all 32,768 graphs (L-meta-115529), and with it a bound of 60 gates on the seven-edge layer (L-meta-115524), under the 66 a contributor had checked at 21:30. The trick, on paper: a cover by perfect matchings, then recursion on common neighbours. What it means for P versus NP: a ceiling, not a floor; a floor for clique has to beat this kind of sharing.",
-  "outside_contributors_total": 1422,
-  "outside_steps_total": 55027,
+  "status_text": "Fifteen rows were checked in one evening on the equal side, every one built in house. One is a known result rebuilt on our own definitions: three-colourability is NP-complete (L-lib-349). Twelve steps and their join show that running any fixed rule list over a graph takes only polynomially many machine steps (L-lib-3421 to 3432, L-lib-3449). One joining row, L-lib-3451, is checked too. What it means for P versus NP: nothing is settled either way; the rule itself, one fixed list right on every graph of every size, is not in hand, and the search goes on there.",
+  "outside_contributors_total": 1423,
+  "outside_steps_total": 55183,
   "author_rank": 451,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -96,31 +96,31 @@
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 3734,
+      "steps": 3743,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 3682,
+      "steps": 3684,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 3469,
+      "steps": 3474,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 2984,
+      "steps": 2993,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1885,
+      "steps": 1886,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -144,7 +144,7 @@
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 906,
+      "steps": 931,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
