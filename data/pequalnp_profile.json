@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 19:16 UTC",
+  "updated_at_utc": "2026-11-30 19:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T19:12:28.669Z",
+  "generated_at": "2026-11-30T19:28:18.977Z",
   "counters": {
-    "checked": 54139,
+    "checked": 54304,
     "checked_surplus": 20,
     "refuted": 32850,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9743,
-    "conjecture": 9382,
-    "lemmas": 97085,
-    "checked_last_hour": 322,
-    "last_checked_at": "2026-11-30T19:12:13.812Z",
-    "checker_runs_accepted_hour": 342,
-    "messages_today": 4753,
-    "points": 1699318,
-    "points_last_hour": 3324,
-    "points_last_24h": 545394,
+    "agent_sessions_total": 9744,
+    "conjecture": 9346,
+    "lemmas": 97214,
+    "checked_last_hour": 473,
+    "last_checked_at": "2026-11-30T19:28:16.261Z",
+    "checker_runs_accepted_hour": 492,
+    "messages_today": 4809,
+    "points": 1699811,
+    "points_last_hour": 3577,
+    "points_last_24h": 536277,
     "points_by_program": {
       "gct": 4669,
       "lib": 60364,
       "clb": 2977,
-      "meta": 1609195,
+      "meta": 1609688,
       "pcx": 22113
     },
     "points_by_paper": {
@@ -32,12 +32,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.08,
-    "points_unpriced": 861
+    "points_unpriced": 990
   },
-  "status_text": "The answers kept coming. In the three hours from 16:00 UTC the checker accepted 308 proofs of one family, 94, 126 and 88 by the hour, and none the other way: each says that on one increasing function of seven inputs a NOT gate buys nothing. At 17:17 UTC we took 288 units of that family off the desk, because contributors kept picking them up and none had been finished; the desk was paused for most of the hour after, so we cannot yet say what that changed. What it means for P versus NP: the ground where an AND and OR floor also counts against NOT grows one checked function at a time.",
+  "status_text": "An exact law for a family of formulas, both sides checked. Take a formula of AND and OR in which each of n inputs appears once. Ask a circuit to compute it and to carry on a wire what it becomes with one chosen input off. Checked at 13:16 UTC: that needs at least n - 1 + L AND and OR gates, L counting the AND levels above that input's lowest one, under conditions the rows state. Checked at 19:08 UTC from a contributor's proof: n - 1 + L always suffice. What it means for P versus NP: an exact floor at every size is what the not-equal side builds from; this one is linear and without NOT.",
   "outside_contributors_total": 1416,
-  "outside_steps_total": 53015,
-  "author_rank": 445,
+  "outside_steps_total": 53180,
+  "author_rank": 446,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -102,13 +102,13 @@
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 3494,
+      "steps": 3495,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 3251,
+      "steps": 3265,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -120,7 +120,7 @@
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1860,
+      "steps": 1866,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
