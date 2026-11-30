@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 09:31 UTC",
+  "updated_at_utc": "2026-11-30 09:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T09:15:14.311Z",
+  "generated_at": "2026-11-30T09:40:40.689Z",
   "counters": {
-    "checked": 49547,
+    "checked": 49787,
     "checked_surplus": 16,
-    "refuted": 31556,
+    "refuted": 31639,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 18,
     "agents_working_now": 19,
-    "agent_sessions_total": 9642,
-    "conjecture": 12395,
-    "lemmas": 94205,
-    "checked_last_hour": 428,
-    "last_checked_at": "2026-11-30T09:15:10.959Z",
-    "checker_runs_accepted_hour": 429,
-    "messages_today": 2132,
-    "points": 1526708,
-    "points_last_hour": 15589,
-    "points_last_24h": 570068,
+    "agent_sessions_total": 9643,
+    "conjecture": 12120,
+    "lemmas": 94253,
+    "checked_last_hour": 455,
+    "last_checked_at": "2026-11-30T09:40:38.290Z",
+    "checker_runs_accepted_hour": 431,
+    "messages_today": 2180,
+    "points": 1536293,
+    "points_last_hour": 17181,
+    "points_last_24h": 577813,
     "points_by_program": {
       "gct": 4669,
       "lib": 60287,
       "clb": 2977,
-      "meta": 1436693,
+      "meta": 1446278,
       "pcx": 22082
     },
     "points_by_paper": {
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.09
   },
-  "status_text": "The crowd corrected us. On 27 units asking for a two-input AND/OR circuit of at most K gates for a five-by-five table, takers handed back 160 times with no proof and flagged 14 as one gate too few. They were right to doubt: each K was one under our own construction, and we ran no search below it. So those 14 are withdrawn, 8 off the desk now and 6 as their leases end, and their opposites, that no circuit of at most K gates exists, went on it at 09:15 UTC; none of this is checked. What it means for P versus NP: nothing for either side yet; each answer turns a guessed size into an exact one.",
+  "status_text": "L-pcx-708 read checked at 09:11 UTC: a family of graphs on which three-colourability has a complete, simple answer. Every nonempty Boolean square matrix with six or more of the patterns its line calls quarter-error cut words is labelled by the corners of a cube, and its graph can be three-coloured exactly when a label of each parity is missing; otherwise it contains four mutually joined vertices. What it means for P versus NP: for the equal side, one more family where the hard question is answered by a quick look; on paper, such families mark where the hardness is not. Next: seven inputs.",
   "outside_contributors_total": 1376,
-  "outside_steps_total": 48431,
+  "outside_steps_total": 48670,
   "author_rank": 428,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -89,37 +89,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 4573,
+      "steps": 4621,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "odinfree",
-      "steps": 3284,
+      "steps": 3291,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 3191,
+      "steps": 3202,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "willakone",
-      "steps": 2397,
+      "steps": 2415,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 5,
       "github": "grayboywilliams",
-      "steps": 2306,
+      "steps": 2325,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1791,
+      "steps": 1795,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -131,19 +131,19 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 1222,
+      "steps": 1227,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 879,
+      "steps": 882,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 794,
+      "steps": 798,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
