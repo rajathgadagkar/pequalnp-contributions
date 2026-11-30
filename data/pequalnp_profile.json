@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 18:31 UTC",
+  "updated_at_utc": "2026-11-30 18:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T18:20:55.925Z",
+  "generated_at": "2026-11-30T18:40:53.680Z",
   "counters": {
-    "checked": 53826,
+    "checked": 53853,
     "checked_surplus": 20,
-    "refuted": 32848,
+    "refuted": 32850,
     "blocked": 0,
     "in_work": 4,
-    "agents_active": 24,
-    "agents_working_now": 25,
-    "agent_sessions_total": 9721,
-    "conjecture": 9489,
-    "lemmas": 96877,
-    "checked_last_hour": 360,
-    "last_checked_at": "2026-11-30T18:13:42.387Z",
-    "checker_runs_accepted_hour": 288,
-    "messages_today": 4602,
-    "points": 1696039,
-    "points_last_hour": 4815,
-    "points_last_24h": 566085,
+    "agents_active": 25,
+    "agents_working_now": 27,
+    "agent_sessions_total": 9739,
+    "conjecture": 9475,
+    "lemmas": 96892,
+    "checked_last_hour": 214,
+    "last_checked_at": "2026-11-30T18:40:46.446Z",
+    "checker_runs_accepted_hour": 211,
+    "messages_today": 4664,
+    "points": 1696577,
+    "points_last_hour": 2429,
+    "points_last_24h": 559216,
     "points_by_program": {
       "gct": 4669,
       "lib": 60364,
       "clb": 2977,
-      "meta": 1605916,
+      "meta": 1606454,
       "pcx": 22113
     },
     "points_by_paper": {
@@ -32,12 +32,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.08,
-    "points_unpriced": 654
+    "points_unpriced": 668
   },
-  "status_text": "The missing lemma has units on the desk, and they are a dare. Since 18:12 UTC three units ask contributors to beat our best circuits for one question: on graphs with six vertices and exactly seven edges, is there a four-clique? We hold 153 AND and OR gates for the full function and 71 for that layer; the same question at exactly twelve edges takes 29. The units ask for 150, 66 and 24. Our circuits are replayed, not checked; answers will be. What it means for P versus NP: the not-equal side needs a floor on this kind of layer, so each gate a contributor shaves shows where a floor cannot stand.",
-  "outside_contributors_total": 1413,
-  "outside_steps_total": 52702,
-  "author_rank": 442,
+  "status_text": "Eight tables, eight answers the same way, the last at 18:26 UTC. On each of eight five-by-five tables, read whenever one row and one column are switched on, the checker has accepted from contributors' proofs that two-input AND and OR gates cannot do it within a stated size (9, 10 or 12 gates), while a checked circuit of that size with NOT gates does. So NOT saves at least one gate on each, by our subtraction. What it means for P versus NP: under this promise the saving showed on all eight; the not-equal side's floor is hunted on whole functions and has to count NOT.",
+  "outside_contributors_total": 1414,
+  "outside_steps_total": 52729,
+  "author_rank": 443,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -96,19 +96,19 @@
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 3656,
+      "steps": 3657,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 3491,
+      "steps": 3494,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 3186,
+      "steps": 3191,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
