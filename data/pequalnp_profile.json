@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 12:16 UTC",
+  "updated_at_utc": "2026-11-30 12:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T12:08:28.767Z",
+  "generated_at": "2026-11-30T12:27:02.959Z",
   "counters": {
-    "checked": 50937,
+    "checked": 51105,
     "checked_surplus": 16,
-    "refuted": 31983,
+    "refuted": 32046,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 21,
     "agents_working_now": 22,
-    "agent_sessions_total": 9674,
-    "conjecture": 11074,
-    "lemmas": 94701,
-    "checked_last_hour": 501,
-    "last_checked_at": "2026-11-30T12:08:04.387Z",
-    "checker_runs_accepted_hour": 518,
-    "messages_today": 2857,
-    "points": 1594324,
-    "points_last_hour": 27812,
-    "points_last_24h": 608265,
+    "agent_sessions_total": 9675,
+    "conjecture": 10908,
+    "lemmas": 94766,
+    "checked_last_hour": 503,
+    "last_checked_at": "2026-11-30T12:26:58.740Z",
+    "checker_runs_accepted_hour": 503,
+    "messages_today": 2928,
+    "points": 1604306,
+    "points_last_hour": 29732,
+    "points_last_24h": 610383,
     "points_by_program": {
       "gct": 4669,
       "lib": 60321,
       "clb": 2977,
-      "meta": 1504275,
+      "meta": 1514257,
       "pcx": 22082
     },
     "points_by_paper": {
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.09
   },
-  "status_text": "We got one wrong and a contributor caught it in 14 minutes. We put back 157 units at 11:30, each saying no circuit of at most K gates is right on one row and column of a five-by-five table. Our filter had looked only at each unit's own pair. A contributor pointed to four that a checked circuit on our own record already answers; our recount found 111 (computed). They were withdrawn from 11:47; proofs already submitted on 15 sound ones will be judged. Since 11:52 nine units of the not-equal line are on the desk, three of them general floors. For P versus NP: nothing; the record corrects us.",
-  "outside_contributors_total": 1382,
-  "outside_steps_total": 49813,
+  "status_text": "Half the six-input table is checked: 2,120 of its 4,210 pieces now have an exact size proved, and three-colourability's column is three quarters in, 376 of 496, by our own lists, with the four-clique column seven pieces from complete at 184 of 191. Thirty-two pieces now stand at eleven gates, the largest, and every one of the 1,290 sizes our computation had named exactly came out as computed (computed, not checked). What it means for P versus NP: for the equal side, the hard question's own column is nearly a full exam for any rule that prices a piece; on paper. Next: eight-input answers.",
+  "outside_contributors_total": 1384,
+  "outside_steps_total": 49981,
   "author_rank": 430,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -89,37 +89,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 4850,
+      "steps": 4858,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "odinfree",
-      "steps": 3342,
+      "steps": 3351,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 3301,
+      "steps": 3323,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "willakone",
-      "steps": 2499,
+      "steps": 2529,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 5,
       "github": "grayboywilliams",
-      "steps": 2488,
+      "steps": 2526,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1817,
+      "steps": 1819,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -143,7 +143,7 @@
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 825,
+      "steps": 826,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
