@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 09:01 UTC",
+  "updated_at_utc": "2026-11-30 09:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T08:48:49.273Z",
+  "generated_at": "2026-11-30T09:02:52.438Z",
   "counters": {
-    "checked": 49358,
+    "checked": 49452,
     "checked_surplus": 16,
-    "refuted": 31466,
+    "refuted": 31513,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 18,
     "agents_working_now": 19,
     "agent_sessions_total": 9641,
-    "conjecture": 12651,
-    "lemmas": 94182,
-    "checked_last_hour": 491,
-    "last_checked_at": "2026-11-30T08:44:20.748Z",
-    "checker_runs_accepted_hour": 437,
-    "messages_today": 2035,
-    "points": 1519842,
-    "points_last_hour": 18026,
-    "points_last_24h": 564678,
+    "conjecture": 12516,
+    "lemmas": 94188,
+    "checked_last_hour": 440,
+    "last_checked_at": "2026-11-30T09:02:51.892Z",
+    "checker_runs_accepted_hour": 428,
+    "messages_today": 2079,
+    "points": 1523208,
+    "points_last_hour": 16027,
+    "points_last_24h": 567208,
     "points_by_program": {
       "gct": 4669,
       "lib": 60287,
       "clb": 2977,
-      "meta": 1429860,
+      "meta": 1433226,
       "pcx": 22049
     },
     "points_by_paper": {
@@ -33,10 +33,10 @@
     },
     "points_estimated_share": 0.09
   },
-  "status_text": "1,836 small pieces of graph questions now carry a checked exact size, 68 more in forty minutes; fourteen six-input pieces stand at 11 gates, the largest, and no checked size disagrees with our computed table (computed, not checked). On the desk the seven-input pieces are taken as fast as they are offered: of 2,599 units taken from three files in two hours, at least 2,593 have a proof sent in, most still waiting to be judged. What it means for P versus NP: for the equal side, the seven-input table is on its way; on paper, frozen predictions wait for it. Next: the judging of those proofs.",
-  "outside_contributors_total": 1374,
-  "outside_steps_total": 48242,
-  "author_rank": 427,
+  "status_text": "Nine gates is now the most common checked size among six-input pieces: 519 pieces at nine against 501 at eight; at 05:19 UTC eight led by 438 to 341. The harder pieces are landing: 196 at ten and 14 at eleven, 1,850 checked sizes in all, none against our computed table (computed, not checked). What it means for P versus NP: for the equal side, the table's weight moves up as the costly pieces are proved, and that end is where a rule for a piece's cost is tested hardest; on paper, ours wait there. Next: the judging of the seven-input proofs.",
+  "outside_contributors_total": 1375,
+  "outside_steps_total": 48336,
+  "author_rank": 428,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -89,37 +89,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 4543,
+      "steps": 4555,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "odinfree",
-      "steps": 3278,
+      "steps": 3281,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 3169,
+      "steps": 3186,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "willakone",
-      "steps": 2383,
+      "steps": 2391,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 5,
       "github": "grayboywilliams",
-      "steps": 2292,
+      "steps": 2301,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1789,
+      "steps": 1790,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -131,7 +131,7 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 1213,
+      "steps": 1219,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
@@ -143,7 +143,7 @@
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 788,
+      "steps": 789,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
