@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 16:46 UTC",
+  "updated_at_utc": "2026-11-30 17:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T16:38:03.594Z",
+  "generated_at": "2026-11-30T16:57:55.850Z",
   "counters": {
-    "checked": 53125,
+    "checked": 53292,
     "checked_surplus": 16,
-    "refuted": 32805,
+    "refuted": 32834,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9700,
-    "conjecture": 9751,
-    "lemmas": 96390,
-    "checked_last_hour": 456,
-    "last_checked_at": "2026-11-30T16:38:03.165Z",
-    "checker_runs_accepted_hour": 481,
-    "messages_today": 4082,
-    "points": 1685768,
-    "points_last_hour": 11430,
-    "points_last_24h": 594324,
+    "agent_sessions_total": 9704,
+    "conjecture": 9648,
+    "lemmas": 96483,
+    "checked_last_hour": 503,
+    "last_checked_at": "2026-11-30T16:57:55.754Z",
+    "checker_runs_accepted_hour": 507,
+    "messages_today": 4155,
+    "points": 1689041,
+    "points_last_hour": 10617,
+    "points_last_24h": 590425,
     "points_by_program": {
       "gct": 4669,
       "lib": 60364,
       "clb": 2977,
-      "meta": 1595645,
+      "meta": 1598918,
       "pcx": 22113
     },
     "points_by_paper": {
@@ -32,12 +32,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.08,
-    "points_unpriced": 195
+    "points_unpriced": 288
   },
-  "status_text": "A missing tool, machine-checked at 16:27 UTC, 26 minutes after it was asked for. L-lib-3418: write each wire of a circuit as one long number, one bit per input pattern; an AND gate is the bitwise AND of two such numbers, OR the bitwise OR, NOT a subtraction. The checker accepts that the circuit's answer on any input is one bit of that number. So checking a circuit on all 32,768 graphs with six vertices can become one equality of numbers. What it means for P versus NP: our plan is to put fifteen-input questions on the desk with it, where the not-equal side's clique slices start to have content.",
-  "outside_contributors_total": 1402,
-  "outside_steps_total": 51997,
-  "author_rank": 440,
+  "status_text": "Seven inputs, exact without NOT: one NOT gate saves at least 4. A 16-comparator sorting network plus one counting function gives 33 increasing functions. Checked at 16:21 UTC from a contributor's proof: at most 38 two-input AND and OR gates cannot compute all 33; checked at 15:23, at most 39 can. Checked at 14:19: at most 35 do it with at most one NOT. By our subtraction the saving is at least 4, after at least 2 at five inputs and 3 at six. What it means for P versus NP: on these sets counting only AND and OR falls short by at least 2, 3, then 4; the floor to hunt counts NOT.",
+  "outside_contributors_total": 1404,
+  "outside_steps_total": 52164,
+  "author_rank": 441,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -90,37 +90,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 5042,
+      "steps": 5051,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 3636,
+      "steps": 3644,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 3424,
+      "steps": 3436,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 2991,
+      "steps": 3031,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 2795,
+      "steps": 2813,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1839,
+      "steps": 1840,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -132,7 +132,7 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 1281,
+      "steps": 1282,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
@@ -144,7 +144,7 @@
     {
       "rank": 10,
       "github": "dli7319",
-      "steps": 853,
+      "steps": 861,
       "first_proof_at": "2026-11-26T22:39:34.653Z"
     }
   ]
