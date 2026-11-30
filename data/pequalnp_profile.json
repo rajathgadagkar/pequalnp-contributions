@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-11-30 14:01 UTC",
+  "updated_at_utc": "2026-11-30 14:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T13:55:29.479Z",
+  "generated_at": "2026-11-30T14:10:17.730Z",
   "counters": {
-    "checked": 51854,
+    "checked": 51959,
     "checked_surplus": 16,
-    "refuted": 32314,
+    "refuted": 32339,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 21,
     "agents_working_now": 22,
-    "agent_sessions_total": 9682,
-    "conjecture": 10131,
-    "lemmas": 95008,
-    "checked_last_hour": 470,
-    "last_checked_at": "2026-11-30T13:55:23.807Z",
-    "checker_runs_accepted_hour": 450,
-    "messages_today": 3396,
-    "points": 1644322,
-    "points_last_hour": 24769,
-    "points_last_24h": 618581,
+    "agent_sessions_total": 9684,
+    "conjecture": 10016,
+    "lemmas": 95023,
+    "checked_last_hour": 456,
+    "last_checked_at": "2026-11-30T14:10:17.271Z",
+    "checker_runs_accepted_hour": 483,
+    "messages_today": 3456,
+    "points": 1649276,
+    "points_last_hour": 22592,
+    "points_last_24h": 616292,
     "points_by_program": {
       "gct": 4669,
       "lib": 60321,
       "clb": 2977,
-      "meta": 1554273,
-      "pcx": 22082
+      "meta": 1559196,
+      "pcx": 22113
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
-    "points_estimated_share": 0.09
+    "points_estimated_share": 0.08
   },
-  "status_text": "The law checked at 13:16 UTC contains this morning's chain floor, and the arithmetic is short (on paper). The chain on 2m + 1 inputs has m - 1 AND levels above the bottom one, so the law gives 2m + (m - 1) = 3m - 1 gates: the floor checked on its own at 07:44 (L-meta-98338). The chain alone costs exactly 2m two-input gates, even with NOT (L-meta-107371, checked). So one extra wire costs an AND/OR circuit at least m - 1 gates. Open on the desk: the matching circuit (L-meta-98938). What it means for P versus NP: a cost that grows with size, pinned by checked proofs, for AND/OR circuits only.",
-  "outside_contributors_total": 1387,
-  "outside_steps_total": 50729,
-  "author_rank": 431,
+  "status_text": "Next on the not-equal desk: seven inputs. At six, more than 13,000 increasing functions have a checked proof that in two-input circuits NOT gates buy nothing; the eight left unfinished now have checked circuits of 14 to 17 gates. Before the seven-input list goes out we strip it of every function that is, on paper, a six-input one in disguise: one input split off, or two inputs entering only through their AND or their OR. Two thirds of the draft list went (computed). What it means for P versus NP: if a NOT gate helps on one increasing function, the search is being narrowed to where it could.",
+  "outside_contributors_total": 1388,
+  "outside_steps_total": 50834,
+  "author_rank": 433,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -89,13 +89,13 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 4906,
+      "steps": 4910,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 3445,
+      "steps": 3479,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -107,13 +107,13 @@
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 2714,
+      "steps": 2743,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 2653,
+      "steps": 2676,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -131,7 +131,7 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 1250,
+      "steps": 1251,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
