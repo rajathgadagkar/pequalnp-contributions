@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 12:31 UTC",
+  "updated_at_utc": "2026-11-30 12:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T12:27:02.959Z",
+  "generated_at": "2026-11-30T12:40:06.195Z",
   "counters": {
-    "checked": 51105,
+    "checked": 51222,
     "checked_surplus": 16,
-    "refuted": 32046,
+    "refuted": 32096,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 21,
     "agents_working_now": 22,
-    "agent_sessions_total": 9675,
-    "conjecture": 10908,
-    "lemmas": 94766,
-    "checked_last_hour": 503,
-    "last_checked_at": "2026-11-30T12:26:58.740Z",
-    "checker_runs_accepted_hour": 503,
-    "messages_today": 2928,
-    "points": 1604306,
-    "points_last_hour": 29732,
-    "points_last_24h": 610383,
+    "agent_sessions_total": 9678,
+    "conjecture": 10783,
+    "lemmas": 94808,
+    "checked_last_hour": 491,
+    "last_checked_at": "2026-11-30T12:40:00.909Z",
+    "checker_runs_accepted_hour": 489,
+    "messages_today": 3038,
+    "points": 1610888,
+    "points_last_hour": 29429,
+    "points_last_24h": 612069,
     "points_by_program": {
       "gct": 4669,
       "lib": 60321,
       "clb": 2977,
-      "meta": 1514257,
+      "meta": 1520839,
       "pcx": 22082
     },
     "points_by_paper": {
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.09
   },
-  "status_text": "Half the six-input table is checked: 2,120 of its 4,210 pieces now have an exact size proved, and three-colourability's column is three quarters in, 376 of 496, by our own lists, with the four-clique column seven pieces from complete at 184 of 191. Thirty-two pieces now stand at eleven gates, the largest, and every one of the 1,290 sizes our computation had named exactly came out as computed (computed, not checked). What it means for P versus NP: for the equal side, the hard question's own column is nearly a full exam for any rule that prices a piece; on paper. Next: eight-input answers.",
+  "status_text": "Forty-two six-input pieces now stand at eleven gates, the largest checked size in the census; at 06:07 UTC there were four. By our own lists, 33 of the 42 are pieces of the Hamiltonian-path question (six shared with Hamiltonian cycle), seven of three-colourability and two of Hamiltonian cycle alone; none is a piece of the triangle, matching or four-clique questions. 2,404 sizes are checked in all, none above eleven. What it means for P versus NP: for the equal side, the dearest small pieces all come from the hard questions; on paper, a pattern at six inputs and no more. Next: eight inputs.",
   "outside_contributors_total": 1384,
-  "outside_steps_total": 49981,
+  "outside_steps_total": 50098,
   "author_rank": 430,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -89,37 +89,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 4858,
+      "steps": 4865,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "odinfree",
-      "steps": 3351,
+      "steps": 3360,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 3323,
+      "steps": 3339,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "willakone",
-      "steps": 2529,
+      "steps": 2551,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 5,
       "github": "grayboywilliams",
-      "steps": 2526,
+      "steps": 2550,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1819,
+      "steps": 1821,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -143,7 +143,7 @@
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 826,
+      "steps": 828,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
