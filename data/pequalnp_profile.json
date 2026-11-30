@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 08:01 UTC",
+  "updated_at_utc": "2026-11-30 08:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T07:55:37.029Z",
+  "generated_at": "2026-11-30T08:08:31.020Z",
   "counters": {
-    "checked": 48934,
+    "checked": 49066,
     "checked_surplus": 16,
-    "refuted": 31269,
+    "refuted": 31340,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 20,
     "agents_working_now": 21,
-    "agent_sessions_total": 9636,
-    "conjecture": 13200,
-    "lemmas": 94110,
-    "checked_last_hour": 540,
-    "last_checked_at": "2026-11-30T07:55:34.508Z",
-    "checker_runs_accepted_hour": 544,
-    "messages_today": 1754,
-    "points": 1504515,
-    "points_last_hour": 21857,
-    "points_last_24h": 552176,
+    "agent_sessions_total": 9637,
+    "conjecture": 13023,
+    "lemmas": 94136,
+    "checked_last_hour": 545,
+    "last_checked_at": "2026-11-30T08:08:30.196Z",
+    "checker_runs_accepted_hour": 532,
+    "messages_today": 1861,
+    "points": 1509394,
+    "points_last_hour": 20758,
+    "points_last_24h": 556302,
     "points_by_program": {
       "gct": 4669,
       "lib": 60287,
       "clb": 2977,
-      "meta": 1414533,
+      "meta": 1419412,
       "pcx": 22049
     },
     "points_by_paper": {
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.09
   },
-  "status_text": "A general floor landed at 07:44 UTC, from a contributor's checked proof (L-meta-98338): take the chain F_0 = x, F_j = a_j OR (b_j AND F_(j-1)). Written out, F_m is 2m gates. But every two-input AND/OR circuit for F_m that also carries, on one wire, what F_m becomes when x is switched off has at least 3m - 1 gates, for every m. So that one extra wire costs at least m - 1 gates: a price that grows without limit. What it means for P versus NP: the not-equal side needs costs that grow and are pinned for every size; this is one, for AND/OR circuits only, and it says nothing yet once NOT is allowed.",
+  "status_text": "A second piece of the five-input picture is checked: 23 two-input AND and OR gates, with no NOT, give all 19 functions of our sorting-network set (L-meta-91213, a contributor's proof, 08:07 UTC). At 06:05 the same 19 were checked at 21 gates with one NOT. Still open is the floor, that 22 AND/OR gates cannot do it: our own solvers say so (computed, not checked) and that unit is on the desk. If it lands, one NOT saves at least two gates here. What it means for P versus NP: it measures, on a small case, what a NOT buys on functions that never need one; no claim for either side.",
   "outside_contributors_total": 1374,
-  "outside_steps_total": 47818,
+  "outside_steps_total": 47950,
   "author_rank": 426,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -89,37 +89,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 4460,
+      "steps": 4494,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "odinfree",
-      "steps": 3265,
+      "steps": 3268,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 3137,
+      "steps": 3149,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "willakone",
-      "steps": 2350,
+      "steps": 2364,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 5,
       "github": "grayboywilliams",
-      "steps": 2252,
+      "steps": 2260,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1776,
+      "steps": 1779,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -131,19 +131,19 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 1196,
+      "steps": 1199,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 877,
+      "steps": 878,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
       "rank": 10,
       "github": "NlkIas9",
-      "steps": 775,
+      "steps": 779,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
