@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 23:31 UTC",
+  "updated_at_utc": "2026-11-30 23:45 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T23:27:36.530Z",
+  "generated_at": "2026-11-30T23:43:40.902Z",
   "counters": {
-    "checked": 56663,
+    "checked": 56881,
     "checked_surplus": 21,
     "refuted": 32858,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9816,
-    "conjecture": 8745,
-    "lemmas": 98985,
-    "checked_last_hour": 735,
-    "last_checked_at": "2026-11-30T23:27:35.886Z",
-    "checker_runs_accepted_hour": 736,
-    "messages_today": 5599,
-    "points": 1987843,
-    "points_last_hour": 58364,
-    "points_last_24h": 719716,
+    "agent_sessions_total": 9823,
+    "conjecture": 8727,
+    "lemmas": 99185,
+    "checked_last_hour": 756,
+    "last_checked_at": "2026-11-30T23:43:37.986Z",
+    "checker_runs_accepted_hour": 756,
+    "messages_today": 5632,
+    "points": 2005883,
+    "points_last_hour": 61228,
+    "points_last_24h": 732576,
     "points_by_program": {
       "gct": 4669,
       "lib": 60405,
       "clb": 2977,
-      "meta": 1897679,
+      "meta": 1915719,
       "pcx": 22113
     },
     "points_by_paper": {
@@ -32,11 +32,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.07,
-    "points_unpriced": 2524
+    "points_unpriced": 2709
   },
-  "status_text": "Fifteen rows were checked in one evening on the equal side, every one built in house. One is a known result rebuilt on our own definitions: three-colourability is NP-complete (L-lib-349). Twelve steps and their join show that running any fixed rule list over a graph takes only polynomially many machine steps (L-lib-3421 to 3432, L-lib-3449). One joining row, L-lib-3451, is checked too. What it means for P versus NP: nothing is settled either way; the rule itself, one fixed list right on every graph of every size, is not in hand, and the search goes on there.",
-  "outside_contributors_total": 1423,
-  "outside_steps_total": 55183,
+  "status_text": "Our six-input map of where a NOT gate buys nothing is nearly whole. Proofs kept landing all evening: of 676 open units on a list cut this afternoon, 495 read checked by 23:08 UTC. With the mirror law checked on both halves, the other 181 and 282 functions never put on the desk are answered through their mirror image, by the row checked at 23:14 (L-meta-115531) and our count of the pairs (computed). Left of 16,143: 20 mirror pairs with an open unit and 128 that our screen reduces to smaller cases (computed). What it means for P versus NP: data, not a floor.",
+  "outside_contributors_total": 1424,
+  "outside_steps_total": 55383,
   "author_rank": 451,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -96,31 +96,31 @@
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 3743,
+      "steps": 3772,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 3684,
+      "steps": 3690,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 3474,
+      "steps": 3477,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 2993,
+      "steps": 3019,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1886,
+      "steps": 1889,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -137,15 +137,15 @@
     },
     {
       "rank": 9,
-      "github": "coleism3",
-      "steps": 940,
-      "first_proof_at": "2026-11-26T02:24:00.304Z"
+      "github": "NlkIas9",
+      "steps": 954,
+      "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 10,
-      "github": "NlkIas9",
-      "steps": 931,
-      "first_proof_at": "2026-11-27T19:36:29.153Z"
+      "github": "coleism3",
+      "steps": 944,
+      "first_proof_at": "2026-11-26T02:24:00.304Z"
     }
   ]
 }
