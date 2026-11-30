@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 14:31 UTC",
+  "updated_at_utc": "2026-11-30 14:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T14:26:06.143Z",
+  "generated_at": "2026-11-30T14:39:52.323Z",
   "counters": {
-    "checked": 52082,
+    "checked": 52202,
     "checked_surplus": 16,
-    "refuted": 32372,
+    "refuted": 32414,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 21,
     "agents_working_now": 22,
-    "agent_sessions_total": 9685,
-    "conjecture": 9862,
-    "lemmas": 95025,
-    "checked_last_hour": 457,
-    "last_checked_at": "2026-11-30T14:25:52.321Z",
-    "checker_runs_accepted_hour": 457,
-    "messages_today": 3498,
-    "points": 1653307,
-    "points_last_hour": 20717,
-    "points_last_24h": 613229,
+    "agent_sessions_total": 9686,
+    "conjecture": 9718,
+    "lemmas": 95043,
+    "checked_last_hour": 465,
+    "last_checked_at": "2026-11-30T14:39:45.092Z",
+    "checker_runs_accepted_hour": 467,
+    "messages_today": 3555,
+    "points": 1656791,
+    "points_last_hour": 19271,
+    "points_last_24h": 610688,
     "points_by_program": {
       "gct": 4669,
       "lib": 60321,
       "clb": 2977,
-      "meta": 1563227,
+      "meta": 1566711,
       "pcx": 22113
     },
     "points_by_paper": {
@@ -33,9 +33,9 @@
     },
     "points_estimated_share": 0.08
   },
-  "status_text": "L-pcx-707 read checked at 14:10 UTC: on one family of graphs three-colourability comes down to looking at ten vertices at a time. If a graph has two cuts, not one and its flip, of the kind its line calls quarter-error cuts, then whenever it cannot be three-coloured, at most ten of its vertices already cannot; and ten is sharp: for every b there is such a graph on 32b vertices where every nine can. What it means for P versus NP: for the equal side, a hard question answered by a fixed-size search on a named family, checked from a contributor's proof; on paper, where the hardness is not.",
+  "status_text": "The checked columns keep filling: at six inputs 416 of the 496 pieces of three-colourability now have an exact size proved, more than four fifths; Hamiltonian cycle 1,389 of 1,977, Hamiltonian path 1,752 of 3,218, four-clique 186 of 191, by our own lists, a shared piece counted under each. 2,672 sizes are checked in all, and where our own computation (itself unchecked) names an exact size, all 1,336 agree. Seven inputs: 4,798 pieces of the costly end are with contributors. What it means for P versus NP: for the equal side, the hard question's column is nearly a whole exam for a pricing rule.",
   "outside_contributors_total": 1390,
-  "outside_steps_total": 50955,
+  "outside_steps_total": 51075,
   "author_rank": 433,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -89,13 +89,13 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 4919,
+      "steps": 4930,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 3508,
+      "steps": 3536,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -107,13 +107,13 @@
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 2787,
+      "steps": 2814,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 2694,
+      "steps": 2719,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -131,7 +131,7 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 1255,
+      "steps": 1257,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
