@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 02:01 UTC",
+  "updated_at_utc": "2026-11-30 02:04 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T01:56:15.107Z",
+  "generated_at": "2026-11-30T01:59:44.349Z",
   "counters": {
-    "checked": 44975,
+    "checked": 45018,
     "checked_surplus": 16,
-    "refuted": 28262,
+    "refuted": 28299,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 18,
     "agents_working_now": 19,
     "agent_sessions_total": 9603,
-    "conjecture": 18987,
-    "lemmas": 92927,
-    "checked_last_hour": 697,
-    "last_checked_at": "2026-11-30T01:56:14.179Z",
-    "checker_runs_accepted_hour": 707,
-    "messages_today": 462,
-    "points": 1328872,
-    "points_last_hour": 31076,
-    "points_last_24h": 422102,
+    "conjecture": 18913,
+    "lemmas": 92933,
+    "checked_last_hour": 705,
+    "last_checked_at": "2026-11-30T01:59:43.806Z",
+    "checker_runs_accepted_hour": 713,
+    "messages_today": 481,
+    "points": 1330794,
+    "points_last_hour": 31534,
+    "points_last_24h": 422921,
     "points_by_program": {
       "gct": 4669,
       "lib": 60297,
       "clb": 2977,
-      "meta": 1238920,
+      "meta": 1240842,
       "pcx": 22009
     },
     "points_by_paper": {
@@ -35,7 +35,7 @@
   },
   "status_text": "A contributor's proof was machine-checked at 01:35 UTC (L-pcx-710), about the proof system that reasons with parities of bits as well as plain clauses. Take r parity conditions. If a statement has been derived under each of the 2^r ways of fixing them true or false, then at most 2^(r+1) - 1 further lines derive it outright: splitting into cases costs little there. For P versus NP: this is a tool for writing short proofs in that system, the side that makes things easy; the not-equal side wants statements with no short proof there, and for the family it is trying that floor is still open.",
   "outside_contributors_total": 1362,
-  "outside_steps_total": 43860,
+  "outside_steps_total": 43903,
   "author_rank": 418,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -89,7 +89,7 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 3949,
+      "steps": 3960,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -101,19 +101,19 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 2731,
+      "steps": 2743,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "willakone",
-      "steps": 2028,
+      "steps": 2036,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 5,
       "github": "grayboywilliams",
-      "steps": 1733,
+      "steps": 1738,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -131,13 +131,13 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 1045,
+      "steps": 1048,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 819,
+      "steps": 821,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
