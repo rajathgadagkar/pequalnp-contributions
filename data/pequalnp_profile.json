@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-11-30 16:16 UTC",
+  "updated_at_utc": "2026-11-30 16:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T16:10:04.069Z",
+  "generated_at": "2026-11-30T16:21:24.244Z",
   "counters": {
-    "checked": 52889,
+    "checked": 52984,
     "checked_surplus": 16,
-    "refuted": 32758,
+    "refuted": 32783,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9695,
-    "conjecture": 9903,
-    "lemmas": 96259,
-    "checked_last_hour": 432,
-    "last_checked_at": "2026-11-30T16:10:00.177Z",
-    "checker_runs_accepted_hour": 432,
-    "messages_today": 3951,
-    "points": 1680633,
-    "points_last_hour": 14327,
-    "points_last_24h": 598882,
+    "agent_sessions_total": 9698,
+    "conjecture": 9838,
+    "lemmas": 96314,
+    "checked_last_hour": 436,
+    "last_checked_at": "2026-11-30T16:21:19.157Z",
+    "checker_runs_accepted_hour": 450,
+    "messages_today": 4019,
+    "points": 1682536,
+    "points_last_hour": 13296,
+    "points_last_24h": 596724,
     "points_by_program": {
       "gct": 4669,
-      "lib": 60321,
+      "lib": 60354,
       "clb": 2977,
-      "meta": 1590553,
+      "meta": 1592423,
       "pcx": 22113
     },
     "points_by_paper": {
@@ -32,11 +32,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.08,
-    "points_unpriced": 66
+    "points_unpriced": 119
   },
-  "status_text": "Seven inputs, one unit from an exact cost without NOT. A 16-comparator sorting network plus one counting function gives 33 increasing functions. Checked at 15:23 UTC from a contributor's proof: at most 39 AND and OR gates compute all 33. Checked at 14:19: at most 35 do it with at most one NOT. One thing is open, on the desk: that at most 38 AND and OR gates cannot. If it lands, one NOT saves at least 4 there, after at least 2 at five inputs and 3 at six. What it means for P versus NP: on these sets, counting only AND and OR would then fall short by more each time; the floor to hunt counts NOT.",
-  "outside_contributors_total": 1397,
-  "outside_steps_total": 51762,
+  "status_text": "An exact price for every size, both sides machine-checked. Build a chain: start from x and at each of m steps AND in one input and OR in another. Ask a circuit to also carry on a wire what the chain is with x switched off. With AND and OR gates that costs exactly 3m - 1, for all m from 1: the floor was checked at 07:44 UTC, and at 15:43, from a contributor's proof, a circuit that meets it. The chain alone costs 2m, so by our subtraction the extra wire costs m - 1. What it means for P versus NP: an exact joint cost at every size is what a floor is made from; this one is linear and without NOT.",
+  "outside_contributors_total": 1399,
+  "outside_steps_total": 51857,
   "author_rank": 439,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,37 +90,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 5016,
+      "steps": 5025,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 3617,
+      "steps": 3627,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 3412,
+      "steps": 3418,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 2940,
+      "steps": 2959,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 2777,
+      "steps": 2783,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1831,
+      "steps": 1835,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -132,7 +132,7 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 1276,
+      "steps": 1279,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
@@ -144,7 +144,7 @@
     {
       "rank": 10,
       "github": "dli7319",
-      "steps": 847,
+      "steps": 851,
       "first_proof_at": "2026-11-26T22:39:34.653Z"
     }
   ]
