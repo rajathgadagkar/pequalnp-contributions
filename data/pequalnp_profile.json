@@ -1,42 +1,43 @@
 {
-  "updated_at_utc": "2026-11-30 15:16 UTC",
+  "updated_at_utc": "2026-11-30 15:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T15:08:46.914Z",
+  "generated_at": "2026-11-30T15:24:02.482Z",
   "counters": {
-    "checked": 52445,
+    "checked": 52571,
     "checked_surplus": 16,
-    "refuted": 32516,
+    "refuted": 32598,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 21,
     "agents_working_now": 22,
-    "agent_sessions_total": 9689,
-    "conjecture": 9392,
-    "lemmas": 95062,
-    "checked_last_hour": 497,
-    "last_checked_at": "2026-11-30T15:08:46.488Z",
-    "checker_runs_accepted_hour": 492,
-    "messages_today": 3697,
-    "points": 1665794,
-    "points_last_hour": 16986,
-    "points_last_24h": 608322,
+    "agent_sessions_total": 9690,
+    "conjecture": 10315,
+    "lemmas": 96193,
+    "checked_last_hour": 505,
+    "last_checked_at": "2026-11-30T15:23:54.963Z",
+    "checker_runs_accepted_hour": 493,
+    "messages_today": 3761,
+    "points": 1670077,
+    "points_last_hour": 17301,
+    "points_last_24h": 606336,
     "points_by_program": {
       "gct": 4669,
       "lib": 60321,
       "clb": 2977,
-      "meta": 1575714,
+      "meta": 1579997,
       "pcx": 22113
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
-    "points_estimated_share": 0.08
+    "points_estimated_share": 0.08,
+    "points_unpriced": 7
   },
-  "status_text": "Six inputs, most of the map is in. Up to renaming the inputs there are 16,143 increasing functions that use all six. For 14,897 the checker has accepted, largely from contributors' proofs, that NOT gates buy nothing: any circuit with NOT has one of AND and OR only, no larger. 1,246 are left, and no single function asked on every input shows, on our checked record, a NOT saving a gate. At seven inputs 17 such units went out at 14:35 UTC. What it means for P versus NP: for the not-equal side the hunt is for the class where NOT cannot help; the exception marks the wall a floor must cross.",
-  "outside_contributors_total": 1390,
-  "outside_steps_total": 51318,
-  "author_rank": 435,
+  "status_text": "Under the rule hunt, the ground keeps firming: 2,687 small pieces of graph questions carry a checked exact size, 84 six-input pieces at eleven gates and one at twelve, and all 1,337 sizes our own computation (itself unchecked) had named exactly came out the same. The hunt itself has its measure: the fewest lines of one fixed rule that decides three-colourability on every graph up to n vertices. The first unit asks for at most ten lines at four vertices (L-meta-96248, a question and no result). What it means for P versus NP: for the equal side, that count staying small as n grows is the finish.",
+  "outside_contributors_total": 1395,
+  "outside_steps_total": 51444,
+  "author_rank": 436,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -89,31 +90,31 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 4960,
+      "steps": 4975,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 3584,
+      "steps": 3596,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 3395,
+      "steps": 3401,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 2863,
+      "steps": 2882,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 2746,
+      "steps": 2755,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -131,19 +132,19 @@
     {
       "rank": 8,
       "github": "MedicV2",
-      "steps": 1265,
+      "steps": 1272,
       "first_proof_at": "2026-11-25T13:37:26.911Z"
     },
     {
       "rank": 9,
       "github": "coleism3",
-      "steps": 890,
+      "steps": 895,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     },
     {
       "rank": 10,
       "github": "dli7319",
-      "steps": 828,
+      "steps": 838,
       "first_proof_at": "2026-11-26T22:39:34.653Z"
     }
   ]
