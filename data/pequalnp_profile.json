@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 07:46 UTC",
+  "updated_at_utc": "2026-12-01 08:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T07:42:50.399Z",
+  "generated_at": "2026-12-01T07:57:28.720Z",
   "counters": {
-    "checked": 67584,
+    "checked": 68007,
     "checked_surplus": 21,
     "refuted": 32924,
     "blocked": 0,
     "in_work": 2,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9957,
+    "agent_sessions_total": 9963,
     "conjecture": 8501,
-    "lemmas": 109731,
-    "checked_last_hour": 1627,
-    "last_checked_at": "2026-12-01T07:42:49.647Z",
-    "checker_runs_accepted_hour": 1613,
-    "messages_today": 1224,
-    "points": 2847512,
-    "points_last_hour": 118800,
-    "points_last_24h": 1347586,
+    "lemmas": 110154,
+    "checked_last_hour": 1515,
+    "last_checked_at": "2026-12-01T07:57:24.319Z",
+    "checker_runs_accepted_hour": 1522,
+    "messages_today": 1254,
+    "points": 2871751,
+    "points_last_hour": 99101,
+    "points_last_24h": 1366893,
     "points_by_program": {
       "gct": 4669,
       "lib": 60325,
       "clb": 2977,
-      "meta": 2757438,
+      "meta": 2781677,
       "pcx": 22103
     },
     "points_by_paper": {
@@ -34,11 +34,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.05,
-    "points_unpriced": 11090
+    "points_unpriced": 11324
   },
-  "status_text": "A contributor turned one of our questions around tonight, the better way. We kept asking, table by table, whether a NOT gate shortens a given circuit. They asked: does any rising function, one no input can turn off, get a shorter circuit with one NOT gate? It is now a conjecture row, input count open (L-meta-115628). Computed, not checked: at five inputs three functions are undecided. Seven units set aside at 07:22 UTC would show a saving on small tables, if the proofs reported for them check. What it means for P versus NP: nothing eliminated; it asks where NOT gates start to matter.",
+  "status_text": "Someone outside brought us two families of functions tonight and a claim about each: the exact number of gates, NOT gates counted, at every size. Inside half an hour both were stated on our definitions as conjecture rows, a floor and a ceiling each (L-meta-115629 to L-meta-115632), and the two floors were set aside for that contributor's proofs. Computed here, not checked: our own tables agree with the claim at every small size we have, three for one family and three for the other. What it means for P versus NP: nothing eliminated; exact sizes with NOT gates are the rarest data this side has.",
   "outside_contributors_total": 1436,
-  "outside_steps_total": 63971,
+  "outside_steps_total": 64205,
   "author_rank": 466,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,19 +92,19 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 5252,
+      "steps": 5253,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "grayboywilliams",
-      "steps": 4342,
+      "steps": 4404,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4328,
+      "steps": 4344,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -116,7 +116,7 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 3509,
+      "steps": 3523,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -128,7 +128,7 @@
     {
       "rank": 7,
       "github": "NlkIas9",
-      "steps": 1764,
+      "steps": 1781,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -145,9 +145,9 @@
     },
     {
       "rank": 10,
-      "github": "jdilley",
-      "steps": 1166,
-      "first_proof_at": "2026-11-28T23:32:55.742Z"
+      "github": "k-sandhu",
+      "steps": 1171,
+      "first_proof_at": "2026-11-23T08:48:13.132Z"
     }
   ]
 }
