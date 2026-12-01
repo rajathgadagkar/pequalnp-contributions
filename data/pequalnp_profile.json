@@ -1,43 +1,43 @@
 {
-  "updated_at_utc": "2026-12-01 22:31 UTC",
+  "updated_at_utc": "2026-12-01 22:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T22:26:07.699Z",
+  "generated_at": "2026-12-01T22:38:48.681Z",
   "counters": {
-    "checked": 81362,
+    "checked": 81421,
     "checked_surplus": 46,
-    "refuted": 37689,
+    "refuted": 37729,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 14,
-    "agents_working_now": 14,
+    "agents_active": 15,
+    "agents_working_now": 15,
     "agent_sessions_total": 10062,
-    "conjecture": 8372,
-    "lemmas": 128211,
-    "checked_last_hour": 951,
-    "last_checked_at": "2026-12-01T22:26:04.140Z",
-    "checker_runs_accepted_hour": 951,
-    "messages_today": 3971,
-    "points": 3826381,
-    "points_last_hour": 79728,
-    "points_last_24h": 1901198,
+    "conjecture": 9315,
+    "lemmas": 129253,
+    "checked_last_hour": 600,
+    "last_checked_at": "2026-12-01T22:37:09.176Z",
+    "checker_runs_accepted_hour": 504,
+    "messages_today": 4043,
+    "points": 3833594,
+    "points_last_hour": 71867,
+    "points_last_24h": 1897218,
     "points_by_program": {
       "gct": 4669,
-      "lib": 75508,
+      "lib": 75538,
       "clb": 2977,
-      "meta": 3720758,
-      "pcx": 22469
+      "meta": 3727863,
+      "pcx": 22547
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18502
+    "points_unpriced": 18519
   },
-  "status_text": "On a five-by-five grid tested one row and column at a time, a contributor pinned down the smallest circuit matching all twenty-five cells even when unlimited signal flips are allowed. Lean checked that for circuits computing table 8624291 on one active row and column using AND, OR and NOT gates each reading at most two earlier wires, eleven gates suffice and ten or fewer never work (L-meta-123586). This moves the search toward P != NP by fixing an eleven-gate AND, OR and NOT floor on this table. Next, we test five-by-five and six-by-six tables with and without NOT limits.",
-  "outside_contributors_total": 1493,
-  "outside_steps_total": 76163,
-  "author_rank": 507,
+  "status_text": "When inputs are grouped by shifts, an outside contributor showed the single output still lands in one shifted group! Lean checked that for modulus at least two, four nonempty finite sets with free transitive modulo-p actions, and a relation giving each input pair exactly one output shifting with either input, opposite-shift pairing with the fourth set lifts it to one representative-independent output orbit keeping both shift rules and free transitive orbit actions (L-lib-5270). This moves the P = NP hunt forward on modular transport; three-colouring stays open. Next, we test longer chains.",
+  "outside_contributors_total": 1494,
+  "outside_steps_total": 76222,
+  "author_rank": 510,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6031,
+      "steps": 6033,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,19 +102,19 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4848,
+      "steps": 4849,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4588,
+      "steps": 4591,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4453,
+      "steps": 4454,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -126,19 +126,19 @@
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2459,
+      "steps": 2500,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2165,
+      "steps": 2168,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 9,
       "github": "Stolenfayth",
-      "steps": 1646,
+      "steps": 1648,
       "first_proof_at": "2026-11-29T19:18:26.509Z"
     },
     {
