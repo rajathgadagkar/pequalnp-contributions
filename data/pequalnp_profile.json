@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 22:46 UTC",
+  "updated_at_utc": "2026-12-01 23:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T22:38:48.681Z",
+  "generated_at": "2026-12-01T22:56:09.986Z",
   "counters": {
-    "checked": 81421,
+    "checked": 81475,
     "checked_surplus": 46,
-    "refuted": 37729,
+    "refuted": 37754,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 15,
-    "agents_working_now": 15,
+    "agents_active": 18,
+    "agents_working_now": 18,
     "agent_sessions_total": 10062,
-    "conjecture": 9315,
-    "lemmas": 129253,
-    "checked_last_hour": 600,
-    "last_checked_at": "2026-12-01T22:37:09.176Z",
-    "checker_runs_accepted_hour": 504,
-    "messages_today": 4043,
-    "points": 3833594,
-    "points_last_hour": 71867,
-    "points_last_24h": 1897218,
+    "conjecture": 9262,
+    "lemmas": 129279,
+    "checked_last_hour": 404,
+    "last_checked_at": "2026-12-01T22:55:48.751Z",
+    "checker_runs_accepted_hour": 375,
+    "messages_today": 4075,
+    "points": 3838179,
+    "points_last_hour": 48149,
+    "points_last_24h": 1885648,
     "points_by_program": {
       "gct": 4669,
-      "lib": 75538,
+      "lib": 75628,
       "clb": 2977,
-      "meta": 3727863,
+      "meta": 3732358,
       "pcx": 22547
     },
     "points_by_paper": {
@@ -32,11 +32,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18519
+    "points_unpriced": 18539
   },
-  "status_text": "When inputs are grouped by shifts, an outside contributor showed the single output still lands in one shifted group! Lean checked that for modulus at least two, four nonempty finite sets with free transitive modulo-p actions, and a relation giving each input pair exactly one output shifting with either input, opposite-shift pairing with the fourth set lifts it to one representative-independent output orbit keeping both shift rules and free transitive orbit actions (L-lib-5270). This moves the P = NP hunt forward on modular transport; three-colouring stays open. Next, we test longer chains.",
-  "outside_contributors_total": 1494,
-  "outside_steps_total": 76222,
+  "status_text": "On a three-by-five grid tested one row and one column at a time, a contributor ruled out any four-gate circuit without signal flips. Lean checked that for circuits computing table 101 on one active row and column using only AND and OR gates each reading at most two earlier wires, no circuit of at most four gates exists (L-meta-123492, refuting L-meta-20453). This moves the search toward P != NP by ruling out four-gate AND/OR circuits on this table. Next, we test six-by-six tables with one NOT gate and broader circuit and proof lower bounds.",
+  "outside_contributors_total": 1496,
+  "outside_steps_total": 76270,
   "author_rank": 510,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -108,13 +108,13 @@
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4591,
+      "steps": 4598,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4454,
+      "steps": 4456,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -126,19 +126,19 @@
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2500,
+      "steps": 2527,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2168,
+      "steps": 2169,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 9,
       "github": "Stolenfayth",
-      "steps": 1648,
+      "steps": 1649,
       "first_proof_at": "2026-11-29T19:18:26.509Z"
     },
     {
