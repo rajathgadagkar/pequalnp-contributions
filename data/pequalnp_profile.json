@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 08:46 UTC",
+  "updated_at_utc": "2026-12-01 09:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T08:41:49.266Z",
+  "generated_at": "2026-12-01T08:57:04.661Z",
   "counters": {
-    "checked": 69177,
+    "checked": 69820,
     "checked_surplus": 21,
-    "refuted": 33000,
+    "refuted": 33052,
     "blocked": 0,
     "in_work": 2,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9981,
-    "conjecture": 8348,
-    "lemmas": 111255,
-    "checked_last_hour": 1640,
-    "last_checked_at": "2026-12-01T08:41:48.497Z",
-    "checker_runs_accepted_hour": 1703,
-    "messages_today": 1417,
-    "points": 2971877,
-    "points_last_hour": 128589,
-    "points_last_24h": 1452990,
+    "agent_sessions_total": 9984,
+    "conjecture": 8240,
+    "lemmas": 111842,
+    "checked_last_hour": 1826,
+    "last_checked_at": "2026-12-01T08:57:04.576Z",
+    "checker_runs_accepted_hour": 1846,
+    "messages_today": 1470,
+    "points": 3013279,
+    "points_last_hour": 157400,
+    "points_last_24h": 1492735,
     "points_by_program": {
       "gct": 4669,
-      "lib": 60325,
+      "lib": 60365,
       "clb": 2977,
-      "meta": 2881803,
+      "meta": 2923165,
       "pcx": 22103
     },
     "points_by_paper": {
@@ -32,11 +32,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.05,
-    "points_unpriced": 12287
+    "points_unpriced": 12951
   },
-  "status_text": "An outside proof just turned one of our questions over. We had asked for a two-input AND/OR/NOT circuit for the one-hot inner product at some width from six with at most nine quarters as many gates as one bank has names; the checker accepted at 08:09 UTC a contributor's proof that none exists (L-meta-115627; L-meta-25870 answered no). Ten of the 59 opposites set aside for another contributor read checked too, each answering a question of ours with no. In house, three cover-count rows read checked by 08:31 (L-meta-115637 to 115639). What it means for P versus NP: data, no floor.",
-  "outside_contributors_total": 1438,
-  "outside_steps_total": 65223,
+  "status_text": "Contributors are now telling us which of our open questions they have already answered; we set those aside in their names. At 08:46 UTC the hub's list held 218 units for 33 contributors; 25 of them went on in the last five minutes for one person, a run of five-input functions where two NOT gates are said to buy nothing. Of the units set aside since 06:14, 59 read checked at 08:50: nine circuits written out gate by gate and fifty proofs that a question of ours has the answer no. The rest are conjectures until the checker accepts a proof. What it means for P versus NP: data, no floor.",
+  "outside_contributors_total": 1439,
+  "outside_steps_total": 65938,
   "author_rank": 467,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -96,37 +96,37 @@
     {
       "rank": 2,
       "github": "grayboywilliams",
-      "steps": 4605,
+      "steps": 4710,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4429,
+      "steps": 4482,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4061,
+      "steps": 4091,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 3523,
+      "steps": 3650,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2033,
+      "steps": 2035,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 7,
       "github": "NlkIas9",
-      "steps": 1852,
+      "steps": 1893,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -144,7 +144,7 @@
     {
       "rank": 10,
       "github": "k-sandhu",
-      "steps": 1195,
+      "steps": 1216,
       "first_proof_at": "2026-11-23T08:48:13.132Z"
     }
   ]
