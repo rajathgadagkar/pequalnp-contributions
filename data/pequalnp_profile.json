@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 10:46 UTC",
+  "updated_at_utc": "2026-12-01 11:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T10:42:54.957Z",
+  "generated_at": "2026-12-01T10:58:06.240Z",
   "counters": {
-    "checked": 74161,
+    "checked": 74560,
     "checked_surplus": 21,
     "refuted": 33060,
     "blocked": 0,
     "in_work": 2,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 10013,
-    "conjecture": 8300,
-    "lemmas": 116253,
-    "checked_last_hour": 2745,
-    "last_checked_at": "2026-12-01T10:42:53.340Z",
-    "checker_runs_accepted_hour": 2656,
-    "messages_today": 1851,
-    "points": 3414495,
-    "points_last_hour": 249054,
-    "points_last_24h": 1861030,
+    "agent_sessions_total": 10020,
+    "conjecture": 8404,
+    "lemmas": 116759,
+    "checked_last_hour": 2338,
+    "last_checked_at": "2026-12-01T10:58:06.218Z",
+    "checker_runs_accepted_hour": 2338,
+    "messages_today": 1910,
+    "points": 3442589,
+    "points_last_hour": 201001,
+    "points_last_24h": 1881531,
     "points_by_program": {
       "gct": 4669,
       "lib": 60365,
       "clb": 2977,
-      "meta": 3324381,
+      "meta": 3352475,
       "pcx": 22103
     },
     "points_by_paper": {
@@ -32,11 +32,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 16711
+    "points_unpriced": 16977
   },
-  "status_text": "Contributors now hand us general claims, not just answers. Since 09:28 UTC three of them sent statements meant for every size: exact gate counts for a family of boards with any number of holes, two general floors that allow wrong cells, a floor for every pattern and its mirror, and a four-part plan for a step about the projective plane of order 4 that our own script found leaves no case out (computed). Each was put in our words, read by a second seat and set aside for its author: ten rows, all conjectures until the checker accepts a proof. What it means for P versus NP: nothing eliminated.",
+  "status_text": "The checked 5 has a reason now, on paper only. Our circuit lead took the five steps of this morning's checked count apart: each of the four triangles needs an opener of its own, built from its own two edges; neighbours in a ring finish each other off; one last step, shared by all four, separates what is left. Four openers and one separator. The lemmas that would make \"one opener per triangle\" true at every size are being stated, the opposite beside the last, and tried by hand; all conjectures. What it means for P versus NP: nothing eliminated; this side tests that count at every size.",
   "outside_contributors_total": 1443,
-  "outside_steps_total": 69705,
+  "outside_steps_total": 69971,
   "author_rank": 473,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,49 +90,49 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 5419,
+      "steps": 5463,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 5256,
+      "steps": 5261,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4673,
+      "steps": 4676,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4196,
+      "steps": 4203,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 3832,
+      "steps": 3882,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 2066,
+      "steps": 2070,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 7,
       "github": "Zigler",
-      "steps": 2055,
+      "steps": 2056,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 8,
       "github": "aenkod",
-      "steps": 1707,
+      "steps": 1751,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
@@ -144,7 +144,7 @@
     {
       "rank": 10,
       "github": "Stolenfayth",
-      "steps": 1324,
+      "steps": 1337,
       "first_proof_at": "2026-11-29T19:18:26.509Z"
     }
   ]
