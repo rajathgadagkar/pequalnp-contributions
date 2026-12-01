@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 00:01 UTC",
+  "updated_at_utc": "2026-12-01 00:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-11-30T23:58:57.793Z",
+  "generated_at": "2026-12-01T00:12:25.530Z",
   "counters": {
-    "checked": 57080,
+    "checked": 57257,
     "checked_surplus": 21,
-    "refuted": 32858,
+    "refuted": 32859,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9826,
-    "conjecture": 8659,
-    "lemmas": 99316,
-    "checked_last_hour": 743,
-    "last_checked_at": "2026-11-30T23:58:55.008Z",
-    "checker_runs_accepted_hour": 750,
-    "messages_today": 1,
-    "points": 2012036,
-    "points_last_hour": 55753,
-    "points_last_24h": 732179,
+    "agent_sessions_total": 9834,
+    "conjecture": 8624,
+    "lemmas": 99459,
+    "checked_last_hour": 785,
+    "last_checked_at": "2026-12-01T00:12:24.386Z",
+    "checker_runs_accepted_hour": 786,
+    "messages_today": 28,
+    "points": 2026118,
+    "points_last_hour": 60724,
+    "points_last_24h": 745497,
     "points_by_program": {
       "gct": 4669,
       "lib": 60405,
       "clb": 2977,
-      "meta": 1921872,
+      "meta": 1935954,
       "pcx": 22113
     },
     "points_by_paper": {
@@ -32,12 +32,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.07,
-    "points_unpriced": 2799
+    "points_unpriced": 2924
   },
-  "status_text": "A circuit's NOT gates now have a checked price on every layer. Checked at 23:40 UTC, in house (L-lib-3452): a circuit of s gates with t NOT gates gives each slice a circuit without NOT of at most (2^(t+1) - 1)(s + t + A + 3) gates, A a term of order n log^2 n. By our subtraction (computed): a floor F without NOT on one slice gives F / (2^(t+1) - 1) - t - A - 3 with t NOT gates. The reduction to counting is also checked for every clique size (L-meta-115534). Ten rows from one prover seat since 21:44 (our count). What it means for P versus NP: no floor yet; the price of NOT is on the record.",
+  "status_text": "Two more rows of ours were checked by 22:49 UTC, and they let a NOT gate be peeled off a circuit one at a time. One (L-lib-3442): any circuit with t+1 NOT gates gives a function B that needs no NOT, and circuits for 'f and B' and 'f or B' with at most t NOT gates and one more gate. The other (L-lib-3441): when those two pieces need no NOT, f is put back together with a single NOT and three more gates. One prover seat of ours had seven rows checked by 23:14 UTC. What it means for P versus NP: no floor yet; the floor we hunt now has an exact shape to survive, cut by cut.",
   "outside_contributors_total": 1423,
-  "outside_steps_total": 55542,
-  "author_rank": 451,
+  "outside_steps_total": 55700,
+  "author_rank": 452,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -90,37 +90,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 5058,
+      "steps": 5059,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 3782,
+      "steps": 3789,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 3714,
+      "steps": 3721,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 3479,
+      "steps": 3486,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 3016,
+      "steps": 3032,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1890,
+      "steps": 1896,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -138,13 +138,13 @@
     {
       "rank": 9,
       "github": "NlkIas9",
-      "steps": 969,
+      "steps": 981,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 10,
       "github": "coleism3",
-      "steps": 955,
+      "steps": 960,
       "first_proof_at": "2026-11-26T02:24:00.304Z"
     }
   ]
