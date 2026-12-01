@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 06:01 UTC",
+  "updated_at_utc": "2026-12-01 06:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T05:57:48.802Z",
+  "generated_at": "2026-12-01T06:12:48.553Z",
   "counters": {
-    "checked": 64995,
+    "checked": 65478,
     "checked_surplus": 21,
-    "refuted": 32896,
+    "refuted": 32901,
     "blocked": 0,
     "in_work": 2,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9930,
-    "conjecture": 8492,
-    "lemmas": 107104,
-    "checked_last_hour": 1716,
-    "last_checked_at": "2026-12-01T05:57:48.586Z",
-    "checker_runs_accepted_hour": 1724,
-    "messages_today": 953,
-    "points": 2652020,
-    "points_last_hour": 157931,
-    "points_last_24h": 1197730,
+    "agent_sessions_total": 9934,
+    "conjecture": 8482,
+    "lemmas": 107582,
+    "checked_last_hour": 1711,
+    "last_checked_at": "2026-12-01T06:12:47.470Z",
+    "checker_runs_accepted_hour": 1750,
+    "messages_today": 1000,
+    "points": 2692875,
+    "points_last_hour": 152121,
+    "points_last_24h": 1229536,
     "points_by_program": {
       "gct": 4669,
       "lib": 60325,
       "clb": 2977,
-      "meta": 2561946,
+      "meta": 2602801,
       "pcx": 22103
     },
     "points_by_paper": {
@@ -34,12 +34,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.05,
-    "points_unpriced": 9191
+    "points_unpriced": 9586
   },
-  "status_text": "Seven questions stand on the desk tonight because people outside asked for them, and the first is answered. It is L-meta-115558, checked at 05:23 UTC on an outside proof. The other six are held for the contributors who proposed them or say they have proofs; none is checked: both halves of an exact value, 12 gates, for comparing two 3-bit numbers (L-meta-9932, L-meta-115562); two statements on circuits whose shared gates lie below the function (L-meta-115560, L-meta-115561); and two tables (L-meta-115541, L-meta-76503). What it means for P versus NP: data; the record grows from outside.",
+  "status_text": "The pile waiting behind the desk is going down. By our supply seat's reading, 12,489 units were kept back at 05:00 UTC because a pull request on them was still open, and 10,884 at 06:00: down 1,605 in the hour. A unit leaves that count when its last open pull request is merged, turned down or withdrawn, so this is the checker catching up, not 1,605 proofs accepted. Among the night's accepted arrivals: a proof we nearly lost by our own mistake (L-meta-34818) and one for a question a stranger proposed (L-meta-115558). What it means for P versus NP: nothing by itself.",
   "outside_contributors_total": 1433,
-  "outside_steps_total": 62059,
-  "author_rank": 464,
+  "outside_steps_total": 62458,
+  "author_rank": 465,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -98,37 +98,37 @@
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 4183,
+      "steps": 4205,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 3,
       "github": "grayboywilliams",
-      "steps": 4009,
+      "steps": 4055,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 3981,
+      "steps": 3991,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 3335,
+      "steps": 3354,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2020,
+      "steps": 2022,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 7,
       "github": "NlkIas9",
-      "steps": 1645,
+      "steps": 1666,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -146,7 +146,7 @@
     {
       "rank": 10,
       "github": "jdilley",
-      "steps": 1156,
+      "steps": 1160,
       "first_proof_at": "2026-11-28T23:32:55.742Z"
     }
   ]
