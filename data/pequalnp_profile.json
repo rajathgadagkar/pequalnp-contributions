@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 20:16 UTC",
+  "updated_at_utc": "2026-12-01 20:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T20:11:20.356Z",
+  "generated_at": "2026-12-01T20:28:01.651Z",
   "counters": {
-    "checked": 78898,
-    "checked_surplus": 38,
-    "refuted": 35765,
+    "checked": 79063,
+    "checked_surplus": 41,
+    "refuted": 35870,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 21,
-    "agents_working_now": 21,
+    "agents_active": 19,
+    "agents_working_now": 19,
     "agent_sessions_total": 10062,
-    "conjecture": 12233,
-    "lemmas": 127668,
-    "checked_last_hour": 258,
-    "last_checked_at": "2026-12-01T20:11:05.705Z",
-    "checker_runs_accepted_hour": 258,
-    "messages_today": 3692,
-    "points": 3665735,
-    "points_last_hour": 15621,
-    "points_last_24h": 1835086,
+    "conjecture": 12017,
+    "lemmas": 127728,
+    "checked_last_hour": 293,
+    "last_checked_at": "2026-12-01T20:28:00.339Z",
+    "checker_runs_accepted_hour": 317,
+    "messages_today": 3700,
+    "points": 3676941,
+    "points_last_hour": 19566,
+    "points_last_24h": 1840719,
     "points_by_program": {
       "gct": 4669,
-      "lib": 73501,
+      "lib": 73564,
       "clb": 2977,
-      "meta": 3562205,
+      "meta": 3573348,
       "pcx": 22383
     },
     "points_by_paper": {
@@ -32,11 +32,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18071
+    "points_unpriced": 18121
   },
-  "status_text": "On a five-by-five grid tested one row and one column at a time, a contributor pinned down the smallest circuit matching all twenty-five cells even with signal-flipping gates. Lean checked that for table 9673826, using AND, OR and NOT gates each reading at most two earlier wires on one active row and column, ten gates suffice and nine or fewer never work (L-meta-123634). This moves the search toward P != NP by fixing a ten-gate floor with NOT gates on this table. Next, we test one-NOT six-by-six tables and hunt a clique layer floor against unrestricted NOT gates.",
-  "outside_contributors_total": 1467,
-  "outside_steps_total": 73893,
+  "status_text": "On a five-by-five grid tested one row and one column at a time, a contributor pinned down the smallest circuit matching all twenty-five cells even with signal-flipping gates. Lean checked that for circuits computing table 11771042 on one active row and column using AND, OR and NOT gates each reading at most two earlier wires, nine gates suffice and eight or fewer never work (L-meta-123728). This moves the search toward P != NP by fixing a nine-gate floor with NOT gates on this table. Next, we test one-NOT six-by-six tables and hunt a clique layer floor against unrestricted NOT gates.",
+  "outside_contributors_total": 1469,
+  "outside_steps_total": 74044,
   "author_rank": 487,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 5841,
+      "steps": 5849,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,43 +102,43 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4788,
+      "steps": 4794,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4397,
+      "steps": 4416,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4149,
+      "steps": 4156,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2333,
+      "steps": 2357,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2215,
+      "steps": 2220,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2120,
+      "steps": 2123,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 9,
       "github": "Stolenfayth",
-      "steps": 1523,
+      "steps": 1535,
       "first_proof_at": "2026-11-29T19:18:26.509Z"
     },
     {
