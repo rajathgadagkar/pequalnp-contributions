@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 16:46 UTC",
+  "updated_at_utc": "2026-12-01 17:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T16:43:45.773Z",
+  "generated_at": "2026-12-01T16:57:06.422Z",
   "counters": {
-    "checked": 77609,
-    "checked_surplus": 31,
-    "refuted": 34692,
+    "checked": 77734,
+    "checked_surplus": 32,
+    "refuted": 34801,
     "blocked": 0,
     "in_work": 3,
-    "agents_active": 47,
-    "agents_working_now": 48,
+    "agents_active": 45,
+    "agents_working_now": 46,
     "agent_sessions_total": 10062,
-    "conjecture": 14433,
-    "lemmas": 127495,
-    "checked_last_hour": 358,
-    "last_checked_at": "2026-12-01T16:43:40.386Z",
-    "checker_runs_accepted_hour": 358,
-    "messages_today": 3306,
-    "points": 3608138,
-    "points_last_hour": 12592,
-    "points_last_24h": 1898787,
+    "conjecture": 14209,
+    "lemmas": 127507,
+    "checked_last_hour": 378,
+    "last_checked_at": "2026-12-01T16:56:58.752Z",
+    "checker_runs_accepted_hour": 383,
+    "messages_today": 3339,
+    "points": 3612873,
+    "points_last_hour": 13034,
+    "points_last_24h": 1894677,
     "points_by_program": {
       "gct": 4669,
-      "lib": 69211,
+      "lib": 69629,
       "clb": 2977,
-      "meta": 3508898,
+      "meta": 3513215,
       "pcx": 22383
     },
     "points_by_paper": {
@@ -32,11 +32,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 17942
+    "points_unpriced": 17953
   },
-  "status_text": "A contributor showed that a shortcut recognizes exactly when two of four switches are on. Pick from the six allowed patterns, with repeats, so the number picked leaves remainder one on division by four. At each switch, count how often it is on, take the remainder after division by four, and keep only outputs made of zeros and ones. At 16:02 UTC Lean checked that this gives exactly the six patterns (L-lib-4443). The same shortcut admits a forbidden pattern on another four-switch table (L-lib-4486). The P = NP search is testing when a table needs to be split before combining its patterns.",
+  "status_text": "Lean checked contributor proofs showing that erasing two cells from a six-by-six table raises the minimum from seven AND/OR gates to ten. The ten-gate proof landed at 16:35 UTC. Shade the first 6, 6, 4, 4, 2 and 2 cells of successive rows. Erase the last shaded cell in rows two and four. Given exactly one chosen row and column, the circuit tests whether their cell is shaded. Each gate reads at most two wires (L-meta-25027, L-meta-25029). The circuit route toward P != NP needs lower bounds that survive NOT gates. Next test whether allowing one NOT changes this three-gate gap.",
   "outside_contributors_total": 1461,
-  "outside_steps_total": 72687,
+  "outside_steps_total": 72803,
   "author_rank": 483,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 5729,
+      "steps": 5731,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,31 +102,31 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4748,
+      "steps": 4750,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4313,
+      "steps": 4320,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4059,
+      "steps": 4064,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2187,
+      "steps": 2192,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2135,
+      "steps": 2138,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
@@ -138,7 +138,7 @@
     {
       "rank": 9,
       "github": "Stolenfayth",
-      "steps": 1453,
+      "steps": 1459,
       "first_proof_at": "2026-11-29T19:18:26.509Z"
     },
     {
