@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 03:31 UTC",
+  "updated_at_utc": "2026-12-01 03:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T03:26:38.483Z",
+  "generated_at": "2026-12-01T03:42:25.640Z",
   "counters": {
-    "checked": 60673,
+    "checked": 61218,
     "checked_surplus": 21,
     "refuted": 32865,
     "blocked": 0,
-    "in_work": 3,
+    "in_work": 2,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9890,
-    "conjecture": 8575,
-    "lemmas": 102833,
-    "checked_last_hour": 1006,
-    "last_checked_at": "2026-12-01T03:26:36.991Z",
-    "checker_runs_accepted_hour": 1074,
-    "messages_today": 530,
-    "points": 2298950,
-    "points_last_hour": 85138,
-    "points_last_24h": 922817,
+    "agent_sessions_total": 9896,
+    "conjecture": 8570,
+    "lemmas": 103373,
+    "checked_last_hour": 1233,
+    "last_checked_at": "2026-12-01T03:42:20.627Z",
+    "checker_runs_accepted_hour": 1226,
+    "messages_today": 559,
+    "points": 2334018,
+    "points_last_hour": 92127,
+    "points_last_24h": 949467,
     "points_by_program": {
       "gct": 4669,
       "lib": 60325,
       "clb": 2977,
-      "meta": 2208876,
+      "meta": 2243944,
       "pcx": 22103
     },
     "points_by_paper": {
@@ -34,11 +34,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.06,
-    "points_unpriced": 5752
+    "points_unpriced": 6092
   },
-  "status_text": "The floor build has its hinge. Checked in house at 03:07 UTC (L-lib-3460): take more than l!(p-1)^l different sets, each of at most l points; then p of them form a flower, every two meeting in exactly the same core. It is a known kind of lemma, rebuilt on our definitions because the rows above it need it. With it are checked the two rows under it and one count of colourings (L-lib-3458, L-lib-3459, L-lib-3462): four of twenty rows, in under an hour, by one prover seat. The floor itself is sixteen rows away, none checked. What it means for P versus NP: no floor yet.",
+  "status_text": "Fifty minutes into the build of a floor without NOT for clique: at 03:30 UTC five of its twenty rows read checked, and our prover seat reports proof files written for ten more; a file is nothing until the checker accepts it. A second seat took three rows so the last ones do not queue behind one prover. The two hardest rows, the step that merges two approximations and the floor's assembly, are still being written. Elsewhere tonight, computed and not checked: a 17-gate circuit for another layer of triangle on four points. What it means for P versus NP: no floor yet.",
   "outside_contributors_total": 1425,
-  "outside_steps_total": 58587,
+  "outside_steps_total": 58927,
   "author_rank": 452,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,37 +92,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 5185,
+      "steps": 5215,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 4008,
+      "steps": 4065,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 3927,
+      "steps": 3935,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 3646,
+      "steps": 3675,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 3325,
+      "steps": 3327,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1986,
+      "steps": 1988,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -140,13 +140,13 @@
     {
       "rank": 9,
       "github": "NlkIas9",
-      "steps": 1188,
+      "steps": 1222,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 10,
       "github": "jdilley",
-      "steps": 1060,
+      "steps": 1080,
       "first_proof_at": "2026-11-28T23:32:55.742Z"
     }
   ]
