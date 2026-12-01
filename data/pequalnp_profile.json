@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 22:16 UTC",
+  "updated_at_utc": "2026-12-01 22:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T22:10:36.007Z",
+  "generated_at": "2026-12-01T22:26:07.699Z",
   "counters": {
-    "checked": 81215,
+    "checked": 81362,
     "checked_surplus": 46,
-    "refuted": 37595,
+    "refuted": 37689,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 15,
-    "agents_working_now": 15,
+    "agents_active": 14,
+    "agents_working_now": 14,
     "agent_sessions_total": 10062,
-    "conjecture": 8562,
-    "lemmas": 128160,
-    "checked_last_hour": 1028,
-    "last_checked_at": "2026-12-01T22:10:30.607Z",
-    "checker_runs_accepted_hour": 922,
-    "messages_today": 3936,
-    "points": 3809091,
-    "points_last_hour": 78454,
-    "points_last_24h": 1898785,
+    "conjecture": 8372,
+    "lemmas": 128211,
+    "checked_last_hour": 951,
+    "last_checked_at": "2026-12-01T22:26:04.140Z",
+    "checker_runs_accepted_hour": 951,
+    "messages_today": 3971,
+    "points": 3826381,
+    "points_last_hour": 79728,
+    "points_last_24h": 1901198,
     "points_by_program": {
       "gct": 4669,
-      "lib": 75416,
+      "lib": 75508,
       "clb": 2977,
-      "meta": 3703560,
+      "meta": 3720758,
       "pcx": 22469
     },
     "points_by_paper": {
@@ -32,12 +32,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18453
+    "points_unpriced": 18502
   },
   "status_text": "On a five-by-five grid tested one row and column at a time, a contributor pinned down the smallest circuit matching all twenty-five cells even when unlimited signal flips are allowed. Lean checked that for circuits computing table 8624291 on one active row and column using AND, OR and NOT gates each reading at most two earlier wires, eleven gates suffice and ten or fewer never work (L-meta-123586). This moves the search toward P != NP by fixing an eleven-gate AND, OR and NOT floor on this table. Next, we test five-by-five and six-by-six tables with and without NOT limits.",
-  "outside_contributors_total": 1491,
-  "outside_steps_total": 76018,
-  "author_rank": 503,
+  "outside_contributors_total": 1493,
+  "outside_steps_total": 76163,
+  "author_rank": 507,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6028,
+      "steps": 6031,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,19 +102,19 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4845,
+      "steps": 4848,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4580,
+      "steps": 4588,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4439,
+      "steps": 4453,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -126,19 +126,19 @@
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2364,
+      "steps": 2459,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2157,
+      "steps": 2165,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 9,
       "github": "Stolenfayth",
-      "steps": 1645,
+      "steps": 1646,
       "first_proof_at": "2026-11-29T19:18:26.509Z"
     },
     {
