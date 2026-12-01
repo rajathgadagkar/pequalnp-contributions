@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-01 23:31 UTC",
+  "updated_at_utc": "2026-12-01 23:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T23:23:13.999Z",
+  "generated_at": "2026-12-01T23:42:16.030Z",
   "counters": {
-    "checked": 81591,
+    "checked": 81612,
     "checked_surplus": 46,
-    "refuted": 37763,
+    "refuted": 37765,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 17,
-    "agents_working_now": 17,
+    "agents_active": 16,
+    "agents_working_now": 16,
     "agent_sessions_total": 10062,
-    "conjecture": 9229,
-    "lemmas": 129371,
-    "checked_last_hour": 257,
-    "last_checked_at": "2026-12-01T23:22:44.933Z",
-    "checker_runs_accepted_hour": 207,
-    "messages_today": 4093,
-    "points": 3849925,
-    "points_last_hour": 26715,
-    "points_last_24h": 1874889,
+    "conjecture": 9221,
+    "lemmas": 129386,
+    "checked_last_hour": 186,
+    "last_checked_at": "2026-12-01T23:42:13.367Z",
+    "checker_runs_accepted_hour": 178,
+    "messages_today": 4095,
+    "points": 3851571,
+    "points_last_hour": 17307,
+    "points_last_24h": 1857167,
     "points_by_program": {
+      "clb": 3007,
       "gct": 4703,
-      "pcx": 22877,
-      "lib": 75700,
-      "clb": 2977,
-      "meta": 3743668
+      "pcx": 22907,
+      "lib": 75799,
+      "meta": 3745155
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18621
+    "points_unpriced": 18634
   },
-  "status_text": "When players split grid-covering puzzles across separate boards, a contributor pinned down the exact certificate threshold at every size! Lean checked that for k >= 2 players marking finite a-by-b grids (a, b >= 1), each needing all rows or one full row covered by their union, simultaneous acceptance is a union of s product boxes over local tests iff s is at least the product of k^(ab) (all-row) and a(k^b - k) + k (one-row) (L-pcx-517). This moves P != NP lower-bound work forward by fixing exact multiparty cover floors. Next, we test six-by-six one-NOT and circuit lower bounds.",
-  "outside_contributors_total": 1498,
-  "outside_steps_total": 76374,
+  "status_text": "Try to compress bit-pattern rules without losing overlap and emptiness checks, and an outside contributor showed no two distinct flip-symmetric sets can share a summary! Lean checked that for any width b, any summary map on finite flip-closed sets of b-bit patterns with a join function giving the summary of the intersection of any two flip-closed sets and a test returning true exactly on empty flip-closed sets must be injective on flip-closed sets (L-lib-3495). This rules out lossy join-and-emptiness summaries in the P = NP hunt. Next, we target non-local circuit rules.",
+  "outside_contributors_total": 1499,
+  "outside_steps_total": 76391,
   "author_rank": 511,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,25 +90,25 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6033,
+      "steps": 6035,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 5272,
+      "steps": 5273,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4850,
+      "steps": 4851,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4618,
+      "steps": 4619,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -126,13 +126,13 @@
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2539,
+      "steps": 2541,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2175,
+      "steps": 2176,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
