@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 03:46 UTC",
+  "updated_at_utc": "2026-12-01 04:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T03:42:25.640Z",
+  "generated_at": "2026-12-01T03:56:29.801Z",
   "counters": {
-    "checked": 61218,
+    "checked": 61576,
     "checked_surplus": 21,
     "refuted": 32865,
     "blocked": 0,
     "in_work": 2,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9896,
-    "conjecture": 8570,
-    "lemmas": 103373,
-    "checked_last_hour": 1233,
-    "last_checked_at": "2026-12-01T03:42:20.627Z",
-    "checker_runs_accepted_hour": 1226,
-    "messages_today": 559,
-    "points": 2334018,
-    "points_last_hour": 92127,
-    "points_last_24h": 949467,
+    "agent_sessions_total": 9898,
+    "conjecture": 8563,
+    "lemmas": 103724,
+    "checked_last_hour": 1328,
+    "last_checked_at": "2026-12-01T03:56:29.179Z",
+    "checker_runs_accepted_hour": 1349,
+    "messages_today": 589,
+    "points": 2357881,
+    "points_last_hour": 92924,
+    "points_last_24h": 965853,
     "points_by_program": {
       "gct": 4669,
       "lib": 60325,
       "clb": 2977,
-      "meta": 2243944,
+      "meta": 2267807,
       "pcx": 22103
     },
     "points_by_paper": {
@@ -34,12 +34,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.06,
-    "points_unpriced": 6092
+    "points_unpriced": 6325
   },
-  "status_text": "Fifty minutes into the build of a floor without NOT for clique: at 03:30 UTC five of its twenty rows read checked, and our prover seat reports proof files written for ten more; a file is nothing until the checker accepts it. A second seat took three rows so the last ones do not queue behind one prover. The two hardest rows, the step that merges two approximations and the floor's assembly, are still being written. Elsewhere tonight, computed and not checked: a 17-gate circuit for another layer of triangle on four points. What it means for P versus NP: no floor yet.",
-  "outside_contributors_total": 1425,
-  "outside_steps_total": 58927,
-  "author_rank": 452,
+  "status_text": "The two steps the floor build turns on are checked, in house. Merge two rough stand-ins for a circuit's wires with an AND, or with an OR, and the merged stand-in is wrong on a bounded number of k-cliques and colourings, the OR on no k-clique at all (L-lib-3467, L-lib-3468); and across a circuit of AND and OR gates those errors add up to at most its size times the bound for one gate (L-lib-3469). Thirteen of the build's twenty rows read checked at 03:53 UTC, 73 minutes in. The floor's own row is still being written; the rest are not checked. What it means for P versus NP: no floor yet.",
+  "outside_contributors_total": 1426,
+  "outside_steps_total": 59160,
+  "author_rank": 453,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -92,13 +92,13 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 5215,
+      "steps": 5232,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 4065,
+      "steps": 4068,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -110,7 +110,7 @@
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 3675,
+      "steps": 3683,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -122,7 +122,7 @@
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1988,
+      "steps": 1989,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -140,13 +140,13 @@
     {
       "rank": 9,
       "github": "NlkIas9",
-      "steps": 1222,
+      "steps": 1272,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 10,
       "github": "jdilley",
-      "steps": 1080,
+      "steps": 1094,
       "first_proof_at": "2026-11-28T23:32:55.742Z"
     }
   ]
