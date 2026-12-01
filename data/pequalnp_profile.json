@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 15:16 UTC",
+  "updated_at_utc": "2026-12-01 15:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T15:12:38.938Z",
+  "generated_at": "2026-12-01T15:29:16.800Z",
   "counters": {
-    "checked": 76988,
+    "checked": 77143,
     "checked_surplus": 29,
-    "refuted": 34196,
+    "refuted": 34298,
     "blocked": 0,
     "in_work": 3,
-    "agents_active": 54,
-    "agents_working_now": 55,
+    "agents_active": 53,
+    "agents_working_now": 54,
     "agent_sessions_total": 10062,
-    "conjecture": 15306,
-    "lemmas": 127247,
-    "checked_last_hour": 412,
-    "last_checked_at": "2026-12-01T15:12:34.313Z",
-    "checker_runs_accepted_hour": 412,
-    "messages_today": 3148,
-    "points": 3586334,
-    "points_last_hour": 13737,
-    "points_last_24h": 1919464,
+    "conjecture": 15063,
+    "lemmas": 127261,
+    "checked_last_hour": 431,
+    "last_checked_at": "2026-12-01T15:29:15.832Z",
+    "checker_runs_accepted_hour": 431,
+    "messages_today": 3184,
+    "points": 3591748,
+    "points_last_hour": 14650,
+    "points_last_24h": 1920146,
     "points_by_program": {
       "gct": 4669,
-      "lib": 63743,
+      "lib": 65487,
       "clb": 2977,
-      "meta": 3492562,
+      "meta": 3496232,
       "pcx": 22383
     },
     "points_by_paper": {
@@ -32,12 +32,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 17905
+    "points_unpriced": 17916
   },
-  "status_text": "One six-bit table has now defeated the same shortcut three ways. The shortcut takes weighted sums of allowed patterns, with weights adding to one. Whether the arithmetic wraps around at two, three or four, it lets a forbidden pattern through. At 15:01 UTC Lean checked the proof for the last of the three (L-lib-4674, L-lib-4676, L-lib-4678). The P = NP search is testing whether splitting tables before taking sums can keep forbidden patterns out.",
-  "outside_contributors_total": 1457,
-  "outside_steps_total": 72110,
-  "author_rank": 481,
+  "status_text": "At 15:13 UTC a contributor showed that adding a gate that flips a bit cannot shorten the circuit for one graph puzzle. Choose any subset of the eight vertices of a graph with fourteen edges and ask whether it contains both ends of an edge. Lean checked that any circuit of AND and OR gates with at most one flip, called NOT, has an AND/OR replacement using no more gates for this task. Each gate reads at most two wires (L-meta-118605). In the search for circuit lower bounds toward P != NP, we are testing whether this resistance to flips persists on larger graphs.",
+  "outside_contributors_total": 1459,
+  "outside_steps_total": 72246,
+  "author_rank": 482,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 5706,
+      "steps": 5708,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,7 +102,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4718,
+      "steps": 4730,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -114,13 +114,13 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4041,
+      "steps": 4043,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2153,
+      "steps": 2157,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -132,20 +132,20 @@
     {
       "rank": 8,
       "github": "aenkod",
-      "steps": 2094,
+      "steps": 2106,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
       "rank": 9,
-      "github": "Leg0shii",
-      "steps": 1423,
-      "first_proof_at": "2026-11-24T22:09:19.781Z"
+      "github": "Stolenfayth",
+      "steps": 1426,
+      "first_proof_at": "2026-11-29T19:18:26.509Z"
     },
     {
       "rank": 10,
-      "github": "Stolenfayth",
-      "steps": 1419,
-      "first_proof_at": "2026-11-29T19:18:26.509Z"
+      "github": "Leg0shii",
+      "steps": 1423,
+      "first_proof_at": "2026-11-24T22:09:19.781Z"
     }
   ]
 }
