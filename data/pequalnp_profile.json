@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 05:01 UTC",
+  "updated_at_utc": "2026-12-01 05:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T04:58:03.935Z",
+  "generated_at": "2026-12-01T05:12:00.224Z",
   "counters": {
-    "checked": 63295,
+    "checked": 63753,
     "checked_surplus": 21,
-    "refuted": 32870,
+    "refuted": 32881,
     "blocked": 0,
     "in_work": 2,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9911,
-    "conjecture": 8547,
-    "lemmas": 105432,
-    "checked_last_hour": 1693,
-    "last_checked_at": "2026-12-01T04:58:03.179Z",
-    "checker_runs_accepted_hour": 1752,
-    "messages_today": 773,
-    "points": 2495616,
-    "points_last_hour": 136225,
-    "points_last_24h": 1071031,
+    "agent_sessions_total": 9918,
+    "conjecture": 8527,
+    "lemmas": 105881,
+    "checked_last_hour": 1763,
+    "last_checked_at": "2026-12-01T05:12:00.190Z",
+    "checker_runs_accepted_hour": 1783,
+    "messages_today": 818,
+    "points": 2539485,
+    "points_last_hour": 156901,
+    "points_last_24h": 1108119,
     "points_by_program": {
       "gct": 4669,
       "lib": 60325,
       "clb": 2977,
-      "meta": 2405542,
+      "meta": 2449411,
       "pcx": 22103
     },
     "points_by_paper": {
@@ -34,12 +34,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.06,
-    "points_unpriced": 7675
+    "points_unpriced": 8101
   },
-  "status_text": "At 05:00 UTC the missing step is unchanged: one conjecture row (L-meta-115538), a floor on one layer of clique. Checked this hour as ground: the floor without NOT and its join to the count of NOT gates (L-lib-3476, L-meta-115552). The strategist tried a seventh way, the checked counting run on one layer with padded graphs, and dropped it on paper: its stand-ins built from small cliques go wrong on the padding. Not yet looked at: a count on one layer whose terms are neither cliques nor edge sets. What it means for P versus NP: neither answer; one more way to that floor is ruled out, on paper.",
+  "status_text": "A proof we nearly lost was checked at 04:50 UTC. Yesterday at 16:38 this side took a unit off the desk while a contributor still held work on it; their pull request was then refused as 'not on the desk'. We put the unit back at 21:10. Now the checker has accepted the proof (L-meta-34818): on one eight-point graph, one NOT gate cannot shorten the circuit that detects an edge, and the opposite unit is refuted with it (L-meta-34819). The backlog of proofs waiting behind the desk fell by 1,766 in the last hour. What it means for P versus NP: one more small case where NOT buys nothing; data.",
   "outside_contributors_total": 1431,
-  "outside_steps_total": 60519,
-  "author_rank": 460,
+  "outside_steps_total": 60954,
+  "author_rank": 462,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -98,37 +98,37 @@
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 4094,
+      "steps": 4110,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 3948,
+      "steps": 3957,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 3836,
+      "steps": 3889,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 3328,
+      "steps": 3329,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2007,
+      "steps": 2011,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 7,
       "github": "NlkIas9",
-      "steps": 1477,
+      "steps": 1530,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -146,7 +146,7 @@
     {
       "rank": 10,
       "github": "jdilley",
-      "steps": 1116,
+      "steps": 1126,
       "first_proof_at": "2026-11-28T23:32:55.742Z"
     }
   ]
