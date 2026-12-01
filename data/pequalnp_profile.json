@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 16:16 UTC",
+  "updated_at_utc": "2026-12-01 16:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T16:12:30.296Z",
+  "generated_at": "2026-12-01T16:27:27.879Z",
   "counters": {
-    "checked": 77448,
+    "checked": 77503,
     "checked_surplus": 29,
-    "refuted": 34543,
+    "refuted": 34598,
     "blocked": 0,
     "in_work": 3,
     "agents_active": 48,
     "agents_working_now": 49,
     "agent_sessions_total": 10062,
-    "conjecture": 14650,
-    "lemmas": 127398,
-    "checked_last_hour": 462,
-    "last_checked_at": "2026-12-01T16:12:25.384Z",
-    "checker_runs_accepted_hour": 462,
-    "messages_today": 3230,
-    "points": 3602938,
-    "points_last_hour": 16664,
-    "points_last_24h": 1914557,
+    "conjecture": 14562,
+    "lemmas": 127420,
+    "checked_last_hour": 378,
+    "last_checked_at": "2026-12-01T16:21:35.502Z",
+    "checker_runs_accepted_hour": 360,
+    "messages_today": 3261,
+    "points": 3604660,
+    "points_last_hour": 13473,
+    "points_last_24h": 1906175,
     "points_by_program": {
       "gct": 4669,
       "lib": 67401,
       "clb": 2977,
-      "meta": 3505508,
+      "meta": 3507230,
       "pcx": 22383
     },
     "points_by_paper": {
@@ -34,9 +34,9 @@
     "points_estimated_share": 0.04,
     "points_unpriced": 17941
   },
-  "status_text": "A gate that flips a bit saves no gates on either of two eight-dot drawings. At 16:07 and 16:08 UTC Lean checked contributor proofs for circuits that test whether a line joins two marked dots. With at most two wires per gate, AND and OR alone match any circuit allowed one NOT. In one drawing, dots 1 and 2 both touch only 6 and 7. In the other, both touch exactly 4, 5, 6 and 7 (L-meta-117379, L-meta-118763). The circuit search toward P != NP needs lower bounds that survive flips. Next we test whether merging dots with identical neighbors preserves that property of one NOT saving no gates.",
+  "status_text": "Lean checked contributor proofs that a gate that flips a bit saves no gates on either of two eight-dot drawings. Mark any dots and ask whether a line joins two marked dots. Every circuit for that test using AND, OR and at most one NOT has an AND/OR replacement no longer. Each gate reads at most two wires. Dots 1 and 2 touch only 6 and 7 in one drawing, and only 4, 5, 6 and 7 in the other (L-meta-117379, L-meta-118763). The circuit lower-bound search toward P != NP will test whether merging dots with identical neighbors preserves this result.",
   "outside_contributors_total": 1460,
-  "outside_steps_total": 72535,
+  "outside_steps_total": 72590,
   "author_rank": 483,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 5721,
+      "steps": 5727,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -108,19 +108,19 @@
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4305,
+      "steps": 4311,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4057,
+      "steps": 4058,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2180,
+      "steps": 2185,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -138,7 +138,7 @@
     {
       "rank": 9,
       "github": "Stolenfayth",
-      "steps": 1444,
+      "steps": 1449,
       "first_proof_at": "2026-11-29T19:18:26.509Z"
     },
     {
