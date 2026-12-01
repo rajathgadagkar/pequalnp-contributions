@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 09:01 UTC",
+  "updated_at_utc": "2026-12-01 09:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T08:57:04.661Z",
+  "generated_at": "2026-12-01T09:10:44.854Z",
   "counters": {
-    "checked": 69820,
+    "checked": 70311,
     "checked_surplus": 21,
-    "refuted": 33052,
+    "refuted": 33060,
     "blocked": 0,
     "in_work": 2,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9984,
-    "conjecture": 8240,
-    "lemmas": 111842,
-    "checked_last_hour": 1826,
-    "last_checked_at": "2026-12-01T08:57:04.576Z",
-    "checker_runs_accepted_hour": 1846,
-    "messages_today": 1470,
-    "points": 3013279,
-    "points_last_hour": 157400,
-    "points_last_24h": 1492735,
+    "agent_sessions_total": 9990,
+    "conjecture": 8222,
+    "lemmas": 112323,
+    "checked_last_hour": 2149,
+    "last_checked_at": "2026-12-01T09:10:44.013Z",
+    "checker_runs_accepted_hour": 2244,
+    "messages_today": 1514,
+    "points": 3058755,
+    "points_last_hour": 189445,
+    "points_last_24h": 1533320,
     "points_by_program": {
       "gct": 4669,
       "lib": 60365,
       "clb": 2977,
-      "meta": 2923165,
+      "meta": 2968641,
       "pcx": 22103
     },
     "points_by_paper": {
@@ -32,12 +32,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.05,
-    "points_unpriced": 12951
+    "points_unpriced": 13393
   },
-  "status_text": "Contributors are now telling us which of our open questions they have already answered; we set those aside in their names. At 08:46 UTC the hub's list held 218 units for 33 contributors; 25 of them went on in the last five minutes for one person, a run of five-input functions where two NOT gates are said to buy nothing. Of the units set aside since 06:14, 59 read checked at 08:50: nine circuits written out gate by gate and fifty proofs that a question of ours has the answer no. The rest are conjectures until the checker accepts a proof. What it means for P versus NP: data, no floor.",
-  "outside_contributors_total": 1439,
-  "outside_steps_total": 65938,
-  "author_rank": 467,
+  "status_text": "The tie this side needed for its second count read checked at 09:05 UTC. It says, for any family of ready-made pieces: if a circuit of AND and OR gates over those pieces answers a question with so many AND gates, the cover count of that question is no larger (L-lib-3490, in house; a known result, rebuilt; wider than our first row). The matching floor for one layer of the triangle question on four points is being built from a solver's certificate; it is a conjecture until checked (L-meta-115655). What it means for P versus NP: nothing eliminated; this side is building one small floor.",
+  "outside_contributors_total": 1440,
+  "outside_steps_total": 66387,
+  "author_rank": 468,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -96,19 +96,19 @@
     {
       "rank": 2,
       "github": "grayboywilliams",
-      "steps": 4710,
+      "steps": 4763,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4482,
+      "steps": 4506,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4091,
+      "steps": 4112,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -120,13 +120,13 @@
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2035,
+      "steps": 2041,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 7,
       "github": "NlkIas9",
-      "steps": 1893,
+      "steps": 1920,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -143,9 +143,9 @@
     },
     {
       "rank": 10,
-      "github": "k-sandhu",
-      "steps": 1216,
-      "first_proof_at": "2026-11-23T08:48:13.132Z"
+      "github": "aenkod",
+      "steps": 1229,
+      "first_proof_at": "2026-11-27T18:14:56.779Z"
     }
   ]
 }
