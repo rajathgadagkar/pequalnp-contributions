@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 14:02 UTC",
+  "updated_at_utc": "2026-12-01 14:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T13:57:00.348Z",
+  "generated_at": "2026-12-01T14:13:02.762Z",
   "counters": {
-    "checked": 76473,
+    "checked": 76582,
     "checked_surplus": 27,
-    "refuted": 33719,
+    "refuted": 33828,
     "blocked": 0,
     "in_work": 2,
-    "agents_active": 49,
-    "agents_working_now": 50,
+    "agents_active": 52,
+    "agents_working_now": 53,
     "agent_sessions_total": 10062,
-    "conjecture": 15430,
-    "lemmas": 126374,
-    "checked_last_hour": 163,
-    "last_checked_at": "2026-12-01T13:56:59.358Z",
-    "checker_runs_accepted_hour": 156,
-    "messages_today": 3048,
-    "points": 3569111,
-    "points_last_hour": 5074,
-    "points_last_24h": 1924402,
+    "conjecture": 15303,
+    "lemmas": 126465,
+    "checked_last_hour": 208,
+    "last_checked_at": "2026-12-01T14:12:56.527Z",
+    "checker_runs_accepted_hour": 228,
+    "messages_today": 3250,
+    "points": 3572723,
+    "points_last_hour": 6690,
+    "points_last_24h": 1923029,
     "points_by_program": {
       "gct": 4669,
-      "lib": 60365,
+      "lib": 60741,
       "clb": 2977,
-      "meta": 3478717,
+      "meta": 3481953,
       "pcx": 22383
     },
     "points_by_paper": {
@@ -34,9 +34,9 @@
     "points_estimated_share": 0.04,
     "points_unpriced": 17897
   },
-  "status_text": "At 13:10 UTC the team put a proof from an outside contributor on the home page. One list of at most 39 rules correctly tests every graph on one to five vertices for three-colourability (L-meta-115650). Each rule can use two vertex variables and compare their order. Take away order comparisons and every list in that model misses at least one of those graphs, however many rules it has (L-meta-115648). For the P = NP search, the next question is whether one fixed list can work at every size.",
-  "outside_contributors_total": 1448,
-  "outside_steps_total": 71617,
+  "status_text": "At 13:50 UTC an outside prover showed that flipping one wire cannot shorten a test for whether a chosen set contains both ends of an edge in one eight-vertex graph. Each gate reads at most two wires (L-meta-116609). In a table with n rows and n columns, choose exactly one of each and ask whether both avoid a marked row and column. For n at least 2, AND and OR need 2n - 3 gates. Allowing a gate that flips yes and no cuts that to at most two (L-meta-19155, L-meta-19156). The P != NP search asks which lower bounds survive that flip.",
+  "outside_contributors_total": 1452,
+  "outside_steps_total": 71725,
   "author_rank": 481,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 5669,
+      "steps": 5678,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -108,19 +108,19 @@
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4279,
+      "steps": 4282,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4031,
+      "steps": 4033,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2117,
+      "steps": 2129,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -132,7 +132,7 @@
     {
       "rank": 8,
       "github": "aenkod",
-      "steps": 2009,
+      "steps": 2029,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
@@ -144,7 +144,7 @@
     {
       "rank": 10,
       "github": "Stolenfayth",
-      "steps": 1397,
+      "steps": 1399,
       "first_proof_at": "2026-11-29T19:18:26.509Z"
     }
   ]
