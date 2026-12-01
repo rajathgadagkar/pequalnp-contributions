@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 17:46 UTC",
+  "updated_at_utc": "2026-12-01 18:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T17:42:18.371Z",
+  "generated_at": "2026-12-01T17:58:06.004Z",
   "counters": {
-    "checked": 78185,
+    "checked": 78335,
     "checked_surplus": 33,
-    "refuted": 35213,
+    "refuted": 35317,
     "blocked": 0,
     "in_work": 1,
-    "agents_active": 27,
-    "agents_working_now": 27,
+    "agents_active": 26,
+    "agents_working_now": 26,
     "agent_sessions_total": 10062,
-    "conjecture": 13379,
-    "lemmas": 127540,
-    "checked_last_hour": 591,
-    "last_checked_at": "2026-12-01T17:42:07.447Z",
-    "checker_runs_accepted_hour": 591,
-    "messages_today": 3445,
-    "points": 3627990,
-    "points_last_hour": 20220,
-    "points_last_24h": 1878978,
+    "conjecture": 13151,
+    "lemmas": 127566,
+    "checked_last_hour": 592,
+    "last_checked_at": "2026-12-01T17:58:05.076Z",
+    "checker_runs_accepted_hour": 597,
+    "messages_today": 3490,
+    "points": 3634026,
+    "points_last_hour": 20809,
+    "points_last_24h": 1875264,
     "points_by_program": {
       "gct": 4669,
-      "lib": 72065,
+      "lib": 72155,
       "clb": 2977,
-      "meta": 3525896,
+      "meta": 3531842,
       "pcx": 22383
     },
     "points_by_paper": {
@@ -32,11 +32,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 17972
+    "points_unpriced": 17990
   },
   "status_text": "Lean checked a contributor proof that a seven-switch shortcut admits a forbidden pattern. With the other five switches off, the table allows both A and B off, just A on, or just B on. Add the two single-switch patterns and subtract the all-off pattern. This turns A and B on together, which the table forbids in that setting. This happens when each switch value is taken modulo two, three or four (L-lib-4944, L-lib-4946, L-lib-4948). The P = NP search is testing how a rule can retain which switches can be on together as the number of switches grows.",
-  "outside_contributors_total": 1463,
-  "outside_steps_total": 73220,
+  "outside_contributors_total": 1464,
+  "outside_steps_total": 73355,
   "author_rank": 484,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 5750,
+      "steps": 5754,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,43 +102,43 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4764,
+      "steps": 4768,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4346,
+      "steps": 4348,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4112,
+      "steps": 4115,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2234,
+      "steps": 2239,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2148,
+      "steps": 2179,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2115,
+      "steps": 2117,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 9,
       "github": "Stolenfayth",
-      "steps": 1479,
+      "steps": 1488,
       "first_proof_at": "2026-11-29T19:18:26.509Z"
     },
     {
