@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 21:16 UTC",
+  "updated_at_utc": "2026-12-01 21:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T21:12:53.937Z",
+  "generated_at": "2026-12-01T21:28:45.086Z",
   "counters": {
-    "checked": 80307,
+    "checked": 80411,
     "checked_surplus": 46,
-    "refuted": 36955,
+    "refuted": 36999,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 17,
-    "agents_working_now": 17,
+    "agents_active": 16,
+    "agents_working_now": 16,
     "agent_sessions_total": 10062,
-    "conjecture": 9881,
-    "lemmas": 127931,
-    "checked_last_hour": 1401,
-    "last_checked_at": "2026-12-01T21:12:53.845Z",
-    "checker_runs_accepted_hour": 1408,
-    "messages_today": 3794,
-    "points": 3735176,
-    "points_last_hour": 68788,
-    "points_last_24h": 1867717,
+    "conjecture": 9789,
+    "lemmas": 127987,
+    "checked_last_hour": 1345,
+    "last_checked_at": "2026-12-01T21:23:07.194Z",
+    "checker_runs_accepted_hour": 1345,
+    "messages_today": 3819,
+    "points": 3746653,
+    "points_last_hour": 69129,
+    "points_last_24h": 1873811,
     "points_by_program": {
       "gct": 4669,
-      "lib": 74882,
+      "lib": 74945,
       "clb": 2977,
-      "meta": 3630265,
+      "meta": 3641679,
       "pcx": 22383
     },
     "points_by_paper": {
@@ -32,12 +32,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18254
+    "points_unpriced": 18296
   },
-  "status_text": "On an eight-dot network with sixteen links, a contributor showed that allowing one signal flip anywhere cannot shorten the test for whether any link has both ends lit. Lean checked that every AND, OR and NOT circuit computing this eight-input edge test with at most one NOT gate and at most two wires per gate has an AND/OR replacement no longer than it (L-meta-122160, refuting L-meta-122161). This moves the search toward P != NP by ruling out single-NOT savings on this graph. Next, we test linear-excess clique circuits and six-by-six tables with one NOT gate.",
-  "outside_contributors_total": 1474,
-  "outside_steps_total": 75236,
-  "author_rank": 489,
+  "status_text": "On a six-by-six grid tested one row and one column at a time, a contributor pinned down the smallest circuit matching all thirty-six cells without signal flips. Lean checked that for circuits computing table 5028854275 on one active row and column using only AND and OR gates each reading at most two earlier wires, fourteen gates suffice and thirteen or fewer never work (L-meta-124203). This moves the search toward P != NP by fixing a fourteen-gate AND/OR floor on this table. Next, we test whether adding one NOT gate lowers this six-by-six table below fourteen gates.",
+  "outside_contributors_total": 1475,
+  "outside_steps_total": 75326,
+  "author_rank": 491,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 5968,
+      "steps": 5977,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,43 +102,43 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4822,
+      "steps": 4824,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4496,
+      "steps": 4504,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4197,
+      "steps": 4214,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2599,
+      "steps": 2610,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2264,
+      "steps": 2268,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2134,
+      "steps": 2137,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 9,
       "github": "Stolenfayth",
-      "steps": 1636,
+      "steps": 1638,
       "first_proof_at": "2026-11-29T19:18:26.509Z"
     },
     {
