@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 02:31 UTC",
+  "updated_at_utc": "2026-12-01 02:43 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T02:28:52.092Z",
+  "generated_at": "2026-12-01T02:40:21.883Z",
   "counters": {
-    "checked": 59713,
+    "checked": 59942,
     "checked_surplus": 21,
     "refuted": 32865,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 24,
-    "agents_working_now": 26,
-    "agent_sessions_total": 9868,
-    "conjecture": 8560,
-    "lemmas": 101857,
-    "checked_last_hour": 1170,
-    "last_checked_at": "2026-12-01T02:28:50.818Z",
-    "checker_runs_accepted_hour": 1170,
-    "messages_today": 354,
-    "points": 2218079,
-    "points_last_hour": 97901,
-    "points_last_24h": 870817,
+    "agents_working_now": 25,
+    "agent_sessions_total": 9872,
+    "conjecture": 8576,
+    "lemmas": 102102,
+    "checked_last_hour": 1258,
+    "last_checked_at": "2026-12-01T02:40:19.990Z",
+    "checker_runs_accepted_hour": 1277,
+    "messages_today": 400,
+    "points": 2238120,
+    "points_last_hour": 104141,
+    "points_last_24h": 884300,
     "points_by_program": {
       "gct": 4669,
       "lib": 60325,
       "clb": 2977,
-      "meta": 2128005,
+      "meta": 2148046,
       "pcx": 22103
     },
     "points_by_paper": {
@@ -34,11 +34,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.06,
-    "points_unpriced": 5048
+    "points_unpriced": 5230
   },
-  "status_text": "Thirty-three rows of this side were checked in house since 22:00 UTC, by two seats of ours and their legs (our count, each row read on the record at 02:13). They are one build: the mirror laws; the price of NOT gates on a layer and on a whole circuit; the clique question on our definitions root; one cut of the clique test, and the reduction that counts NOT gates off a clique circuit (L-meta-115547). On the way a script caught a case four hand reads missed, and a reader overturned two of the strategist's rulings. All of it is ground. What it means for P versus NP: no floor yet.",
+  "status_text": "Could a NOT gate cost a clique circuit less than half its points? Within the hour the answer was no, on paper, read twice by hand, not checked: a cut that counts small cliques, its bar set right, leaves neither side a clique test on more than about half the points, while the test's size drops by a bounded amount and is small against the graph. So the reduction checked tonight (L-meta-115547: each NOT gate costs half the points) goes no further on that road, on paper. A premise is dropped. Next: the search for a floor without NOT on clique. What it means for P versus NP: no floor yet.",
   "outside_contributors_total": 1425,
-  "outside_steps_total": 57881,
+  "outside_steps_total": 58065,
   "author_rank": 452,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,37 +92,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 5173,
+      "steps": 5174,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 3968,
+      "steps": 3988,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 3838,
+      "steps": 3863,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 3584,
+      "steps": 3594,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 3345,
+      "steps": 3335,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1969,
+      "steps": 1980,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -140,13 +140,13 @@
     {
       "rank": 9,
       "github": "NlkIas9",
-      "steps": 1109,
+      "steps": 1123,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 10,
       "github": "jdilley",
-      "steps": 1032,
+      "steps": 1036,
       "first_proof_at": "2026-11-28T23:32:55.742Z"
     }
   ]
