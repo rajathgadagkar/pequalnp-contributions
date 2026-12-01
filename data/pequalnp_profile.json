@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 14:46 UTC",
+  "updated_at_utc": "2026-12-01 15:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T14:42:27.794Z",
+  "generated_at": "2026-12-01T14:57:49.377Z",
   "counters": {
-    "checked": 76807,
-    "checked_surplus": 28,
-    "refuted": 34037,
+    "checked": 76894,
+    "checked_surplus": 29,
+    "refuted": 34112,
     "blocked": 0,
     "in_work": 2,
-    "agents_active": 52,
-    "agents_working_now": 53,
+    "agents_active": 54,
+    "agents_working_now": 55,
     "agent_sessions_total": 10062,
-    "conjecture": 15352,
-    "lemmas": 126950,
-    "checked_last_hour": 371,
-    "last_checked_at": "2026-12-01T14:42:25.973Z",
-    "checker_runs_accepted_hour": 375,
-    "messages_today": 3146,
-    "points": 3580423,
-    "points_last_hour": 12436,
-    "points_last_24h": 1923436,
+    "conjecture": 15469,
+    "lemmas": 127231,
+    "checked_last_hour": 418,
+    "last_checked_at": "2026-12-01T14:57:38.999Z",
+    "checker_runs_accepted_hour": 418,
+    "messages_today": 3122,
+    "points": 3583399,
+    "points_last_hour": 14132,
+    "points_last_24h": 1922671,
     "points_by_program": {
       "gct": 4669,
-      "lib": 62285,
+      "lib": 62758,
       "clb": 2977,
-      "meta": 3488109,
+      "meta": 3490612,
       "pcx": 22383
     },
     "points_by_paper": {
@@ -34,9 +34,9 @@
     "points_estimated_share": 0.04,
     "points_unpriced": 17905
   },
-  "status_text": "By 14:36 UTC proofs checked in Lean had tested a shortcut on 59 tables of allowed bit patterns. In eight cases, taking modular arithmetic combinations of the allowed patterns preserved the table exactly. In 51, it also admitted forbidden patterns. One six-bit table shows how the shortcut can fail (L-lib-4684). For the P = NP search, the next question is whether a fast colouring algorithm can tell when this shortcut is exact and keep the missing restrictions when it is not.",
-  "outside_contributors_total": 1455,
-  "outside_steps_total": 71939,
+  "status_text": "Pick one row and one column in a five-by-five table and ask whether their cell is marked. At 14:49 UTC, two Lean-checked results were matched for the same table. With AND and OR alone, eight gates cannot do it. When NOT gates can flip answers, eight gates suffice. Each gate reads at most two earlier wires (L-meta-64681, L-meta-120034). The P != NP search needs a family that takes more than polynomially many gates even when such flips are allowed.",
+  "outside_contributors_total": 1456,
+  "outside_steps_total": 72022,
   "author_rank": 481,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 5703,
+      "steps": 5705,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,37 +102,37 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4713,
+      "steps": 4715,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4291,
+      "steps": 4293,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4037,
+      "steps": 4041,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2149,
+      "steps": 2151,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 7,
       "github": "NlkIas9",
-      "steps": 2105,
+      "steps": 2107,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 8,
       "github": "aenkod",
-      "steps": 2059,
+      "steps": 2075,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
@@ -144,7 +144,7 @@
     {
       "rank": 10,
       "github": "Stolenfayth",
-      "steps": 1416,
+      "steps": 1419,
       "first_proof_at": "2026-11-29T19:18:26.509Z"
     }
   ]
