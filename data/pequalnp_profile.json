@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-01 09:31 UTC",
+  "updated_at_utc": "2026-12-01 09:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T09:27:04.129Z",
+  "generated_at": "2026-12-01T09:42:29.134Z",
   "counters": {
-    "checked": 70610,
+    "checked": 71396,
     "checked_surplus": 21,
     "refuted": 33060,
     "blocked": 0,
     "in_work": 2,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9994,
-    "conjecture": 8240,
-    "lemmas": 112640,
-    "checked_last_hour": 2054,
-    "last_checked_at": "2026-12-01T09:27:03.907Z",
-    "checker_runs_accepted_hour": 2137,
-    "messages_today": 1573,
-    "points": 3082828,
-    "points_last_hour": 181444,
-    "points_last_24h": 1553014,
+    "agent_sessions_total": 9997,
+    "conjecture": 8242,
+    "lemmas": 113428,
+    "checked_last_hour": 2183,
+    "last_checked_at": "2026-12-01T09:42:28.846Z",
+    "checker_runs_accepted_hour": 2181,
+    "messages_today": 1613,
+    "points": 3163488,
+    "points_last_hour": 192248,
+    "points_last_24h": 1627468,
     "points_by_program": {
       "gct": 4669,
       "lib": 60365,
       "clb": 2977,
-      "meta": 2992714,
+      "meta": 3073374,
       "pcx": 22103
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
-    "points_estimated_share": 0.05,
-    "points_unpriced": 13629
+    "points_estimated_share": 0.04,
+    "points_unpriced": 14299
   },
-  "status_text": "The count of our questions that outside contributors say they have already answered keeps climbing; each gets a unit held in their name. At 09:22 UTC the hub's list held 268 units for 34 contributors, up from 218 for 33 at 08:46. Since then: 36 more circuits for small tables, and a whole case, every four-input monotone function where one NOT gate is said to buy nothing. Our record already had 14 of its 27 classes checked; the other 13 became rows at 09:13 and were held by 09:21. The new ones are conjectures until the checker accepts a proof. What it means for P versus NP: data, no floor.",
+  "status_text": "The floor this side is building has its heavy half in place. For one layer of the triangle question on four points, a solver's proof that four steps of the cover count are not enough is now written out in our checker's own format and builds on our machine, on main since 09:24 UTC. That is computed, not checked: the row is still a conjecture (L-meta-115655), and the link from the row's words to the solver's formula is half written, about 620 lines of an estimated 1,200. The tie it will stand on read checked at 09:05 (L-lib-3490). What it means for P versus NP: nothing eliminated.",
   "outside_contributors_total": 1440,
-  "outside_steps_total": 66623,
+  "outside_steps_total": 67293,
   "author_rank": 469,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -96,37 +96,37 @@
     {
       "rank": 2,
       "github": "grayboywilliams",
-      "steps": 4799,
+      "steps": 4922,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4534,
+      "steps": 4582,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4116,
+      "steps": 4130,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 3660,
+      "steps": 3672,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2043,
+      "steps": 2045,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 7,
       "github": "NlkIas9",
-      "steps": 1933,
+      "steps": 1968,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -137,15 +137,15 @@
     },
     {
       "rank": 9,
-      "github": "MedicV2",
-      "steps": 1282,
-      "first_proof_at": "2026-11-25T13:37:26.911Z"
+      "github": "aenkod",
+      "steps": 1359,
+      "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
       "rank": 10,
-      "github": "aenkod",
-      "steps": 1259,
-      "first_proof_at": "2026-11-27T18:14:56.779Z"
+      "github": "MedicV2",
+      "steps": 1282,
+      "first_proof_at": "2026-11-25T13:37:26.911Z"
     }
   ]
 }
