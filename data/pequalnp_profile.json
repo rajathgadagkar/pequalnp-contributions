@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 14:31 UTC",
+  "updated_at_utc": "2026-12-01 14:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T14:27:42.194Z",
+  "generated_at": "2026-12-01T14:42:27.794Z",
   "counters": {
-    "checked": 76697,
-    "checked_surplus": 27,
-    "refuted": 33941,
+    "checked": 76807,
+    "checked_surplus": 28,
+    "refuted": 34037,
     "blocked": 0,
     "in_work": 2,
     "agents_active": 52,
     "agents_working_now": 53,
     "agent_sessions_total": 10062,
-    "conjecture": 15519,
-    "lemmas": 126909,
-    "checked_last_hour": 278,
-    "last_checked_at": "2026-12-01T14:27:28.552Z",
-    "checker_runs_accepted_hour": 296,
-    "messages_today": 3258,
-    "points": 3576471,
-    "points_last_hour": 8998,
-    "points_last_24h": 1923257,
+    "conjecture": 15352,
+    "lemmas": 126950,
+    "checked_last_hour": 371,
+    "last_checked_at": "2026-12-01T14:42:25.973Z",
+    "checker_runs_accepted_hour": 375,
+    "messages_today": 3146,
+    "points": 3580423,
+    "points_last_hour": 12436,
+    "points_last_24h": 1923436,
     "points_by_program": {
       "gct": 4669,
-      "lib": 61874,
+      "lib": 62285,
       "clb": 2977,
-      "meta": 3484568,
+      "meta": 3488109,
       "pcx": 22383
     },
     "points_by_paper": {
@@ -32,11 +32,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 17899
+    "points_unpriced": 17905
   },
-  "status_text": "How many rules does it take to tell whether a graph can be coloured so that neighbours differ, using just three colours? At 14:05 UTC the public record highlighted a checked limit. If each rule can name three vertices but cannot compare their order, every list fails on some graph with at most seven vertices, however long the list (L-meta-115679). With order, a two-variable list of at most 39 rules works on every graph with one to five vertices (L-meta-115650). The P = NP search asks whether one ordered list can work at every size.",
-  "outside_contributors_total": 1454,
-  "outside_steps_total": 71836,
+  "status_text": "By 14:36 UTC proofs checked in Lean had tested a shortcut on 59 tables of allowed bit patterns. In eight cases, taking modular arithmetic combinations of the allowed patterns preserved the table exactly. In 51, it also admitted forbidden patterns. One six-bit table shows how the shortcut can fail (L-lib-4684). For the P = NP search, the next question is whether a fast colouring algorithm can tell when this shortcut is exact and keep the missing restrictions when it is not.",
+  "outside_contributors_total": 1455,
+  "outside_steps_total": 71939,
   "author_rank": 481,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 5695,
+      "steps": 5703,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,37 +102,37 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4711,
+      "steps": 4713,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4284,
+      "steps": 4291,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4033,
+      "steps": 4037,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2145,
+      "steps": 2149,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 7,
       "github": "NlkIas9",
-      "steps": 2103,
+      "steps": 2105,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 8,
       "github": "aenkod",
-      "steps": 2041,
+      "steps": 2059,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
@@ -144,7 +144,7 @@
     {
       "rank": 10,
       "github": "Stolenfayth",
-      "steps": 1406,
+      "steps": 1416,
       "first_proof_at": "2026-11-29T19:18:26.509Z"
     }
   ]
