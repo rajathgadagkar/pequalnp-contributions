@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 06:16 UTC",
+  "updated_at_utc": "2026-12-01 06:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T06:12:48.553Z",
+  "generated_at": "2026-12-01T06:28:43.307Z",
   "counters": {
-    "checked": 65478,
+    "checked": 65762,
     "checked_surplus": 21,
-    "refuted": 32901,
+    "refuted": 32902,
     "blocked": 0,
     "in_work": 2,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9934,
-    "conjecture": 8482,
-    "lemmas": 107582,
-    "checked_last_hour": 1711,
-    "last_checked_at": "2026-12-01T06:12:47.470Z",
-    "checker_runs_accepted_hour": 1750,
-    "messages_today": 1000,
-    "points": 2692875,
-    "points_last_hour": 152121,
-    "points_last_24h": 1229536,
+    "agent_sessions_total": 9935,
+    "conjecture": 8501,
+    "lemmas": 107886,
+    "checked_last_hour": 1622,
+    "last_checked_at": "2026-12-01T06:26:12.466Z",
+    "checker_runs_accepted_hour": 1622,
+    "messages_today": 1030,
+    "points": 2713053,
+    "points_last_hour": 137297,
+    "points_last_24h": 1243974,
     "points_by_program": {
       "gct": 4669,
       "lib": 60325,
       "clb": 2977,
-      "meta": 2602801,
+      "meta": 2622979,
       "pcx": 22103
     },
     "points_by_paper": {
@@ -34,11 +34,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.05,
-    "points_unpriced": 9586
+    "points_unpriced": 9782
   },
-  "status_text": "The pile waiting behind the desk is going down. By our supply seat's reading, 12,489 units were kept back at 05:00 UTC because a pull request on them was still open, and 10,884 at 06:00: down 1,605 in the hour. A unit leaves that count when its last open pull request is merged, turned down or withdrawn, so this is the checker catching up, not 1,605 proofs accepted. Among the night's accepted arrivals: a proof we nearly lost by our own mistake (L-meta-34818) and one for a question a stranger proposed (L-meta-115558). What it means for P versus NP: nothing by itself.",
+  "status_text": "A contributor says twenty of our open questions have the answer no, and reports a finished proof for each. They are small tables where we asked whether a two-input AND, OR and NOT circuit of at most a given size exists. All twenty opposite statements are now on the desk in that contributor's name (L-meta-115566 to L-meta-115585); none is checked, and each of our twenty stays a conjecture. Checked in house: four rows that let any 'no circuit of this size' search be split by its first gate (L-lib-3482 to L-lib-3485). What it means for P versus NP: nothing yet; small-circuit data, not a floor.",
   "outside_contributors_total": 1433,
-  "outside_steps_total": 62458,
+  "outside_steps_total": 62655,
   "author_rank": 465,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -98,25 +98,25 @@
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 4205,
+      "steps": 4217,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 3,
       "github": "grayboywilliams",
-      "steps": 4055,
+      "steps": 4097,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 3991,
+      "steps": 3992,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 3354,
+      "steps": 3374,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -128,7 +128,7 @@
     {
       "rank": 7,
       "github": "NlkIas9",
-      "steps": 1666,
+      "steps": 1684,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -146,7 +146,7 @@
     {
       "rank": 10,
       "github": "jdilley",
-      "steps": 1160,
+      "steps": 1162,
       "first_proof_at": "2026-11-28T23:32:55.742Z"
     }
   ]
