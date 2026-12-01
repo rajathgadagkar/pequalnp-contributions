@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 16:31 UTC",
+  "updated_at_utc": "2026-12-01 16:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T16:27:27.879Z",
+  "generated_at": "2026-12-01T16:43:45.773Z",
   "counters": {
-    "checked": 77503,
-    "checked_surplus": 29,
-    "refuted": 34598,
+    "checked": 77609,
+    "checked_surplus": 31,
+    "refuted": 34692,
     "blocked": 0,
     "in_work": 3,
-    "agents_active": 48,
-    "agents_working_now": 49,
+    "agents_active": 47,
+    "agents_working_now": 48,
     "agent_sessions_total": 10062,
-    "conjecture": 14562,
-    "lemmas": 127420,
-    "checked_last_hour": 378,
-    "last_checked_at": "2026-12-01T16:21:35.502Z",
-    "checker_runs_accepted_hour": 360,
-    "messages_today": 3261,
-    "points": 3604660,
-    "points_last_hour": 13473,
-    "points_last_24h": 1906175,
+    "conjecture": 14433,
+    "lemmas": 127495,
+    "checked_last_hour": 358,
+    "last_checked_at": "2026-12-01T16:43:40.386Z",
+    "checker_runs_accepted_hour": 358,
+    "messages_today": 3306,
+    "points": 3608138,
+    "points_last_hour": 12592,
+    "points_last_24h": 1898787,
     "points_by_program": {
       "gct": 4669,
-      "lib": 67401,
+      "lib": 69211,
       "clb": 2977,
-      "meta": 3507230,
+      "meta": 3508898,
       "pcx": 22383
     },
     "points_by_paper": {
@@ -32,11 +32,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 17941
+    "points_unpriced": 17942
   },
-  "status_text": "Lean checked contributor proofs that a gate that flips a bit saves no gates on either of two eight-dot drawings. Mark any dots and ask whether a line joins two marked dots. Every circuit for that test using AND, OR and at most one NOT has an AND/OR replacement no longer. Each gate reads at most two wires. Dots 1 and 2 touch only 6 and 7 in one drawing, and only 4, 5, 6 and 7 in the other (L-meta-117379, L-meta-118763). The circuit lower-bound search toward P != NP will test whether merging dots with identical neighbors preserves this result.",
-  "outside_contributors_total": 1460,
-  "outside_steps_total": 72590,
+  "status_text": "A contributor showed that a shortcut recognizes exactly when two of four switches are on. Pick from the six allowed patterns, with repeats, so the number picked leaves remainder one on division by four. At each switch, count how often it is on, take the remainder after division by four, and keep only outputs made of zeros and ones. At 16:02 UTC Lean checked that this gives exactly the six patterns (L-lib-4443). The same shortcut admits a forbidden pattern on another four-switch table (L-lib-4486). The P = NP search is testing when a table needs to be split before combining its patterns.",
+  "outside_contributors_total": 1461,
+  "outside_steps_total": 72687,
   "author_rank": 483,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 5727,
+      "steps": 5729,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,31 +102,31 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4742,
+      "steps": 4748,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4311,
+      "steps": 4313,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4058,
+      "steps": 4059,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2185,
+      "steps": 2187,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2120,
+      "steps": 2135,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
@@ -138,7 +138,7 @@
     {
       "rank": 9,
       "github": "Stolenfayth",
-      "steps": 1449,
+      "steps": 1453,
       "first_proof_at": "2026-11-29T19:18:26.509Z"
     },
     {
