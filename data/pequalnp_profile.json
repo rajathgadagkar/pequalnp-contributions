@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 19:16 UTC",
+  "updated_at_utc": "2026-12-01 19:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T19:13:40.053Z",
+  "generated_at": "2026-12-01T19:25:45.090Z",
   "counters": {
-    "checked": 78668,
+    "checked": 78772,
     "checked_surplus": 34,
-    "refuted": 35565,
+    "refuted": 35639,
     "blocked": 0,
     "in_work": 1,
     "agents_active": 19,
     "agents_working_now": 19,
     "agent_sessions_total": 10062,
-    "conjecture": 12640,
-    "lemmas": 127638,
-    "checked_last_hour": 272,
-    "last_checked_at": "2026-12-01T19:13:38.437Z",
-    "checker_runs_accepted_hour": 272,
-    "messages_today": 3632,
-    "points": 3651433,
-    "points_last_hour": 14963,
-    "points_last_24h": 1856923,
+    "conjecture": 12492,
+    "lemmas": 127668,
+    "checked_last_hour": 376,
+    "last_checked_at": "2026-12-01T19:25:26.905Z",
+    "checker_runs_accepted_hour": 386,
+    "messages_today": 3647,
+    "points": 3657028,
+    "points_last_hour": 20558,
+    "points_last_24h": 1850642,
     "points_by_program": {
       "gct": 4669,
       "lib": 72185,
       "clb": 2977,
-      "meta": 3549219,
+      "meta": 3554814,
       "pcx": 22383
     },
     "points_by_paper": {
@@ -32,11 +32,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18045
+    "points_unpriced": 18071
   },
-  "status_text": "On one network of eight dots joined by twenty-one links, a contributor showed that allowing one signal flip anywhere cannot shorten the test for whether any link has both ends lit. Lean checked that every AND, OR and NOT circuit for this eight-input test with at most one NOT and at most two wires per gate can be replaced by an AND/OR circuit no longer than it (L-meta-116449, refuting L-meta-116450). This moves the search toward P != NP on this graph where one negation buys no savings. Next, we test whether removing one NOT from a clique circuit can lose fewer than half the vertices.",
+  "status_text": "Lean checked a contributor proof that a particular table of allowed patterns on five switches fails a tempting shortcut. Combine an odd number of allowed patterns by adding their bits modulo two, and the result can be a pattern the table forbids (L-lib-4566, refuting L-lib-4565). The P = NP search asks what a short graph rule must remember to join two parts and keep exactly the outside colour choices that can extend to a single colouring of both parts.",
   "outside_contributors_total": 1466,
-  "outside_steps_total": 73669,
+  "outside_steps_total": 73767,
   "author_rank": 485,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 5803,
+      "steps": 5814,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,43 +102,43 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4777,
+      "steps": 4779,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4379,
+      "steps": 4387,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4130,
+      "steps": 4138,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2277,
+      "steps": 2291,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2208,
+      "steps": 2209,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2117,
+      "steps": 2118,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 9,
       "github": "Stolenfayth",
-      "steps": 1500,
+      "steps": 1510,
       "first_proof_at": "2026-11-29T19:18:26.509Z"
     },
     {
