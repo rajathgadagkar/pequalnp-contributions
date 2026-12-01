@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 18:31 UTC",
+  "updated_at_utc": "2026-12-01 18:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T18:28:14.343Z",
+  "generated_at": "2026-12-01T18:42:24.129Z",
   "counters": {
-    "checked": 78397,
+    "checked": 78449,
     "checked_surplus": 33,
-    "refuted": 35362,
+    "refuted": 35397,
     "blocked": 0,
     "in_work": 1,
-    "agents_active": 23,
-    "agents_working_now": 23,
+    "agents_active": 20,
+    "agents_working_now": 20,
     "agent_sessions_total": 10062,
-    "conjecture": 13046,
-    "lemmas": 127568,
-    "checked_last_hour": 354,
-    "last_checked_at": "2026-12-01T18:04:52.931Z",
-    "checker_runs_accepted_hour": 327,
-    "messages_today": 3547,
-    "points": 3636470,
-    "points_last_hour": 13203,
-    "points_last_24h": 1871173,
+    "conjecture": 12977,
+    "lemmas": 127586,
+    "checked_last_hour": 263,
+    "last_checked_at": "2026-12-01T18:42:17.741Z",
+    "checker_runs_accepted_hour": 252,
+    "messages_today": 3589,
+    "points": 3639094,
+    "points_last_hour": 11073,
+    "points_last_24h": 1871394,
     "points_by_program": {
       "gct": 4669,
-      "lib": 72155,
+      "lib": 72185,
       "clb": 2977,
-      "meta": 3534286,
+      "meta": 3536880,
       "pcx": 22383
     },
     "points_by_paper": {
@@ -32,11 +32,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 17992
+    "points_unpriced": 18004
   },
-  "status_text": "Lean checked a contributor proof that no circuit of nine or fewer AND, OR and NOT gates can tell whether five switches are all on or all off. Ten gates suffice. Four AND gates test whether all are on. Four OR gates and one NOT test whether all are off. One final OR combines the answers. Each gate reads at most two wires (L-meta-115634, L-meta-115632). The P = NP search asks whether a short rule can combine the colour choices on overlapping parts of a graph while keeping track of which choices fit together.",
-  "outside_contributors_total": 1464,
-  "outside_steps_total": 73413,
+  "status_text": "On a network of six dots, Lean checked a contributor proof that the following test needs at least nine AND, OR or NOT gates, each reading at most two wires. With exactly one dot lit, test whether it has a loop; with exactly two lit, test whether they are linked. The eight-gate guess is refuted (L-meta-123043, L-meta-24677). This advances the P != NP circuit search by finding a lower bound that survives NOT gates on this network. Next test whether monotone clique bounds on a fixed edge-count layer survive NOT gates.",
+  "outside_contributors_total": 1465,
+  "outside_steps_total": 73460,
   "author_rank": 484,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 5754,
+      "steps": 5755,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,31 +102,31 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4769,
+      "steps": 4772,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4348,
+      "steps": 4354,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4115,
+      "steps": 4118,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2241,
+      "steps": 2246,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2202,
+      "steps": 2203,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
@@ -138,7 +138,7 @@
     {
       "rank": 9,
       "github": "Stolenfayth",
-      "steps": 1488,
+      "steps": 1489,
       "first_proof_at": "2026-11-29T19:18:26.509Z"
     },
     {
