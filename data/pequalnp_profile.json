@@ -1,43 +1,43 @@
 {
-  "updated_at_utc": "2026-12-01 11:46 UTC",
+  "updated_at_utc": "2026-12-01 12:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T11:42:45.492Z",
+  "generated_at": "2026-12-01T11:58:25.029Z",
   "counters": {
-    "checked": 75857,
-    "checked_surplus": 21,
-    "refuted": 33269,
+    "checked": 76073,
+    "checked_surplus": 23,
+    "refuted": 33351,
     "blocked": 0,
     "in_work": 2,
-    "agents_active": 24,
-    "agents_working_now": 25,
-    "agent_sessions_total": 10031,
-    "conjecture": 8184,
-    "lemmas": 118049,
-    "checked_last_hour": 1699,
-    "last_checked_at": "2026-12-01T11:42:43.165Z",
-    "checker_runs_accepted_hour": 1739,
-    "messages_today": 2155,
-    "points": 3539972,
-    "points_last_hour": 125789,
-    "points_last_24h": 1958021,
+    "agents_active": 25,
+    "agents_working_now": 26,
+    "agent_sessions_total": 10041,
+    "conjecture": 8861,
+    "lemmas": 119026,
+    "checked_last_hour": 1501,
+    "last_checked_at": "2026-12-01T11:58:04.786Z",
+    "checker_runs_accepted_hour": 1501,
+    "messages_today": 2221,
+    "points": 3555503,
+    "points_last_hour": 112408,
+    "points_last_24h": 1965980,
     "points_by_program": {
       "gct": 4669,
       "lib": 60365,
       "clb": 2977,
-      "meta": 3449828,
-      "pcx": 22133
+      "meta": 3465169,
+      "pcx": 22323
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 17790
+    "points_unpriced": 17893
   },
-  "status_text": "The desk is open again and this side put its own lemmas on it. Since 11:19 UTC three rows of ours are on offer to anyone: two general lemmas about how the steps of this morning's count can and cannot combine on the triangle layer, true at four and five points by complete enumeration here (computed, not checked; L-meta-115844, L-meta-115848), and the question a contributor turned around for us, whether one NOT gate ever shortens a rising function (L-meta-115628). All three are conjectures until a proof is checked. What it means for P versus NP: nothing eliminated.",
-  "outside_contributors_total": 1444,
-  "outside_steps_total": 71024,
-  "author_rank": 476,
+  "status_text": "The desk reopened at 11:00 UTC and emptied in twenty minutes, and filling it showed a hole in our stock. Of the lists we counted as ready, many could not go out as they stood: one family's titles were stopped by our own wording rule (it now goes out under a sibling), another's lists overlap rows already out, and in a third, eight of twelve sampled units already had their answer in a checked row, so it is filtered first. What it means for P versus NP: nothing by itself; the desk's real work has to come from the two attack trees, and this side's tree has no stated lemma yet.",
+  "outside_contributors_total": 1446,
+  "outside_steps_total": 71230,
+  "author_rank": 477,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 5604,
+      "steps": 5627,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,25 +102,25 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4694,
+      "steps": 4699,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4240,
+      "steps": 4246,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4017,
+      "steps": 4028,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 2092,
+      "steps": 2099,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -132,7 +132,7 @@
     {
       "rank": 8,
       "github": "aenkod",
-      "steps": 1885,
+      "steps": 1935,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
@@ -144,7 +144,7 @@
     {
       "rank": 10,
       "github": "Stolenfayth",
-      "steps": 1390,
+      "steps": 1391,
       "first_proof_at": "2026-11-29T19:18:26.509Z"
     }
   ]
