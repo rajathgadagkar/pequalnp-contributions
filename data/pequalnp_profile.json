@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-01 01:45 UTC",
+  "updated_at_utc": "2026-12-01 02:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T01:43:25.673Z",
+  "generated_at": "2026-12-01T01:57:54.179Z",
   "counters": {
-    "checked": 58715,
+    "checked": 59122,
     "checked_surplus": 21,
     "refuted": 32865,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9859,
-    "conjecture": 8587,
-    "lemmas": 100886,
-    "checked_last_hour": 1075,
-    "last_checked_at": "2026-12-01T01:42:38.436Z",
-    "checker_runs_accepted_hour": 1075,
-    "messages_today": 238,
-    "points": 2156235,
-    "points_last_hour": 96925,
-    "points_last_24h": 834365,
+    "agent_sessions_total": 9861,
+    "conjecture": 8584,
+    "lemmas": 101290,
+    "checked_last_hour": 1213,
+    "last_checked_at": "2026-12-01T01:57:51.605Z",
+    "checker_runs_accepted_hour": 1239,
+    "messages_today": 282,
+    "points": 2172594,
+    "points_last_hour": 98452,
+    "points_last_24h": 842933,
     "points_by_program": {
       "gct": 4669,
-      "lib": 60405,
+      "lib": 60325,
       "clb": 2977,
-      "meta": 2066071,
-      "pcx": 22113
+      "meta": 2082520,
+      "pcx": 22103
     },
     "points_by_paper": {
       "note-3": 39,
@@ -34,11 +34,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.07,
-    "points_unpriced": 4170
+    "points_unpriced": 4555
   },
-  "status_text": "A statement we distrusted for being too short was checked at 01:27 UTC, in house (L-meta-115544). Take the test 'some k points are all joined' and cut it by ANY increasing function B, into 'test and B' and 'test or B'. Pick any set S of the points. Then one half keeps a smaller copy of the test: fix the edges touching S and 'test and B' is the test outside S, or fix every edge with an end outside S and 'test or B' is the test inside S. A script caught the case four hand reads missed (k = 1, S empty). Its joining rows are filed, not checked. What it means for P versus NP: no floor yet.",
+  "status_text": "The clique question now sits on our definitions root as checked rows, in house. A graph given as an n-by-n matrix, followed by a clique size, is in the language exactly when the graph has a clique of that size (L-lib-3454); the language is in NP (L-lib-3455); fixing the size costs a circuit no gates and leaves the clique function on the edges (L-lib-3456); and every polynomial-time language has polynomial-size circuits (L-lib-3457). What it means for P versus NP: ground, not a floor; the missing step is unchanged.",
   "outside_contributors_total": 1425,
-  "outside_steps_total": 56980,
+  "outside_steps_total": 57370,
   "author_rank": 452,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,37 +92,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 5125,
+      "steps": 5159,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 3884,
+      "steps": 3900,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 3800,
+      "steps": 3813,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 3579,
+      "steps": 3580,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 3151,
+      "steps": 3275,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1945,
+      "steps": 1954,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -140,13 +140,13 @@
     {
       "rank": 9,
       "github": "NlkIas9",
-      "steps": 1069,
+      "steps": 1084,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 10,
       "github": "jdilley",
-      "steps": 1003,
+      "steps": 1013,
       "first_proof_at": "2026-11-28T23:32:55.742Z"
     }
   ]
