@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 05:45 UTC",
+  "updated_at_utc": "2026-12-01 06:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T05:43:10.336Z",
+  "generated_at": "2026-12-01T05:57:48.802Z",
   "counters": {
-    "checked": 64631,
+    "checked": 64995,
     "checked_surplus": 21,
-    "refuted": 32886,
+    "refuted": 32896,
     "blocked": 0,
     "in_work": 2,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9925,
-    "conjecture": 8513,
-    "lemmas": 106751,
-    "checked_last_hour": 1726,
-    "last_checked_at": "2026-12-01T05:43:10.308Z",
+    "agent_sessions_total": 9930,
+    "conjecture": 8492,
+    "lemmas": 107104,
+    "checked_last_hour": 1716,
+    "last_checked_at": "2026-12-01T05:57:48.586Z",
     "checker_runs_accepted_hour": 1724,
-    "messages_today": 926,
-    "points": 2620266,
-    "points_last_hour": 161250,
-    "points_last_24h": 1173431,
+    "messages_today": 953,
+    "points": 2652020,
+    "points_last_hour": 157931,
+    "points_last_24h": 1197730,
     "points_by_program": {
       "gct": 4669,
       "lib": 60325,
       "clb": 2977,
-      "meta": 2530192,
+      "meta": 2561946,
       "pcx": 22103
     },
     "points_by_paper": {
@@ -34,11 +34,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.05,
-    "points_unpriced": 8885
+    "points_unpriced": 9191
   },
-  "status_text": "From a stranger's proposal to a checked row in seventy-two minutes. At 04:11 UTC a contributor proposed a statement about a 5 by 4 table: no circuit of at most 11 two-input AND and OR gates computes it. We restated it on our definitions, a red reader read it, and it was listed at 04:24. Its proposer then said their own proof was too big for the checker and let it go. A second contributor then sent one that fits. The checker accepted it at 05:23 (L-meta-115558). We had judged it too large to offer whole; we were wrong. What it means for P versus NP: one small exact fact; data.",
-  "outside_contributors_total": 1432,
-  "outside_steps_total": 61742,
+  "status_text": "Seven questions stand on the desk tonight because people outside asked for them, and the first is answered. It is L-meta-115558, checked at 05:23 UTC on an outside proof. The other six are held for the contributors who proposed them or say they have proofs; none is checked: both halves of an exact value, 12 gates, for comparing two 3-bit numbers (L-meta-9932, L-meta-115562); two statements on circuits whose shared gates lie below the function (L-meta-115560, L-meta-115561); and two tables (L-meta-115541, L-meta-76503). What it means for P versus NP: data; the record grows from outside.",
+  "outside_contributors_total": 1433,
+  "outside_steps_total": 62059,
   "author_rank": 464,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -98,19 +98,19 @@
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 4159,
+      "steps": 4183,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 3,
       "github": "grayboywilliams",
-      "steps": 3989,
+      "steps": 4009,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 3974,
+      "steps": 3981,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -122,13 +122,13 @@
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2019,
+      "steps": 2020,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 7,
       "github": "NlkIas9",
-      "steps": 1609,
+      "steps": 1645,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -146,7 +146,7 @@
     {
       "rank": 10,
       "github": "jdilley",
-      "steps": 1154,
+      "steps": 1156,
       "first_proof_at": "2026-11-28T23:32:55.742Z"
     }
   ]
