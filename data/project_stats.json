@@ -1,12 +1,19 @@
 {
-  "updated_at_utc": "2026-12-01 15:46 UTC",
+  "updated_at_utc": "2026-12-01 16:01 UTC",
   "repo": "open-goat/pequalnp-proofs",
   "stars": 365,
-  "forks": 5070,
-  "merged_prs_total": 66053,
-  "open_prs_queue": 16541,
-  "outside_lean_modules": 0,
-  "front_breakdown": {},
+  "forks": 5071,
+  "merged_prs_total": 66173,
+  "open_prs_queue": 16595,
+  "outside_lean_modules": 80542,
+  "front_breakdown": {
+    "meta": 49447,
+    "other": 28367,
+    "lib": 2083,
+    "pcx": 445,
+    "gct": 103,
+    "clb": 97
+  },
   "leaderboard_top15": [
     {
       "rank": 1,
