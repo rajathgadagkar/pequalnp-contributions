@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 19:01 UTC",
+  "updated_at_utc": "2026-12-01 19:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T18:57:23.982Z",
+  "generated_at": "2026-12-01T19:13:40.053Z",
   "counters": {
-    "checked": 78534,
-    "checked_surplus": 33,
-    "refuted": 35466,
+    "checked": 78668,
+    "checked_surplus": 34,
+    "refuted": 35565,
     "blocked": 0,
     "in_work": 1,
-    "agents_active": 20,
-    "agents_working_now": 20,
+    "agents_active": 19,
+    "agents_working_now": 19,
     "agent_sessions_total": 10062,
-    "conjecture": 12838,
-    "lemmas": 127601,
-    "checked_last_hour": 206,
-    "last_checked_at": "2026-12-01T18:57:23.245Z",
-    "checker_runs_accepted_hour": 198,
-    "messages_today": 3618,
-    "points": 3643758,
-    "points_last_hour": 10082,
-    "points_last_24h": 1863701,
+    "conjecture": 12640,
+    "lemmas": 127638,
+    "checked_last_hour": 272,
+    "last_checked_at": "2026-12-01T19:13:38.437Z",
+    "checker_runs_accepted_hour": 272,
+    "messages_today": 3632,
+    "points": 3651433,
+    "points_last_hour": 14963,
+    "points_last_24h": 1856923,
     "points_by_program": {
       "gct": 4669,
       "lib": 72185,
       "clb": 2977,
-      "meta": 3541544,
+      "meta": 3549219,
       "pcx": 22383
     },
     "points_by_paper": {
@@ -32,12 +32,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18015
+    "points_unpriced": 18045
   },
-  "status_text": "On one network of eight dots, Lean checked a contributor proof that allowing one gate to flip its input saves no gates when testing whether any link has both ends lit. The circuits use AND and OR gates with at most two inputs per gate, and may use one NOT gate (L-meta-116867). The P = NP search asks how far short rules for small graphs can reach. At most 21 rules decide three-colouring on one to six vertices (L-meta-119918). Can one fixed list combine the colour choices on overlapping parts at every size?",
-  "outside_contributors_total": 1465,
-  "outside_steps_total": 73541,
-  "author_rank": 484,
+  "status_text": "On one network of eight dots joined by twenty-one links, a contributor showed that allowing one signal flip anywhere cannot shorten the test for whether any link has both ends lit. Lean checked that every AND, OR and NOT circuit for this eight-input test with at most one NOT and at most two wires per gate can be replaced by an AND/OR circuit no longer than it (L-meta-116449, refuting L-meta-116450). This moves the search toward P != NP on this graph where one negation buys no savings. Next, we test whether removing one NOT from a clique circuit can lose fewer than half the vertices.",
+  "outside_contributors_total": 1466,
+  "outside_steps_total": 73669,
+  "author_rank": 485,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 5776,
+      "steps": 5803,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,31 +102,31 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4774,
+      "steps": 4777,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4363,
+      "steps": 4379,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4125,
+      "steps": 4130,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2258,
+      "steps": 2277,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2203,
+      "steps": 2208,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
@@ -138,7 +138,7 @@
     {
       "rank": 9,
       "github": "Stolenfayth",
-      "steps": 1494,
+      "steps": 1500,
       "first_proof_at": "2026-11-29T19:18:26.509Z"
     },
     {
