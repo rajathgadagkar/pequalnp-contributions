@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 01:01 UTC",
+  "updated_at_utc": "2026-12-01 01:15 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T00:57:43.378Z",
+  "generated_at": "2026-12-01T01:13:44.894Z",
   "counters": {
-    "checked": 57906,
+    "checked": 58103,
     "checked_surplus": 21,
     "refuted": 32865,
     "blocked": 0,
     "in_work": 4,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9841,
-    "conjecture": 8587,
-    "lemmas": 100077,
-    "checked_last_hour": 841,
-    "last_checked_at": "2026-12-01T00:57:39.685Z",
-    "checker_runs_accepted_hour": 833,
-    "messages_today": 138,
-    "points": 2084939,
-    "points_last_hour": 73948,
-    "points_last_24h": 786499,
+    "agent_sessions_total": 9850,
+    "conjecture": 8583,
+    "lemmas": 100270,
+    "checked_last_hour": 827,
+    "last_checked_at": "2026-12-01T01:13:44.018Z",
+    "checker_runs_accepted_hour": 827,
+    "messages_today": 172,
+    "points": 2104504,
+    "points_last_hour": 76711,
+    "points_last_24h": 799108,
     "points_by_program": {
       "gct": 4669,
       "lib": 60405,
       "clb": 2977,
-      "meta": 1994775,
+      "meta": 2014340,
       "pcx": 22113
     },
     "points_by_paper": {
@@ -32,11 +32,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.07,
-    "points_unpriced": 3481
+    "points_unpriced": 3664
   },
-  "status_text": "The road from a circuit with NOT gates down to one layer without them is checked end to end, in house. Any circuit of s gates gives every layer's slice a circuit of AND and OR gates only, at a price polynomial in s and the number of inputs (L-lib-3453, checked 00:30 UTC, from L-lib-3396 and L-lib-3452). This side's missing step is one row with its opposite beside it, both open, both conjecture (L-meta-115538, L-meta-115539). Dropped on paper tonight: clique size four, both ends of the range of layers, and symmetric circuits. What it means for P versus NP: no floor yet.",
-  "outside_contributors_total": 1423,
-  "outside_steps_total": 56290,
+  "status_text": "One NOT gate is enough to fool one pair of test graphs for clique circuits: a checked row of ours (L-meta-115530). They set a bare clique on k points against a complete graph on k-1 groups, every edge between groups drawn. Take 'some edge is on, and not more than k(k-1)/2 edges are on': it says yes to every bare k-clique and no to every such complete graph, once the graph has at least k(k-1)/2 + 2 points. So, on paper, a floor that counts NOT gates has to be argued on other graphs. What it means for P versus NP: no floor yet.",
+  "outside_contributors_total": 1424,
+  "outside_steps_total": 56474,
   "author_rank": 452,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,37 +90,37 @@
     {
       "rank": 1,
       "github": "foudress",
-      "steps": 5059,
+      "steps": 5061,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 3824,
+      "steps": 3834,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 3781,
+      "steps": 3791,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "grayboywilliams",
-      "steps": 3553,
+      "steps": 3571,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 3096,
+      "steps": 3093,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 1916,
+      "steps": 1928,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -138,14 +138,14 @@
     {
       "rank": 9,
       "github": "NlkIas9",
-      "steps": 1030,
+      "steps": 1046,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 10,
-      "github": "coleism3",
-      "steps": 970,
-      "first_proof_at": "2026-11-26T02:24:00.304Z"
+      "github": "jdilley",
+      "steps": 981,
+      "first_proof_at": "2026-11-28T23:32:55.742Z"
     }
   ]
 }
