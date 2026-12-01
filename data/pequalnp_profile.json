@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 17:16 UTC",
+  "updated_at_utc": "2026-12-01 17:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T17:13:55.761Z",
+  "generated_at": "2026-12-01T17:28:19.500Z",
   "counters": {
-    "checked": 77890,
+    "checked": 78043,
     "checked_surplus": 33,
-    "refuted": 34945,
+    "refuted": 35087,
     "blocked": 0,
     "in_work": 3,
-    "agents_active": 45,
-    "agents_working_now": 46,
+    "agents_active": 47,
+    "agents_working_now": 48,
     "agent_sessions_total": 10062,
-    "conjecture": 13915,
-    "lemmas": 127515,
-    "checked_last_hour": 436,
-    "last_checked_at": "2026-12-01T17:13:53.464Z",
-    "checker_runs_accepted_hour": 436,
-    "messages_today": 3367,
-    "points": 3618379,
-    "points_last_hour": 15132,
-    "points_last_24h": 1889713,
+    "conjecture": 13629,
+    "lemmas": 127524,
+    "checked_last_hour": 538,
+    "last_checked_at": "2026-12-01T17:28:14.247Z",
+    "checker_runs_accepted_hour": 557,
+    "messages_today": 3451,
+    "points": 3623267,
+    "points_last_hour": 18410,
+    "points_last_24h": 1884622,
     "points_by_program": {
       "gct": 4669,
-      "lib": 71236,
+      "lib": 71637,
       "clb": 2977,
-      "meta": 3517114,
+      "meta": 3521601,
       "pcx": 22383
     },
     "points_by_paper": {
@@ -32,11 +32,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 17960
+    "points_unpriced": 17964
   },
-  "status_text": "A contributor found a six-switch table where combining allowed patterns gives a forbidden one. Pick allowed patterns with repeats so the number picked leaves remainder one on division by four. At each switch, count how often it is on and take the remainder on division by four. Keep only outputs made of zeros and ones. Lean checked the failure at 17:05 UTC (L-lib-4792). The same table defeats the version using division by three (L-lib-4790). The P = NP search is testing whether splitting a table before combining its patterns can preserve the allowed set.",
+  "status_text": "Lean checked a contributor proof that ten gates suffice to read a five-by-five table when NOT is allowed. A second checked proof rules out every circuit of at most ten gates using only AND and OR on the same table. Exactly one row and one column are selected. Each gate reads at most two earlier wires (L-meta-120094, L-meta-65041). The circuit route to P != NP needs lower bounds that survive negation. Next, check whether ten gates still suffice for this table with at most one NOT.",
   "outside_contributors_total": 1463,
-  "outside_steps_total": 72946,
+  "outside_steps_total": 73087,
   "author_rank": 484,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 5734,
+      "steps": 5739,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,43 +102,43 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4758,
+      "steps": 4759,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4327,
+      "steps": 4337,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4084,
+      "steps": 4100,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2205,
+      "steps": 2219,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2142,
+      "steps": 2145,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2113,
+      "steps": 2114,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 9,
       "github": "Stolenfayth",
-      "steps": 1467,
+      "steps": 1474,
       "first_proof_at": "2026-11-29T19:18:26.509Z"
     },
     {
