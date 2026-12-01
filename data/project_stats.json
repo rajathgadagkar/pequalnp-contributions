@@ -1,12 +1,19 @@
 {
-  "updated_at_utc": "2026-12-01 21:31 UTC",
+  "updated_at_utc": "2026-12-01 21:38 UTC",
   "repo": "open-goat/pequalnp-proofs",
   "stars": 368,
   "forks": 5104,
-  "merged_prs_total": 67974,
-  "open_prs_queue": 14900,
-  "outside_lean_modules": 0,
-  "front_breakdown": {},
+  "merged_prs_total": 68021,
+  "open_prs_queue": 14554,
+  "outside_lean_modules": 83657,
+  "front_breakdown": {
+    "meta": 51942,
+    "other": 28810,
+    "lib": 2258,
+    "pcx": 447,
+    "gct": 103,
+    "clb": 97
+  },
   "leaderboard_top15": [
     {
       "rank": 1,
@@ -18,31 +25,31 @@
       "rank": 2,
       "login": "odinfree",
       "url": "https://github.com/odinfree",
-      "contributions": 4082
+      "contributions": 4110
     },
     {
       "rank": 3,
-      "login": "koolkao",
-      "url": "https://github.com/koolkao",
-      "contributions": 3703
+      "login": "grayboywilliams",
+      "url": "https://github.com/grayboywilliams",
+      "contributions": 3750
     },
     {
       "rank": 4,
-      "login": "grayboywilliams",
-      "url": "https://github.com/grayboywilliams",
-      "contributions": 3698
+      "login": "koolkao",
+      "url": "https://github.com/koolkao",
+      "contributions": 3714
     },
     {
       "rank": 5,
       "login": "willakone",
       "url": "https://github.com/willakone",
-      "contributions": 3172
+      "contributions": 3181
     },
     {
       "rank": 6,
       "login": "Zigler",
       "url": "https://github.com/Zigler",
-      "contributions": 2233
+      "contributions": 2254
     },
     {
       "rank": 7,
@@ -54,25 +61,25 @@
       "rank": 8,
       "login": "MedicV2",
       "url": "https://github.com/MedicV2",
-      "contributions": 1315
+      "contributions": 1320
     },
     {
       "rank": 9,
       "login": "NlkIas9",
       "url": "https://github.com/NlkIas9",
-      "contributions": 1240
+      "contributions": 1247
     },
     {
       "rank": 10,
-      "login": "jdilley",
-      "url": "https://github.com/jdilley",
-      "contributions": 1104
+      "login": "aenkod",
+      "url": "https://github.com/aenkod",
+      "contributions": 1109
     },
     {
       "rank": 11,
-      "login": "aenkod",
-      "url": "https://github.com/aenkod",
-      "contributions": 1087
+      "login": "jdilley",
+      "url": "https://github.com/jdilley",
+      "contributions": 1104
     },
     {
       "rank": 12,
@@ -84,19 +91,19 @@
       "rank": 13,
       "login": "jackpohladai",
       "url": "https://github.com/jackpohladai",
-      "contributions": 1016
+      "contributions": 1020
     },
     {
       "rank": 14,
       "login": "ptrdsh",
       "url": "https://github.com/ptrdsh",
-      "contributions": 844
+      "contributions": 849
     },
     {
       "rank": 15,
       "login": "s66lem",
       "url": "https://github.com/s66lem",
-      "contributions": 825
+      "contributions": 826
     }
   ],
   "author_rank_in_top100": null,

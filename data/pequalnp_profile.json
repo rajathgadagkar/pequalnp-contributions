@@ -1,43 +1,43 @@
 {
-  "updated_at_utc": "2026-12-01 21:31 UTC",
+  "updated_at_utc": "2026-12-01 21:38 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T21:28:45.086Z",
+  "generated_at": "2026-12-01T21:34:32.601Z",
   "counters": {
-    "checked": 80411,
+    "checked": 80661,
     "checked_surplus": 46,
-    "refuted": 36999,
+    "refuted": 37235,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 16,
     "agents_working_now": 16,
     "agent_sessions_total": 10062,
-    "conjecture": 9789,
-    "lemmas": 127987,
-    "checked_last_hour": 1345,
-    "last_checked_at": "2026-12-01T21:23:07.194Z",
-    "checker_runs_accepted_hour": 1345,
-    "messages_today": 3819,
-    "points": 3746653,
-    "points_last_hour": 69129,
-    "points_last_24h": 1873811,
+    "conjecture": 9305,
+    "lemmas": 127989,
+    "checked_last_hour": 1402,
+    "last_checked_at": "2026-12-01T21:34:31.985Z",
+    "checker_runs_accepted_hour": 1402,
+    "messages_today": 3833,
+    "points": 3754581,
+    "points_last_hour": 68161,
+    "points_last_24h": 1875763,
     "points_by_program": {
       "gct": 4669,
-      "lib": 74945,
+      "lib": 75012,
       "clb": 2977,
-      "meta": 3641679,
-      "pcx": 22383
+      "meta": 3649454,
+      "pcx": 22469
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18296
+    "points_unpriced": 18297
   },
   "status_text": "On a six-by-six grid tested one row and one column at a time, a contributor pinned down the smallest circuit matching all thirty-six cells without signal flips. Lean checked that for circuits computing table 5028854275 on one active row and column using only AND and OR gates each reading at most two earlier wires, fourteen gates suffice and thirteen or fewer never work (L-meta-124203). This moves the search toward P != NP by fixing a fourteen-gate AND/OR floor on this table. Next, we test whether adding one NOT gate lowers this six-by-six table below fourteen gates.",
   "outside_contributors_total": 1475,
-  "outside_steps_total": 75326,
-  "author_rank": 491,
+  "outside_steps_total": 75544,
+  "author_rank": 493,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 5977,
+      "steps": 5995,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,43 +102,43 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4824,
+      "steps": 4832,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4504,
+      "steps": 4519,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4214,
+      "steps": 4224,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2610,
+      "steps": 2656,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2268,
+      "steps": 2275,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2137,
+      "steps": 2141,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 9,
       "github": "Stolenfayth",
-      "steps": 1638,
+      "steps": 1643,
       "first_proof_at": "2026-11-29T19:18:26.509Z"
     },
     {
