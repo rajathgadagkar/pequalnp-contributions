@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 19:31 UTC",
+  "updated_at_utc": "2026-12-01 19:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T19:25:45.090Z",
+  "generated_at": "2026-12-01T19:32:49.324Z",
   "counters": {
-    "checked": 78772,
+    "checked": 78783,
     "checked_surplus": 34,
-    "refuted": 35639,
+    "refuted": 35650,
     "blocked": 0,
     "in_work": 1,
     "agents_active": 19,
     "agents_working_now": 19,
     "agent_sessions_total": 10062,
-    "conjecture": 12492,
+    "conjecture": 12470,
     "lemmas": 127668,
-    "checked_last_hour": 376,
-    "last_checked_at": "2026-12-01T19:25:26.905Z",
-    "checker_runs_accepted_hour": 386,
-    "messages_today": 3647,
-    "points": 3657028,
-    "points_last_hour": 20558,
-    "points_last_24h": 1850642,
+    "checked_last_hour": 387,
+    "last_checked_at": "2026-12-01T19:31:22.091Z",
+    "checker_runs_accepted_hour": 333,
+    "messages_today": 3664,
+    "points": 3658397,
+    "points_last_hour": 21927,
+    "points_last_24h": 1845693,
     "points_by_program": {
       "gct": 4669,
-      "lib": 72185,
+      "lib": 72338,
       "clb": 2977,
-      "meta": 3554814,
+      "meta": 3556030,
       "pcx": 22383
     },
     "points_by_paper": {
@@ -34,10 +34,10 @@
     "points_estimated_share": 0.04,
     "points_unpriced": 18071
   },
-  "status_text": "Lean checked a contributor proof that a particular table of allowed patterns on five switches fails a tempting shortcut. Combine an odd number of allowed patterns by adding their bits modulo two, and the result can be a pattern the table forbids (L-lib-4566, refuting L-lib-4565). The P = NP search asks what a short graph rule must remember to join two parts and keep exactly the outside colour choices that can extend to a single colouring of both parts.",
+  "status_text": "For two eight-vertex graphs, allowing one NOT gate saves no gates when testing whether a selection of vertices contains both ends of an edge. Lean checked contributor proofs for a graph with eleven edges and one with fifteen. For each, every AND, OR and NOT circuit for the test with at most one NOT in total has an AND/OR replacement with no more gates, when each gate reads at most two wires (L-meta-117643 and L-meta-117365). The P != NP search asks which lower bounds for AND/OR circuits survive when more NOT gates are allowed.",
   "outside_contributors_total": 1466,
-  "outside_steps_total": 73767,
-  "author_rank": 485,
+  "outside_steps_total": 73778,
+  "author_rank": 486,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 5814,
+      "steps": 5815,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,25 +102,25 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4779,
+      "steps": 4780,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4387,
+      "steps": 4389,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4138,
+      "steps": 4142,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2291,
+      "steps": 2295,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
