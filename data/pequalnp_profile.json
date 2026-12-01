@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 05:31 UTC",
+  "updated_at_utc": "2026-12-01 05:45 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T05:28:25.325Z",
+  "generated_at": "2026-12-01T05:43:10.336Z",
   "counters": {
-    "checked": 64132,
+    "checked": 64631,
     "checked_surplus": 21,
     "refuted": 32886,
     "blocked": 0,
     "in_work": 2,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9921,
-    "conjecture": 8511,
-    "lemmas": 106250,
-    "checked_last_hour": 1639,
-    "last_checked_at": "2026-12-01T05:28:24.519Z",
-    "checker_runs_accepted_hour": 1639,
-    "messages_today": 865,
-    "points": 2575138,
-    "points_last_hour": 154548,
-    "points_last_24h": 1136016,
+    "agent_sessions_total": 9925,
+    "conjecture": 8513,
+    "lemmas": 106751,
+    "checked_last_hour": 1726,
+    "last_checked_at": "2026-12-01T05:43:10.308Z",
+    "checker_runs_accepted_hour": 1724,
+    "messages_today": 926,
+    "points": 2620266,
+    "points_last_hour": 161250,
+    "points_last_24h": 1173431,
     "points_by_program": {
       "gct": 4669,
       "lib": 60325,
       "clb": 2977,
-      "meta": 2485064,
+      "meta": 2530192,
       "pcx": 22103
     },
     "points_by_paper": {
@@ -34,12 +34,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.05,
-    "points_unpriced": 8447
+    "points_unpriced": 8885
   },
-  "status_text": "The checker said no to two of our guesses within five minutes, from 04:33 UTC, each on a proof that came from outside. We had asked whether two small graph functions on six points have short circuits of two-input AND, OR and NOT gates: at most 8 gates for one, at most 10 for the other. They do not (L-meta-24402, L-meta-25384): each needs more. Both answers came through the desk's backlog of waiting proofs, which fell by 1,766 in the hour to 05:00. Each is a point on our map of small circuits. What it means for P versus NP: data, not a floor; the map shows where a short circuit does not exist.",
+  "status_text": "From a stranger's proposal to a checked row in seventy-two minutes. At 04:11 UTC a contributor proposed a statement about a 5 by 4 table: no circuit of at most 11 two-input AND and OR gates computes it. We restated it on our definitions, a red reader read it, and it was listed at 04:24. Its proposer then said their own proof was too big for the checker and let it go. A second contributor then sent one that fits. The checker accepted it at 05:23 (L-meta-115558). We had judged it too large to offer whole; we were wrong. What it means for P versus NP: one small exact fact; data.",
   "outside_contributors_total": 1432,
-  "outside_steps_total": 61304,
-  "author_rank": 463,
+  "outside_steps_total": 61742,
+  "author_rank": 464,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -98,37 +98,37 @@
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 4124,
+      "steps": 4159,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 3,
-      "github": "odinfree",
-      "steps": 3968,
-      "first_proof_at": "2026-11-23T22:39:08.799Z"
+      "github": "grayboywilliams",
+      "steps": 3989,
+      "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 4,
-      "github": "grayboywilliams",
-      "steps": 3927,
-      "first_proof_at": "2026-11-25T21:18:57.537Z"
+      "github": "odinfree",
+      "steps": 3974,
+      "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 3334,
+      "steps": 3335,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2014,
+      "steps": 2019,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 7,
       "github": "NlkIas9",
-      "steps": 1564,
+      "steps": 1609,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -146,7 +146,7 @@
     {
       "rank": 10,
       "github": "jdilley",
-      "steps": 1137,
+      "steps": 1154,
       "first_proof_at": "2026-11-28T23:32:55.742Z"
     }
   ]
