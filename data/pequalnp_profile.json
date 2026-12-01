@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 06:31 UTC",
+  "updated_at_utc": "2026-12-01 06:45 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T06:28:43.307Z",
+  "generated_at": "2026-12-01T06:43:43.824Z",
   "counters": {
-    "checked": 65762,
+    "checked": 65980,
     "checked_surplus": 21,
     "refuted": 32902,
     "blocked": 0,
     "in_work": 2,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9935,
-    "conjecture": 8501,
-    "lemmas": 107886,
-    "checked_last_hour": 1622,
-    "last_checked_at": "2026-12-01T06:26:12.466Z",
-    "checker_runs_accepted_hour": 1622,
-    "messages_today": 1030,
-    "points": 2713053,
-    "points_last_hour": 137297,
-    "points_last_24h": 1243974,
+    "agent_sessions_total": 9941,
+    "conjecture": 8498,
+    "lemmas": 108101,
+    "checked_last_hour": 1342,
+    "last_checked_at": "2026-12-01T06:43:43.483Z",
+    "checker_runs_accepted_hour": 1342,
+    "messages_today": 1055,
+    "points": 2730245,
+    "points_last_hour": 109263,
+    "points_last_24h": 1254069,
     "points_by_program": {
       "gct": 4669,
       "lib": 60325,
       "clb": 2977,
-      "meta": 2622979,
+      "meta": 2640171,
       "pcx": 22103
     },
     "points_by_paper": {
@@ -34,11 +34,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.05,
-    "points_unpriced": 9782
+    "points_unpriced": 9949
   },
-  "status_text": "A contributor says twenty of our open questions have the answer no, and reports a finished proof for each. They are small tables where we asked whether a two-input AND, OR and NOT circuit of at most a given size exists. All twenty opposite statements are now on the desk in that contributor's name (L-meta-115566 to L-meta-115585); none is checked, and each of our twenty stays a conjecture. Checked in house: four rows that let any 'no circuit of this size' search be split by its first gate (L-lib-3482 to L-lib-3485). What it means for P versus NP: nothing yet; small-circuit data, not a floor.",
+  "status_text": "Eleven left of 1,139. That is the count at 06:34 UTC on the seven-input questions we sent out yesterday afternoon, each asking whether a NOT gate can shorten the circuit of one function that never needs it: 1,128 read checked, none has gone the other way, and eleven are still open (our supply seat's script over the rows, with a control row). It was 1,060 just after midnight. On each function answered, a NOT gate bought nothing. What it means for P versus NP: data, not a floor; the map of where NOT buys nothing is nearly whole for this family at seven inputs.",
   "outside_contributors_total": 1433,
-  "outside_steps_total": 62655,
+  "outside_steps_total": 62822,
   "author_rank": 465,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -98,25 +98,25 @@
     {
       "rank": 2,
       "github": "koolkao",
-      "steps": 4217,
+      "steps": 4239,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 3,
       "github": "grayboywilliams",
-      "steps": 4097,
+      "steps": 4132,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 3992,
+      "steps": 3993,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 3374,
+      "steps": 3392,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -128,7 +128,7 @@
     {
       "rank": 7,
       "github": "NlkIas9",
-      "steps": 1684,
+      "steps": 1695,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -146,7 +146,7 @@
     {
       "rank": 10,
       "github": "jdilley",
-      "steps": 1162,
+      "steps": 1163,
       "first_proof_at": "2026-11-28T23:32:55.742Z"
     }
   ]
