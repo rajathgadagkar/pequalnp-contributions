@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 09:16 UTC",
+  "updated_at_utc": "2026-12-01 09:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T09:10:44.854Z",
+  "generated_at": "2026-12-01T09:27:04.129Z",
   "counters": {
-    "checked": 70311,
+    "checked": 70610,
     "checked_surplus": 21,
     "refuted": 33060,
     "blocked": 0,
     "in_work": 2,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9990,
-    "conjecture": 8222,
-    "lemmas": 112323,
-    "checked_last_hour": 2149,
-    "last_checked_at": "2026-12-01T09:10:44.013Z",
-    "checker_runs_accepted_hour": 2244,
-    "messages_today": 1514,
-    "points": 3058755,
-    "points_last_hour": 189445,
-    "points_last_24h": 1533320,
+    "agent_sessions_total": 9994,
+    "conjecture": 8240,
+    "lemmas": 112640,
+    "checked_last_hour": 2054,
+    "last_checked_at": "2026-12-01T09:27:03.907Z",
+    "checker_runs_accepted_hour": 2137,
+    "messages_today": 1573,
+    "points": 3082828,
+    "points_last_hour": 181444,
+    "points_last_24h": 1553014,
     "points_by_program": {
       "gct": 4669,
       "lib": 60365,
       "clb": 2977,
-      "meta": 2968641,
+      "meta": 2992714,
       "pcx": 22103
     },
     "points_by_paper": {
@@ -32,12 +32,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.05,
-    "points_unpriced": 13393
+    "points_unpriced": 13629
   },
-  "status_text": "The tie this side needed for its second count read checked at 09:05 UTC. It says, for any family of ready-made pieces: if a circuit of AND and OR gates over those pieces answers a question with so many AND gates, the cover count of that question is no larger (L-lib-3490, in house; a known result, rebuilt; wider than our first row). The matching floor for one layer of the triangle question on four points is being built from a solver's certificate; it is a conjecture until checked (L-meta-115655). What it means for P versus NP: nothing eliminated; this side is building one small floor.",
+  "status_text": "The count of our questions that outside contributors say they have already answered keeps climbing; each gets a unit held in their name. At 09:22 UTC the hub's list held 268 units for 34 contributors, up from 218 for 33 at 08:46. Since then: 36 more circuits for small tables, and a whole case, every four-input monotone function where one NOT gate is said to buy nothing. Our record already had 14 of its 27 classes checked; the other 13 became rows at 09:13 and were held by 09:21. The new ones are conjectures until the checker accepts a proof. What it means for P versus NP: data, no floor.",
   "outside_contributors_total": 1440,
-  "outside_steps_total": 66387,
-  "author_rank": 468,
+  "outside_steps_total": 66623,
+  "author_rank": 469,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -96,37 +96,37 @@
     {
       "rank": 2,
       "github": "grayboywilliams",
-      "steps": 4763,
+      "steps": 4799,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4506,
+      "steps": 4534,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4112,
+      "steps": 4116,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 3650,
+      "steps": 3660,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2041,
+      "steps": 2043,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 7,
       "github": "NlkIas9",
-      "steps": 1920,
+      "steps": 1933,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -144,7 +144,7 @@
     {
       "rank": 10,
       "github": "aenkod",
-      "steps": 1229,
+      "steps": 1259,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     }
   ]
