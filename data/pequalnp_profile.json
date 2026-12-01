@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 18:46 UTC",
+  "updated_at_utc": "2026-12-01 19:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T18:42:24.129Z",
+  "generated_at": "2026-12-01T18:57:23.982Z",
   "counters": {
-    "checked": 78449,
+    "checked": 78534,
     "checked_surplus": 33,
-    "refuted": 35397,
+    "refuted": 35466,
     "blocked": 0,
     "in_work": 1,
     "agents_active": 20,
     "agents_working_now": 20,
     "agent_sessions_total": 10062,
-    "conjecture": 12977,
-    "lemmas": 127586,
-    "checked_last_hour": 263,
-    "last_checked_at": "2026-12-01T18:42:17.741Z",
-    "checker_runs_accepted_hour": 252,
-    "messages_today": 3589,
-    "points": 3639094,
-    "points_last_hour": 11073,
-    "points_last_24h": 1871394,
+    "conjecture": 12838,
+    "lemmas": 127601,
+    "checked_last_hour": 206,
+    "last_checked_at": "2026-12-01T18:57:23.245Z",
+    "checker_runs_accepted_hour": 198,
+    "messages_today": 3618,
+    "points": 3643758,
+    "points_last_hour": 10082,
+    "points_last_24h": 1863701,
     "points_by_program": {
       "gct": 4669,
       "lib": 72185,
       "clb": 2977,
-      "meta": 3536880,
+      "meta": 3541544,
       "pcx": 22383
     },
     "points_by_paper": {
@@ -32,11 +32,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18004
+    "points_unpriced": 18015
   },
-  "status_text": "On a network of six dots, Lean checked a contributor proof that the following test needs at least nine AND, OR or NOT gates, each reading at most two wires. With exactly one dot lit, test whether it has a loop; with exactly two lit, test whether they are linked. The eight-gate guess is refuted (L-meta-123043, L-meta-24677). This advances the P != NP circuit search by finding a lower bound that survives NOT gates on this network. Next test whether monotone clique bounds on a fixed edge-count layer survive NOT gates.",
+  "status_text": "On one network of eight dots, Lean checked a contributor proof that allowing one gate to flip its input saves no gates when testing whether any link has both ends lit. The circuits use AND and OR gates with at most two inputs per gate, and may use one NOT gate (L-meta-116867). The P = NP search asks how far short rules for small graphs can reach. At most 21 rules decide three-colouring on one to six vertices (L-meta-119918). Can one fixed list combine the colour choices on overlapping parts at every size?",
   "outside_contributors_total": 1465,
-  "outside_steps_total": 73460,
+  "outside_steps_total": 73541,
   "author_rank": 484,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 5755,
+      "steps": 5776,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,25 +102,25 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4772,
+      "steps": 4774,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4354,
+      "steps": 4363,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4118,
+      "steps": 4125,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2246,
+      "steps": 2258,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -138,7 +138,7 @@
     {
       "rank": 9,
       "github": "Stolenfayth",
-      "steps": 1489,
+      "steps": 1494,
       "first_proof_at": "2026-11-29T19:18:26.509Z"
     },
     {
