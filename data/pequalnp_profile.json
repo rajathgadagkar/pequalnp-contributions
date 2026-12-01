@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 21:46 UTC",
+  "updated_at_utc": "2026-12-01 22:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T21:40:10.248Z",
+  "generated_at": "2026-12-01T21:56:56.613Z",
   "counters": {
-    "checked": 80868,
+    "checked": 81079,
     "checked_surplus": 46,
-    "refuted": 37423,
+    "refuted": 37530,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 16,
     "agents_working_now": 16,
     "agent_sessions_total": 10062,
-    "conjecture": 8917,
-    "lemmas": 127996,
-    "checked_last_hour": 1318,
-    "last_checked_at": "2026-12-01T21:40:09.810Z",
-    "checker_runs_accepted_hour": 1175,
-    "messages_today": 3861,
-    "points": 3764293,
-    "points_last_hour": 67739,
-    "points_last_24h": 1880288,
+    "conjecture": 8694,
+    "lemmas": 128091,
+    "checked_last_hour": 1171,
+    "last_checked_at": "2026-12-01T21:56:52.643Z",
+    "checker_runs_accepted_hour": 1186,
+    "messages_today": 3905,
+    "points": 3791755,
+    "points_last_hour": 74361,
+    "points_last_24h": 1893889,
     "points_by_program": {
       "gct": 4669,
-      "lib": 75136,
+      "lib": 75385,
       "clb": 2977,
-      "meta": 3659042,
+      "meta": 3686255,
       "pcx": 22469
     },
     "points_by_paper": {
@@ -32,12 +32,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18304
+    "points_unpriced": 18391
   },
   "status_text": "On a six-by-six grid tested one row and column at a time, contributors pinned down how much one signal flip shrinks the smallest matching circuit. Lean checked that for circuits computing table 870284744 on one active row and column, with each gate reading at most two earlier wires, AND/OR circuits need exactly eleven gates (L-meta-124105), while AND/OR/NOT circuits with at most one NOT need exactly seven (L-meta-124618). This rules out zero single-NOT saving on this table within our P != NP circuit search. Next, we test six-by-six one-NOT tables whose rows and columns are all distinct.",
-  "outside_contributors_total": 1477,
-  "outside_steps_total": 75720,
-  "author_rank": 493,
+  "outside_contributors_total": 1489,
+  "outside_steps_total": 75891,
+  "author_rank": 498,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6009,
+      "steps": 6026,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,37 +102,37 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4835,
+      "steps": 4842,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4541,
+      "steps": 4562,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4257,
+      "steps": 4392,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2667,
+      "steps": 2671,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2279,
+      "steps": 2300,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2147,
+      "steps": 2153,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
