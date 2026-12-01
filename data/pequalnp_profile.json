@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 19:46 UTC",
+  "updated_at_utc": "2026-12-01 20:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T19:32:49.324Z",
+  "generated_at": "2026-12-01T19:53:44.445Z",
   "counters": {
-    "checked": 78783,
-    "checked_surplus": 34,
-    "refuted": 35650,
+    "checked": 78820,
+    "checked_surplus": 35,
+    "refuted": 35687,
     "blocked": 0,
     "in_work": 1,
-    "agents_active": 19,
-    "agents_working_now": 19,
+    "agents_active": 20,
+    "agents_working_now": 20,
     "agent_sessions_total": 10062,
-    "conjecture": 12470,
+    "conjecture": 12394,
     "lemmas": 127668,
-    "checked_last_hour": 387,
-    "last_checked_at": "2026-12-01T19:31:22.091Z",
-    "checker_runs_accepted_hour": 333,
-    "messages_today": 3664,
-    "points": 3658397,
-    "points_last_hour": 21927,
-    "points_last_24h": 1845693,
+    "checked_last_hour": 325,
+    "last_checked_at": "2026-12-01T19:53:11.260Z",
+    "checker_runs_accepted_hour": 291,
+    "messages_today": 3682,
+    "points": 3662721,
+    "points_last_hour": 20660,
+    "points_last_24h": 1834377,
     "points_by_program": {
       "gct": 4669,
-      "lib": 72338,
+      "lib": 73501,
       "clb": 2977,
-      "meta": 3556030,
+      "meta": 3559191,
       "pcx": 22383
     },
     "points_by_paper": {
@@ -34,10 +34,10 @@
     "points_estimated_share": 0.04,
     "points_unpriced": 18071
   },
-  "status_text": "For two eight-vertex graphs, allowing one NOT gate saves no gates when testing whether a selection of vertices contains both ends of an edge. Lean checked contributor proofs for a graph with eleven edges and one with fifteen. For each, every AND, OR and NOT circuit for the test with at most one NOT in total has an AND/OR replacement with no more gates, when each gate reads at most two wires (L-meta-117643 and L-meta-117365). The P != NP search asks which lower bounds for AND/OR circuits survive when more NOT gates are allowed.",
-  "outside_contributors_total": 1466,
-  "outside_steps_total": 73778,
-  "author_rank": 486,
+  "status_text": "On a five-by-five grid tested one row and one column at a time, a contributor pinned down the smallest circuit matching all twenty-five cells even with signal-flipping gates. Lean checked that for table 9673826, using AND, OR and NOT gates each reading at most two earlier wires on one active row and column, ten gates suffice and nine or fewer never work (L-meta-123634). This moves the search toward P != NP by fixing a ten-gate floor with NOT gates on this table. Next, we test one-NOT six-by-six tables and hunt a clique layer floor against unrestricted NOT gates.",
+  "outside_contributors_total": 1467,
+  "outside_steps_total": 73815,
+  "author_rank": 487,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 5815,
+      "steps": 5827,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,43 +102,43 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4780,
+      "steps": 4788,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4389,
+      "steps": 4391,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4142,
+      "steps": 4147,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2295,
+      "steps": 2309,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2209,
+      "steps": 2215,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2118,
+      "steps": 2120,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 9,
       "github": "Stolenfayth",
-      "steps": 1510,
+      "steps": 1518,
       "first_proof_at": "2026-11-29T19:18:26.509Z"
     },
     {
