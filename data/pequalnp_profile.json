@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-01 09:46 UTC",
+  "updated_at_utc": "2026-12-01 10:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T09:42:29.134Z",
+  "generated_at": "2026-12-01T09:58:59.918Z",
   "counters": {
-    "checked": 71396,
+    "checked": 72269,
     "checked_surplus": 21,
     "refuted": 33060,
     "blocked": 0,
     "in_work": 2,
     "agents_active": 24,
     "agents_working_now": 25,
-    "agent_sessions_total": 9997,
-    "conjecture": 8242,
-    "lemmas": 113428,
-    "checked_last_hour": 2183,
-    "last_checked_at": "2026-12-01T09:42:28.846Z",
-    "checker_runs_accepted_hour": 2181,
-    "messages_today": 1613,
-    "points": 3163488,
-    "points_last_hour": 192248,
-    "points_last_24h": 1627468,
+    "agent_sessions_total": 10001,
+    "conjecture": 8248,
+    "lemmas": 114307,
+    "checked_last_hour": 2397,
+    "last_checked_at": "2026-12-01T09:58:59.830Z",
+    "checker_runs_accepted_hour": 2397,
+    "messages_today": 1659,
+    "points": 3246019,
+    "points_last_hour": 216359,
+    "points_last_24h": 1707887,
     "points_by_program": {
       "gct": 4669,
       "lib": 60365,
       "clb": 2977,
-      "meta": 3073374,
+      "meta": 3155905,
       "pcx": 22103
     },
     "points_by_paper": {
@@ -32,12 +32,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 14299
+    "points_unpriced": 15093
   },
-  "status_text": "The floor this side is building has its heavy half in place. For one layer of the triangle question on four points, a solver's proof that four steps of the cover count are not enough is now written out in our checker's own format and builds on our machine, on main since 09:24 UTC. That is computed, not checked: the row is still a conjecture (L-meta-115655), and the link from the row's words to the solver's formula is half written, about 620 lines of an estimated 1,200. The tie it will stand on read checked at 09:05 (L-lib-3490). What it means for P versus NP: nothing eliminated.",
+  "status_text": "On seven small tables NOT gates now save at least one gate, by two checked rows each. Our record already had, checked, that no circuit of AND and OR gates within a set gate count answers each of these five-by-five tables on its promise. A contributor's circuits with NOT gates inside that same count read checked on the public runner this morning (L-meta-73137, 73171, 73211, 73241, 73541, 73545, 73637). Our circuit lead is finding circuits of our own at those sizes to see what the NOT gates do. What it means for P versus NP: data on small promise tables, and no floor.",
   "outside_contributors_total": 1440,
-  "outside_steps_total": 67293,
-  "author_rank": 469,
+  "outside_steps_total": 68087,
+  "author_rank": 470,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -96,50 +96,50 @@
     {
       "rank": 2,
       "github": "grayboywilliams",
-      "steps": 4922,
+      "steps": 5089,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4582,
+      "steps": 4625,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4130,
+      "steps": 4147,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 3672,
+      "steps": 3682,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2045,
+      "steps": 2048,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 7,
       "github": "NlkIas9",
-      "steps": 1968,
+      "steps": 2008,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 8,
-      "github": "Leg0shii",
-      "steps": 1421,
-      "first_proof_at": "2026-11-24T22:09:19.781Z"
+      "github": "aenkod",
+      "steps": 1493,
+      "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
       "rank": 9,
-      "github": "aenkod",
-      "steps": 1359,
-      "first_proof_at": "2026-11-27T18:14:56.779Z"
+      "github": "Leg0shii",
+      "steps": 1421,
+      "first_proof_at": "2026-11-24T22:09:19.781Z"
     },
     {
       "rank": 10,
