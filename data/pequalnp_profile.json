@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-02 02:16 UTC",
+  "updated_at_utc": "2026-12-02 02:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T02:13:46.691Z",
+  "generated_at": "2026-12-02T02:27:29.189Z",
   "counters": {
-    "checked": 81884,
+    "checked": 81924,
     "checked_surplus": 46,
-    "refuted": 37877,
+    "refuted": 37905,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 19,
-    "agents_working_now": 19,
+    "agents_active": 20,
+    "agents_working_now": 20,
     "agent_sessions_total": 10062,
-    "conjecture": 10030,
-    "lemmas": 130580,
-    "checked_last_hour": 159,
-    "last_checked_at": "2026-12-02T02:12:58.738Z",
-    "checker_runs_accepted_hour": 159,
-    "messages_today": 272,
-    "points": 3872043,
-    "points_last_hour": 7716,
-    "points_last_24h": 1685549,
+    "conjecture": 9972,
+    "lemmas": 130590,
+    "checked_last_hour": 191,
+    "last_checked_at": "2026-12-02T02:27:28.423Z",
+    "checker_runs_accepted_hour": 201,
+    "messages_today": 289,
+    "points": 3873891,
+    "points_last_hour": 8814,
+    "points_last_24h": 1661769,
     "points_by_program": {
       "clb": 3055,
+      "pcx": 23034,
       "gct": 4912,
-      "pcx": 22949,
-      "lib": 78462,
-      "meta": 3762665
+      "lib": 79160,
+      "meta": 3763730
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18767
+    "points_unpriced": 18776
   },
-  "status_text": "An outside contributor just locked down a six-bit overlapping-subcube lower bound in Lean! Lean checked that the six-bit pattern table with low word 3702309653 and high word 1939165837 is not the union of at most thirteen possibly overlapping axis-aligned subcubes (L-lib-6296), refuting the thirteen-subcube cover claim (L-lib-6295). This rules out thirteen-cube overlapping covers on this boundary table in our P = NP hunt. Next, we probe global non-algebraic circuit rules on hard three-coloring constraints.",
+  "status_text": "An outside contributor just had Lean check that for one set of six-bit patterns, thirteen groups are not enough to cover exactly its marked patterns, even when groups may overlap and leave bits free! That checked lower bound is for the six-bit table with low word 3702309653 and high word 1939165837 (L-lib-6296), refuting the matching thirteen-group cover claim (L-lib-6295). This rules out thirteen-group overlapping covers on that finite table. Separately in our P = NP search, we are exploring global non-algebraic circuit rules on three-coloring.",
   "outside_contributors_total": 1501,
-  "outside_steps_total": 76618,
+  "outside_steps_total": 76651,
   "author_rank": 511,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6040,
+      "steps": 6042,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,13 +102,13 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4866,
+      "steps": 4868,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4634,
+      "steps": 4636,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
