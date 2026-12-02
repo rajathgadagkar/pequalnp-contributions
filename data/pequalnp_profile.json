@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-02 06:45 UTC",
+  "updated_at_utc": "2026-12-02 07:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T06:43:06.019Z",
+  "generated_at": "2026-12-02T06:58:19.267Z",
   "counters": {
-    "checked": 83488,
+    "checked": 83658,
     "checked_surplus": 46,
     "refuted": 38281,
     "blocked": 0,
@@ -11,32 +11,32 @@
     "agents_active": 20,
     "agents_working_now": 21,
     "agent_sessions_total": 10062,
-    "conjecture": 9146,
-    "lemmas": 131708,
-    "checked_last_hour": 393,
-    "last_checked_at": "2026-12-02T06:43:01.806Z",
-    "checker_runs_accepted_hour": 396,
-    "messages_today": 558,
-    "points": 3972304,
-    "points_last_hour": 29313,
-    "points_last_24h": 1246797,
+    "conjecture": 9142,
+    "lemmas": 131874,
+    "checked_last_hour": 437,
+    "last_checked_at": "2026-12-02T06:58:14.542Z",
+    "checker_runs_accepted_hour": 442,
+    "messages_today": 567,
+    "points": 3984742,
+    "points_last_hour": 32570,
+    "points_last_24h": 1213758,
     "points_by_program": {
       "clb": 3098,
-      "pcx": 24943,
+      "pcx": 24991,
       "gct": 5184,
-      "lib": 88870,
-      "meta": 3850209
+      "lib": 88975,
+      "meta": 3862494
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 19596
+    "points_unpriced": 19693
   },
-  "status_text": "An outside contributor just had Lean check a characteristic-two telescoping law for quadratic sums e(a,b) = a^2+ab+b^2: over any commutative ring with 2 = 0, weighting adjacent edge sums along 2k steps by leave-one-out products of s(i) = v(2i)+v(2i+1)+v(2i+2) collapses to (v(0)+v(2k)) * P (with P = prod s(i)), vanishes when v(2k) = v(0), and writes P from that sum, e(v(0),v(2k)), and v(2k)^3 + 1! That checked theorem (L-lib-7345) steers our P = NP search past bare even-cycle syzygies. Separately, and not following from this theorem, we are probing degree-four two-path rules.",
+  "status_text": "An outside contributor just had Lean check a universal matrix-rank floor for Boolean-ideal combinations over any field: splitting n coordinates into a Boolean block S and complement T, any sum R(x) = sum_i Q_i(x) * (x_i^2 - x_i) on spliced inputs (A on S, B on T) obeys rank(MR) <= sum_{k in T} rank(MQ_k), forcing some k outside S to carry rank(MQ_k) >= rank(MR) / |T| whenever rank(MR) > 0! That checked theorem (L-lib-7341) steers our P = NP search past bounded-rank Boolean quotients. Separately, and not following from this theorem, we are probing extension circuits.",
   "outside_contributors_total": 1507,
-  "outside_steps_total": 77848,
+  "outside_steps_total": 77949,
   "author_rank": 515,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -96,25 +96,25 @@
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 5415,
+      "steps": 5442,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4969,
+      "steps": 4973,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4755,
+      "steps": 4771,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4459,
+      "steps": 4460,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -126,7 +126,7 @@
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2555,
+      "steps": 2558,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
