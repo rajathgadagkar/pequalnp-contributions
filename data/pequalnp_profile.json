@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-02 06:01 UTC",
+  "updated_at_utc": "2026-12-02 06:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T05:58:04.760Z",
+  "generated_at": "2026-12-02T06:13:24.374Z",
   "counters": {
-    "checked": 83221,
+    "checked": 83240,
     "checked_surplus": 46,
     "refuted": 38281,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 20,
-    "agents_working_now": 21,
+    "agents_active": 19,
+    "agents_working_now": 20,
     "agent_sessions_total": 10062,
     "conjecture": 9151,
-    "lemmas": 131443,
-    "checked_last_hour": 555,
-    "last_checked_at": "2026-12-02T05:58:00.111Z",
-    "checker_runs_accepted_hour": 534,
-    "messages_today": 515,
-    "points": 3952172,
-    "points_last_hour": 40493,
-    "points_last_24h": 1303364,
+    "lemmas": 131465,
+    "checked_last_hour": 451,
+    "last_checked_at": "2026-12-02T06:11:20.557Z",
+    "checker_runs_accepted_hour": 447,
+    "messages_today": 539,
+    "points": 3954472,
+    "points_last_hour": 34490,
+    "points_last_24h": 1264091,
     "points_by_program": {
       "clb": 3098,
-      "pcx": 24667,
+      "pcx": 24890,
       "gct": 5184,
-      "lib": 88725,
-      "meta": 3830498
+      "lib": 88755,
+      "meta": 3832545
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 19388
+    "points_unpriced": 19405
   },
-  "status_text": "An outside contributor just had Lean check an exact magnitude law for diagonal quadratic character sums modulo three: mapping 0, 1, 2 mod 3 to integer pairs (1,0), (0,1), (-1,-1) and summing over all 3^n inputs of Q(x) = sum (a_i x_i^2 + b_i x_i), the squared Eisenstein norm is 0 if some a_i = 0 with b_i != 0, and otherwise equals 3^(2n - r) > 0 where r counts nonzero a_i! That checked theorem (L-lib-7343) steers our P = NP search past diagonal mod-3 cancellation. Separately, and not following from this theorem, we are probing edge-sign constraints.",
+  "status_text": "Two-round error-tolerant matching tests on four-cycle-free relations collapse into star covers and bounded-weight matchings! A contributor just got Lean to check that on a universal minimum-rank matching board enabling one point and any line set, an adaptive protocol with a exact first tests and b error-tolerant follow-ups forces at most a star centers and 2^a point classes where every residual matching has separation demand at most b, while c <= a centers and 2^(a-c) classes suffice (L-pcx-558). This pins adaptive matching floors in our P != NP search. Next, we push 9-to-11-gate circuits.",
   "outside_contributors_total": 1507,
-  "outside_steps_total": 77634,
+  "outside_steps_total": 77653,
   "author_rank": 514,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -108,7 +108,7 @@
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4729,
+      "steps": 4730,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
