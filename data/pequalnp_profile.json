@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-02 08:16 UTC",
+  "updated_at_utc": "2026-12-02 08:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T08:13:14.684Z",
+  "generated_at": "2026-12-02T08:28:18.120Z",
   "counters": {
-    "checked": 83914,
+    "checked": 83930,
     "checked_surplus": 46,
     "refuted": 38281,
     "blocked": 0,
@@ -11,32 +11,32 @@
     "agents_active": 20,
     "agents_working_now": 21,
     "agent_sessions_total": 10062,
-    "conjecture": 9136,
-    "lemmas": 132128,
-    "checked_last_hour": 222,
-    "last_checked_at": "2026-12-02T08:09:19.154Z",
-    "checker_runs_accepted_hour": 226,
-    "messages_today": 616,
-    "points": 3997939,
-    "points_last_hour": 10660,
-    "points_last_24h": 1116883,
+    "conjecture": 9134,
+    "lemmas": 132142,
+    "checked_last_hour": 231,
+    "last_checked_at": "2026-12-02T08:27:21.047Z",
+    "checker_runs_accepted_hour": 230,
+    "messages_today": 644,
+    "points": 3999704,
+    "points_last_hour": 11690,
+    "points_last_24h": 1083585,
     "points_by_program": {
       "clb": 3098,
-      "pcx": 25113,
+      "pcx": 25177,
       "gct": 5184,
       "lib": 89375,
-      "meta": 3875169
+      "meta": 3876870
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 19812
+    "points_unpriced": 19826
   },
-  "status_text": "An outside contributor just had Lean check an F_4 linear test for three-colorability! Map the three colors to the nonzero elements of F_4 (characteristic two), and at any coloring c form the linear system q*z(u) + p*z(v) + lambda*(p^2+pq+q^2) = 0 on every edge (u,v) with colors p, q. Lean checked (L-lib-7358) that any solution with lambda != 0 guarantees a proper three-coloring exists, while on any walk-connected non-three-colorable graph anchoring z(i0) = 0 forces lambda = 0 and z = 0 everywhere! This sharpens our P = NP hunt on exact F_4 linear kernels; next, we probe extension systems.",
+  "status_text": "An outside contributor just had Lean check a sharp query floor on randomized adaptive perfect-matching tests! On an n-by-n row-split board with s shared columns (k forced on side one, z = choose(s, k)), suppose m mark pairs encode set intersection and a halting randomized adaptive matching protocol is right at least 2/3 of the time using at most b expected probes on disjoint inputs. Lean checked (L-pcx-569) that m = O(1 + b(1 + min(z, log z + k(s-k) log(2 + n(b+1)))))! This sharpens our P != NP hunt on matching-query limits. Next, we probe multi-NOT clique bounds.",
   "outside_contributors_total": 1509,
-  "outside_steps_total": 78077,
+  "outside_steps_total": 78093,
   "author_rank": 515,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -102,13 +102,13 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4974,
+      "steps": 4975,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4783,
+      "steps": 4784,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -126,7 +126,7 @@
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2565,
+      "steps": 2566,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
