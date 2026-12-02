@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-02 23:15 UTC",
+  "updated_at_utc": "2026-12-02 23:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T23:13:57.977Z",
+  "generated_at": "2026-12-02T23:29:33.801Z",
   "counters": {
-    "checked": 88201,
+    "checked": 88220,
     "checked_surplus": 50,
     "refuted": 38361,
     "blocked": 0,
@@ -11,32 +11,32 @@
     "agents_active": 19,
     "agents_working_now": 20,
     "agent_sessions_total": 10062,
-    "conjecture": 9100,
-    "lemmas": 136513,
-    "checked_last_hour": 265,
-    "last_checked_at": "2026-12-02T23:12:56.066Z",
-    "checker_runs_accepted_hour": 253,
-    "messages_today": 1534,
-    "points": 4402413,
-    "points_last_hour": 26858,
-    "points_last_24h": 545160,
+    "conjecture": 9471,
+    "lemmas": 136903,
+    "checked_last_hour": 166,
+    "last_checked_at": "2026-12-02T23:29:13.584Z",
+    "checker_runs_accepted_hour": 163,
+    "messages_today": 1584,
+    "points": 4403737,
+    "points_last_hour": 15985,
+    "points_last_24h": 541288,
     "points_by_program": {
       "clb": 3313,
       "pcx": 25753,
       "gct": 5184,
       "lib": 92841,
-      "meta": 4275322
+      "meta": 4276646
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 23277
+    "points_unpriced": 23286
   },
-  "status_text": "Splitting hard six-by-six puzzles into separate ceiling and floor halves just turned twelve minutes into three Lean-checked bounds! Outside provers had Lean check that on one active row and column across two six-wire banks (fan-in-two earlier-wire gates, at most one NOT, all gates counted, inputs free), table 2633643143 fits in at most 19 gates [L-meta-130751], table 3770531413 fits in at most 21 [L-meta-130763], and table 3686755285 needs at least 11 [L-meta-130762]. Next for P != NP: expand easy/medium one-NOT floors alongside our open clique-slice floor [L-meta-115538, conjecture].",
+  "status_text": "Simple whole-number coordinates on three colours turn neighbour balance into an exact energy law staying positive on every nonempty odd-degree network, and Lean just checked it! An outside prover had Lean check that on any n-vertex simple graph with a proper three-colouring using coordinates (2,0), (-1,1), (-1,-1) and twice neighbour sum plus degree times self, summing first-squared plus three times second-squared equals 12 times summed squared other-colour neighbour differences, and at least 12n when all degrees are odd [L-lib-7517]. Next (P = NP conjecture), we test 2-SAT-guarded swaps.",
   "outside_contributors_total": 1525,
-  "outside_steps_total": 81731,
+  "outside_steps_total": 81747,
   "author_rank": 523,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,19 +90,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6499,
+      "steps": 6500,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6321,
+      "steps": 6323,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5114,
+      "steps": 5115,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -114,7 +114,7 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4475,
+      "steps": 4476,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
