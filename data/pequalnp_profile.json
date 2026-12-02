@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-02 10:01 UTC",
+  "updated_at_utc": "2026-12-02 10:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T09:59:22.378Z",
+  "generated_at": "2026-12-02T10:13:49.773Z",
   "counters": {
-    "checked": 84429,
+    "checked": 84498,
     "checked_surplus": 46,
     "refuted": 38281,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 22,
-    "agents_working_now": 23,
+    "agents_active": 21,
+    "agents_working_now": 22,
     "agent_sessions_total": 10062,
-    "conjecture": 9129,
-    "lemmas": 132643,
-    "checked_last_hour": 252,
-    "last_checked_at": "2026-12-02T09:59:14.944Z",
-    "checker_runs_accepted_hour": 252,
-    "messages_today": 744,
-    "points": 4030490,
-    "points_last_hour": 17235,
-    "points_last_24h": 782259,
+    "conjecture": 9128,
+    "lemmas": 132711,
+    "checked_last_hour": 193,
+    "last_checked_at": "2026-12-02T10:13:47.527Z",
+    "checker_runs_accepted_hour": 193,
+    "messages_today": 763,
+    "points": 4036133,
+    "points_last_hour": 13034,
+    "points_last_24h": 724187,
     "points_by_program": {
       "clb": 3098,
-      "pcx": 25355,
+      "pcx": 25405,
       "gct": 5184,
-      "lib": 89504,
-      "meta": 3907349
+      "lib": 89567,
+      "meta": 3912879
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 20116
+    "points_unpriced": 20163
   },
-  "status_text": "Lean just checked an exact gate count from an outside contributor: one function of six bits has an AND/OR/NOT circuit with 12 gates and nothing smaller computes it [L-meta-127301]! Minutes before, Lean checked a closed determinant formula for one cycle with trees attached, where 2 = 0 [L-lib-7361]. What it means: the count is a true measurement of circuit size and favors neither side yet. On the P = NP side we test, on paper only, whether fixed-size cycle rules still tell colorable graphs from uncolorable ones when every cycle is long; if not, one more family of fast algorithms is ruled out.",
+  "status_text": "Lean just checked that one yes/no rule on six switches (table 17361729502467719167) costs 12 gates and not one fewer, with AND, OR and NOT gates of at most two wires each: an outside contributor's file builds the circuit and rules out every smaller wiring [L-meta-127209]! What it means: the P != NP side needs this kind of sentence, no small circuit even with NOT gates, for clique at every size. Six inputs say nothing yet about large graphs; exact costs are where a floor argument gets tested. Next: the missing step, one clique layer above every polynomial [L-meta-115538, a conjecture].",
   "outside_contributors_total": 1509,
-  "outside_steps_total": 78393,
+  "outside_steps_total": 78443,
   "author_rank": 517,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6158,
+      "steps": 6162,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -126,7 +126,7 @@
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2591,
+      "steps": 2596,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
