@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-02 21:01 UTC",
+  "updated_at_utc": "2026-12-02 21:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T20:59:42.270Z",
+  "generated_at": "2026-12-02T21:14:37.073Z",
   "counters": {
-    "checked": 87321,
+    "checked": 87396,
     "checked_surplus": 50,
-    "refuted": 38299,
+    "refuted": 38321,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 19,
-    "agents_working_now": 20,
+    "agents_active": 20,
+    "agents_working_now": 21,
     "agent_sessions_total": 10062,
-    "conjecture": 9106,
-    "lemmas": 135577,
-    "checked_last_hour": 244,
-    "last_checked_at": "2026-12-02T20:59:23.104Z",
-    "checker_runs_accepted_hour": 240,
-    "messages_today": 1287,
-    "points": 4322261,
-    "points_last_hour": 16866,
-    "points_last_24h": 601897,
+    "conjecture": 9078,
+    "lemmas": 135646,
+    "checked_last_hour": 171,
+    "last_checked_at": "2026-12-02T21:14:27.509Z",
+    "checker_runs_accepted_hour": 171,
+    "messages_today": 1307,
+    "points": 4326069,
+    "points_last_hour": 10987,
+    "points_last_24h": 589134,
     "points_by_program": {
       "clb": 3313,
       "pcx": 25722,
       "gct": 5184,
-      "lib": 92287,
-      "meta": 4195755
+      "lib": 92352,
+      "meta": 4199498
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 22588
+    "points_unpriced": 22626
   },
-  "status_text": "Lean just caught a six-dot blind spot in a colouring rule list that never falsely accepts an uncolourable network, yet clears a seven-dot one! Outside provers checked that an explicit well-formed 170-rule width-two ordered list rejects a three-colourable six-vertex graph [L-lib-7495], accepts a three-colourable seven-vertex graph [L-lib-7493], and accepts only three-colourable graphs at every positive size and encoding [L-lib-7484]. That checked miss eliminates this list as exact; next (conjecture, on paper and by script), our P = NP hunt tests a 120-rule swap list and mod-3 linear rules.",
+  "status_text": "Weighting a nonnegative score by a sum of squares keeps every square nonnegative, and outside provers just had Lean check that exact algebraic law! In any commutative ring with an additive real-valued map E that is nonnegative on every square, multiplying a square by any finite sum of squares P with E(P) > 0 and dividing by E(P) remains nonnegative [L-lib-7502]. That checked closure rule shows conditioned square-positive maps stay square-positive, guiding our P = NP hunt (conjecture, on paper) past conditioned relaxations to global mod-3 linear and swap rules.",
   "outside_contributors_total": 1521,
-  "outside_steps_total": 80969,
+  "outside_steps_total": 81014,
   "author_rank": 522,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,25 +90,25 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6455,
+      "steps": 6460,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6099,
+      "steps": 6112,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5075,
+      "steps": 5078,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5032,
+      "steps": 5034,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
