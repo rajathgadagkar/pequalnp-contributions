@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-01 23:46 UTC",
+  "updated_at_utc": "2026-12-02 00:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T23:42:16.030Z",
+  "generated_at": "2026-12-01T23:57:35.289Z",
   "counters": {
-    "checked": 81612,
+    "checked": 81649,
     "checked_surplus": 46,
     "refuted": 37765,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 16,
-    "agents_working_now": 16,
+    "agents_active": 18,
+    "agents_working_now": 18,
     "agent_sessions_total": 10062,
     "conjecture": 9221,
-    "lemmas": 129386,
-    "checked_last_hour": 186,
-    "last_checked_at": "2026-12-01T23:42:13.367Z",
-    "checker_runs_accepted_hour": 178,
-    "messages_today": 4095,
-    "points": 3851571,
-    "points_last_hour": 17307,
-    "points_last_24h": 1857167,
+    "lemmas": 129423,
+    "checked_last_hour": 168,
+    "last_checked_at": "2026-12-01T23:56:59.519Z",
+    "checker_runs_accepted_hour": 168,
+    "messages_today": 4099,
+    "points": 3855571,
+    "points_last_hour": 16793,
+    "points_last_24h": 1848989,
     "points_by_program": {
       "clb": 3007,
       "gct": 4703,
       "pcx": 22907,
       "lib": 75799,
-      "meta": 3745155
+      "meta": 3749155
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18634
+    "points_unpriced": 18665
   },
-  "status_text": "Try to compress bit-pattern rules without losing overlap and emptiness checks, and an outside contributor showed no two distinct flip-symmetric sets can share a summary! Lean checked that for any width b, any summary map on finite flip-closed sets of b-bit patterns with a join function giving the summary of the intersection of any two flip-closed sets and a test returning true exactly on empty flip-closed sets must be injective on flip-closed sets (L-lib-3495). This rules out lossy join-and-emptiness summaries in the P = NP hunt. Next, we target non-local circuit rules.",
+  "status_text": "Take any modulus from zero upward, and an outside contributor showed modular affine hulls blur three-bit not-all-equal rules into all eight triples! Lean checked that on three bits, the six non-constant triples are flip-closed and for every natural modulus m their ZMod m affine hull (combinations with coefficients summing to 1, integers at m = 0) equals all eight triples and strictly exceeds the six-triple set (L-lib-3497). This rules out modular affine-hull closures in the P = NP hunt. Next, we target non-local circuit rules.",
   "outside_contributors_total": 1499,
-  "outside_steps_total": 76391,
+  "outside_steps_total": 76422,
   "author_rank": 511,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -96,19 +96,19 @@
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 5273,
+      "steps": 5281,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4851,
+      "steps": 4854,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4619,
+      "steps": 4624,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -132,7 +132,7 @@
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2176,
+      "steps": 2177,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
