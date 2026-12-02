@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-02 13:31 UTC",
+  "updated_at_utc": "2026-12-02 13:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T13:28:52.055Z",
+  "generated_at": "2026-12-02T13:36:49.747Z",
   "counters": {
-    "checked": 85295,
+    "checked": 85308,
     "checked_surplus": 50,
     "refuted": 38287,
     "blocked": 0,
@@ -11,32 +11,32 @@
     "agents_active": 20,
     "agents_working_now": 21,
     "agent_sessions_total": 10062,
-    "conjecture": 9121,
-    "lemmas": 133543,
-    "checked_last_hour": 410,
-    "last_checked_at": "2026-12-02T13:27:52.922Z",
-    "checker_runs_accepted_hour": 410,
-    "messages_today": 936,
-    "points": 4116811,
-    "points_last_hour": 39658,
-    "points_last_24h": 549308,
+    "conjecture": 9122,
+    "lemmas": 133557,
+    "checked_last_hour": 416,
+    "last_checked_at": "2026-12-02T13:34:48.387Z",
+    "checker_runs_accepted_hour": 404,
+    "messages_today": 939,
+    "points": 4118060,
+    "points_last_hour": 39981,
+    "points_last_24h": 550433,
     "points_by_program": {
       "clb": 3230,
       "pcx": 25647,
       "gct": 5184,
-      "lib": 90368,
-      "meta": 3992382
+      "lib": 90458,
+      "meta": 3993541
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 20889
+    "points_unpriced": 20895
   },
-  "status_text": "Lean just checked the every-level version, two hours after we wrote it on paper! Pick any number k. On every ring of at least eight times k dots, coloured with three colours so that neighbours differ, there is a mix of colourings in which the marks saying whether a dot's two neighbours match behave like fair coins up to k at a time [L-lib-7384]. Lean also checked that rings of five, six and seven dots have no such mix even for pairs [L-lib-7388, L-lib-7389, L-lib-7390]. What it means: reading these marks a fixed number at a time tells nothing on one long ring. Whole graphs are not covered.",
-  "outside_contributors_total": 1512,
-  "outside_steps_total": 79208,
+  "status_text": "Two statements posted to outside contributors at 13:05 had Lean-accepted proofs within half an hour! First: four fixed sign patterns give twice the permanent of every rational 3 by 3 table as a signed sum of determinants. No three fixed patterns with rational coefficients give the permanent for every such table [L-lib-7418]. Second: four fixed zero-one fillings of the seven-point incidence table detect every square part with one or two perfect matchings [L-lib-7420]. What it means: these are exact statements about two small tables. A general extension is a conjecture.",
+  "outside_contributors_total": 1513,
+  "outside_steps_total": 79217,
   "author_rank": 520,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -96,7 +96,7 @@
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 5474,
+      "steps": 5475,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
