@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-02 21:31 UTC",
+  "updated_at_utc": "2026-12-02 21:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T21:28:33.347Z",
+  "generated_at": "2026-12-02T21:43:47.609Z",
   "counters": {
-    "checked": 87516,
+    "checked": 87672,
     "checked_surplus": 50,
-    "refuted": 38353,
+    "refuted": 38359,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 21,
     "agents_working_now": 22,
     "agent_sessions_total": 10062,
-    "conjecture": 9006,
-    "lemmas": 135726,
-    "checked_last_hour": 230,
-    "last_checked_at": "2026-12-02T21:28:28.097Z",
-    "checker_runs_accepted_hour": 247,
-    "messages_today": 1332,
-    "points": 4333437,
-    "points_last_hour": 14269,
-    "points_last_24h": 586784,
+    "conjecture": 9002,
+    "lemmas": 135884,
+    "checked_last_hour": 375,
+    "last_checked_at": "2026-12-02T21:43:45.975Z",
+    "checker_runs_accepted_hour": 393,
+    "messages_today": 1359,
+    "points": 4346756,
+    "points_last_hour": 26843,
+    "points_last_24h": 577369,
     "points_by_program": {
       "clb": 3313,
       "pcx": 25722,
       "gct": 5184,
-      "lib": 92389,
-      "meta": 4206829
+      "lib": 92453,
+      "meta": 4220084
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 22676
+    "points_unpriced": 22802
   },
-  "status_text": "Tucking isolated edges beside a graph pulls clique detection off the edge-count extremes at zero extra AND/OR gate cost! An outside prover just had Lean check that for cliques of size at least three, padding a graph with disjoint edges shifts it into a strictly interior edge-count band so any fan-in-two AND/OR circuit correct on that band computes unrestricted clique in no more gates [L-meta-123370]. That sharpens our P != NP hunt onto the single-slice clique floor [L-meta-115538, conjecture] and general-circuit pair elimination [L-lib-7503, conjecture].",
-  "outside_contributors_total": 1522,
-  "outside_steps_total": 81098,
+  "status_text": "Adding flip switches buys zero shortcut on a six-switch puzzle that turns on whenever one of eight triples of switches is all on! Outside provers just had Lean check that on an explicit six-input monotone rule, every fan-in-two AND/OR/NOT circuit has a fan-in-two AND/OR circuit using no more gates on all 64 inputs [L-meta-45302], refuting its opposite [L-meta-45303]. That adds exact checked ground showing negation buys no savings here as our P != NP hunt targets the clique-slice floor [L-meta-115538, conjecture], alongside a parallel test of pair elimination [L-lib-7503, conjecture].",
+  "outside_contributors_total": 1523,
+  "outside_steps_total": 81230,
   "author_rank": 522,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,19 +90,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6462,
+      "steps": 6475,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6125,
+      "steps": 6160,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5083,
+      "steps": 5092,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -114,7 +114,7 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4464,
+      "steps": 4466,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -132,7 +132,7 @@
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2208,
+      "steps": 2210,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
