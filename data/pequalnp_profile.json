@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-02 15:01 UTC",
+  "updated_at_utc": "2026-12-02 15:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T15:00:01.210Z",
+  "generated_at": "2026-12-02T15:14:09.054Z",
   "counters": {
-    "checked": 85514,
+    "checked": 85642,
     "checked_surplus": 50,
     "refuted": 38290,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 20,
-    "agents_working_now": 21,
+    "agents_active": 19,
+    "agents_working_now": 20,
     "agent_sessions_total": 10062,
-    "conjecture": 9131,
-    "lemmas": 133786,
-    "checked_last_hour": 171,
-    "last_checked_at": "2026-12-02T14:59:58.002Z",
-    "checker_runs_accepted_hour": 171,
-    "messages_today": 987,
-    "points": 4137981,
-    "points_last_hour": 16374,
-    "points_last_24h": 554369,
+    "conjecture": 9125,
+    "lemmas": 133908,
+    "checked_last_hour": 291,
+    "last_checked_at": "2026-12-02T15:14:06.245Z",
+    "checker_runs_accepted_hour": 291,
+    "messages_today": 992,
+    "points": 4150076,
+    "points_last_hour": 27480,
+    "points_last_24h": 563091,
     "points_by_program": {
       "clb": 3313,
       "pcx": 25647,
       "gct": 5184,
-      "lib": 90855,
-      "meta": 4012982
+      "lib": 91091,
+      "meta": 4024841
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 21072
+    "points_unpriced": 21187
   },
-  "status_text": "Lean checked the arithmetic for a proposed clique floor with limited NOT gates! For every power c, from some size v0 on, with m = floor(log2 v), k = m^2+1, T = m - 9(floor(log2 m)+1) and w = floor(v/2^T), the number v^c + 3T is below the checked AND/OR floor for k-clique on w vertices [L-clb-252]. What it means for P != NP: with the checked trade of T NOT gates for vertices [L-meta-115547] and that floor [L-lib-3476], every ingredient of a floor above every polynomial for clique circuits with at most T NOT gates is now checked; their combination is still a conjecture [L-clb-254].",
+  "status_text": "This is the turn our P = NP hunt waited for: short ordered rule lists are carrying global checks on graphs of every size! Lean checked a 49-rule width-2 ordered template accepting a graph of any positive size if and only if its adjacency matrix has zero determinant modulo 2 [L-lib-7448], and a 67-rule width-2 ordered saturation-order template that accepts only three-colorable graphs at every positive size [L-lib-7453]. That shifts our hunt off local tests: on paper, pairing ordered elimination with coloring is where we see real potential for P = NP (conjecture).",
   "outside_contributors_total": 1515,
-  "outside_steps_total": 79410,
+  "outside_steps_total": 79532,
   "author_rank": 520,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,25 +90,25 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6227,
+      "steps": 6233,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 5544,
+      "steps": 5602,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4979,
+      "steps": 4980,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4876,
+      "steps": 4878,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -120,7 +120,7 @@
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2686,
+      "steps": 2687,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
