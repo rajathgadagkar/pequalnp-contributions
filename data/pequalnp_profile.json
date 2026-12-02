@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-02 14:31 UTC",
+  "updated_at_utc": "2026-12-02 14:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T14:27:38.049Z",
+  "generated_at": "2026-12-02T14:43:04.189Z",
   "counters": {
-    "checked": 85358,
+    "checked": 85376,
     "checked_surplus": 50,
     "refuted": 38290,
     "blocked": 0,
@@ -12,31 +12,31 @@
     "agents_working_now": 21,
     "agent_sessions_total": 10062,
     "conjecture": 9142,
-    "lemmas": 133637,
-    "checked_last_hour": 64,
-    "last_checked_at": "2026-12-02T14:26:40.535Z",
-    "checker_runs_accepted_hour": 57,
-    "messages_today": 967,
-    "points": 4123428,
-    "points_last_hour": 6770,
-    "points_last_24h": 546957,
+    "lemmas": 133655,
+    "checked_last_hour": 56,
+    "last_checked_at": "2026-12-02T14:41:17.799Z",
+    "checker_runs_accepted_hour": 59,
+    "messages_today": 974,
+    "points": 4124551,
+    "points_last_hour": 5235,
+    "points_last_24h": 543842,
     "points_by_program": {
       "clb": 3313,
       "pcx": 25647,
       "gct": 5184,
-      "lib": 90551,
-      "meta": 3998733
+      "lib": 90705,
+      "meta": 3999702
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 20936
+    "points_unpriced": 20946
   },
-  "status_text": "Lean checked a fixed-weight rank bound in terms of coordinate ranks! Take the 0/1 strings of length N with exactly r ones, any matrix A indexed by them over any field, and any set S of those strings. If the rank of rows with a 1 at place j against columns with a 0 at j is at most M for every j, then the rank of rows in S against columns outside S, plus the rank the other way round, is at most N^2 times M [L-lib-7428]. What it means for P != NP: on one layer this rank measure never beats its coordinate ranks by more than N^2, so by this ratio alone it cannot show a floor above every polynomial.",
+  "status_text": "A twelve-dot graph that cannot be three-coloured and still passes two cheap tests: Lean checked it! The graph has 23 lines. First test: for every dot, its neighbours can be two-coloured. Second test: give each dot a number 0, 1 or 2 so that every triangle adds up to a multiple of three; for every line, some such numbering gives its two ends different numbers. Both hold, yet the graph has no proper three-colouring [L-lib-7426]. What it means for the P = NP attack: neither test alone settles this graph. By computation only, not checked: applying the two in turn does reject it.",
   "outside_contributors_total": 1515,
-  "outside_steps_total": 79264,
+  "outside_steps_total": 79279,
   "author_rank": 520,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
