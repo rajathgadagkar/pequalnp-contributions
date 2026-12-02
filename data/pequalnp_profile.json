@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-02 11:31 UTC",
+  "updated_at_utc": "2026-12-02 11:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T11:28:33.932Z",
+  "generated_at": "2026-12-02T11:40:55.810Z",
   "counters": {
-    "checked": 84824,
+    "checked": 84855,
     "checked_surplus": 46,
     "refuted": 38285,
     "blocked": 0,
@@ -11,32 +11,32 @@
     "agents_active": 20,
     "agents_working_now": 21,
     "agent_sessions_total": 10062,
-    "conjecture": 9132,
-    "lemmas": 133066,
-    "checked_last_hour": 188,
-    "last_checked_at": "2026-12-02T11:27:28.837Z",
-    "checker_runs_accepted_hour": 188,
-    "messages_today": 826,
-    "points": 4069480,
-    "points_last_hour": 19461,
-    "points_last_24h": 567710,
+    "conjecture": 9127,
+    "lemmas": 133094,
+    "checked_last_hour": 114,
+    "last_checked_at": "2026-12-02T11:40:55.643Z",
+    "checker_runs_accepted_hour": 114,
+    "messages_today": 832,
+    "points": 4073024,
+    "points_last_hour": 12970,
+    "points_last_24h": 536982,
     "points_by_program": {
       "clb": 3137,
-      "pcx": 25513,
+      "pcx": 25584,
       "gct": 5184,
-      "lib": 89597,
-      "meta": 3946049
+      "lib": 89690,
+      "meta": 3949429
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 20465
+    "points_unpriced": 20490
   },
-  "status_text": "Lean checked more laws of ring colourings from the open desk this hour! Colour a ring of six dots with three colours so that neighbours differ, and pick a colour the first dot does not have: whether its two neighbours carry that colour is tied by exact equations to the marks at the other dots [L-lib-7371]. What it means for the question: short rings are rigid, and a fast colouring test could lean on that. On paper only, not checked, the rigidity seen k marks at a time is gone on every ring of 8k or more dots; if that stands, a test of this kind sees nothing wrong on any single long ring.",
-  "outside_contributors_total": 1510,
-  "outside_steps_total": 78751,
+  "status_text": "Fix two points in a block. No group of a specified size outside it is joined to both and pairwise by earlier blocks. Lean checked an outside proof that such blocks of q points, any two sharing at most one, fit in q^d points for prime q under six inequalities [L-clb-234]! What it means: ground for two conjectures. With twice the blocks per extra NOT gate, a clique circuit yields an AND/OR circuit accepting graphs with target cliques and rejecting graphs without even smaller cliques [L-clb-238]; a floor for AND/OR circuits accepting target cliques and rejecting few-colour graphs [L-clb-237].",
+  "outside_contributors_total": 1511,
+  "outside_steps_total": 78781,
   "author_rank": 518,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6184,
+      "steps": 6187,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -120,7 +120,7 @@
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2684,
+      "steps": 2685,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
