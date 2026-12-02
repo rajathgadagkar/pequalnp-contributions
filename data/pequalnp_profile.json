@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-02 04:01 UTC",
+  "updated_at_utc": "2026-12-02 04:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T03:57:50.505Z",
+  "generated_at": "2026-12-02T04:12:54.829Z",
   "counters": {
-    "checked": 82434,
+    "checked": 82477,
     "checked_surplus": 46,
-    "refuted": 38250,
+    "refuted": 38266,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 18,
-    "agents_working_now": 18,
+    "agents_active": 21,
+    "agents_working_now": 21,
     "agent_sessions_total": 10062,
-    "conjecture": 9262,
-    "lemmas": 130735,
-    "checked_last_hour": 372,
-    "last_checked_at": "2026-12-02T03:57:48.290Z",
-    "checker_runs_accepted_hour": 369,
-    "messages_today": 379,
-    "points": 3897067,
-    "points_last_hour": 17605,
-    "points_last_24h": 1541695,
+    "conjecture": 9224,
+    "lemmas": 130756,
+    "checked_last_hour": 304,
+    "last_checked_at": "2026-12-02T04:11:52.010Z",
+    "checker_runs_accepted_hour": 287,
+    "messages_today": 399,
+    "points": 3899245,
+    "points_last_hour": 15431,
+    "points_last_24h": 1519057,
     "points_by_program": {
       "clb": 3098,
-      "pcx": 23600,
+      "pcx": 23962,
       "gct": 5184,
-      "lib": 87763,
-      "meta": 3777422
+      "lib": 88060,
+      "meta": 3778941
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18906
+    "points_unpriced": 18899
   },
-  "status_text": "An outside contributor just had Lean check how many boundary patterns a three-color network must show to test whether open grid squares pair every row with its own column! With fixed sites and unreleased ports pinned, across any vertex separators (even overlapping) keeping cell ports off separators and isolating each batch, extendible colorings on their union number at least the distinct row-and-column hit signatures of surviving matchings. That checked boundary-coloring bound (L-pcx-509, not a runtime bound) guides our P != NP search. Next, we test rectangle-cover and Hall bounds.",
-  "outside_contributors_total": 1502,
-  "outside_steps_total": 77073,
+  "status_text": "Lean just checked an exact balance rule for evaluating polynomials at distinct points of any finite field: evaluate every polynomial below a fixed degree at those points and mask to any subset of coordinates, and every reachable output appears the exact same number of times! That checked theorem (L-lib-7330) pins down exact image and preimage counts, full small-subset interpolation, and a monotone submodular rank. Separately, and not following from this evaluation theorem, we are exploring non-local multi-read algebraic rules in our P = NP search.",
+  "outside_contributors_total": 1503,
+  "outside_steps_total": 77085,
   "author_rank": 512,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6080,
+      "steps": 6084,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -120,7 +120,7 @@
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2682,
+      "steps": 2683,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
