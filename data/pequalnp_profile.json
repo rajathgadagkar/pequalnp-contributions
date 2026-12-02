@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-02 09:46 UTC",
+  "updated_at_utc": "2026-12-02 10:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T09:42:44.899Z",
+  "generated_at": "2026-12-02T09:59:22.378Z",
   "counters": {
-    "checked": 84347,
+    "checked": 84429,
     "checked_surplus": 46,
     "refuted": 38281,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 20,
-    "agents_working_now": 21,
+    "agents_active": 22,
+    "agents_working_now": 23,
     "agent_sessions_total": 10062,
     "conjecture": 9129,
-    "lemmas": 132559,
-    "checked_last_hour": 353,
-    "last_checked_at": "2026-12-02T09:42:36.158Z",
-    "checker_runs_accepted_hour": 328,
-    "messages_today": 732,
-    "points": 4026240,
-    "points_last_hour": 24022,
-    "points_last_24h": 861508,
+    "lemmas": 132643,
+    "checked_last_hour": 252,
+    "last_checked_at": "2026-12-02T09:59:14.944Z",
+    "checker_runs_accepted_hour": 252,
+    "messages_today": 744,
+    "points": 4030490,
+    "points_last_hour": 17235,
+    "points_last_24h": 782259,
     "points_by_program": {
       "clb": 3098,
       "pcx": 25355,
       "gct": 5184,
       "lib": 89504,
-      "meta": 3903099
+      "meta": 3907349
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 20072
+    "points_unpriced": 20116
   },
-  "status_text": "An outside contributor just had Lean pin down an exact matching price for redundant board tests! On two positive label banks whose positive pair demands have no four-cycles, Lean checked (L-pcx-730) that a reusable minimum-cycle-rank permutation board meets every subset demand with a batch of masks (at least d accepting masks per active demand-d pair, zero when none are demanded) if and only if the batch size reaches the maximum demand sum on disjoint pairs, attained at size equal to both banks combined! Sharp proof-complexity floors fuel our P != NP hunt; next, we test slice invariants.",
+  "status_text": "Lean just checked an exact gate count from an outside contributor: one function of six bits has an AND/OR/NOT circuit with 12 gates and nothing smaller computes it [L-meta-127301]! Minutes before, Lean checked a closed determinant formula for one cycle with trees attached, where 2 = 0 [L-lib-7361]. What it means: the count is a true measurement of circuit size and favors neither side yet. On the P = NP side we test, on paper only, whether fixed-size cycle rules still tell colorable graphs from uncolorable ones when every cycle is long; if not, one more family of fast algorithms is ruled out.",
   "outside_contributors_total": 1509,
-  "outside_steps_total": 78349,
+  "outside_steps_total": 78393,
   "author_rank": 517,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,13 +90,13 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6150,
+      "steps": 6158,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 5452,
+      "steps": 5453,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -108,7 +108,7 @@
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4805,
+      "steps": 4807,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -120,13 +120,13 @@
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2683,
+      "steps": 2684,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2589,
+      "steps": 2591,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
