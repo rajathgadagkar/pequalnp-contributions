@@ -1,43 +1,43 @@
 {
-  "updated_at_utc": "2026-12-02 10:31 UTC",
+  "updated_at_utc": "2026-12-02 10:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T10:27:09.379Z",
+  "generated_at": "2026-12-02T10:43:08.650Z",
   "counters": {
-    "checked": 84619,
+    "checked": 84754,
     "checked_surplus": 46,
-    "refuted": 38284,
+    "refuted": 38285,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 22,
-    "agents_working_now": 23,
+    "agents_active": 21,
+    "agents_working_now": 22,
     "agent_sessions_total": 10062,
-    "conjecture": 9125,
-    "lemmas": 132832,
-    "checked_last_hour": 278,
-    "last_checked_at": "2026-12-02T10:27:06.711Z",
-    "checker_runs_accepted_hour": 312,
-    "messages_today": 779,
-    "points": 4048368,
-    "points_last_hour": 22629,
-    "points_last_24h": 680399,
+    "conjecture": 9120,
+    "lemmas": 132971,
+    "checked_last_hour": 407,
+    "last_checked_at": "2026-12-02T10:43:05.004Z",
+    "checker_runs_accepted_hour": 407,
+    "messages_today": 791,
+    "points": 4061523,
+    "points_last_hour": 35283,
+    "points_last_24h": 646725,
     "points_by_program": {
       "clb": 3098,
       "pcx": 25450,
       "gct": 5184,
-      "lib": 89567,
-      "meta": 3925069
+      "lib": 89597,
+      "meta": 3938194
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 20279
+    "points_unpriced": 20405
   },
-  "status_text": "Lean just checked two facts from the open desk about colouring a ring of dots with three colours so that neighbours differ! Mark each dot by whether its two neighbours match. On a ring of six the marks obey an exact local law, and on a ring of seven their total takes only two values [L-lib-7366, L-lib-7367]. What it means for the question: such laws are what a fast colouring test would lean on, and on paper only we see them vanish once every ring has eight or more dots. That would rule out one family of fast tests on the P = NP side and turn the search to rules that use order and many rounds.",
+  "status_text": "Lean just checked a surprising fact about colouring a ring of eight dots with three colours so that neighbours differ, proved on the open desk! There is a mix of such colourings in which the marks saying whether a dot's two neighbours match behave like fair coins, taken one at a time and two at a time [L-lib-7369]. What it means for the question: a fast test that only compares such marks in pairs sees nothing wrong on a ring of eight, and on paper only the same holds for every longer ring. That rules out one family of fast tests on the P = NP side; the search turns to rules that use order.",
   "outside_contributors_total": 1509,
-  "outside_steps_total": 78560,
-  "author_rank": 517,
+  "outside_steps_total": 78688,
+  "author_rank": 518,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6165,
+      "steps": 6181,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -108,7 +108,7 @@
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4807,
+      "steps": 4812,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -126,7 +126,7 @@
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2598,
+      "steps": 2600,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
