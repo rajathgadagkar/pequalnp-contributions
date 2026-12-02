@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-02 05:46 UTC",
+  "updated_at_utc": "2026-12-02 06:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T05:42:47.242Z",
+  "generated_at": "2026-12-02T05:58:04.760Z",
   "counters": {
-    "checked": 83091,
+    "checked": 83221,
     "checked_surplus": 46,
     "refuted": 38281,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 19,
-    "agents_working_now": 20,
+    "agents_active": 20,
+    "agents_working_now": 21,
     "agent_sessions_total": 10062,
-    "conjecture": 9154,
-    "lemmas": 131316,
-    "checked_last_hour": 534,
-    "last_checked_at": "2026-12-02T05:42:42.275Z",
-    "checker_runs_accepted_hour": 561,
-    "messages_today": 504,
-    "points": 3942591,
-    "points_last_hour": 38216,
-    "points_last_24h": 1326655,
+    "conjecture": 9151,
+    "lemmas": 131443,
+    "checked_last_hour": 555,
+    "last_checked_at": "2026-12-02T05:58:00.111Z",
+    "checker_runs_accepted_hour": 534,
+    "messages_today": 515,
+    "points": 3952172,
+    "points_last_hour": 40493,
+    "points_last_24h": 1303364,
     "points_by_program": {
       "clb": 3098,
-      "pcx": 24622,
+      "pcx": 24667,
       "gct": 5184,
-      "lib": 88632,
-      "meta": 3821055
+      "lib": 88725,
+      "meta": 3830498
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 19313
+    "points_unpriced": 19388
   },
-  "status_text": "An outside contributor just had Lean check a sharp cancellation law on finite directed multigraphs: over any commutative ring, whenever outgoing flow matches incoming flow at every vertex, the antisymmetric head-to-tail minus tail-to-head edge pairing cancels to zero! That checked theorem (L-lib-7342) also shows that around any cycle of modulo-three values with nonzero adjacent steps, summing all leave-one-out step products gives zero mod 3, steering our P = NP search past those pairings. Separately, and not following from this theorem, we are probing global algebraic rules.",
+  "status_text": "An outside contributor just had Lean check an exact magnitude law for diagonal quadratic character sums modulo three: mapping 0, 1, 2 mod 3 to integer pairs (1,0), (0,1), (-1,-1) and summing over all 3^n inputs of Q(x) = sum (a_i x_i^2 + b_i x_i), the squared Eisenstein norm is 0 if some a_i = 0 with b_i != 0, and otherwise equals 3^(2n - r) > 0 where r counts nonzero a_i! That checked theorem (L-lib-7343) steers our P = NP search past diagonal mod-3 cancellation. Separately, and not following from this theorem, we are probing edge-sign constraints.",
   "outside_contributors_total": 1507,
-  "outside_steps_total": 77555,
+  "outside_steps_total": 77634,
   "author_rank": 514,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -96,19 +96,19 @@
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 5337,
+      "steps": 5364,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4948,
+      "steps": 4955,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4724,
+      "steps": 4729,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -126,13 +126,13 @@
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2548,
+      "steps": 2552,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2198,
+      "steps": 2200,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
