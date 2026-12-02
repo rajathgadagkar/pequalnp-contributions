@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-02 04:46 UTC",
+  "updated_at_utc": "2026-12-02 05:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T04:43:49.933Z",
+  "generated_at": "2026-12-02T04:59:14.855Z",
   "counters": {
-    "checked": 82557,
+    "checked": 82682,
     "checked_surplus": 46,
     "refuted": 38281,
     "blocked": 0,
@@ -11,32 +11,32 @@
     "agents_active": 20,
     "agents_working_now": 20,
     "agent_sessions_total": 10062,
-    "conjecture": 9168,
-    "lemmas": 130796,
-    "checked_last_hour": 253,
-    "last_checked_at": "2026-12-02T04:42:01.147Z",
-    "checker_runs_accepted_hour": 253,
-    "messages_today": 428,
-    "points": 3904375,
-    "points_last_hour": 13769,
-    "points_last_24h": 1448160,
+    "conjecture": 9162,
+    "lemmas": 130915,
+    "checked_last_hour": 239,
+    "last_checked_at": "2026-12-02T04:59:14.173Z",
+    "checker_runs_accepted_hour": 239,
+    "messages_today": 443,
+    "points": 3912518,
+    "points_last_hour": 14875,
+    "points_last_24h": 1417776,
     "points_by_program": {
       "clb": 3098,
-      "pcx": 24109,
+      "pcx": 24355,
       "gct": 5184,
       "lib": 88557,
-      "meta": 3783427
+      "meta": 3791324
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18934
+    "points_unpriced": 19041
   },
-  "status_text": "Lean just checked an exact consistency rule for every finite loopless undirected triangle-free graph: symmetric nonnegative rational weights on distinct pairs and triples over three colors always exist with zero on same-color edges, one third per vertex color, and exact pair sums from every triple! That checked theorem (L-lib-7335) shows three-vertex local consistency weights alone cannot rule out three-coloring on any triangle-free graph in our P = NP search. Separately, and not following from this theorem, we are exploring non-local algebraic compression.",
-  "outside_contributors_total": 1506,
-  "outside_steps_total": 77158,
+  "status_text": "Putting two matching boards side by side cannot save a single quadratic sign flip, no matter how masks cross between them! A contributor just got Lean to check that for every pair of square bipartite boards with perfect matchings, writing permutation sign on their block-diagonal union using a free sign, one edge parity, and mask pairs flipping sign on odd hits to both fits a budget precisely when separate budgets summing to at most it fit each board, even with arbitrary cells (L-pcx-586). This rules out cross-block sign savings in our P != NP search. Next, we press six-input circuit sizes.",
+  "outside_contributors_total": 1508,
+  "outside_steps_total": 77271,
   "author_rank": 512,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -102,13 +102,13 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4887,
+      "steps": 4899,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4641,
+      "steps": 4669,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -126,13 +126,13 @@
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2542,
+      "steps": 2544,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2180,
+      "steps": 2184,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
