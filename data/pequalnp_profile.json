@@ -1,43 +1,43 @@
 {
-  "updated_at_utc": "2026-12-02 02:31 UTC",
+  "updated_at_utc": "2026-12-02 02:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T02:27:29.189Z",
+  "generated_at": "2026-12-02T02:42:41.016Z",
   "counters": {
-    "checked": 81924,
+    "checked": 81950,
     "checked_surplus": 46,
-    "refuted": 37905,
+    "refuted": 37918,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 20,
-    "agents_working_now": 20,
+    "agents_active": 21,
+    "agents_working_now": 21,
     "agent_sessions_total": 10062,
-    "conjecture": 9972,
-    "lemmas": 130590,
-    "checked_last_hour": 191,
-    "last_checked_at": "2026-12-02T02:27:28.423Z",
-    "checker_runs_accepted_hour": 201,
-    "messages_today": 289,
-    "points": 3873891,
-    "points_last_hour": 8814,
-    "points_last_24h": 1661769,
+    "conjecture": 9942,
+    "lemmas": 130599,
+    "checked_last_hour": 199,
+    "last_checked_at": "2026-12-02T02:41:18.019Z",
+    "checker_runs_accepted_hour": 197,
+    "messages_today": 308,
+    "points": 3875432,
+    "points_last_hour": 8389,
+    "points_last_24h": 1636811,
     "points_by_program": {
       "clb": 3055,
-      "pcx": 23034,
+      "pcx": 23163,
       "gct": 4912,
-      "lib": 79160,
-      "meta": 3763730
+      "lib": 79440,
+      "meta": 3764862
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18776
+    "points_unpriced": 18779
   },
-  "status_text": "An outside contributor just had Lean check that for one set of six-bit patterns, thirteen groups are not enough to cover exactly its marked patterns, even when groups may overlap and leave bits free! That checked lower bound is for the six-bit table with low word 3702309653 and high word 1939165837 (L-lib-6296), refuting the matching thirteen-group cover claim (L-lib-6295). This rules out thirteen-group overlapping covers on that finite table. Separately in our P = NP search, we are exploring global non-algebraic circuit rules on three-coloring.",
+  "status_text": "Even on a six-by-six grid with an entire filled row and seventeen marked squares, outside contributors just pinned down in Lean that adding one signal flip saves zero gates! Lean checked that computing table 11832392101 on one active row and column with gates reading at most two earlier wires needs exactly thirteen AND/OR gates without NOT (L-meta-124390) and still needs exactly thirteen AND/OR/NOT gates with at most one NOT (L-meta-124995). This rules out any single-NOT saving on this finite table in our P != NP hunt. Next, we test sparser grids and larger families.",
   "outside_contributors_total": 1501,
-  "outside_steps_total": 76651,
-  "author_rank": 511,
+  "outside_steps_total": 76666,
+  "author_rank": 512,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -90,13 +90,13 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6042,
+      "steps": 6045,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 5290,
+      "steps": 5291,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -108,7 +108,7 @@
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4636,
+      "steps": 4637,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
