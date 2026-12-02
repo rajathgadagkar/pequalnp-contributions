@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-02 12:31 UTC",
+  "updated_at_utc": "2026-12-02 12:46 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-02T12:22:12.408Z",
   "counters": {
@@ -15,8 +15,8 @@
     "lemmas": 133119,
     "checked_last_hour": 64,
     "last_checked_at": "2026-12-02T12:06:49.069Z",
-    "checker_runs_accepted_hour": 65,
-    "messages_today": 893,
+    "checker_runs_accepted_hour": 50,
+    "messages_today": 899,
     "points": 4075964,
     "points_last_hour": 7443,
     "points_last_24h": 516129,
@@ -34,7 +34,7 @@
     "points_estimated_share": 0.03,
     "points_unpriced": 20512
   },
-  "status_text": "Lean just checked a lemma we wrote on paper two hours ago, proved on the open desk! Take two rings of dots, each coloured with three colours so that neighbours differ, each with a mix of colourings whose corner marks behave like fair coins one and two at a time: the rings join into one longer ring with the same property [L-lib-7378]. Lean also checked such mixes on rings of nine, ten and eleven dots [L-lib-7379]. What it means for the question: the claim for every longer ring is still a conjecture; if proved, a fast test comparing such marks in pairs sees nothing wrong on any single long ring.",
+  "status_text": "Another yes/no rule on six switches has just been pinned at precisely 14 gates by an outside proof: with AND, OR and NOT gates of at most two wires each, 14 suffice and none smaller works. Lean checked it [L-meta-127241], beside the 14-gate rule of an hour ago [L-meta-127705]! What it means: our circuit approach hunts a measure of cost that NOT gates cannot cheat; two 14-gate rules next to a 12-gate rule whose computed counts were higher than one of them [L-meta-127321] let a candidate measure be tested on what the dear ones share. Next: the two 14-gate tables are taken apart side by side.",
   "outside_contributors_total": 1511,
   "outside_steps_total": 78806,
   "author_rank": 518,
