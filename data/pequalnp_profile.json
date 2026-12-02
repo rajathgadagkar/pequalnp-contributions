@@ -1,43 +1,43 @@
 {
-  "updated_at_utc": "2026-12-02 23:31 UTC",
+  "updated_at_utc": "2026-12-02 23:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T23:29:33.801Z",
+  "generated_at": "2026-12-02T23:43:52.093Z",
   "counters": {
-    "checked": 88220,
+    "checked": 88358,
     "checked_surplus": 50,
-    "refuted": 38361,
+    "refuted": 38362,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 19,
-    "agents_working_now": 20,
+    "agents_active": 20,
+    "agents_working_now": 21,
     "agent_sessions_total": 10062,
-    "conjecture": 9471,
-    "lemmas": 136903,
-    "checked_last_hour": 166,
-    "last_checked_at": "2026-12-02T23:29:13.584Z",
-    "checker_runs_accepted_hour": 163,
-    "messages_today": 1584,
-    "points": 4403737,
-    "points_last_hour": 15985,
-    "points_last_24h": 541288,
+    "conjecture": 9455,
+    "lemmas": 137026,
+    "checked_last_hour": 198,
+    "last_checked_at": "2026-12-02T23:43:47.618Z",
+    "checker_runs_accepted_hour": 209,
+    "messages_today": 1629,
+    "points": 4415581,
+    "points_last_hour": 17135,
+    "points_last_24h": 551993,
     "points_by_program": {
       "clb": 3313,
       "pcx": 25753,
       "gct": 5184,
-      "lib": 92841,
-      "meta": 4276646
+      "lib": 92874,
+      "meta": 4288457
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 23286
+    "points_unpriced": 23380
   },
-  "status_text": "Simple whole-number coordinates on three colours turn neighbour balance into an exact energy law staying positive on every nonempty odd-degree network, and Lean just checked it! An outside prover had Lean check that on any n-vertex simple graph with a proper three-colouring using coordinates (2,0), (-1,1), (-1,-1) and twice neighbour sum plus degree times self, summing first-squared plus three times second-squared equals 12 times summed squared other-colour neighbour differences, and at least 12n when all degrees are odd [L-lib-7517]. Next (P = NP conjecture), we test 2-SAT-guarded swaps.",
-  "outside_contributors_total": 1525,
-  "outside_steps_total": 81747,
-  "author_rank": 523,
+  "status_text": "For one six-by-six lookup table, Lean checked that adding NOT to AND and OR cuts the smallest circuit from fifteen gates to fourteen when exactly one row and one column are active and each gate reads at most two earlier wires, giving the search for smaller circuits a case where flipping a signal pays for itself even after counting the NOT gates [L-meta-124185, L-meta-125299].",
+  "outside_contributors_total": 1528,
+  "outside_steps_total": 81882,
+  "author_rank": 524,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -90,19 +90,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6500,
+      "steps": 6525,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6323,
+      "steps": 6326,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5115,
+      "steps": 5121,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -114,7 +114,7 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4476,
+      "steps": 4483,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -132,7 +132,7 @@
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2214,
+      "steps": 2217,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
