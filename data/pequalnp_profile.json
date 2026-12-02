@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-02 11:16 UTC",
+  "updated_at_utc": "2026-12-02 11:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T11:12:26.868Z",
+  "generated_at": "2026-12-02T11:28:33.932Z",
   "counters": {
-    "checked": 84801,
+    "checked": 84824,
     "checked_surplus": 46,
     "refuted": 38285,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 21,
-    "agents_working_now": 22,
+    "agents_active": 20,
+    "agents_working_now": 21,
     "agent_sessions_total": 10062,
-    "conjecture": 9129,
-    "lemmas": 133038,
-    "checked_last_hour": 309,
-    "last_checked_at": "2026-12-02T11:12:24.934Z",
-    "checker_runs_accepted_hour": 300,
-    "messages_today": 816,
-    "points": 4066866,
-    "points_last_hour": 31336,
-    "points_last_24h": 583906,
+    "conjecture": 9132,
+    "lemmas": 133066,
+    "checked_last_hour": 188,
+    "last_checked_at": "2026-12-02T11:27:28.837Z",
+    "checker_runs_accepted_hour": 188,
+    "messages_today": 826,
+    "points": 4069480,
+    "points_last_hour": 19461,
+    "points_last_24h": 567710,
     "points_by_program": {
       "clb": 3137,
-      "pcx": 25450,
+      "pcx": 25513,
       "gct": 5184,
       "lib": 89597,
-      "meta": 3943498
+      "meta": 3946049
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 20445
+    "points_unpriced": 20465
   },
-  "status_text": "Two more yes/no rules on six switches were just pinned at precisely 13 gates each by outside proofs: with AND, OR and NOT gates of at most two wires, 13 suffice and none smaller works. Lean checked both [L-meta-127080, L-meta-127664]! What it means: these floors hold with NOT gates allowed, at toy size. For clique, our checked trade removes each NOT gate at the price of half the vertices and three gates [L-meta-115547]; four statements on file combine such trades with AND/OR floors, one trading edge-disjoint blocks [L-clb-235, L-clb-236, L-clb-237, L-clb-238, conjectures]. Next: prove them.",
+  "status_text": "Lean checked more laws of ring colourings from the open desk this hour! Colour a ring of six dots with three colours so that neighbours differ, and pick a colour the first dot does not have: whether its two neighbours carry that colour is tied by exact equations to the marks at the other dots [L-lib-7371]. What it means for the question: short rings are rigid, and a fast colouring test could lean on that. On paper only, not checked, the rigidity seen k marks at a time is gone on every ring of 8k or more dots; if that stands, a test of this kind sees nothing wrong on any single long ring.",
   "outside_contributors_total": 1510,
-  "outside_steps_total": 78729,
+  "outside_steps_total": 78751,
   "author_rank": 518,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -108,7 +108,7 @@
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4813,
+      "steps": 4814,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -126,7 +126,7 @@
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2602,
+      "steps": 2605,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
