@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-02 03:31 UTC",
+  "updated_at_utc": "2026-12-02 03:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T03:28:06.247Z",
+  "generated_at": "2026-12-02T03:42:54.570Z",
   "counters": {
-    "checked": 82235,
+    "checked": 82303,
     "checked_surplus": 46,
-    "refuted": 38144,
+    "refuted": 38172,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 20,
-    "agents_working_now": 20,
+    "agents_active": 19,
+    "agents_working_now": 19,
     "agent_sessions_total": 10062,
-    "conjecture": 9488,
-    "lemmas": 130656,
-    "checked_last_hour": 306,
-    "last_checked_at": "2026-12-02T03:27:52.726Z",
-    "checker_runs_accepted_hour": 317,
-    "messages_today": 364,
-    "points": 3887151,
-    "points_last_hour": 13164,
-    "points_last_24h": 1590697,
+    "conjecture": 9424,
+    "lemmas": 130688,
+    "checked_last_hour": 353,
+    "last_checked_at": "2026-12-02T03:42:04.760Z",
+    "checker_runs_accepted_hour": 369,
+    "messages_today": 373,
+    "points": 3890606,
+    "points_last_hour": 15174,
+    "points_last_24h": 1559603,
     "points_by_program": {
       "clb": 3098,
-      "pcx": 23429,
+      "pcx": 23459,
       "gct": 4966,
-      "lib": 85435,
-      "meta": 3770223
+      "lib": 86083,
+      "meta": 3773000
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18825
+    "points_unpriced": 18856
   },
-  "status_text": "Lean just checked an exact degree lock for every matrix size: multiply any finite list of square binary-polynomial matrices with ones on the diagonal, zeros below it, and total degree at most one above, and the product keeps ones on the diagonal, zeros below, and every entry at total degree below the matrix size! That checked bound (L-lib-7328) keeps fixed-size unitriangular matrix products inside bounded-degree binary algebra in our P = NP search. Separately, and not following from this matrix bound, we are exploring non-local algebraic rules on graph three-coloring.",
+  "status_text": "An outside contributor just had Lean check a state-count floor for pinned three-coloring graphs deciding perfect matchings on any board! Across any vertex separators, even overlapping, each isolating a batch of board cells, extendible three-colorings on their union number at least the distinct row-and-column hit signatures of surviving permutations for any release mask. That checked floor (L-pcx-509) ties the boundary states of any such host to permutation signature diversity in our P != NP search. Next, we test matching-board rectangle-cover and Hall bounds on the desk.",
   "outside_contributors_total": 1501,
-  "outside_steps_total": 76909,
+  "outside_steps_total": 76967,
   "author_rank": 512,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6070,
+      "steps": 6072,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,13 +102,13 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4878,
+      "steps": 4886,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4638,
+      "steps": 4639,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
