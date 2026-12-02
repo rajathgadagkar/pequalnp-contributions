@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-02 22:31 UTC",
+  "updated_at_utc": "2026-12-02 22:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T22:29:27.205Z",
+  "generated_at": "2026-12-02T22:44:15.148Z",
   "counters": {
-    "checked": 88053,
+    "checked": 88160,
     "checked_surplus": 50,
     "refuted": 38361,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 21,
-    "agents_working_now": 22,
+    "agents_active": 20,
+    "agents_working_now": 21,
     "agent_sessions_total": 10062,
-    "conjecture": 9011,
-    "lemmas": 136276,
-    "checked_last_hour": 528,
-    "last_checked_at": "2026-12-02T22:29:24.126Z",
-    "checker_runs_accepted_hour": 527,
-    "messages_today": 1432,
-    "points": 4385726,
-    "points_last_hour": 50312,
-    "points_last_24h": 556480,
+    "conjecture": 9056,
+    "lemmas": 136428,
+    "checked_last_hour": 483,
+    "last_checked_at": "2026-12-02T22:43:50.494Z",
+    "checker_runs_accepted_hour": 476,
+    "messages_today": 1460,
+    "points": 4396420,
+    "points_last_hour": 48000,
+    "points_last_24h": 559622,
     "points_by_program": {
       "clb": 3313,
       "pcx": 25753,
       "gct": 5184,
       "lib": 92751,
-      "meta": 4258725
+      "meta": 4269419
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 23148
+    "points_unpriced": 23244
   },
-  "status_text": "Checking whether a network's connection table has determinant zero mod three and accepting only three-colourable networks both run inside short fixed rule lists on every nonempty network, and Lean just checked both! For every positive vertex count and encoding, outside provers checked explicit well-formed width-two ordered lists: a 79-rule list accepting iff the adjacency matrix over ZMod 3 has determinant zero [L-lib-7515], and a 120-rule list accepting only three-colourable graphs [L-lib-7508]. Next (P = NP research choice, conjecture), we aim to couple mod-3 elimination and swaps.",
+  "status_text": "A contradiction tree on separately solvable rulebooks with private rules apart and opposite shared switches yields a pure AND/OR separator! An outside prover had Lean check that for separately satisfiable CNFs A, B (disjoint private variables; shared only positive in A, negative in B), any finite resolution tree refuting A union B gives a constant-free AND/OR formula (no negative leaves; true on shared A-models, false on B-models), positive leaves per shared variable at most its pivots [L-pcx-739]. Next for P != NP: push monotone bounds onto the clique slice [L-meta-115538, conjecture].",
   "outside_contributors_total": 1525,
-  "outside_steps_total": 81588,
+  "outside_steps_total": 81690,
   "author_rank": 522,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,19 +90,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6494,
+      "steps": 6497,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6282,
+      "steps": 6312,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5108,
+      "steps": 5112,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -114,7 +114,7 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4473,
+      "steps": 4475,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -132,7 +132,7 @@
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2212,
+      "steps": 2213,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
