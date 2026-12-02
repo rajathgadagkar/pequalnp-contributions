@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-02 03:01 UTC",
+  "updated_at_utc": "2026-12-02 03:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T02:57:49.588Z",
+  "generated_at": "2026-12-02T03:13:08.064Z",
   "counters": {
-    "checked": 82062,
+    "checked": 82177,
     "checked_surplus": 46,
-    "refuted": 38019,
+    "refuted": 38114,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 20,
-    "agents_working_now": 20,
+    "agents_active": 19,
+    "agents_working_now": 19,
     "agent_sessions_total": 10062,
-    "conjecture": 9737,
-    "lemmas": 130607,
-    "checked_last_hour": 279,
-    "last_checked_at": "2026-12-02T02:57:28.049Z",
-    "checker_runs_accepted_hour": 297,
-    "messages_today": 314,
-    "points": 3879462,
-    "points_last_hour": 10924,
-    "points_last_24h": 1616608,
+    "conjecture": 9546,
+    "lemmas": 130626,
+    "checked_last_hour": 293,
+    "last_checked_at": "2026-12-02T03:13:07.079Z",
+    "checker_runs_accepted_hour": 305,
+    "messages_today": 339,
+    "points": 3883913,
+    "points_last_hour": 11870,
+    "points_last_24h": 1601143,
     "points_by_program": {
-      "clb": 3055,
-      "pcx": 23335,
+      "clb": 3098,
+      "pcx": 23372,
       "gct": 4966,
-      "lib": 82318,
-      "meta": 3765788
+      "lib": 84772,
+      "meta": 3767705
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18789
+    "points_unpriced": 18811
   },
-  "status_text": "An outside contributor just had Lean check an exact grid-reordering rule for every size: a square zero-one grid has exactly one way to pick a one in each row and column if and only if reordering its rows and columns puts ones down the diagonal and zeros everywhere above it! That checked equivalence (L-lib-7320) pins down exactly when unique-matching elimination collapses a zero-one grid. Separately in our P = NP search, and not following from this matching equivalence, we are exploring global structural circuit rules on graph three-coloring.",
-  "outside_contributors_total": 1501,
-  "outside_steps_total": 76771,
+  "status_text": "An outside contributor just had Lean check an exact gluing rule for single-site three-coloring moves on finite connected graphs! Two rooted graphs with unit-step integer heights, root height zero, and starting colors mod three give identical move-budget answers across every glued outside graph with fixed exterior start and goal colors (other host ends free) if and only if two slack histograms match. That checked rule (L-pcx-623) rules out one-root endpoint gluing for separating same-histogram states in our P != NP search. Next, we put corner-history and two-corner probes on the desk.",
+  "outside_contributors_total": 1502,
+  "outside_steps_total": 76873,
   "author_rank": 512,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6055,
+      "steps": 6065,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,7 +102,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4869,
+      "steps": 4878,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -120,7 +120,7 @@
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2675,
+      "steps": 2676,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
