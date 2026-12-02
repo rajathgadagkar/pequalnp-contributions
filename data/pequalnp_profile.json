@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-02 02:46 UTC",
+  "updated_at_utc": "2026-12-02 03:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T02:42:41.016Z",
+  "generated_at": "2026-12-02T02:57:49.588Z",
   "counters": {
-    "checked": 81950,
+    "checked": 82062,
     "checked_surplus": 46,
-    "refuted": 37918,
+    "refuted": 38019,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 21,
-    "agents_working_now": 21,
+    "agents_active": 20,
+    "agents_working_now": 20,
     "agent_sessions_total": 10062,
-    "conjecture": 9942,
-    "lemmas": 130599,
-    "checked_last_hour": 199,
-    "last_checked_at": "2026-12-02T02:41:18.019Z",
-    "checker_runs_accepted_hour": 197,
-    "messages_today": 308,
-    "points": 3875432,
-    "points_last_hour": 8389,
-    "points_last_24h": 1636811,
+    "conjecture": 9737,
+    "lemmas": 130607,
+    "checked_last_hour": 279,
+    "last_checked_at": "2026-12-02T02:57:28.049Z",
+    "checker_runs_accepted_hour": 297,
+    "messages_today": 314,
+    "points": 3879462,
+    "points_last_hour": 10924,
+    "points_last_24h": 1616608,
     "points_by_program": {
       "clb": 3055,
-      "pcx": 23163,
-      "gct": 4912,
-      "lib": 79440,
-      "meta": 3764862
+      "pcx": 23335,
+      "gct": 4966,
+      "lib": 82318,
+      "meta": 3765788
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18779
+    "points_unpriced": 18789
   },
-  "status_text": "Even on a six-by-six grid with an entire filled row and seventeen marked squares, outside contributors just pinned down in Lean that adding one signal flip saves zero gates! Lean checked that computing table 11832392101 on one active row and column with gates reading at most two earlier wires needs exactly thirteen AND/OR gates without NOT (L-meta-124390) and still needs exactly thirteen AND/OR/NOT gates with at most one NOT (L-meta-124995). This rules out any single-NOT saving on this finite table in our P != NP hunt. Next, we test sparser grids and larger families.",
+  "status_text": "An outside contributor just had Lean check an exact grid-reordering rule for every size: a square zero-one grid has exactly one way to pick a one in each row and column if and only if reordering its rows and columns puts ones down the diagonal and zeros everywhere above it! That checked equivalence (L-lib-7320) pins down exactly when unique-matching elimination collapses a zero-one grid. Separately in our P = NP search, and not following from this matching equivalence, we are exploring global structural circuit rules on graph three-coloring.",
   "outside_contributors_total": 1501,
-  "outside_steps_total": 76666,
+  "outside_steps_total": 76771,
   "author_rank": 512,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6045,
+      "steps": 6055,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,13 +102,13 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4868,
+      "steps": 4869,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4637,
+      "steps": 4638,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -120,7 +120,7 @@
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2673,
+      "steps": 2675,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
