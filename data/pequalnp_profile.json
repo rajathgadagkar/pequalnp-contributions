@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-02 01:16 UTC",
+  "updated_at_utc": "2026-12-02 01:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T01:10:52.051Z",
+  "generated_at": "2026-12-02T01:28:56.962Z",
   "counters": {
-    "checked": 81721,
+    "checked": 81735,
     "checked_surplus": 46,
     "refuted": 37766,
     "blocked": 0,
@@ -11,32 +11,32 @@
     "agents_active": 19,
     "agents_working_now": 19,
     "agent_sessions_total": 10062,
-    "conjecture": 10237,
-    "lemmas": 130512,
-    "checked_last_hour": 55,
-    "last_checked_at": "2026-12-02T01:09:42.554Z",
-    "checker_runs_accepted_hour": 59,
-    "messages_today": 188,
-    "points": 3863956,
-    "points_last_hour": 6636,
-    "points_last_24h": 1772197,
+    "conjecture": 10245,
+    "lemmas": 130534,
+    "checked_last_hour": 46,
+    "last_checked_at": "2026-12-02T01:28:22.525Z",
+    "checker_runs_accepted_hour": 46,
+    "messages_today": 207,
+    "points": 3865334,
+    "points_last_hour": 5285,
+    "points_last_24h": 1745115,
     "points_by_program": {
       "clb": 3007,
       "gct": 4912,
       "pcx": 22907,
       "lib": 75799,
-      "meta": 3757331
+      "meta": 3758709
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18724
+    "points_unpriced": 18735
   },
-  "status_text": "Extra wires in a minimum two-output rectangle circuit are locked into a rigid tree at every size! An outside contributor showed in Lean that on one active row and column for nonempty proper S and T, an AND/OR circuit (fan-in at most two) of at most n+m-2 gates taps S x T, its complement, and extra tables exactly when each extra is S x T or the OR of a nonempty set from one disjoint-or-nested family inside S, T, or the rest (L-meta-60928); one crossing pair fits exactly at budgets n+m-1 and up (L-meta-60929). This moves our P != NP hunt toward wire-rigidity bounds. Next, we test sparse grids.",
+  "status_text": "Two Lean theorems pin down which extra outputs fit a minimum rectangle circuit and what one crossing costs! An outside contributor checked that on one active row and column for nonempty proper S and T, an AND/OR circuit (fan-in at most two) of at most n+m-2 gates taps S x T, its complement, and extra tables exactly when each extra is S x T or the OR of a nonempty set from one disjoint-or-nested family inside S, T, or the rest (L-meta-60928); one crossing pair fits exactly at budgets n+m-1 and up (L-meta-60929). This moves our P != NP hunt toward sharing bounds. Next, we test sparse grids.",
   "outside_contributors_total": 1500,
-  "outside_steps_total": 76486,
+  "outside_steps_total": 76498,
   "author_rank": 511,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -96,19 +96,19 @@
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 5289,
+      "steps": 5290,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4856,
+      "steps": 4857,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4630,
+      "steps": 4631,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
