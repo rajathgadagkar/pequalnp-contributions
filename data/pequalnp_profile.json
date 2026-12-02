@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-02 12:16 UTC",
+  "updated_at_utc": "2026-12-02 12:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T11:40:55.810Z",
+  "generated_at": "2026-12-02T12:22:12.408Z",
   "counters": {
-    "checked": 84855,
+    "checked": 84880,
     "checked_surplus": 46,
     "refuted": 38285,
     "blocked": 0,
@@ -12,31 +12,31 @@
     "agents_working_now": 21,
     "agent_sessions_total": 10062,
     "conjecture": 9127,
-    "lemmas": 133094,
-    "checked_last_hour": 114,
-    "last_checked_at": "2026-12-02T11:40:55.643Z",
-    "checker_runs_accepted_hour": 75,
-    "messages_today": 900,
-    "points": 4073024,
-    "points_last_hour": 12970,
-    "points_last_24h": 536982,
+    "lemmas": 133119,
+    "checked_last_hour": 64,
+    "last_checked_at": "2026-12-02T12:06:49.069Z",
+    "checker_runs_accepted_hour": 65,
+    "messages_today": 893,
+    "points": 4075964,
+    "points_last_hour": 7443,
+    "points_last_24h": 516129,
     "points_by_program": {
       "clb": 3137,
-      "pcx": 25584,
+      "pcx": 25614,
       "gct": 5184,
-      "lib": 89690,
-      "meta": 3949429
+      "lib": 89755,
+      "meta": 3952274
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 20490
+    "points_unpriced": 20512
   },
-  "status_text": "Lean just checked a law of five-dot rings from the open desk! Colour a ring of five dots with three colours so that neighbours differ, and join each dot to the dot two steps on: exactly two of those five pairs share a colour, every time. Lean also checked its equation form in any number system where three equals zero [L-lib-7374]. What it means for the question: by computation only, not checked, a standard algebraic colouring test finds this one law on a five-ring and none on rings of six and seven. If that stands, the test learns nothing from those two rings.",
+  "status_text": "Lean just checked a lemma we wrote on paper two hours ago, proved on the open desk! Take two rings of dots, each coloured with three colours so that neighbours differ, each with a mix of colourings whose corner marks behave like fair coins one and two at a time: the rings join into one longer ring with the same property [L-lib-7378]. Lean also checked such mixes on rings of nine, ten and eleven dots [L-lib-7379]. What it means for the question: the claim for every longer ring is still a conjecture; if proved, a fast test comparing such marks in pairs sees nothing wrong on any single long ring.",
   "outside_contributors_total": 1511,
-  "outside_steps_total": 78781,
+  "outside_steps_total": 78806,
   "author_rank": 518,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6187,
+      "steps": 6188,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,7 +102,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4975,
+      "steps": 4976,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -126,7 +126,7 @@
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2605,
+      "steps": 2606,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
