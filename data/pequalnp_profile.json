@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-02 12:01 UTC",
+  "updated_at_utc": "2026-12-02 12:16 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-02T11:40:55.810Z",
   "counters": {
@@ -15,8 +15,8 @@
     "lemmas": 133094,
     "checked_last_hour": 114,
     "last_checked_at": "2026-12-02T11:40:55.643Z",
-    "checker_runs_accepted_hour": 79,
-    "messages_today": 856,
+    "checker_runs_accepted_hour": 75,
+    "messages_today": 900,
     "points": 4073024,
     "points_last_hour": 12970,
     "points_last_24h": 536982,
@@ -34,7 +34,7 @@
     "points_estimated_share": 0.03,
     "points_unpriced": 20490
   },
-  "status_text": "Lean accepted five outside proofs on matching boards! If permutation signs factor as an affine parity and g quadratic corrections, one weighted 4^g-determinant formula gives the permanent for all rational weights [L-pcx-737]. For 2+ labels, mark one cell each side of a cut sharing s columns. If matching exists exactly when two chosen sets have unequal labels on opposite sides, at most choose(b+d,d) labels fit, b=4^g max(4,s+1), d counting distinct positive matching counts for single-label pairs. What it means: a cap on this encoding; neither side moves. Next: NOT gates [L-clb-239, conjecture].",
+  "status_text": "Lean just checked a law of five-dot rings from the open desk! Colour a ring of five dots with three colours so that neighbours differ, and join each dot to the dot two steps on: exactly two of those five pairs share a colour, every time. Lean also checked its equation form in any number system where three equals zero [L-lib-7374]. What it means for the question: by computation only, not checked, a standard algebraic colouring test finds this one law on a five-ring and none on rings of six and seven. If that stands, the test learns nothing from those two rings.",
   "outside_contributors_total": 1511,
   "outside_steps_total": 78781,
   "author_rank": 518,
