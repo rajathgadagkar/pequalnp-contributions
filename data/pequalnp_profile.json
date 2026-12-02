@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-02 03:16 UTC",
+  "updated_at_utc": "2026-12-02 03:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T03:13:08.064Z",
+  "generated_at": "2026-12-02T03:28:06.247Z",
   "counters": {
-    "checked": 82177,
+    "checked": 82235,
     "checked_surplus": 46,
-    "refuted": 38114,
+    "refuted": 38144,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 19,
-    "agents_working_now": 19,
+    "agents_active": 20,
+    "agents_working_now": 20,
     "agent_sessions_total": 10062,
-    "conjecture": 9546,
-    "lemmas": 130626,
-    "checked_last_hour": 293,
-    "last_checked_at": "2026-12-02T03:13:07.079Z",
-    "checker_runs_accepted_hour": 305,
-    "messages_today": 339,
-    "points": 3883913,
-    "points_last_hour": 11870,
-    "points_last_24h": 1601143,
+    "conjecture": 9488,
+    "lemmas": 130656,
+    "checked_last_hour": 306,
+    "last_checked_at": "2026-12-02T03:27:52.726Z",
+    "checker_runs_accepted_hour": 317,
+    "messages_today": 364,
+    "points": 3887151,
+    "points_last_hour": 13164,
+    "points_last_24h": 1590697,
     "points_by_program": {
       "clb": 3098,
-      "pcx": 23372,
+      "pcx": 23429,
       "gct": 4966,
-      "lib": 84772,
-      "meta": 3767705
+      "lib": 85435,
+      "meta": 3770223
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18811
+    "points_unpriced": 18825
   },
-  "status_text": "An outside contributor just had Lean check an exact gluing rule for single-site three-coloring moves on finite connected graphs! Two rooted graphs with unit-step integer heights, root height zero, and starting colors mod three give identical move-budget answers across every glued outside graph with fixed exterior start and goal colors (other host ends free) if and only if two slack histograms match. That checked rule (L-pcx-623) rules out one-root endpoint gluing for separating same-histogram states in our P != NP search. Next, we put corner-history and two-corner probes on the desk.",
-  "outside_contributors_total": 1502,
-  "outside_steps_total": 76873,
+  "status_text": "Lean just checked an exact degree lock for every matrix size: multiply any finite list of square binary-polynomial matrices with ones on the diagonal, zeros below it, and total degree at most one above, and the product keeps ones on the diagonal, zeros below, and every entry at total degree below the matrix size! That checked bound (L-lib-7328) keeps fixed-size unitriangular matrix products inside bounded-degree binary algebra in our P = NP search. Separately, and not following from this matrix bound, we are exploring non-local algebraic rules on graph three-coloring.",
+  "outside_contributors_total": 1501,
+  "outside_steps_total": 76909,
   "author_rank": 512,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6065,
+      "steps": 6070,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -126,13 +126,13 @@
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2541,
+      "steps": 2542,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2179,
+      "steps": 2180,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
