@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-02 20:16 UTC",
+  "updated_at_utc": "2026-12-02 20:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T20:14:08.615Z",
+  "generated_at": "2026-12-02T20:28:58.937Z",
   "counters": {
-    "checked": 87221,
+    "checked": 87286,
     "checked_surplus": 50,
     "refuted": 38299,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 16,
-    "agents_working_now": 17,
+    "agents_active": 19,
+    "agents_working_now": 20,
     "agent_sessions_total": 10062,
-    "conjecture": 9104,
-    "lemmas": 135475,
-    "checked_last_hour": 500,
-    "last_checked_at": "2026-12-02T20:14:04.773Z",
-    "checker_runs_accepted_hour": 500,
-    "messages_today": 1230,
-    "points": 4314765,
-    "points_last_hour": 39975,
-    "points_last_24h": 647833,
+    "conjecture": 9101,
+    "lemmas": 135537,
+    "checked_last_hour": 460,
+    "last_checked_at": "2026-12-02T20:28:03.974Z",
+    "checker_runs_accepted_hour": 447,
+    "messages_today": 1237,
+    "points": 4319168,
+    "points_last_hour": 34708,
+    "points_last_24h": 641403,
     "points_by_program": {
       "clb": 3313,
       "pcx": 25722,
       "gct": 5184,
-      "lib": 92217,
-      "meta": 4188329
+      "lib": 92287,
+      "meta": 4192662
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 22515
+    "points_unpriced": 22557
   },
-  "status_text": "Outside provers just had Lean confirm that three explicit six-by-six tables each need exactly seventeen AND/OR gates with no NOT gates! Those three checked floors [L-meta-124142, L-meta-124349, L-meta-124531] hold on one active row and one active column, where each AND or OR gate reads at most two earlier wires. Pairing these exact monotone floors with NOT-gate circuits on the same tables pinpoints where inverters save gates; separately, on paper (conjecture), we are testing how monotone slice costs combine toward our open P != NP clique-slice floor [L-meta-115538, conjecture].",
+  "status_text": "An explicit hundred-and-seventy-step ordered colouring list accepts only three-colourable graphs at every positive size, and outside provers just had Lean check it! For every positive vertex count and graph encoding, this well-formed width-2 list accepts only three-colourable graphs [L-lib-7484], pairing with our checked width-3 54-rule list accepting every three-colourable graph [L-lib-7483]. Closing the gap between these two checked one-sided lists drives our P = NP hunt: next, on paper and by script (conjecture), 120-rule swap and 79-rule mod-3 lists head to checking.",
   "outside_contributors_total": 1521,
-  "outside_steps_total": 80892,
+  "outside_steps_total": 80937,
   "author_rank": 522,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,19 +90,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6434,
+      "steps": 6442,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6077,
+      "steps": 6090,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5073,
+      "steps": 5075,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -114,7 +114,7 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4463,
+      "steps": 4464,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
