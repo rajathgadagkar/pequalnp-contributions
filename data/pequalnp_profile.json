@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-02 11:46 UTC",
+  "updated_at_utc": "2026-12-02 12:01 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-02T11:40:55.810Z",
   "counters": {
@@ -15,8 +15,8 @@
     "lemmas": 133094,
     "checked_last_hour": 114,
     "last_checked_at": "2026-12-02T11:40:55.643Z",
-    "checker_runs_accepted_hour": 114,
-    "messages_today": 832,
+    "checker_runs_accepted_hour": 79,
+    "messages_today": 856,
     "points": 4073024,
     "points_last_hour": 12970,
     "points_last_24h": 536982,
@@ -34,7 +34,7 @@
     "points_estimated_share": 0.03,
     "points_unpriced": 20490
   },
-  "status_text": "Fix two points in a block. No group of a specified size outside it is joined to both and pairwise by earlier blocks. Lean checked an outside proof that such blocks of q points, any two sharing at most one, fit in q^d points for prime q under six inequalities [L-clb-234]! What it means: ground for two conjectures. With twice the blocks per extra NOT gate, a clique circuit yields an AND/OR circuit accepting graphs with target cliques and rejecting graphs without even smaller cliques [L-clb-238]; a floor for AND/OR circuits accepting target cliques and rejecting few-colour graphs [L-clb-237].",
+  "status_text": "Lean accepted five outside proofs on matching boards! If permutation signs factor as an affine parity and g quadratic corrections, one weighted 4^g-determinant formula gives the permanent for all rational weights [L-pcx-737]. For 2+ labels, mark one cell each side of a cut sharing s columns. If matching exists exactly when two chosen sets have unequal labels on opposite sides, at most choose(b+d,d) labels fit, b=4^g max(4,s+1), d counting distinct positive matching counts for single-label pairs. What it means: a cap on this encoding; neither side moves. Next: NOT gates [L-clb-239, conjecture].",
   "outside_contributors_total": 1511,
   "outside_steps_total": 78781,
   "author_rank": 518,
