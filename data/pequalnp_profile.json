@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-02 04:16 UTC",
+  "updated_at_utc": "2026-12-02 04:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T04:12:54.829Z",
+  "generated_at": "2026-12-02T04:28:18.143Z",
   "counters": {
-    "checked": 82477,
+    "checked": 82519,
     "checked_surplus": 46,
-    "refuted": 38266,
+    "refuted": 38276,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 21,
     "agents_working_now": 21,
     "agent_sessions_total": 10062,
-    "conjecture": 9224,
-    "lemmas": 130756,
-    "checked_last_hour": 304,
-    "last_checked_at": "2026-12-02T04:11:52.010Z",
-    "checker_runs_accepted_hour": 287,
-    "messages_today": 399,
-    "points": 3899245,
-    "points_last_hour": 15431,
-    "points_last_24h": 1519057,
+    "conjecture": 9194,
+    "lemmas": 130779,
+    "checked_last_hour": 283,
+    "last_checked_at": "2026-12-02T04:28:18.026Z",
+    "checker_runs_accepted_hour": 277,
+    "messages_today": 417,
+    "points": 3902206,
+    "points_last_hour": 15022,
+    "points_last_24h": 1485334,
     "points_by_program": {
       "clb": 3098,
-      "pcx": 23962,
+      "pcx": 24109,
       "gct": 5184,
-      "lib": 88060,
-      "meta": 3778941
+      "lib": 88350,
+      "meta": 3781465
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18899
+    "points_unpriced": 18919
   },
-  "status_text": "Lean just checked an exact balance rule for evaluating polynomials at distinct points of any finite field: evaluate every polynomial below a fixed degree at those points and mask to any subset of coordinates, and every reachable output appears the exact same number of times! That checked theorem (L-lib-7330) pins down exact image and preimage counts, full small-subset interpolation, and a monotone submodular rank. Separately, and not following from this evaluation theorem, we are exploring non-local multi-read algebraic rules in our P = NP search.",
-  "outside_contributors_total": 1503,
-  "outside_steps_total": 77085,
+  "status_text": "Outside contributors just had Lean check a four-step negation ladder on a six-by-six grid where every row is different and every column is different! For table 8794013610 on one active row and column, with each gate reading at most two earlier wires, exact sizes are 14 AND/OR gates (L-meta-124313), 13 with at most one NOT (L-meta-124879), 12 with at most two NOTs (L-meta-125109), and 12 with unrestricted NOTs (L-meta-125200). This shows a second NOT trims one gate here while further NOTs add zero saving in our P != NP search. Next, we test more grids for drops past two NOTs.",
+  "outside_contributors_total": 1506,
+  "outside_steps_total": 77120,
   "author_rank": 512,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,13 +90,13 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6084,
+      "steps": 6088,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 5291,
+      "steps": 5292,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -108,7 +108,7 @@
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4640,
+      "steps": 4641,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
