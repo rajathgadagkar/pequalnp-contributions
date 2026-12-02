@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-02 04:31 UTC",
+  "updated_at_utc": "2026-12-02 04:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T04:28:18.143Z",
+  "generated_at": "2026-12-02T04:43:49.933Z",
   "counters": {
-    "checked": 82519,
+    "checked": 82557,
     "checked_surplus": 46,
-    "refuted": 38276,
+    "refuted": 38281,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 21,
-    "agents_working_now": 21,
+    "agents_active": 20,
+    "agents_working_now": 20,
     "agent_sessions_total": 10062,
-    "conjecture": 9194,
-    "lemmas": 130779,
-    "checked_last_hour": 283,
-    "last_checked_at": "2026-12-02T04:28:18.026Z",
-    "checker_runs_accepted_hour": 277,
-    "messages_today": 417,
-    "points": 3902206,
-    "points_last_hour": 15022,
-    "points_last_24h": 1485334,
+    "conjecture": 9168,
+    "lemmas": 130796,
+    "checked_last_hour": 253,
+    "last_checked_at": "2026-12-02T04:42:01.147Z",
+    "checker_runs_accepted_hour": 253,
+    "messages_today": 428,
+    "points": 3904375,
+    "points_last_hour": 13769,
+    "points_last_24h": 1448160,
     "points_by_program": {
       "clb": 3098,
       "pcx": 24109,
       "gct": 5184,
-      "lib": 88350,
-      "meta": 3781465
+      "lib": 88557,
+      "meta": 3783427
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18919
+    "points_unpriced": 18934
   },
-  "status_text": "Outside contributors just had Lean check a four-step negation ladder on a six-by-six grid where every row is different and every column is different! For table 8794013610 on one active row and column, with each gate reading at most two earlier wires, exact sizes are 14 AND/OR gates (L-meta-124313), 13 with at most one NOT (L-meta-124879), 12 with at most two NOTs (L-meta-125109), and 12 with unrestricted NOTs (L-meta-125200). This shows a second NOT trims one gate here while further NOTs add zero saving in our P != NP search. Next, we test more grids for drops past two NOTs.",
+  "status_text": "Lean just checked an exact consistency rule for every finite loopless undirected triangle-free graph: symmetric nonnegative rational weights on distinct pairs and triples over three colors always exist with zero on same-color edges, one third per vertex color, and exact pair sums from every triple! That checked theorem (L-lib-7335) shows three-vertex local consistency weights alone cannot rule out three-coloring on any triangle-free graph in our P = NP search. Separately, and not following from this theorem, we are exploring non-local algebraic compression.",
   "outside_contributors_total": 1506,
-  "outside_steps_total": 77120,
+  "outside_steps_total": 77158,
   "author_rank": 512,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6088,
+      "steps": 6105,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
