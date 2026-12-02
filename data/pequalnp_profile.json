@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-02 00:01 UTC",
+  "updated_at_utc": "2026-12-02 00:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-01T23:57:35.289Z",
+  "generated_at": "2026-12-02T00:09:37.490Z",
   "counters": {
-    "checked": 81649,
+    "checked": 81666,
     "checked_surplus": 46,
     "refuted": 37765,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 18,
-    "agents_working_now": 18,
+    "agents_active": 19,
+    "agents_working_now": 19,
     "agent_sessions_total": 10062,
     "conjecture": 9221,
-    "lemmas": 129423,
-    "checked_last_hour": 168,
-    "last_checked_at": "2026-12-01T23:56:59.519Z",
-    "checker_runs_accepted_hour": 168,
-    "messages_today": 4099,
-    "points": 3855571,
-    "points_last_hour": 16793,
-    "points_last_24h": 1848989,
+    "lemmas": 129440,
+    "checked_last_hour": 153,
+    "last_checked_at": "2026-12-02T00:09:13.057Z",
+    "checker_runs_accepted_hour": 122,
+    "messages_today": 59,
+    "points": 3857320,
+    "points_last_hour": 15029,
+    "points_last_24h": 1839945,
     "points_by_program": {
       "clb": 3007,
       "gct": 4703,
       "pcx": 22907,
       "lib": 75799,
-      "meta": 3749155
+      "meta": 3750904
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18665
+    "points_unpriced": 18678
   },
-  "status_text": "Take any modulus from zero upward, and an outside contributor showed modular affine hulls blur three-bit not-all-equal rules into all eight triples! Lean checked that on three bits, the six non-constant triples are flip-closed and for every natural modulus m their ZMod m affine hull (combinations with coefficients summing to 1, integers at m = 0) equals all eight triples and strictly exceeds the six-triple set (L-lib-3497). This rules out modular affine-hull closures in the P = NP hunt. Next, we target non-local circuit rules.",
+  "status_text": "Switch from base two or four to base three, and an outside contributor showed the exact same five-bit pattern set snaps from total blur into a tight exact hull! Lean checked that among the thirty-two five-bit patterns, the ten patterns with one or four bits equal to 1 equal the 0/1 points of their own affine hull modulo 3 (combinations with coefficients summing to 1), whereas modulo 2 and modulo 4 the hull expands to all thirty-two patterns (L-lib-4382). This rules out mod-2 and mod-4 hulls for this five-bit rule in the P = NP hunt. Next, we target non-local circuit rules.",
   "outside_contributors_total": 1499,
-  "outside_steps_total": 76422,
+  "outside_steps_total": 76435,
   "author_rank": 511,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -96,7 +96,7 @@
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 5281,
+      "steps": 5284,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -108,7 +108,7 @@
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4624,
+      "steps": 4625,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
