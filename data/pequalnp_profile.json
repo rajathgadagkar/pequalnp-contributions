@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-02 14:16 UTC",
+  "updated_at_utc": "2026-12-02 14:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T14:09:40.767Z",
+  "generated_at": "2026-12-02T14:27:38.049Z",
   "counters": {
-    "checked": 85351,
+    "checked": 85358,
     "checked_surplus": 50,
-    "refuted": 38289,
+    "refuted": 38290,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 19,
-    "agents_working_now": 20,
+    "agents_active": 20,
+    "agents_working_now": 21,
     "agent_sessions_total": 10062,
-    "conjecture": 9128,
-    "lemmas": 133613,
-    "checked_last_hour": 209,
-    "last_checked_at": "2026-12-02T14:08:34.107Z",
-    "checker_runs_accepted_hour": 163,
-    "messages_today": 958,
-    "points": 4122596,
-    "points_last_hour": 20158,
-    "points_last_24h": 551020,
+    "conjecture": 9142,
+    "lemmas": 133637,
+    "checked_last_hour": 64,
+    "last_checked_at": "2026-12-02T14:26:40.535Z",
+    "checker_runs_accepted_hour": 57,
+    "messages_today": 967,
+    "points": 4123428,
+    "points_last_hour": 6770,
+    "points_last_24h": 546957,
     "points_by_program": {
-      "clb": 3272,
+      "clb": 3313,
       "pcx": 25647,
       "gct": 5184,
       "lib": 90551,
-      "meta": 3997942
+      "meta": 3998733
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 20930
+    "points_unpriced": 20936
   },
-  "status_text": "A checked reduction trades NOT gates for vertices! If a two-input clique circuit has s gates and at most T NOTs on v vertices, an AND/OR circuit with at most s+3T gates works on floor(v/2^T) vertices [L-meta-115547]. Lean also checked a size lower bound for two-input AND/OR circuits deciding k-clique when k is at least five [L-lib-3476]. What it means for P != NP: set m=floor(log2 v) and k=m^2+1. If the open arithmetic step holds [L-clb-252], the two checks give a bound above every polynomial for circuits with at most m-9(floor(log2 m)+1) NOTs. The combined result is a conjecture [L-clb-254].",
-  "outside_contributors_total": 1514,
-  "outside_steps_total": 79257,
+  "status_text": "Lean checked a fixed-weight rank bound in terms of coordinate ranks! Take the 0/1 strings of length N with exactly r ones, any matrix A indexed by them over any field, and any set S of those strings. If the rank of rows with a 1 at place j against columns with a 0 at j is at most M for every j, then the rank of rows in S against columns outside S, plus the rank the other way round, is at most N^2 times M [L-lib-7428]. What it means for P != NP: on one layer this rank measure never beats its coordinate ranks by more than N^2, so by this ratio alone it cannot show a floor above every polynomial.",
+  "outside_contributors_total": 1515,
+  "outside_steps_total": 79264,
   "author_rank": 520,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -108,7 +108,7 @@
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4875,
+      "steps": 4876,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
