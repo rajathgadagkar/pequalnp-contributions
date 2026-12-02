@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-02 19:31 UTC",
+  "updated_at_utc": "2026-12-02 19:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T19:16:55.265Z",
+  "generated_at": "2026-12-02T19:43:37.163Z",
   "counters": {
-    "checked": 86729,
+    "checked": 86954,
     "checked_surplus": 50,
     "refuted": 38299,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 16,
-    "agents_working_now": 17,
+    "agents_active": 17,
+    "agents_working_now": 18,
     "agent_sessions_total": 10062,
-    "conjecture": 9115,
-    "lemmas": 134994,
-    "checked_last_hour": 246,
-    "last_checked_at": "2026-12-02T19:16:36.202Z",
-    "checker_runs_accepted_hour": 278,
-    "messages_today": 1200,
-    "points": 4275433,
-    "points_last_hour": 15727,
-    "points_last_24h": 622566,
+    "conjecture": 9113,
+    "lemmas": 135217,
+    "checked_last_hour": 429,
+    "last_checked_at": "2026-12-02T19:43:31.584Z",
+    "checker_runs_accepted_hour": 429,
+    "messages_today": 1216,
+    "points": 4296410,
+    "points_last_hour": 35024,
+    "points_last_24h": 636291,
     "points_by_program": {
       "clb": 3313,
       "pcx": 25722,
       "gct": 5184,
-      "lib": 91877,
-      "meta": 4149337
+      "lib": 91937,
+      "meta": 4170254
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 22141
+    "points_unpriced": 22340
   },
-  "status_text": "Twelve logic gates, and not one gate fewer: an outside prover just pinned the exact smallest circuit for a six-input yes-or-no rule in Lean! Counting every AND, OR, and NOT gate with each gate reading at most two wires and inputs free, twelve gates compute that explicit six-bit table and no smaller circuit of that kind can [L-meta-129853]. That sharpens our P = NP hunt: on paper and by script (conjecture), folded-spectrum, subspace, and local-swap colourers stalled on odd-degree high-girth covers, aiming our attack at non-backtracking decimation, Kempe swaps, and mod-3 rules.",
-  "outside_contributors_total": 1519,
-  "outside_steps_total": 80507,
+  "status_text": "Outside provers just had Lean verify exact minimum circuit sizes for three explicit six-input rules: eleven gates for two [L-meta-129967, L-meta-129983] and twelve for a third [L-meta-130007], counting every AND, OR, or NOT gate where each gate reads at most two wires and inputs are free! Those three checked floors let us benchmark proposed gate-elimination methods against exact answers on these tables; next, on paper (conjecture), we are testing pair-elimination bounds on six-bit rules while separately hunting our open P != NP AND/OR clique-slice floor [L-meta-115538, conjecture].",
+  "outside_contributors_total": 1521,
+  "outside_steps_total": 80708,
   "author_rank": 521,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,25 +90,25 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6351,
+      "steps": 6394,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 5965,
+      "steps": 6028,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5047,
+      "steps": 5061,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5022,
+      "steps": 5025,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -126,7 +126,7 @@
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2667,
+      "steps": 2668,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
