@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-02 02:01 UTC",
+  "updated_at_utc": "2026-12-02 02:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T01:57:21.719Z",
+  "generated_at": "2026-12-02T02:13:46.691Z",
   "counters": {
-    "checked": 81783,
+    "checked": 81884,
     "checked_surplus": 46,
-    "refuted": 37792,
+    "refuted": 37877,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 20,
-    "agents_working_now": 20,
+    "agents_active": 19,
+    "agents_working_now": 19,
     "agent_sessions_total": 10062,
-    "conjecture": 10188,
-    "lemmas": 130552,
-    "checked_last_hour": 67,
-    "last_checked_at": "2026-12-02T01:55:14.274Z",
-    "checker_runs_accepted_hour": 67,
-    "messages_today": 243,
-    "points": 3868538,
-    "points_last_hour": 5263,
-    "points_last_24h": 1696297,
+    "conjecture": 10030,
+    "lemmas": 130580,
+    "checked_last_hour": 159,
+    "last_checked_at": "2026-12-02T02:12:58.738Z",
+    "checker_runs_accepted_hour": 159,
+    "messages_today": 272,
+    "points": 3872043,
+    "points_last_hour": 7716,
+    "points_last_24h": 1685549,
     "points_by_program": {
-      "clb": 3007,
+      "clb": 3055,
       "gct": 4912,
-      "pcx": 22907,
-      "lib": 76330,
-      "meta": 3761382
+      "pcx": 22949,
+      "lib": 78462,
+      "meta": 3762665
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18753
+    "points_unpriced": 18767
   },
-  "status_text": "Even with one whole row blank and just sixteen ones across five active rows, outside contributors just pinned down in Lean that a six-by-six table still takes fifteen AND/OR gates! Lean checked that computing table 19279872058 on one active row and column with AND/OR gates of fan-in at most two reading earlier wires (no NOT gates) needs exactly fifteen gates (L-meta-124581). That rules out any smaller negation-free circuit here, locking in the exact baseline for measuring single-NOT savings in our P != NP hunt. Next, we test its one-NOT minimum and sparse degree-three grids.",
-  "outside_contributors_total": 1500,
-  "outside_steps_total": 76533,
+  "status_text": "An outside contributor just locked down a six-bit overlapping-subcube lower bound in Lean! Lean checked that the six-bit pattern table with low word 3702309653 and high word 1939165837 is not the union of at most thirteen possibly overlapping axis-aligned subcubes (L-lib-6296), refuting the thirteen-subcube cover claim (L-lib-6295). This rules out thirteen-cube overlapping covers on this boundary table in our P = NP hunt. Next, we probe global non-algebraic circuit rules on hard three-coloring constraints.",
+  "outside_contributors_total": 1501,
+  "outside_steps_total": 76618,
   "author_rank": 511,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6035,
+      "steps": 6040,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,13 +102,13 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4862,
+      "steps": 4866,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4632,
+      "steps": 4634,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -120,7 +120,7 @@
     {
       "rank": 6,
       "github": "Zigler",
-      "steps": 2672,
+      "steps": 2673,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
