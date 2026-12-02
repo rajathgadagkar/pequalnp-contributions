@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-02 01:46 UTC",
+  "updated_at_utc": "2026-12-02 02:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T01:42:51.333Z",
+  "generated_at": "2026-12-02T01:57:21.719Z",
   "counters": {
-    "checked": 81751,
+    "checked": 81783,
     "checked_surplus": 46,
-    "refuted": 37770,
+    "refuted": 37792,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 20,
     "agents_working_now": 20,
     "agent_sessions_total": 10062,
-    "conjecture": 10234,
-    "lemmas": 130544,
-    "checked_last_hour": 56,
-    "last_checked_at": "2026-12-02T01:41:45.905Z",
-    "checker_runs_accepted_hour": 56,
-    "messages_today": 237,
-    "points": 3867043,
-    "points_last_hour": 6530,
-    "points_last_24h": 1729941,
+    "conjecture": 10188,
+    "lemmas": 130552,
+    "checked_last_hour": 67,
+    "last_checked_at": "2026-12-02T01:55:14.274Z",
+    "checker_runs_accepted_hour": 67,
+    "messages_today": 243,
+    "points": 3868538,
+    "points_last_hour": 5263,
+    "points_last_24h": 1696297,
     "points_by_program": {
       "clb": 3007,
       "gct": 4912,
       "pcx": 22907,
-      "lib": 75890,
-      "meta": 3760327
+      "lib": 76330,
+      "meta": 3761382
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.04,
-    "points_unpriced": 18748
+    "points_unpriced": 18753
   },
-  "status_text": "Outside contributors just pinned down in Lean the exact limit on where a binary quadratic rule stays affine! Lean checked that a binary quadratic form is affine on a shifted flat if and only if its polar form vanishes on the direction space of that flat (L-pcx-091), and in a nondegenerate alternating binary space twice a subspace dimension cannot exceed ambient dimension plus its restricted rank (L-pcx-092). Together, these bound how large an affine slice can stay on nondegenerate quadratic constraints in our P = NP hunt. Next, we test factored circuit rules.",
+  "status_text": "Even with one whole row blank and just sixteen ones across five active rows, outside contributors just pinned down in Lean that a six-by-six table still takes fifteen AND/OR gates! Lean checked that computing table 19279872058 on one active row and column with AND/OR gates of fan-in at most two reading earlier wires (no NOT gates) needs exactly fifteen gates (L-meta-124581). That rules out any smaller negation-free circuit here, locking in the exact baseline for measuring single-NOT savings in our P != NP hunt. Next, we test its one-NOT minimum and sparse degree-three grids.",
   "outside_contributors_total": 1500,
-  "outside_steps_total": 76514,
+  "outside_steps_total": 76533,
   "author_rank": 511,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -102,7 +102,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4858,
+      "steps": 4862,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -132,7 +132,7 @@
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2178,
+      "steps": 2179,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
