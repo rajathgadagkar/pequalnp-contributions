@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-02 17:39 UTC",
+  "updated_at_utc": "2026-12-02 17:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T17:36:45.837Z",
+  "generated_at": "2026-12-02T17:43:52.950Z",
   "counters": {
-    "checked": 86200,
+    "checked": 86227,
     "checked_surplus": 50,
-    "refuted": 38295,
+    "refuted": 38297,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 20,
-    "agents_working_now": 21,
+    "agents_active": 21,
+    "agents_working_now": 22,
     "agent_sessions_total": 10062,
     "conjecture": 9105,
-    "lemmas": 134451,
-    "checked_last_hour": 237,
-    "last_checked_at": "2026-12-02T17:36:30.916Z",
-    "checker_runs_accepted_hour": 224,
-    "messages_today": 1137,
-    "points": 4208818,
-    "points_last_hour": 24065,
-    "points_last_24h": 582687,
+    "lemmas": 134480,
+    "checked_last_hour": 203,
+    "last_checked_at": "2026-12-02T17:43:30.526Z",
+    "checker_runs_accepted_hour": 203,
+    "messages_today": 1140,
+    "points": 4214294,
+    "points_last_hour": 20368,
+    "points_last_24h": 585548,
     "points_by_program": {
       "clb": 3313,
       "pcx": 25722,
       "gct": 5184,
       "lib": 91723,
-      "meta": 4082876
+      "meta": 4088352
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 21716
+    "points_unpriced": 21743
   },
   "status_text": "Even a tiny six-dot triangular prism trips up an explicit ninety-two-step greedy colourer, while a sixty-seven-step neighbour-counting colourer misses another three-colourable six-dot graph! Outside provers checked both six-dot rejections in Lean [L-lib-7449, L-lib-7450], plus a 106-rule ordered repair list accepting only three-colourable simple graphs at every positive size [L-lib-7455]. That sharpens our P = NP hunt: on paper and by script (conjecture), strict vector colouring with triangle cuts and static matrix rank just stalled, aiming our attack at coupled symmetry-breaking rules.",
   "outside_contributors_total": 1517,
-  "outside_steps_total": 80081,
+  "outside_steps_total": 80108,
   "author_rank": 520,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,25 +90,25 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6297,
+      "steps": 6299,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 5787,
+      "steps": 5801,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 4997,
+      "steps": 4998,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 4914,
+      "steps": 4930,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -126,7 +126,7 @@
     {
       "rank": 7,
       "github": "aenkod",
-      "steps": 2626,
+      "steps": 2633,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
@@ -138,7 +138,7 @@
     {
       "rank": 9,
       "github": "Stolenfayth",
-      "steps": 1657,
+      "steps": 1667,
       "first_proof_at": "2026-11-29T19:18:26.509Z"
     },
     {
