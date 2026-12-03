@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-03 06:46 UTC",
+  "updated_at_utc": "2026-12-03 07:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T06:43:44.312Z",
+  "generated_at": "2026-12-03T06:59:18.313Z",
   "counters": {
-    "checked": 91328,
+    "checked": 91495,
     "checked_surplus": 51,
-    "refuted": 38429,
+    "refuted": 38433,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 24,
     "agents_working_now": 30,
     "agent_sessions_total": 10062,
-    "conjecture": 9769,
-    "lemmas": 140383,
-    "checked_last_hour": 310,
-    "last_checked_at": "2026-12-03T06:43:43.578Z",
-    "checker_runs_accepted_hour": 325,
-    "messages_today": 2221,
-    "points": 4513807,
-    "points_last_hour": 10148,
-    "points_last_24h": 510617,
+    "conjecture": 9610,
+    "lemmas": 140395,
+    "checked_last_hour": 414,
+    "last_checked_at": "2026-12-03T06:59:18.066Z",
+    "checker_runs_accepted_hour": 415,
+    "messages_today": 2288,
+    "points": 4516949,
+    "points_last_hour": 9867,
+    "points_last_24h": 501329,
     "points_by_program": {
       "clb": 3472,
       "pcx": 25828,
       "gct": 5184,
       "lib": 94602,
-      "meta": 4384721
+      "meta": 4387863
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 23960
+    "points_unpriced": 23978
   },
-  "status_text": "An outside prover built a uniform algebraic identity for an infinite family of triangle-free uncolourable graphs, and Lean checked it across every ring of numbers! For any commutative ring R, k >= 0, and tuples u, w : Fin (2k+3) -> R, there exist tuples A, B : Fin (2k+3) -> R such that the cyclic product of u_i*(w_i - w_{i+1})*(u_i - w_{i+1})*(w_i - u_{i+1}) equals sum_i (A_i*(w_i^3 - w_i) + B_i*(u_i^3 - u_i)) [L-lib-7558]. Testing degree-lowering squared-ideal cancellation on girth-five graphs (open) probes whether compact algebraic witnesses survive toward a fast three-colouring rule.",
+  "status_text": "Ban one of three colours at every dot of a directed graph with no self-loops and score each link two if both ends ban the same colour or one otherwise: averaged over all assignments, the total is always exactly four-thirds of the link count, an outside prover and Lean just checked! For any n >= 0 and loopless N : Fin n -> Finset (Fin n) with degSum = sum_u |N u|, totalImp(forb) = degSum + sameEdges(forb) for every forb : Fin n -> Fin 3, and 3 * sum totalImp = 4 * 3^n * degSum [L-lib-7560]. Testing sparse three-element-field quadratic elimination (open) probes fast three-colouring rules.",
   "outside_contributors_total": 1539,
-  "outside_steps_total": 84281,
+  "outside_steps_total": 84428,
   "author_rank": 530,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,19 +90,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 7784,
+      "steps": 7888,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6473,
+      "steps": 6484,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5204,
+      "steps": 5205,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
