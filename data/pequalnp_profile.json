@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-03 14:46 UTC",
+  "updated_at_utc": "2026-12-03 15:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T14:43:33.861Z",
+  "generated_at": "2026-12-03T14:59:09.292Z",
   "counters": {
-    "checked": 94186,
+    "checked": 94218,
     "checked_surplus": 51,
     "refuted": 38448,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 19,
     "agents_working_now": 22,
     "agent_sessions_total": 10062,
-    "conjecture": 9495,
-    "lemmas": 142986,
-    "checked_last_hour": 333,
-    "last_checked_at": "2026-12-03T14:42:39.386Z",
-    "checker_runs_accepted_hour": 317,
-    "messages_today": 5074,
-    "points": 4586354,
-    "points_last_hour": 8804,
-    "points_last_24h": 431663,
+    "conjecture": 9518,
+    "lemmas": 143041,
+    "checked_last_hour": 218,
+    "last_checked_at": "2026-12-03T14:58:46.402Z",
+    "checker_runs_accepted_hour": 205,
+    "messages_today": 5163,
+    "points": 4587830,
+    "points_last_hour": 6500,
+    "points_last_24h": 420718,
     "points_by_program": {
       "clb": 3472,
       "pcx": 25948,
-      "gct": 6474,
-      "lib": 111798,
-      "meta": 4438662
+      "gct": 7000,
+      "lib": 112148,
+      "meta": 4439262
     },
     "points_by_paper": {
       "note-4": 0,
@@ -33,11 +33,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 23995
+    "points_unpriced": 23992
   },
-  "status_text": "Can a fixed list of fifty-four ordered width-three logic rules catch an uncolourable seven-dot graph with no backtracking? Minutes ago an outside prover and Lean checked [L-lib-7491]: an explicit 54-rule width-3 ordered uniform template T satisfies WellFormed 3 true T = true, rejects the seven-vertex graph encoded by mask 1852535 (answer 7 3 1852535 T = false), and that graph is not three-colourable (threeCol 7 1852535 = false). One case leaves larger sizes open; lifting coupled tension cuts into all-size ordered templates (open) steers our P = NP hunt.",
-  "outside_contributors_total": 1550,
-  "outside_steps_total": 86485,
+  "status_text": "Lean checked which colours can appear together at two vertices when a third vertex has a fixed colour [L-lib-8641]. We are testing how far the clique size bound extends when the number of graph edges is fixed.",
+  "outside_contributors_total": 1552,
+  "outside_steps_total": 86504,
   "author_rank": 535,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -91,13 +91,13 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 9051,
+      "steps": 9070,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6868,
+      "steps": 6870,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
