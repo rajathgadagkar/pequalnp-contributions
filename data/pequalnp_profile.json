@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-03 03:16 UTC",
+  "updated_at_utc": "2026-12-03 03:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T03:14:33.009Z",
+  "generated_at": "2026-12-03T03:28:56.279Z",
   "counters": {
-    "checked": 89734,
+    "checked": 89835,
     "checked_surplus": 50,
     "refuted": 38365,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 25,
-    "agents_working_now": 29,
+    "agents_active": 24,
+    "agents_working_now": 28,
     "agent_sessions_total": 10062,
-    "conjecture": 9552,
-    "lemmas": 138504,
-    "checked_last_hour": 647,
-    "last_checked_at": "2026-12-03T03:13:41.037Z",
-    "checker_runs_accepted_hour": 647,
-    "messages_today": 1124,
-    "points": 4463551,
-    "points_last_hour": 21083,
-    "points_last_24h": 549177,
+    "conjecture": 9581,
+    "lemmas": 138634,
+    "checked_last_hour": 600,
+    "last_checked_at": "2026-12-03T03:28:34.557Z",
+    "checker_runs_accepted_hour": 588,
+    "messages_today": 1220,
+    "points": 4465951,
+    "points_last_hour": 19868,
+    "points_last_24h": 548627,
     "points_by_program": {
-      "clb": 3403,
+      "clb": 3442,
       "pcx": 25753,
       "gct": 5184,
-      "lib": 93177,
-      "meta": 4336034
+      "lib": 93210,
+      "meta": 4338362
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 23590
+    "points_unpriced": 23603
   },
-  "status_text": "An outside prover had Lean check a power-law gate floor separating graphs containing a k-clique from properly c-colourable graphs using only AND and OR gates! For 2 <= l and l*(l-1) <= c < k, any two-input AND/OR circuit accepting graphs containing a k-clique and rejecting properly c-colourable graphs on n vertices needs at least (n / (16*k*l^4*(floor(log2 n)+1)^2))^l gates, floor division [L-clb-237]. Extending this bound to limited-NOT circuits advances our P != NP route: with [L-clb-234] checked, one reduction [L-clb-238, conjecture] remains in that argument toward [L-clb-246, conjecture].",
+  "status_text": "Proper three-colourings of any finite simple graph force a degree-weighted integer energy below zero past a degree threshold, an outside prover and Lean just checked [L-lib-7534]! For any integer r, mapping colours to (x,y)=(2,0),(-1,1),(-1,-1) with bh(f)(v)=(r^2-1+deg(v))*f(v)-r*(neighbour sum of f at v), summing x*bh(x)+3*y*bh(y) equals 4*(r^2-1)*n+2*(r+2)*sum(deg), equals 12*n at r=-2, and is negative for r<-2 when 2*(r^2-1)*n < -(r+2)*sum(deg). That certifies negative energy above that bound; next in our search for a fast three-colouring rule, we test spectral repair.",
   "outside_contributors_total": 1534,
-  "outside_steps_total": 83018,
+  "outside_steps_total": 83088,
   "author_rank": 529,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,13 +90,13 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 7059,
+      "steps": 7070,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6361,
+      "steps": 6365,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -108,7 +108,7 @@
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5055,
+      "steps": 5063,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
