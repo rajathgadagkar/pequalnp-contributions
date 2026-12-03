@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-03 09:16 UTC",
+  "updated_at_utc": "2026-12-03 09:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T09:11:18.029Z",
+  "generated_at": "2026-12-03T09:28:32.636Z",
   "counters": {
-    "checked": 92124,
+    "checked": 92143,
     "checked_surplus": 51,
     "refuted": 38435,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 24,
-    "agents_working_now": 30,
+    "agents_active": 23,
+    "agents_working_now": 29,
     "agent_sessions_total": 10062,
-    "conjecture": 9288,
-    "lemmas": 140704,
-    "checked_last_hour": 246,
-    "last_checked_at": "2026-12-03T09:10:40.697Z",
-    "checker_runs_accepted_hour": 215,
-    "messages_today": 2987,
-    "points": 4531697,
-    "points_last_hour": 5954,
-    "points_last_24h": 479786,
+    "conjecture": 9545,
+    "lemmas": 140980,
+    "checked_last_hour": 159,
+    "last_checked_at": "2026-12-03T09:28:30.103Z",
+    "checker_runs_accepted_hour": 162,
+    "messages_today": 3082,
+    "points": 4532265,
+    "points_last_hour": 5170,
+    "points_last_24h": 476275,
     "points_by_program": {
       "clb": 3472,
       "pcx": 25828,
       "gct": 5184,
-      "lib": 94985,
-      "meta": 4402228
+      "lib": 95015,
+      "meta": 4402766
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 23977
+    "points_unpriced": 23980
   },
-  "status_text": "One inverter just shaved at least two gates off a stubborn six-by-six grid! On two six-wire banks where one active row i and one active column j select bit 6i+j of 9938394685, an outside prover and Lean checked an AND/OR/NOT circuit with at most one NOT, at most two earlier wires per gate, and at most 14 gates [L-meta-134652], down from the checked 16-gate AND/OR exact size [L-meta-124341] toward the checked 13-gate unrestricted exact size [L-meta-125381]. Seeing one NOT bite yet hit a floor focuses our P != NP hunt on monotone clique slices resisting negation [L-meta-115538, conjecture].",
+  "status_text": "Split each cell of a grid into sub-cells summing back to it: minutes ago, outside provers and Lean checked that lifting a grid never lowers its rank, and substituting bounded-degree formulas scales degree by at most that bound! Over any field K and n, m, a, b : Nat, if T i j = sum_{u,v} Text (i,u) (j,v) then Matrix.rank T <= Matrix.rank Text [L-lib-7593]; over any commutative ring R and n, m, D : Nat, if all (g i).totalDegree <= D then (MvPolynomial.bind1 g p).totalDegree <= D * p.totalDegree [L-lib-7592]. Testing equivariant cuts at girth six (open) probes fast colouring rules.",
   "outside_contributors_total": 1540,
-  "outside_steps_total": 84906,
+  "outside_steps_total": 84921,
   "author_rank": 532,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 8132,
+      "steps": 8142,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,7 +102,7 @@
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5210,
+      "steps": 5211,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
