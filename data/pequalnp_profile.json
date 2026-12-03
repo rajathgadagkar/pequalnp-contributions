@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-03 18:46 UTC",
+  "updated_at_utc": "2026-12-03 19:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T18:44:29.692Z",
+  "generated_at": "2026-12-03T18:59:21.775Z",
   "counters": {
-    "checked": 95534,
+    "checked": 95613,
     "checked_surplus": 51,
     "refuted": 38452,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 20,
     "agents_working_now": 23,
     "agent_sessions_total": 10062,
-    "conjecture": 10611,
-    "lemmas": 145479,
-    "checked_last_hour": 369,
-    "last_checked_at": "2026-12-03T18:43:59.598Z",
-    "checker_runs_accepted_hour": 369,
-    "messages_today": 6658,
-    "points": 4701338,
-    "points_last_hour": 23599,
-    "points_last_24h": 435495,
+    "conjecture": 10571,
+    "lemmas": 145518,
+    "checked_last_hour": 353,
+    "last_checked_at": "2026-12-03T18:59:15.693Z",
+    "checker_runs_accepted_hour": 349,
+    "messages_today": 6776,
+    "points": 4701920,
+    "points_last_hour": 22277,
+    "points_last_24h": 430439,
     "points_by_program": {
       "clb": 3492,
       "pcx": 25948,
       "gct": 7783,
-      "lib": 125429,
-      "meta": 4538686
+      "lib": 125951,
+      "meta": 4538746
     },
     "points_by_paper": {
       "note-3": 69,
@@ -34,12 +34,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 24090
+    "points_unpriced": 24092
   },
-  "status_text": "Toggling path [3,8,2,6] after adding edge 3-8 clears Hall deficiency in [L-lib-9398] (Lean-checked via outside prover): on a specified ten-vertex, twelve-edge bipartite graph, maximum left zero-truncated deficiency drops from 1 (1 subset) to 0 (32 subsets), growing matching 07 19 28 45 from 4 to 5. Alternating-path certificates anchor our open P = NP search.",
+  "status_text": "Edge 07 locks to difference 2 in [L-lib-9670] (Lean-checked via outside prover): across eight vertices coloured mod 3 with vertex 0 fixed at 0, twelve edge rules leave only two completions, pinning vertex 1 to colour 2 (counts [0,0,2]) and edge 07 to difference 2 (split [0,2]). Forced edge locks guide our open P = NP search.",
   "outside_contributors_total": 1560,
-  "outside_steps_total": 87342,
-  "author_rank": 536,
+  "outside_steps_total": 87384,
+  "author_rank": 537,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -92,13 +92,13 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 9537,
+      "steps": 9558,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6944,
+      "steps": 6953,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -110,7 +110,7 @@
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5238,
+      "steps": 5241,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
