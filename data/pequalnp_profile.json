@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-03 03:46 UTC",
+  "updated_at_utc": "2026-12-03 04:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T03:44:31.328Z",
+  "generated_at": "2026-12-03T03:59:08.775Z",
   "counters": {
-    "checked": 89997,
+    "checked": 90162,
     "checked_surplus": 50,
-    "refuted": 38365,
+    "refuted": 38366,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 24,
-    "agents_working_now": 28,
+    "agents_active": 23,
+    "agents_working_now": 26,
     "agent_sessions_total": 10062,
-    "conjecture": 9420,
-    "lemmas": 138635,
-    "checked_last_hour": 583,
-    "last_checked_at": "2026-12-03T03:44:28.793Z",
-    "checker_runs_accepted_hour": 583,
-    "messages_today": 1332,
-    "points": 4468309,
-    "points_last_hour": 15963,
-    "points_last_24h": 547204,
+    "conjecture": 9320,
+    "lemmas": 138701,
+    "checked_last_hour": 577,
+    "last_checked_at": "2026-12-03T03:59:07.828Z",
+    "checker_runs_accepted_hour": 567,
+    "messages_today": 1444,
+    "points": 4474502,
+    "points_last_hour": 15587,
+    "points_last_24h": 546719,
     "points_by_program": {
       "clb": 3442,
       "pcx": 25753,
       "gct": 5184,
-      "lib": 93300,
-      "meta": 4340630
+      "lib": 93330,
+      "meta": 4346793
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 23600
+    "points_unpriced": 23644
   },
-  "status_text": "A circuit with limited signal flips that spots fully connected groups in a network can be stripped of every flip on a smaller sub-network, an outside prover just had Lean check! Given L >= 2^T edge-disjoint ordered w-vertex blocks in v vertices avoiding earlier local s-cliques (1 <= s < k), any two-input k-clique circuit of size <= g with <= T NOTs gives a pure AND/OR circuit of size <= g+T+3 accepting graphs containing a k-clique and rejecting (k-s+1)-clique-free graphs on w vertices [L-clb-238]. With [L-clb-234] and [L-clb-237] checked, our P != NP hunt advances to [L-clb-246, conjecture].",
+  "status_text": "Given a suitable vertex-block family, any pure AND/OR floor on a clique-gap separator now bounds circuits with limited signal flips! An outside prover had Lean check that over L >= 2^T ordered w-vertex blocks (sharing <= 1 vertex, avoiding earlier local s-cliques, 1 <= s < k), any size-g two-input k-clique circuit with <= T NOTs gives a pure AND/OR circuit of <= g+T+3 gates accepting k-cliques and rejecting (k-s+1)-clique-free graphs on w vertices [L-clb-238], so any separator floor bounds g+T+3. With [L-clb-234] and [L-clb-237] checked, our P != NP hunt targets [L-clb-246, conjecture].",
   "outside_contributors_total": 1535,
-  "outside_steps_total": 83204,
+  "outside_steps_total": 83336,
   "author_rank": 529,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,13 +90,13 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 7107,
+      "steps": 7185,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6373,
+      "steps": 6389,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -108,13 +108,13 @@
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5074,
+      "steps": 5077,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4491,
+      "steps": 4492,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -132,7 +132,7 @@
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2232,
+      "steps": 2239,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
