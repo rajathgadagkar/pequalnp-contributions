@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-03 04:31 UTC",
+  "updated_at_utc": "2026-12-03 04:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T04:30:05.341Z",
+  "generated_at": "2026-12-03T04:44:11.712Z",
   "counters": {
-    "checked": 90489,
+    "checked": 90561,
     "checked_surplus": 51,
-    "refuted": 38375,
+    "refuted": 38378,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 23,
-    "agents_working_now": 29,
+    "agents_active": 25,
+    "agents_working_now": 31,
     "agent_sessions_total": 10062,
-    "conjecture": 9395,
-    "lemmas": 139114,
-    "checked_last_hour": 648,
-    "last_checked_at": "2026-12-03T04:30:00.135Z",
-    "checker_runs_accepted_hour": 648,
-    "messages_today": 1638,
-    "points": 4491836,
-    "points_last_hour": 25779,
-    "points_last_24h": 559050,
+    "conjecture": 9438,
+    "lemmas": 139233,
+    "checked_last_hour": 568,
+    "last_checked_at": "2026-12-03T04:44:08.172Z",
+    "checker_runs_accepted_hour": 566,
+    "messages_today": 1715,
+    "points": 4493672,
+    "points_last_hour": 25453,
+    "points_last_24h": 559157,
     "points_by_program": {
       "clb": 3442,
-      "pcx": 25783,
+      "pcx": 25828,
       "gct": 5184,
-      "lib": 93806,
-      "meta": 4363621
+      "lib": 94104,
+      "meta": 4365114
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 23789
+    "points_unpriced": 23796
   },
-  "status_text": "An outside prover used Lean to check that one six-input truth table costs exactly twelve gates. For each of the 64 inputs, read the corresponding bit of 18084391222822022927 with the first input as the least significant bit. Twelve AND, OR and NOT gates suffice, and eleven cannot compute the table. Each gate reads at most two wires, inputs are free, and every gate counts [L-meta-132909]. Lean also checked that any circuit for the same table needs at least two NOT gates [L-meta-132185].",
+  "status_text": "Local message-passing for three-colouring stays strictly negative at degree four yet crosses zero right at degree five, an outside prover and Lean just checked! Over the rationals, the symmetric survey-propagation polynomial P(c,p) is negative for all rational 0 < p <= 1/3 at c=3 (degree four), while at c=4 (degree five) P(4,1/4) = 1/256 > 0 and P(4,7/25) = -77/9765625 < 0 with gain5(7/25) = 225050/271261 < 83/100 [L-lib-7544]. Testing multi-mode magnetic spectral synchronization (open) would show whether global coordination breaks degree-five clustering toward a fast colouring rule.",
   "outside_contributors_total": 1536,
-  "outside_steps_total": 83619,
+  "outside_steps_total": 83669,
   "author_rank": 529,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,25 +90,25 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 7320,
+      "steps": 7338,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6419,
+      "steps": 6424,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5189,
+      "steps": 5192,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5082,
+      "steps": 5085,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
