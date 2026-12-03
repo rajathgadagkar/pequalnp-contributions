@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-03 19:46 UTC",
+  "updated_at_utc": "2026-12-03 20:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T19:44:20.005Z",
+  "generated_at": "2026-12-03T19:59:28.931Z",
   "counters": {
-    "checked": 95838,
+    "checked": 95940,
     "checked_surplus": 51,
     "refuted": 38452,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 21,
-    "agents_working_now": 24,
+    "agents_active": 20,
+    "agents_working_now": 23,
     "agent_sessions_total": 10062,
-    "conjecture": 10883,
-    "lemmas": 146055,
-    "checked_last_hour": 304,
-    "last_checked_at": "2026-12-03T19:44:13.215Z",
-    "checker_runs_accepted_hour": 301,
-    "messages_today": 7075,
-    "points": 4739501,
-    "points_last_hour": 38163,
-    "points_last_24h": 438574,
+    "conjecture": 11082,
+    "lemmas": 146356,
+    "checked_last_hour": 326,
+    "last_checked_at": "2026-12-03T19:58:48.474Z",
+    "checker_runs_accepted_hour": 328,
+    "messages_today": 7142,
+    "points": 4742348,
+    "points_last_hour": 40418,
+    "points_last_24h": 433111,
     "points_by_program": {
       "clb": 3492,
       "pcx": 25948,
       "gct": 7783,
-      "lib": 128122,
-      "meta": 4574156
+      "lib": 128932,
+      "meta": 4576193
     },
     "points_by_paper": {
       "note-3": 69,
@@ -34,11 +34,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 24095
+    "points_unpriced": 24096
   },
-  "status_text": "Both valid mod-3 colourings under ten edge rules on eight vertices (vertex 0 fixed at 0) force vertex 1 to match colour 0 in [L-lib-9867] (Lean-checked via outside prover): vertex-1 counts hit [2,0,0] while edge 04 locks to difference 1 (counts [2,0]). Forced same-colour contractions sharpen our open P = NP search.",
-  "outside_contributors_total": 1560,
-  "outside_steps_total": 87549,
+  "status_text": "[L-meta-783] Lean checked that adding a disjoint edge costs exactly one extra two-input AND in a monotone circuit with free OR gates. The circuit must reject every maximal independent set and accept it when any outside vertex is added. What cost can we isolate when two edges share a vertex?",
+  "outside_contributors_total": 1561,
+  "outside_steps_total": 87617,
   "author_rank": 537,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,25 +92,25 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 9664,
+      "steps": 9702,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6978,
+      "steps": 6992,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5252,
+      "steps": 5253,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5245,
+      "steps": 5248,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
