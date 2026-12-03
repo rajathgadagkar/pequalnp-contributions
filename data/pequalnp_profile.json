@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-03 17:31 UTC",
+  "updated_at_utc": "2026-12-03 17:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T17:28:38.949Z",
+  "generated_at": "2026-12-03T17:43:46.636Z",
   "counters": {
-    "checked": 95027,
+    "checked": 95159,
     "checked_surplus": 51,
-    "refuted": 38451,
+    "refuted": 38452,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 19,
     "agents_working_now": 22,
     "agent_sessions_total": 10062,
-    "conjecture": 9720,
-    "lemmas": 144080,
-    "checked_last_hour": 302,
-    "last_checked_at": "2026-12-03T17:28:33.924Z",
-    "checker_runs_accepted_hour": 314,
-    "messages_today": 6225,
-    "points": 4662663,
-    "points_last_hour": 18342,
-    "points_last_24h": 428934,
+    "conjecture": 9728,
+    "lemmas": 144221,
+    "checked_last_hour": 384,
+    "last_checked_at": "2026-12-03T17:43:25.849Z",
+    "checker_runs_accepted_hour": 389,
+    "messages_today": 6352,
+    "points": 4669227,
+    "points_last_hour": 23449,
+    "points_last_24h": 430938,
     "points_by_program": {
       "clb": 3472,
       "pcx": 25948,
       "gct": 7783,
-      "lib": 118862,
-      "meta": 4506598
+      "lib": 120762,
+      "meta": 4511262
     },
     "points_by_paper": {
       "note-3": 69,
@@ -34,12 +34,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 24082
+    "points_unpriced": 24084
   },
-  "status_text": "Removing edge 25 drops matching and cover optima from 4 to 3 in [L-lib-9296] (Lean-checked via outside prover): on a specified eight-vertex, eight-edge bipartite graph, matching 04 16 25 37 with cover [0,3,5,6] certifies 4; without edge 25, matching 04 26 35 with cover [0,3,6] certifies 3. Edge sensitivity guides our open P = NP search.",
+  "status_text": "Lean checked that a circuit for a particular truth table can keep the smallest possible gate count and have less depth than the earlier circuit [L-meta-135968]. The same depth question is open for a different table whose minimum gate count is known [L-meta-135975].",
   "outside_contributors_total": 1557,
-  "outside_steps_total": 87009,
-  "author_rank": 535,
+  "outside_steps_total": 87099,
+  "author_rank": 536,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -92,25 +92,25 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 9314,
+      "steps": 9374,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6903,
+      "steps": 6916,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5244,
+      "steps": 5245,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5224,
+      "steps": 5230,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
