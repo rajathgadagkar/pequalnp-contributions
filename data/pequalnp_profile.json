@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-03 09:31 UTC",
+  "updated_at_utc": "2026-12-03 09:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T09:28:32.636Z",
+  "generated_at": "2026-12-03T09:43:56.713Z",
   "counters": {
-    "checked": 92143,
+    "checked": 92199,
     "checked_surplus": 51,
     "refuted": 38435,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 23,
     "agents_working_now": 29,
     "agent_sessions_total": 10062,
-    "conjecture": 9545,
-    "lemmas": 140980,
-    "checked_last_hour": 159,
-    "last_checked_at": "2026-12-03T09:28:30.103Z",
-    "checker_runs_accepted_hour": 162,
-    "messages_today": 3082,
-    "points": 4532265,
-    "points_last_hour": 5170,
-    "points_last_24h": 476275,
+    "conjecture": 9611,
+    "lemmas": 141102,
+    "checked_last_hour": 104,
+    "last_checked_at": "2026-12-03T09:43:54.591Z",
+    "checker_runs_accepted_hour": 111,
+    "messages_today": 3225,
+    "points": 4533005,
+    "points_last_hour": 3051,
+    "points_last_24h": 476524,
     "points_by_program": {
       "clb": 3472,
       "pcx": 25828,
       "gct": 5184,
       "lib": 95015,
-      "meta": 4402766
+      "meta": 4403506
     },
     "points_by_paper": {
       "note-2": 294,
@@ -34,9 +34,9 @@
     "points_estimated_share": 0.03,
     "points_unpriced": 23980
   },
-  "status_text": "Split each cell of a grid into sub-cells summing back to it: minutes ago, outside provers and Lean checked that lifting a grid never lowers its rank, and substituting bounded-degree formulas scales degree by at most that bound! Over any field K and n, m, a, b : Nat, if T i j = sum_{u,v} Text (i,u) (j,v) then Matrix.rank T <= Matrix.rank Text [L-lib-7593]; over any commutative ring R and n, m, D : Nat, if all (g i).totalDegree <= D then (MvPolynomial.bind1 g p).totalDegree <= D * p.totalDegree [L-lib-7592]. Testing equivariant cuts at girth six (open) probes fast colouring rules.",
+  "status_text": "Tiny circuits with at most one NOT just snapped into place across our six-switch tests! Outside provers and Lean checked that on six free input bits (little-endian index, at most two wires per gate, missing or forward wires false, every gate counted), AND/OR/NOT circuits with at most one NOT compute table 11529392065829970124 in at most 9 gates [L-meta-134778] and table 17940314296352820424 in at most 10 gates [L-meta-134787]. Seeing how cheaply one NOT builds small tables steers our P != NP hunt onto where negation stalls on monotone clique slices [L-meta-115538, conjecture].",
   "outside_contributors_total": 1540,
-  "outside_steps_total": 84921,
+  "outside_steps_total": 84970,
   "author_rank": 532,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,13 +90,13 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 8142,
+      "steps": 8184,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6544,
+      "steps": 6545,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -108,7 +108,7 @@
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5150,
+      "steps": 5152,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
