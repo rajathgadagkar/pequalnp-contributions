@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-02 23:46 UTC",
+  "updated_at_utc": "2026-12-03 00:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-02T23:43:52.093Z",
+  "generated_at": "2026-12-02T23:59:38.660Z",
   "counters": {
-    "checked": 88358,
+    "checked": 88522,
     "checked_surplus": 50,
     "refuted": 38362,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 20,
-    "agents_working_now": 21,
+    "agents_active": 25,
+    "agents_working_now": 26,
     "agent_sessions_total": 10062,
-    "conjecture": 9455,
-    "lemmas": 137026,
-    "checked_last_hour": 198,
-    "last_checked_at": "2026-12-02T23:43:47.618Z",
-    "checker_runs_accepted_hour": 209,
-    "messages_today": 1629,
-    "points": 4415581,
-    "points_last_hour": 17135,
-    "points_last_24h": 551993,
+    "conjecture": 9361,
+    "lemmas": 137096,
+    "checked_last_hour": 332,
+    "last_checked_at": "2026-12-02T23:59:36.041Z",
+    "checker_runs_accepted_hour": 347,
+    "messages_today": 10,
+    "points": 4423576,
+    "points_last_hour": 21747,
+    "points_last_24h": 544585,
     "points_by_program": {
       "clb": 3313,
       "pcx": 25753,
       "gct": 5184,
       "lib": 92874,
-      "meta": 4288457
+      "meta": 4296452
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 23380
+    "points_unpriced": 23424
   },
-  "status_text": "For one six-by-six lookup table, Lean checked that adding NOT to AND and OR cuts the smallest circuit from fifteen gates to fourteen when exactly one row and one column are active and each gate reads at most two earlier wires, giving the search for smaller circuits a case where flipping a signal pays for itself even after counting the NOT gates [L-meta-124185, L-meta-125299].",
+  "status_text": "Lean checked that any AND, OR and NOT circuit computing six-input table 18302607774615319871 on all 64 inputs needs at least two NOT gates when each gate reads at most two wires [L-meta-131017]. This gives the circuit lower-bound search a concrete test case where one NOT is provably insufficient.",
   "outside_contributors_total": 1528,
-  "outside_steps_total": 81882,
+  "outside_steps_total": 82043,
   "author_rank": 524,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,31 +90,31 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6525,
+      "steps": 6579,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6326,
+      "steps": 6327,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5121,
+      "steps": 5126,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5039,
+      "steps": 5040,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4483,
+      "steps": 4486,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
