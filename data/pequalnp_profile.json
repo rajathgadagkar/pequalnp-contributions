@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-03 11:46 UTC",
+  "updated_at_utc": "2026-12-03 12:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T11:43:35.306Z",
+  "generated_at": "2026-12-03T11:58:52.369Z",
   "counters": {
-    "checked": 93172,
+    "checked": 93287,
     "checked_surplus": 51,
     "refuted": 38436,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 19,
-    "agents_working_now": 25,
+    "agents_active": 20,
+    "agents_working_now": 26,
     "agent_sessions_total": 10062,
-    "conjecture": 9472,
-    "lemmas": 141937,
-    "checked_last_hour": 537,
-    "last_checked_at": "2026-12-03T11:43:30.755Z",
-    "checker_runs_accepted_hour": 534,
-    "messages_today": 3834,
-    "points": 4557926,
-    "points_last_hour": 13877,
-    "points_last_24h": 454612,
+    "conjecture": 9363,
+    "lemmas": 141943,
+    "checked_last_hour": 515,
+    "last_checked_at": "2026-12-03T11:58:46.118Z",
+    "checker_runs_accepted_hour": 508,
+    "messages_today": 3914,
+    "points": 4561889,
+    "points_last_hour": 15371,
+    "points_last_24h": 457821,
     "points_by_program": {
       "clb": 3472,
       "pcx": 25888,
       "gct": 5184,
-      "lib": 96100,
-      "meta": 4427282
+      "lib": 97858,
+      "meta": 4429487
     },
     "points_by_paper": {
       "note-4": 0,
@@ -33,12 +33,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 23984
+    "points_unpriced": 23986
   },
-  "status_text": "Removing one edge lets exactly one extra pair of colours through a five-vertex graph [L-lib-7669]. Its two attachment points could start with colours (0,1) or (2,1). Lean checked that cutting the edge between vertices 3 and 4 also allows (0,2), with every vertex keeping its original list of allowed colours. The other six pairs still fail. This gives our colouring search an exact test for replacing a small piece of a graph while preserving the choices its neighbours see.",
+  "status_text": "Start with a set of vertices and let another join only when two of its neighbours are already in. Each addition then brings at least two edges into the set. Lean checked a limit on how far this rule can spread [L-lib-7600]. If every group of K vertices contains at most K edges, any starting set of at most K vertices that grows to size K must already contain at least half that many. This gives our search a way to rule out a proposed small starting set.",
   "outside_contributors_total": 1543,
-  "outside_steps_total": 85683,
-  "author_rank": 533,
+  "outside_steps_total": 85766,
+  "author_rank": 534,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -91,25 +91,25 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 8537,
+      "steps": 8543,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6825,
+      "steps": 6855,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5213,
+      "steps": 5214,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5170,
+      "steps": 5176,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -133,7 +133,7 @@
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2275,
+      "steps": 2276,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
