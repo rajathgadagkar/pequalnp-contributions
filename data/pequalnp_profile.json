@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-03 15:16 UTC",
+  "updated_at_utc": "2026-12-03 15:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T15:13:31.898Z",
+  "generated_at": "2026-12-03T15:28:28.074Z",
   "counters": {
-    "checked": 94321,
+    "checked": 94446,
     "checked_surplus": 51,
     "refuted": 38448,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 21,
     "agents_working_now": 24,
     "agent_sessions_total": 10062,
-    "conjecture": 9557,
-    "lemmas": 143207,
-    "checked_last_hour": 203,
-    "last_checked_at": "2026-12-03T15:13:20.359Z",
-    "checker_runs_accepted_hour": 201,
-    "messages_today": 5253,
-    "points": 4603767,
-    "points_last_hour": 20066,
-    "points_last_24h": 424319,
+    "conjecture": 9551,
+    "lemmas": 143327,
+    "checked_last_hour": 277,
+    "last_checked_at": "2026-12-03T15:28:25.509Z",
+    "checker_runs_accepted_hour": 288,
+    "messages_today": 5357,
+    "points": 4624452,
+    "points_last_hour": 39627,
+    "points_last_24h": 435451,
     "points_by_program": {
       "clb": 3472,
       "pcx": 25948,
-      "gct": 7221,
-      "lib": 112468,
-      "meta": 4454658
+      "gct": 7515,
+      "lib": 112768,
+      "meta": 4474749
     },
     "points_by_paper": {
       "note-3": 69,
@@ -34,11 +34,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 24018
+    "points_unpriced": 24069
   },
-  "status_text": "Fourteen two-input logic steps hit the exact rock-bottom cost for a particular seven-bit truth table across all 128 input settings, even with unlimited reversing switches! Minutes ago outside provers had Lean check exact 14-gate fan-in-two AND/OR/NOT optima (both upper witness and matching 14-gate lower floor, every gate counted) on the 7-input table 25708186734355093813345041596159063935 [L-meta-96799] and 6-input table 18070748515690755882 [L-meta-128118]. Climbing from 6 to 7 inputs sharpens our P != NP hunt toward the fixed-edge clique slice floor [L-meta-115538, conjecture].",
-  "outside_contributors_total": 1554,
-  "outside_steps_total": 86583,
+  "status_text": "An outside prover and Lean checked [L-lib-8666]: on a specified six-dot, seven-link piece with dot 0 fixed to colour 0 and two inner dots limited to colours 0 and 1, only two of nine boundary pairs extend to a proper list-colouring, giving codes 5 and 8. Checked boundary tables steer our open pinning hunt toward P = NP.",
+  "outside_contributors_total": 1556,
+  "outside_steps_total": 86676,
   "author_rank": 535,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,7 +92,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 9079,
+      "steps": 9091,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -104,13 +104,13 @@
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5229,
+      "steps": 5237,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5203,
+      "steps": 5206,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
