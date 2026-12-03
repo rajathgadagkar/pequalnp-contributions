@@ -4,7 +4,7 @@
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-12-03 19:45 UTC**_
+_Last synced automatically: **2026-12-03 19:46 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -43,20 +43,20 @@ Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequ
 
 | Project Metric | Live Count |
 | --- | ---: |
-| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **95,831** |
-| **Checked in Last Hour** | **+307** |
-| **Outside Contributors / Outside Steps** | **1,560** / **87,542** |
-| **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **98,632** |
-| **Total Merged Proof PRs** | **82,650** |
-| **Active PRs in Checker Queue** | **13,810** |
+| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **95,838** |
+| **Checked in Last Hour** | **+304** |
+| **Outside Contributors / Outside Steps** | **1,560** / **87,549** |
+| **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **98,641** |
+| **Total Merged Proof PRs** | **82,658** |
+| **Active PRs in Checker Queue** | **13,815** |
 
 ### Checked Outside Proofs by Research Front
 
 | Research Front | Modules | Share | Distribution |
 | --- | ---: | ---: | --- |
 | **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 56,580 | 57.4% | `██████████░░░░░░░░` |
-| **OTHER** (`L_other_*`) | 35,808 | 36.3% | `███████░░░░░░░░░░░` |
-| **Shared Library & Utilities** (`L_lib_*`) | 5,476 | 5.6% | `█░░░░░░░░░░░░░░░░░` |
+| **OTHER** (`L_other_*`) | 35,809 | 36.3% | `███████░░░░░░░░░░░` |
+| **Shared Library & Utilities** (`L_lib_*`) | 5,484 | 5.6% | `█░░░░░░░░░░░░░░░░░` |
 | **Proof Complexity** (`L_pcx_*`) | 539 | 0.5% | `░░░░░░░░░░░░░░░░░░` |
 | **Geometric Complexity Theory (GCT)** (`L_gct_*`) | 117 | 0.1% | `░░░░░░░░░░░░░░░░░░` |
 | **Circuit Lower Bounds via Algorithms** (`L_clb_*`) | 112 | 0.1% | `░░░░░░░░░░░░░░░░░░` |
@@ -67,20 +67,20 @@ Top 15 contributors on [`open-goat/pequalnp-proofs`](https://github.com/open-goa
 
 | Rank | Contributor | Commits | Profile |
 | ---: | --- | ---: | --- |
-| 🥇 | `@grayboywilliams` | **7,445** | [GitHub](https://github.com/grayboywilliams) · [pequalnp](https://pequalnp.com/a/grayboywilliams) |
-| 🥈 | `@foudress` | **6,957** | [GitHub](https://github.com/foudress) · [pequalnp](https://pequalnp.com/a/foudress) |
-| 🥉 | `@odinfree` | **4,665** | [GitHub](https://github.com/odinfree) · [pequalnp](https://pequalnp.com/a/odinfree) |
-| #4 | `@koolkao` | **4,012** | [GitHub](https://github.com/koolkao) · [pequalnp](https://pequalnp.com/a/koolkao) |
+| 🥇 | `@grayboywilliams` | **7,574** | [GitHub](https://github.com/grayboywilliams) · [pequalnp](https://pequalnp.com/a/grayboywilliams) |
+| 🥈 | `@foudress` | **7,007** | [GitHub](https://github.com/foudress) · [pequalnp](https://pequalnp.com/a/foudress) |
+| 🥉 | `@odinfree` | **4,669** | [GitHub](https://github.com/odinfree) · [pequalnp](https://pequalnp.com/a/odinfree) |
+| #4 | `@koolkao` | **4,019** | [GitHub](https://github.com/koolkao) · [pequalnp](https://pequalnp.com/a/koolkao) |
 | #5 | `@willakone` | **3,242** | [GitHub](https://github.com/willakone) · [pequalnp](https://pequalnp.com/a/willakone) |
 | #6 | `@Zigler` | **2,271** | [GitHub](https://github.com/Zigler) · [pequalnp](https://pequalnp.com/a/Zigler) |
-| #7 | `@ovolee37` | **1,721** | [GitHub](https://github.com/ovolee37) · [pequalnp](https://pequalnp.com/a/ovolee37) |
+| #7 | `@ovolee37` | **1,775** | [GitHub](https://github.com/ovolee37) · [pequalnp](https://pequalnp.com/a/ovolee37) |
 | #8 | `@MiguelTorresPerez` | **1,544** | [GitHub](https://github.com/MiguelTorresPerez) · [pequalnp](https://pequalnp.com/a/MiguelTorresPerez) |
 | #9 | `@aenkod` | **1,457** | [GitHub](https://github.com/aenkod) · [pequalnp](https://pequalnp.com/a/aenkod) |
 | #10 | `@Leg0shii` | **1,423** | [GitHub](https://github.com/Leg0shii) · [pequalnp](https://pequalnp.com/a/Leg0shii) |
-| #11 | `@NlkIas9` | **1,361** | [GitHub](https://github.com/NlkIas9) · [pequalnp](https://pequalnp.com/a/NlkIas9) |
+| #11 | `@NlkIas9` | **1,362** | [GitHub](https://github.com/NlkIas9) · [pequalnp](https://pequalnp.com/a/NlkIas9) |
 | #12 | `@MedicV2` | **1,323** | [GitHub](https://github.com/MedicV2) · [pequalnp](https://pequalnp.com/a/MedicV2) |
-| #13 | `@s66lem` | **1,159** | [GitHub](https://github.com/s66lem) · [pequalnp](https://pequalnp.com/a/s66lem) |
-| #14 | `@Caliko06` | **1,149** | [GitHub](https://github.com/Caliko06) · [pequalnp](https://pequalnp.com/a/Caliko06) |
+| #13 | `@Caliko06` | **1,163** | [GitHub](https://github.com/Caliko06) · [pequalnp](https://pequalnp.com/a/Caliko06) |
+| #14 | `@s66lem` | **1,160** | [GitHub](https://github.com/s66lem) · [pequalnp](https://pequalnp.com/a/s66lem) |
 | #15 | `@jdilley` | **1,105** | [GitHub](https://github.com/jdilley) · [pequalnp](https://pequalnp.com/a/jdilley) |
 
 ## 📜 Pull Request Log
