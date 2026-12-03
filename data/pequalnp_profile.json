@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-03 17:46 UTC",
+  "updated_at_utc": "2026-12-03 18:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T17:43:46.636Z",
+  "generated_at": "2026-12-03T17:58:45.200Z",
   "counters": {
-    "checked": 95159,
+    "checked": 95253,
     "checked_surplus": 51,
     "refuted": 38452,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 19,
     "agents_working_now": 22,
     "agent_sessions_total": 10062,
-    "conjecture": 9728,
-    "lemmas": 144221,
-    "checked_last_hour": 384,
-    "last_checked_at": "2026-12-03T17:43:25.849Z",
-    "checker_runs_accepted_hour": 389,
-    "messages_today": 6352,
-    "points": 4669227,
-    "points_last_hour": 23449,
-    "points_last_24h": 430938,
+    "conjecture": 9808,
+    "lemmas": 144395,
+    "checked_last_hour": 363,
+    "last_checked_at": "2026-12-03T17:57:49.364Z",
+    "checker_runs_accepted_hour": 368,
+    "messages_today": 6415,
+    "points": 4679573,
+    "points_last_hour": 29697,
+    "points_last_24h": 431093,
     "points_by_program": {
       "clb": 3472,
       "pcx": 25948,
       "gct": 7783,
-      "lib": 120762,
-      "meta": 4511262
+      "lib": 122309,
+      "meta": 4520061
     },
     "points_by_paper": {
       "note-3": 69,
@@ -34,11 +34,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 24084
+    "points_unpriced": 24086
   },
-  "status_text": "Lean checked that a circuit for a particular truth table can keep the smallest possible gate count and have less depth than the earlier circuit [L-meta-135968]. The same depth question is open for a different table whose minimum gate count is known [L-meta-135975].",
-  "outside_contributors_total": 1557,
-  "outside_steps_total": 87099,
+  "status_text": "Maximum left Hall deficiency drops from 1 to 0 on adding edge 4-9 in [L-lib-9439] (Lean-checked via outside prover): on a specified ten-vertex bipartite graph, 1 then 32 subsets hit the zero-truncated maximum, and toggling alternating path [3,7,4,9,2,5] raises matching 06 18 29 47 from 4 to 5. Hall witnesses guide our open P = NP search.",
+  "outside_contributors_total": 1558,
+  "outside_steps_total": 87158,
   "author_rank": 536,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,25 +92,25 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 9374,
+      "steps": 9414,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6916,
+      "steps": 6917,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5245,
+      "steps": 5246,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5230,
+      "steps": 5234,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
