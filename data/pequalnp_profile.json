@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-03 18:31 UTC",
+  "updated_at_utc": "2026-12-03 18:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T18:10:46.873Z",
+  "generated_at": "2026-12-03T18:44:29.692Z",
   "counters": {
-    "checked": 95337,
+    "checked": 95534,
     "checked_surplus": 51,
     "refuted": 38452,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 20,
     "agents_working_now": 23,
     "agent_sessions_total": 10062,
-    "conjecture": 9940,
-    "lemmas": 144611,
-    "checked_last_hour": 385,
-    "last_checked_at": "2026-12-03T18:10:34.141Z",
-    "checker_runs_accepted_hour": 388,
-    "messages_today": 6470,
-    "points": 4683060,
-    "points_last_hour": 28737,
-    "points_last_24h": 422900,
+    "conjecture": 10611,
+    "lemmas": 145479,
+    "checked_last_hour": 369,
+    "last_checked_at": "2026-12-03T18:43:59.598Z",
+    "checker_runs_accepted_hour": 369,
+    "messages_today": 6658,
+    "points": 4701338,
+    "points_last_hour": 23599,
+    "points_last_24h": 435495,
     "points_by_program": {
       "clb": 3492,
       "pcx": 25948,
       "gct": 7783,
-      "lib": 123579,
-      "meta": 4522258
+      "lib": 125429,
+      "meta": 4538686
     },
     "points_by_paper": {
       "note-3": 69,
@@ -34,11 +34,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 24087
+    "points_unpriced": 24090
   },
-  "status_text": "Select one row and one column of the six-by-six table 12180233114. A contributor found an eighteen-gate AND/OR circuit for reading any selected entry. Lean checked that circuit and the matching lower bound [L-meta-124399]. To save a gate on this table, our search with a NOT gate now has to reach seventeen.",
+  "status_text": "Toggling path [3,8,2,6] after adding edge 3-8 clears Hall deficiency in [L-lib-9398] (Lean-checked via outside prover): on a specified ten-vertex, twelve-edge bipartite graph, maximum left zero-truncated deficiency drops from 1 (1 subset) to 0 (32 subsets), growing matching 07 19 28 45 from 4 to 5. Alternating-path certificates anchor our open P = NP search.",
   "outside_contributors_total": 1560,
-  "outside_steps_total": 87220,
+  "outside_steps_total": 87342,
   "author_rank": 536,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,25 +92,25 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 9460,
+      "steps": 9537,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6919,
+      "steps": 6944,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5247,
+      "steps": 5249,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5235,
+      "steps": 5238,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
