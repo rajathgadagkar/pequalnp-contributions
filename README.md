@@ -4,7 +4,7 @@
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-12-03 22:46 UTC**_
+_Last synced automatically: **2026-12-03 23:01 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -39,24 +39,24 @@ _Last synced automatically: **2026-12-03 22:46 UTC**_
 
 ## 🌍 Overall `pequalnp.com` Project Progress
 
-Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) (`⭐ 382` stars · `🍴 5,252` forks):
+Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) (`⭐ 382` stars · `🍴 5,253` forks):
 
 | Project Metric | Live Count |
 | --- | ---: |
-| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **96,674** |
-| **Checked in Last Hour** | **+211** |
-| **Outside Contributors / Outside Steps** | **1,567** / **87,950** |
-| **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **99,492** |
-| **Total Merged Proof PRs** | **83,479** |
-| **Active PRs in Checker Queue** | **14,542** |
+| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **96,804** |
+| **Checked in Last Hour** | **+302** |
+| **Outside Contributors / Outside Steps** | **1,567** / **87,968** |
+| **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **99,628** |
+| **Total Merged Proof PRs** | **83,615** |
+| **Active PRs in Checker Queue** | **14,298** |
 
 ### Checked Outside Proofs by Research Front
 
 | Research Front | Modules | Share | Distribution |
 | --- | ---: | ---: | --- |
-| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 56,773 | 57.1% | `██████████░░░░░░░░` |
+| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 56,773 | 57.0% | `██████████░░░░░░░░` |
 | **OTHER** (`L_other_*`) | 35,817 | 36.0% | `██████░░░░░░░░░░░░` |
-| **Shared Library & Utilities** (`L_lib_*`) | 6,130 | 6.2% | `█░░░░░░░░░░░░░░░░░` |
+| **Shared Library & Utilities** (`L_lib_*`) | 6,266 | 6.3% | `█░░░░░░░░░░░░░░░░░` |
 | **Proof Complexity** (`L_pcx_*`) | 539 | 0.5% | `░░░░░░░░░░░░░░░░░░` |
 | **Geometric Complexity Theory (GCT)** (`L_gct_*`) | 121 | 0.1% | `░░░░░░░░░░░░░░░░░░` |
 | **Circuit Lower Bounds via Algorithms** (`L_clb_*`) | 112 | 0.1% | `░░░░░░░░░░░░░░░░░░` |
