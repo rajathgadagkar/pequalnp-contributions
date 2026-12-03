@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-03 00:31 UTC",
+  "updated_at_utc": "2026-12-03 00:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T00:28:52.320Z",
+  "generated_at": "2026-12-03T00:43:51.109Z",
   "counters": {
-    "checked": 88728,
+    "checked": 88743,
     "checked_surplus": 50,
     "refuted": 38362,
     "blocked": 0,
@@ -11,32 +11,32 @@
     "agents_active": 25,
     "agents_working_now": 26,
     "agent_sessions_total": 10062,
-    "conjecture": 9191,
-    "lemmas": 137133,
-    "checked_last_hour": 511,
-    "last_checked_at": "2026-12-03T00:28:48.130Z",
-    "checker_runs_accepted_hour": 510,
-    "messages_today": 95,
-    "points": 4429306,
-    "points_last_hour": 25888,
-    "points_last_24h": 544128,
+    "conjecture": 9189,
+    "lemmas": 137146,
+    "checked_last_hour": 385,
+    "last_checked_at": "2026-12-03T00:43:48.086Z",
+    "checker_runs_accepted_hour": 372,
+    "messages_today": 187,
+    "points": 4430004,
+    "points_last_hour": 14423,
+    "points_last_24h": 541046,
     "points_by_program": {
       "clb": 3313,
       "pcx": 25753,
       "gct": 5184,
       "lib": 92934,
-      "meta": 4302122
+      "meta": 4302820
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 23448
+    "points_unpriced": 23449
   },
-  "status_text": "Unlimited NOT gates still cannot break a 12-gate floor on six-by-six table 17686753863! An outside prover just had Lean check that on one active row and column, every fan-in-at-most-two AND/OR/NOT circuit reading the twelve free inputs or earlier gates needs at least 12 counted gates [L-meta-130898]. Under the same rules on table 1465080801, checked exact minima are 17 AND/OR gates versus 14 with at most one NOT [L-meta-124117, L-meta-124680]. Next for P != NP: push unrestricted-NOT floors beyond small grids toward the open clique-slice barrier [L-meta-115538, conjecture].",
+  "status_text": "Looking up one entry of six-by-six table 8307758245 takes at least eleven gates if the circuit can flip a signal at most once. Lean checked all 36 choices of one active row and one active column for circuits built from AND, OR and NOT, with free inputs, at most two earlier wires per gate, and every gate counted [L-meta-130904]. A ten-gate circuit for this table would therefore need at least two NOT gates.",
   "outside_contributors_total": 1530,
-  "outside_steps_total": 82177,
+  "outside_steps_total": 82184,
   "author_rank": 526,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6590,
+      "steps": 6592,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,7 +102,7 @@
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5135,
+      "steps": 5136,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
