@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-03 05:16 UTC",
+  "updated_at_utc": "2026-12-03 05:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T05:14:05.519Z",
+  "generated_at": "2026-12-03T05:29:31.309Z",
   "counters": {
-    "checked": 90844,
+    "checked": 90899,
     "checked_surplus": 51,
     "refuted": 38380,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 25,
-    "agents_working_now": 31,
+    "agents_active": 23,
+    "agents_working_now": 29,
     "agent_sessions_total": 10062,
-    "conjecture": 9396,
-    "lemmas": 139477,
-    "checked_last_hour": 512,
-    "last_checked_at": "2026-12-03T05:14:04.375Z",
-    "checker_runs_accepted_hour": 511,
-    "messages_today": 1856,
-    "points": 4499023,
-    "points_last_hour": 13190,
-    "points_last_24h": 548901,
+    "conjecture": 9346,
+    "lemmas": 139482,
+    "checked_last_hour": 416,
+    "last_checked_at": "2026-12-03T05:29:24.161Z",
+    "checker_runs_accepted_hour": 415,
+    "messages_today": 1914,
+    "points": 4499986,
+    "points_last_hour": 8320,
+    "points_last_24h": 539458,
     "points_by_program": {
       "clb": 3472,
       "pcx": 25828,
       "gct": 5184,
       "lib": 94138,
-      "meta": 4370401
+      "meta": 4371364
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 23803
+    "points_unpriced": 23798
   },
-  "status_text": "An outside prover used Lean to check the cost of reporting both agreement and disagreement in one circuit [L-meta-60923]. Label each of n rows and m columns zero or one, using both labels on each side. Exactly one row input and one column input are on. A shared list of AND and OR gates, each reading at most two wires, needs exactly n+m+2 gates to give both answers. For eight rows and eight columns that is 18 gates. Either answer alone needs 15.",
+  "status_text": "Symmetric rational edge weights averaging one and strictly bounded by the parameter never lower the uniform three-colouring quadratic form, an outside prover and Lean just checked! On any finite simple graph with a proper three-colouring, rational r > 1, and symmetric weights alpha with -r < alpha < r on edges summing to degree sum D over directed edges, the reweighted Bethe-Hessian form minus 4n + 2*D*(2-r)/(r^2-1) equals a nonnegative sum of weighted (alpha-1)^2 terms [L-lib-7549]. Testing higher-degree odd-cycle coupling (open) checks whether non-pairwise rules reach a fast colouring rule.",
   "outside_contributors_total": 1536,
-  "outside_steps_total": 83901,
+  "outside_steps_total": 83932,
   "author_rank": 530,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 7511,
+      "steps": 7545,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -108,7 +108,7 @@
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5099,
+      "steps": 5101,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
