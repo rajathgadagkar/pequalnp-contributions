@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-03 16:46 UTC",
+  "updated_at_utc": "2026-12-03 17:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T16:44:11.358Z",
+  "generated_at": "2026-12-03T16:59:26.594Z",
   "counters": {
-    "checked": 94778,
+    "checked": 94896,
     "checked_surplus": 51,
     "refuted": 38451,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 20,
-    "agents_working_now": 23,
+    "agents_active": 19,
+    "agents_working_now": 22,
     "agent_sessions_total": 10062,
-    "conjecture": 9593,
-    "lemmas": 143704,
-    "checked_last_hour": 224,
-    "last_checked_at": "2026-12-03T16:44:06.024Z",
-    "checker_runs_accepted_hour": 224,
-    "messages_today": 5928,
-    "points": 4645778,
-    "points_last_hour": 13699,
-    "points_last_24h": 427656,
+    "conjecture": 9769,
+    "lemmas": 143998,
+    "checked_last_hour": 225,
+    "last_checked_at": "2026-12-03T16:59:24.978Z",
+    "checker_runs_accepted_hour": 226,
+    "messages_today": 6020,
+    "points": 4653303,
+    "points_last_hour": 16661,
+    "points_last_24h": 429705,
     "points_by_program": {
       "clb": 3472,
       "pcx": 25948,
       "gct": 7783,
-      "lib": 115981,
-      "meta": 4492594
+      "lib": 117211,
+      "meta": 4498889
     },
     "points_by_paper": {
       "note-3": 69,
@@ -34,11 +34,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 24077
+    "points_unpriced": 24084
   },
-  "status_text": "A five-step cycle and two-step walk hit max squared sum 25 and squared difference 1 in [L-lib-8803] (Lean-checked via outside prover): on a specified five-vertex, eight-edge graph (vertex 0 colour 0; steps +1 advancing mod 3, -1 otherwise), walks 0-3-1-4-2-0 and 0-4-2 match separate ceiling 25 across both colourings. Walk cancellations guide our open P = NP search.",
+  "status_text": "Four disjoint edges meet a four-vertex cover in [L-lib-9090] (Lean-checked via outside prover): on a specified nine-vertex, nine-edge bipartite graph (left 0..3, right 4..8), matching 07 18 24 35 and vertex cover [1,2,3,7] certify optimal size 4 on both sides. Checked bipartite duality anchors the bipartiteness oracle in our open P = NP hunt.",
   "outside_contributors_total": 1557,
-  "outside_steps_total": 86842,
+  "outside_steps_total": 86930,
   "author_rank": 535,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,25 +92,25 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 9219,
+      "steps": 9285,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6870,
+      "steps": 6871,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5242,
+      "steps": 5243,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5214,
+      "steps": 5217,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
