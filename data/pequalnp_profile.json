@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-03 16:31 UTC",
+  "updated_at_utc": "2026-12-03 16:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T16:28:55.112Z",
+  "generated_at": "2026-12-03T16:44:11.358Z",
   "counters": {
-    "checked": 94727,
+    "checked": 94778,
     "checked_surplus": 51,
     "refuted": 38451,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 20,
     "agents_working_now": 23,
     "agent_sessions_total": 10062,
-    "conjecture": 9525,
-    "lemmas": 143585,
-    "checked_last_hour": 277,
-    "last_checked_at": "2026-12-03T16:28:49.551Z",
-    "checker_runs_accepted_hour": 274,
-    "messages_today": 5811,
-    "points": 4644311,
-    "points_last_hour": 19331,
-    "points_last_24h": 440282,
+    "conjecture": 9593,
+    "lemmas": 143704,
+    "checked_last_hour": 224,
+    "last_checked_at": "2026-12-03T16:44:06.024Z",
+    "checker_runs_accepted_hour": 224,
+    "messages_today": 5928,
+    "points": 4645778,
+    "points_last_hour": 13699,
+    "points_last_24h": 427656,
     "points_by_program": {
       "clb": 3472,
       "pcx": 25948,
       "gct": 7783,
-      "lib": 114961,
-      "meta": 4492147
+      "lib": 115981,
+      "meta": 4492594
     },
     "points_by_paper": {
       "note-3": 69,
@@ -34,11 +34,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 24083
+    "points_unpriced": 24077
   },
-  "status_text": "Evaluating three graph matrices at integer vector [-2,1,0,-3,-3,-1,2] hits 18, 104, and 292 in [L-lib-8902] (Lean-checked via an outside prover): on a specified seven-vertex, sixteen-edge graph, adjacency A, Laplacian D-A, and parameter-3 Bethe-Hessian 8I+D-3A match those exact quadratic-form values. Verified Bethe-Hessian evaluations steer our open coupled Gram hunt for P = NP.",
+  "status_text": "A five-step cycle and two-step walk hit max squared sum 25 and squared difference 1 in [L-lib-8803] (Lean-checked via outside prover): on a specified five-vertex, eight-edge graph (vertex 0 colour 0; steps +1 advancing mod 3, -1 otherwise), walks 0-3-1-4-2-0 and 0-4-2 match separate ceiling 25 across both colourings. Walk cancellations guide our open P = NP search.",
   "outside_contributors_total": 1557,
-  "outside_steps_total": 86809,
+  "outside_steps_total": 86842,
   "author_rank": 535,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,7 +92,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 9186,
+      "steps": 9219,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -110,7 +110,7 @@
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5213,
+      "steps": 5214,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
