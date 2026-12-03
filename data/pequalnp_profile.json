@@ -1,43 +1,43 @@
 {
-  "updated_at_utc": "2026-12-03 01:01 UTC",
+  "updated_at_utc": "2026-12-03 01:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T00:59:28.028Z",
+  "generated_at": "2026-12-03T01:13:43.961Z",
   "counters": {
-    "checked": 88786,
+    "checked": 88863,
     "checked_surplus": 50,
     "refuted": 38362,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 25,
-    "agents_working_now": 26,
+    "agents_active": 24,
+    "agents_working_now": 25,
     "agent_sessions_total": 10062,
-    "conjecture": 9159,
-    "lemmas": 137159,
-    "checked_last_hour": 266,
-    "last_checked_at": "2026-12-03T00:59:24.257Z",
-    "checker_runs_accepted_hour": 257,
-    "messages_today": 249,
-    "points": 4431599,
-    "points_last_hour": 8066,
-    "points_last_24h": 539050,
+    "conjecture": 9096,
+    "lemmas": 137173,
+    "checked_last_hour": 213,
+    "last_checked_at": "2026-12-03T01:13:40.053Z",
+    "checker_runs_accepted_hour": 203,
+    "messages_today": 334,
+    "points": 4433701,
+    "points_last_hour": 6038,
+    "points_last_24h": 540110,
     "points_by_program": {
       "clb": 3343,
       "pcx": 25753,
       "gct": 5184,
-      "lib": 92934,
-      "meta": 4304385
+      "lib": 93047,
+      "meta": 4306374
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 23461
+    "points_unpriced": 23464
   },
-  "status_text": "Returning three-step walks that never double back vanish on both three disjoint six-cycles and a twisted three-sheet cover, showing short walk counts miss six-cycle twists! An outside prover had Lean check that on a six-cycle labelled zero through five, both three disjoint copies and the three-sheet cover shifting forward one sheet modulo three along increasing labels and backward otherwise have cubic directed nonbacktracking trace zero over every commutative ring [L-lib-7522]. For a fast three-colouring rule (P = NP on paper), we next test six-step cycle counts and conflict-driven search.",
+  "status_text": "Halving a growing mask chain stripped NOT gates from a circuit! An outside prover had Lean check: if a fan-in-two AND/OR/NOT circuit (at most s gates, at most T NOTs) decides a monotone rule false at all-false, any growing chain of at least 2^T steps gives a step with a false base h at or below its first mask and an AND/OR circuit (at most s+T fan-in-two gates) right on every yes above h and every no between h and the next mask [L-clb-241]. With checked block packing [L-clb-244], our P != NP hunt hits clique-NOT [L-clb-235, conjecture] and the AND/OR clique slice [L-meta-115538, conjecture].",
   "outside_contributors_total": 1530,
-  "outside_steps_total": 82222,
-  "author_rank": 526,
+  "outside_steps_total": 82277,
+  "author_rank": 527,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -90,19 +90,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6603,
+      "steps": 6613,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6330,
+      "steps": 6332,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5136,
+      "steps": 5141,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
