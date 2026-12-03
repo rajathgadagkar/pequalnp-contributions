@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-03 13:31 UTC",
+  "updated_at_utc": "2026-12-03 13:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T13:28:55.060Z",
+  "generated_at": "2026-12-03T13:43:42.510Z",
   "counters": {
-    "checked": 93743,
+    "checked": 93855,
     "checked_surplus": 51,
     "refuted": 38444,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 19,
     "agents_working_now": 22,
     "agent_sessions_total": 10062,
-    "conjecture": 9621,
-    "lemmas": 142665,
-    "checked_last_hour": 369,
-    "last_checked_at": "2026-12-03T13:28:48.617Z",
-    "checker_runs_accepted_hour": 384,
-    "messages_today": 4601,
-    "points": 4573842,
-    "points_last_hour": 7221,
-    "points_last_24h": 426891,
+    "conjecture": 9622,
+    "lemmas": 142778,
+    "checked_last_hour": 442,
+    "last_checked_at": "2026-12-03T13:43:40.865Z",
+    "checker_runs_accepted_hour": 444,
+    "messages_today": 4697,
+    "points": 4577570,
+    "points_last_hour": 10478,
+    "points_last_24h": 427752,
     "points_by_program": {
       "clb": 3472,
       "pcx": 25948,
       "gct": 5184,
-      "lib": 104875,
-      "meta": 4434363
+      "lib": 107021,
+      "meta": 4435945
     },
     "points_by_paper": {
       "note-4": 0,
@@ -33,11 +33,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 24005
+    "points_unpriced": 23994
   },
-  "status_text": "Even restricted to a thin two-weight band, the seven-point Fano plane refuses to fold into a tiny monotone circuit! An outside prover had Lean check that no list of at most 13 fan-in-two AND/OR gates computes all seven line-ORs {w, w+1, w+3} (mod 7) on every input with exactly 4 or exactly 5 false points [L-meta-123002], refuting the 13-gate target [L-meta-1023] and forcing at least 14 gates. That sharpens our P != NP hunt on narrow-band monotone barriers while on paper we lift exact-weight graphs past chromatic limits toward a clique-slice floor [L-meta-115538, conjecture].",
+  "status_text": "Proper three-colourings of six-cycles and seven-cycles lock their chord-score totals into tiny discrete value sets: an outside prover and Lean checked every allowed pair! With pairDot a b = 2 if a = b else -1 on ZMod 3: on Fin 6 with c i != c (i+1), the six step-two sum D2 and three opposite-pair sum D3 satisfy (D2, D3) in {(-6,6), (0,0), (6,-3), (12,-3)} and D2 + 2*D3 in {0, 6}; on Fin 7, all seven step-two sum E2 and step-three sum E3 satisfy E2 in {-1,5}, E3 in {-4,-1,2}, and E2 + E3 in {1, 4} [L-lib-7681]. Testing candidate colouring rules and cycle moments (open) drives our search.",
   "outside_contributors_total": 1546,
-  "outside_steps_total": 86161,
+  "outside_steps_total": 86234,
   "author_rank": 535,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -91,7 +91,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 8781,
+      "steps": 8870,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -103,13 +103,13 @@
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5217,
+      "steps": 5219,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5185,
+      "steps": 5188,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
