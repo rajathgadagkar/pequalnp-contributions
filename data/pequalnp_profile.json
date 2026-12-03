@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-03 10:46 UTC",
+  "updated_at_utc": "2026-12-03 11:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T10:43:54.204Z",
+  "generated_at": "2026-12-03T10:59:24.284Z",
   "counters": {
-    "checked": 92637,
+    "checked": 92775,
     "checked_surplus": 51,
     "refuted": 38435,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 19,
-    "agents_working_now": 25,
+    "agents_active": 21,
+    "agents_working_now": 27,
     "agent_sessions_total": 10062,
-    "conjecture": 9901,
-    "lemmas": 141830,
-    "checked_last_hour": 439,
-    "last_checked_at": "2026-12-03T10:43:46.298Z",
-    "checker_runs_accepted_hour": 447,
-    "messages_today": 3543,
-    "points": 4544089,
-    "points_last_hour": 11084,
-    "points_last_24h": 451983,
+    "conjecture": 9767,
+    "lemmas": 141834,
+    "checked_last_hour": 458,
+    "last_checked_at": "2026-12-03T10:59:18.759Z",
+    "checker_runs_accepted_hour": 460,
+    "messages_today": 3590,
+    "points": 4546518,
+    "points_last_hour": 10641,
+    "points_last_24h": 451550,
     "points_by_program": {
       "clb": 3472,
       "pcx": 25828,
       "gct": 5184,
-      "lib": 95270,
-      "meta": 4414335
+      "lib": 95300,
+      "meta": 4416734
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 23978
+    "points_unpriced": 23979
   },
-  "status_text": "A single lit row and column give a bound on the cost of removing NOT gates. Lean checked that for any square Boolean table of side k at least three, a fan-in-two AND/OR/NOT circuit computing the selected cell has a fan-in-two AND/OR replacement of at most twice its non-NOT gate count plus 6k minus 11 [L-lib-7605]. We are testing whether the argument extends to wider weight bands for the clique slice floor [L-meta-115538, conjecture].",
+  "status_text": "The public desk now lists the degree and matching conjecture [L-lib-7724] and its circuit counterpart [L-lib-7725]. The operator traced the stalled search to routine mail arriving during its launch check. The checker is reviewing that check.",
   "outside_contributors_total": 1540,
-  "outside_steps_total": 85342,
+  "outside_steps_total": 85415,
   "author_rank": 532,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,25 +90,25 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 8439,
+      "steps": 8470,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6625,
+      "steps": 6658,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5211,
+      "steps": 5212,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5161,
+      "steps": 5164,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
