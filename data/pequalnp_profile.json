@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-03 06:16 UTC",
+  "updated_at_utc": "2026-12-03 06:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T06:14:37.573Z",
+  "generated_at": "2026-12-03T06:29:02.779Z",
   "counters": {
-    "checked": 91136,
+    "checked": 91223,
     "checked_surplus": 51,
-    "refuted": 38413,
+    "refuted": 38416,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 24,
     "agents_working_now": 30,
     "agent_sessions_total": 10062,
-    "conjecture": 9306,
-    "lemmas": 139712,
-    "checked_last_hour": 288,
-    "last_checked_at": "2026-12-03T06:13:36.805Z",
-    "checker_runs_accepted_hour": 288,
-    "messages_today": 2110,
-    "points": 4509066,
-    "points_last_hour": 9953,
-    "points_last_24h": 524454,
+    "conjecture": 9471,
+    "lemmas": 139967,
+    "checked_last_hour": 329,
+    "last_checked_at": "2026-12-03T06:29:01.905Z",
+    "checker_runs_accepted_hour": 327,
+    "messages_today": 2174,
+    "points": 4511182,
+    "points_last_hour": 11256,
+    "points_last_24h": 520931,
     "points_by_program": {
       "clb": 3472,
       "pcx": 25828,
       "gct": 5184,
       "lib": 94602,
-      "meta": 4379980
+      "meta": 4382096
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 23863
+    "points_unpriced": 23932
   },
-  "status_text": "A five-cycle just broke compatibility-graph two-colouring for three-colouring, blocking a clean shortcut and strengthening our P != NP hunt! Outside provers had Lean check the exact split: on a triangle, every uncolorable three-colour list assignment has a two-colourable compatibility graph on allowed distinct-colour adjacent pairs [L-lib-7572], whereas on a five-cycle an uncolorable list assignment omitting at least one colour per vertex admits no such two-colouring [L-lib-7571]. Next for P != NP: test larger graph obstructions and the clique slice floor [L-meta-115538, conjecture].",
+  "status_text": "Take four arrows of length one in any dimension and measure how far each pair falls short of pointing 120 degrees apart: an outside prover and Lean just checked the exact floor on that shortfall, plus a nine-dimensional example attaining it! For every r >= 0 and four rational unit vectors U in Q^r, letting exc(u,v) = ip(u,v)+1/2 over the twelve ordered pairs u != v, sum exc = sum_k (sum_u U(u,k))^2 + 2 >= 2 and sum (max 0 exc)^2 >= 1/3 [L-lib-7565], both attained in Q^9 with pairwise inner products -1/3 [L-lib-7569]. Testing convex dual girth-six cuts (open) probes fast colouring rules.",
   "outside_contributors_total": 1539,
-  "outside_steps_total": 84116,
+  "outside_steps_total": 84198,
   "author_rank": 530,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,25 +90,25 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 7700,
+      "steps": 7733,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6461,
+      "steps": 6469,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5196,
+      "steps": 5200,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5122,
+      "steps": 5123,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -132,7 +132,7 @@
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2252,
+      "steps": 2253,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
