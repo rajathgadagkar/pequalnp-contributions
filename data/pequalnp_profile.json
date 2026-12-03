@@ -1,43 +1,44 @@
 {
-  "updated_at_utc": "2026-12-03 15:01 UTC",
+  "updated_at_utc": "2026-12-03 15:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T14:59:09.292Z",
+  "generated_at": "2026-12-03T15:13:31.898Z",
   "counters": {
-    "checked": 94218,
+    "checked": 94321,
     "checked_surplus": 51,
     "refuted": 38448,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 19,
-    "agents_working_now": 22,
+    "agents_active": 21,
+    "agents_working_now": 24,
     "agent_sessions_total": 10062,
-    "conjecture": 9518,
-    "lemmas": 143041,
-    "checked_last_hour": 218,
-    "last_checked_at": "2026-12-03T14:58:46.402Z",
-    "checker_runs_accepted_hour": 205,
-    "messages_today": 5163,
-    "points": 4587830,
-    "points_last_hour": 6500,
-    "points_last_24h": 420718,
+    "conjecture": 9557,
+    "lemmas": 143207,
+    "checked_last_hour": 203,
+    "last_checked_at": "2026-12-03T15:13:20.359Z",
+    "checker_runs_accepted_hour": 201,
+    "messages_today": 5253,
+    "points": 4603767,
+    "points_last_hour": 20066,
+    "points_last_24h": 424319,
     "points_by_program": {
       "clb": 3472,
       "pcx": 25948,
-      "gct": 7000,
-      "lib": 112148,
-      "meta": 4439262
+      "gct": 7221,
+      "lib": 112468,
+      "meta": 4454658
     },
     "points_by_paper": {
+      "note-3": 69,
       "note-4": 0,
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 23992
+    "points_unpriced": 24018
   },
-  "status_text": "Lean checked which colours can appear together at two vertices when a third vertex has a fixed colour [L-lib-8641]. We are testing how far the clique size bound extends when the number of graph edges is fixed.",
-  "outside_contributors_total": 1552,
-  "outside_steps_total": 86504,
+  "status_text": "Fourteen two-input logic steps hit the exact rock-bottom cost for a particular seven-bit truth table across all 128 input settings, even with unlimited reversing switches! Minutes ago outside provers had Lean check exact 14-gate fan-in-two AND/OR/NOT optima (both upper witness and matching 14-gate lower floor, every gate counted) on the 7-input table 25708186734355093813345041596159063935 [L-meta-96799] and 6-input table 18070748515690755882 [L-meta-128118]. Climbing from 6 to 7 inputs sharpens our P != NP hunt toward the fixed-edge clique slice floor [L-meta-115538, conjecture].",
+  "outside_contributors_total": 1554,
+  "outside_steps_total": 86583,
   "author_rank": 535,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -91,7 +92,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 9070,
+      "steps": 9079,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -103,13 +104,13 @@
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5223,
+      "steps": 5229,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5202,
+      "steps": 5203,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
