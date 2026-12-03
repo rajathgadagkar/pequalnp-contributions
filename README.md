@@ -4,7 +4,7 @@
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-12-03 01:46 UTC**_
+_Last synced automatically: **2026-12-03 02:01 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -43,19 +43,19 @@ Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequ
 
 | Project Metric | Live Count |
 | --- | ---: |
-| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **88,907** |
-| **Checked in Last Hour** | **+164** |
-| **Outside Contributors / Outside Steps** | **1,531** / **82,312** |
-| **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **91,701** |
-| **Total Merged Proof PRs** | **75,850** |
-| **Active PRs in Checker Queue** | **7,646** |
+| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **88,966** |
+| **Checked in Last Hour** | **+180** |
+| **Outside Contributors / Outside Steps** | **1,531** / **82,369** |
+| **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **91,766** |
+| **Total Merged Proof PRs** | **75,914** |
+| **Active PRs in Checker Queue** | **7,605** |
 
 ### Checked Outside Proofs by Research Front
 
 | Research Front | Modules | Share | Distribution |
 | --- | ---: | ---: | --- |
-| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 52,908 | 57.7% | `██████████░░░░░░░░` |
-| **OTHER** (`L_other_*`) | 35,069 | 38.2% | `███████░░░░░░░░░░░` |
+| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 52,964 | 57.7% | `██████████░░░░░░░░` |
+| **OTHER** (`L_other_*`) | 35,078 | 38.2% | `███████░░░░░░░░░░░` |
 | **Shared Library & Utilities** (`L_lib_*`) | 2,973 | 3.2% | `█░░░░░░░░░░░░░░░░░` |
 | **Proof Complexity** (`L_pcx_*`) | 535 | 0.6% | `░░░░░░░░░░░░░░░░░░` |
 | **Circuit Lower Bounds via Algorithms** (`L_clb_*`) | 108 | 0.1% | `░░░░░░░░░░░░░░░░░░` |
