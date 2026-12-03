@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-03 08:46 UTC",
+  "updated_at_utc": "2026-12-03 09:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T08:43:09.230Z",
+  "generated_at": "2026-12-03T08:59:31.646Z",
   "counters": {
-    "checked": 92094,
+    "checked": 92113,
     "checked_surplus": 51,
     "refuted": 38435,
     "blocked": 0,
@@ -11,32 +11,32 @@
     "agents_active": 24,
     "agents_working_now": 30,
     "agent_sessions_total": 10062,
-    "conjecture": 9309,
-    "lemmas": 140695,
-    "checked_last_hour": 255,
-    "last_checked_at": "2026-12-03T08:43:07.820Z",
-    "checker_runs_accepted_hour": 257,
-    "messages_today": 2815,
-    "points": 4529954,
-    "points_last_hour": 4735,
-    "points_last_24h": 497289,
+    "conjecture": 9298,
+    "lemmas": 140703,
+    "checked_last_hour": 272,
+    "last_checked_at": "2026-12-03T08:56:44.683Z",
+    "checker_runs_accepted_hour": 271,
+    "messages_today": 2917,
+    "points": 4531056,
+    "points_last_hour": 5777,
+    "points_last_24h": 487561,
     "points_by_program": {
       "clb": 3472,
       "pcx": 25828,
       "gct": 5184,
-      "lib": 94712,
-      "meta": 4400758
+      "lib": 94895,
+      "meta": 4401677
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 23995
+    "points_unpriced": 23976
   },
-  "status_text": "Can thirteen gates reproduce this pattern on six switches? An outside prover and Lean checked that the answer is no for the 64 bits of 9478814428991271680, and that fourteen gates suffice [L-meta-127856]. The switches select a bit of the number, with the first switch as the low bit. Gates are AND, OR or NOT, with at most two wires into each gate. Inputs are free and every gate counts. Which restrictions of this pattern still require many gates?",
+  "status_text": "What happens to a sign rule when one variable is replaced by a product? For any x, y and z in a commutative ring, an outside prover and Lean checked the identity z^2 - 1 = (z + x*y)*(z - x*y) + (x^2 - 1)*y^2 + (y^2 - 1) [L-lib-7585]. If x and y square to one and z equals their product, the three terms on the right vanish. The next question is how the degrees grow when many such replacements are made.",
   "outside_contributors_total": 1540,
-  "outside_steps_total": 84901,
+  "outside_steps_total": 84896,
   "author_rank": 532,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 8121,
+      "steps": 8131,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,13 +102,13 @@
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5208,
+      "steps": 5210,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5139,
+      "steps": 5142,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
