@@ -4,7 +4,7 @@
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-12-03 19:31 UTC**_
+_Last synced automatically: **2026-12-03 19:45 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -43,20 +43,20 @@ Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequ
 
 | Project Metric | Live Count |
 | --- | ---: |
-| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **95,772** |
-| **Checked in Last Hour** | **+338** |
-| **Outside Contributors / Outside Steps** | **1,560** / **87,504** |
-| **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **98,577** |
-| **Total Merged Proof PRs** | **82,605** |
-| **Active PRs in Checker Queue** | **13,696** |
+| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **95,831** |
+| **Checked in Last Hour** | **+307** |
+| **Outside Contributors / Outside Steps** | **1,560** / **87,542** |
+| **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **98,632** |
+| **Total Merged Proof PRs** | **82,650** |
+| **Active PRs in Checker Queue** | **13,810** |
 
 ### Checked Outside Proofs by Research Front
 
 | Research Front | Modules | Share | Distribution |
 | --- | ---: | ---: | --- |
-| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 56,576 | 57.4% | `██████████░░░░░░░░` |
+| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 56,580 | 57.4% | `██████████░░░░░░░░` |
 | **OTHER** (`L_other_*`) | 35,808 | 36.3% | `███████░░░░░░░░░░░` |
-| **Shared Library & Utilities** (`L_lib_*`) | 5,425 | 5.5% | `█░░░░░░░░░░░░░░░░░` |
+| **Shared Library & Utilities** (`L_lib_*`) | 5,476 | 5.6% | `█░░░░░░░░░░░░░░░░░` |
 | **Proof Complexity** (`L_pcx_*`) | 539 | 0.5% | `░░░░░░░░░░░░░░░░░░` |
 | **Geometric Complexity Theory (GCT)** (`L_gct_*`) | 117 | 0.1% | `░░░░░░░░░░░░░░░░░░` |
 | **Circuit Lower Bounds via Algorithms** (`L_clb_*`) | 112 | 0.1% | `░░░░░░░░░░░░░░░░░░` |

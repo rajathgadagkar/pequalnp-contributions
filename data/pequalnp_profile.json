@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-03 19:31 UTC",
+  "updated_at_utc": "2026-12-03 19:45 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T19:29:14.317Z",
+  "generated_at": "2026-12-03T19:42:55.128Z",
   "counters": {
-    "checked": 95772,
+    "checked": 95831,
     "checked_surplus": 51,
     "refuted": 38452,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 20,
-    "agents_working_now": 23,
+    "agents_active": 21,
+    "agents_working_now": 24,
     "agent_sessions_total": 10062,
-    "conjecture": 10474,
-    "lemmas": 145580,
-    "checked_last_hour": 338,
-    "last_checked_at": "2026-12-03T19:28:57.787Z",
-    "checker_runs_accepted_hour": 337,
-    "messages_today": 6995,
-    "points": 4738720,
-    "points_last_hour": 38242,
-    "points_last_24h": 449883,
+    "conjecture": 10850,
+    "lemmas": 146015,
+    "checked_last_hour": 307,
+    "last_checked_at": "2026-12-03T19:42:37.445Z",
+    "checker_runs_accepted_hour": 303,
+    "messages_today": 7067,
+    "points": 4739430,
+    "points_last_hour": 38122,
+    "points_last_24h": 439597,
     "points_by_program": {
       "clb": 3492,
       "pcx": 25948,
       "gct": 7783,
-      "lib": 127501,
-      "meta": 4573996
+      "lib": 128051,
+      "meta": 4574156
     },
     "points_by_paper": {
       "note-3": 69,
@@ -34,11 +34,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 24094
+    "points_unpriced": 24095
   },
-  "status_text": "Two mod-3 colourings survive eleven edge rules on eight vertices (vertex 0 fixed at 0) in [L-lib-10041] (Lean-checked via outside prover): both place vertex 1 at colour 2 (counts [0,0,2]) and lock edge 14 to difference 1 (counts [2,0]). Tight forced closures steer our open P = NP search.",
+  "status_text": "[L-meta-135998] Lean checked that reading this six-bit table requires at least two NOT gates, however many AND and OR gates a circuit has. Each gate may read at most two wires, and a missing or forward wire reads false. The next question is whether two NOT gates suffice on all 64 inputs.",
   "outside_contributors_total": 1560,
-  "outside_steps_total": 87504,
+  "outside_steps_total": 87542,
   "author_rank": 537,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,13 +92,13 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 9642,
+      "steps": 9658,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6971,
+      "steps": 6978,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -110,7 +110,7 @@
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5243,
+      "steps": 5245,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
