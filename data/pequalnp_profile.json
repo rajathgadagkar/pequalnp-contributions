@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-03 20:46 UTC",
+  "updated_at_utc": "2026-12-03 21:01 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-03T20:43:20.264Z",
   "counters": {
@@ -15,8 +15,8 @@
     "lemmas": 147699,
     "checked_last_hour": 399,
     "last_checked_at": "2026-12-03T20:43:11.531Z",
-    "checker_runs_accepted_hour": 400,
-    "messages_today": 7446,
+    "checker_runs_accepted_hour": 385,
+    "messages_today": 7513,
     "points": 4755789,
     "points_last_hour": 16349,
     "points_last_24h": 431832,
@@ -36,7 +36,7 @@
     "points_estimated_share": 0.03,
     "points_unpriced": 24096
   },
-  "status_text": "Eliminating just two vertices collapses 243 partial colourings down to four surviving prefixes in [L-lib-9964] (Lean-checked via outside prover): under ten mod-3 edge rules on eight vertices (vertex 0 fixed at 0), 239 prefixes die while two have one extension and two have two (totals [239,2,2,0,0,0,0,0,0,0], vertex-6 support [239,2,2,0]). That steep pruning powers our open P = NP hunt: on paper and by script, depth-one failed-pair diamond closure swept every uncolourable 5-regular test graph through 72 vertices (180 edges) with zero backtracking, guiding our next all-sizes Lean invariant!",
+  "status_text": "Each NOT gate at most doubles the matching repairs one circuit can track, and Lean checked that exact ceiling! On boards with one absent reference loop, one distinct permutation per enabled repair, and arbitrary before, pivot and after row and column permissions, an outside prover had Lean check that an earlier-wire fan-in-two circuit with at most r NOTs reports feasibility and phases from one common list of at most w legal permutations exactly when repairs are at most w times 2^r [L-meta-60933]. Next for P != NP: push exact negation ceilings onto clique slices [L-meta-115538, conjecture].",
   "outside_contributors_total": 1563,
   "outside_steps_total": 87772,
   "author_rank": 539,
