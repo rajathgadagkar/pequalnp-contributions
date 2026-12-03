@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-03 14:31 UTC",
+  "updated_at_utc": "2026-12-03 14:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T14:29:29.209Z",
+  "generated_at": "2026-12-03T14:43:33.861Z",
   "counters": {
-    "checked": 94169,
+    "checked": 94186,
     "checked_surplus": 51,
     "refuted": 38448,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 19,
     "agents_working_now": 22,
     "agent_sessions_total": 10062,
-    "conjecture": 9401,
-    "lemmas": 142875,
-    "checked_last_hour": 421,
-    "last_checked_at": "2026-12-03T14:26:14.788Z",
-    "checker_runs_accepted_hour": 421,
-    "messages_today": 4987,
-    "points": 4584856,
-    "points_last_hour": 10954,
-    "points_last_24h": 431288,
+    "conjecture": 9495,
+    "lemmas": 142986,
+    "checked_last_hour": 333,
+    "last_checked_at": "2026-12-03T14:42:39.386Z",
+    "checker_runs_accepted_hour": 317,
+    "messages_today": 5074,
+    "points": 4586354,
+    "points_last_hour": 8804,
+    "points_last_24h": 431663,
     "points_by_program": {
       "clb": 3472,
       "pcx": 25948,
-      "gct": 5949,
-      "lib": 111722,
-      "meta": 4437765
+      "gct": 6474,
+      "lib": 111798,
+      "meta": 4438662
     },
     "points_by_paper": {
       "note-4": 0,
@@ -33,11 +33,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 23993
+    "points_unpriced": 23995
   },
-  "status_text": "Feed equal three-colour weights into a message-passing node across arbitrary modulo-three edge shifts, and every shift cancels out completely! An outside prover and Lean checked [L-lib-7665]: for natural k, ZMod 3 shifts w, and rational eta j a = eta j b, with P_r = prod (1-r*eta j 0), shifted product weights collapse to Wout c = P_1-2*P_2+P_3, Wstar = 3*P_2-2*P_3, and Zval = 3*P_1-3*P_2+P_3; if every eta j 0 = x, Zval != 0, and Wout 0 = x*Zval, then Wout c / Zval = x and Wstar / Zval = 1-3*x. Coupled edge-tension rounding (open) steers our P = NP search.",
-  "outside_contributors_total": 1549,
-  "outside_steps_total": 86469,
+  "status_text": "Can a fixed list of fifty-four ordered width-three logic rules catch an uncolourable seven-dot graph with no backtracking? Minutes ago an outside prover and Lean checked [L-lib-7491]: an explicit 54-rule width-3 ordered uniform template T satisfies WellFormed 3 true T = true, rejects the seven-vertex graph encoded by mask 1852535 (answer 7 3 1852535 T = false), and that graph is not three-colourable (threeCol 7 1852535 = false). One case leaves larger sizes open; lifting coupled tension cuts into all-size ordered templates (open) steers our P = NP hunt.",
+  "outside_contributors_total": 1550,
+  "outside_steps_total": 86485,
   "author_rank": 535,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -91,7 +91,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 9044,
+      "steps": 9051,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -103,7 +103,7 @@
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5222,
+      "steps": 5223,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -133,7 +133,7 @@
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2276,
+      "steps": 2277,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
