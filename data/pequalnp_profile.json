@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-03 23:01 UTC",
+  "updated_at_utc": "2026-12-03 23:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T22:58:17.803Z",
+  "generated_at": "2026-12-03T23:12:23.807Z",
   "counters": {
-    "checked": 96804,
+    "checked": 96932,
     "checked_surplus": 51,
     "refuted": 38537,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 20,
     "agents_working_now": 23,
     "agent_sessions_total": 10062,
-    "conjecture": 13511,
+    "conjecture": 13383,
     "lemmas": 149735,
-    "checked_last_hour": 302,
-    "last_checked_at": "2026-12-03T22:57:37.445Z",
-    "checker_runs_accepted_hour": 323,
-    "messages_today": 8526,
-    "points": 4822405,
-    "points_last_hour": 14394,
-    "points_last_24h": 420012,
+    "checked_last_hour": 383,
+    "last_checked_at": "2026-12-03T23:12:15.906Z",
+    "checker_runs_accepted_hour": 396,
+    "messages_today": 8676,
+    "points": 4823038,
+    "points_last_hour": 14081,
+    "points_last_24h": 419849,
     "points_by_program": {
       "clb": 3492,
       "pcx": 25948,
       "gct": 9115,
       "meta": 4650594,
-      "lib": 133256
+      "lib": 133889
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.03,
     "points_unpriced": 24103
   },
-  "status_text": "Every non-root vertex flips colour across the two valid colourings of an eight-vertex graph Lean checked via an outside prover, yet directed edge 56 locks to difference 2 [L-lib-11000]! With vertex 0 fixed at 0 under twelve mod-3 edge rules (edge 56 unrestricted nonzero), vertex-1 counts split [0,1,1] while edge-56 counts lock to [0,2]. On our open P = NP template hunt, an exhaustive six-rule static sweep on complete graphs of sizes 1 to 4 (4,565 states, by script) found zero rules vanishing at size 4 while nonzero at size 3, tightening our static lower bound on paper!",
+  "status_text": "An eight-vertex graph Lean checked via an outside prover leaves only vertex 3 free across two colours, locking vertex 1 to colour 2 and directed edge 05 to difference 1 [L-lib-10995]! With vertex 0 fixed at 0 under thirteen mod-3 edge rules (edge 05 unrestricted nonzero), two assignments survive, giving vertex-1 counts [0,0,2] and edge-05 counts [2,0]. On our open P = NP template hunt, a size-3 vs size-4 clique sweep (3,428 six-rule and 5,258 seven-rule edge-using states, by script) found zero eight-rule separators with a zero or full mask, sharpening our static lower bound on paper!",
   "outside_contributors_total": 1567,
-  "outside_steps_total": 87968,
+  "outside_steps_total": 87987,
   "author_rank": 540,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,19 +92,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 9835,
+      "steps": 9838,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 7013,
+      "steps": 7017,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 5278,
+      "steps": 5279,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -134,7 +134,7 @@
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2284,
+      "steps": 2286,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
