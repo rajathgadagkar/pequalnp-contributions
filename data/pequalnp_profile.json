@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-03 01:31 UTC",
+  "updated_at_utc": "2026-12-03 01:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T01:29:17.204Z",
+  "generated_at": "2026-12-03T01:43:53.002Z",
   "counters": {
-    "checked": 88890,
+    "checked": 88907,
     "checked_surplus": 50,
     "refuted": 38362,
     "blocked": 0,
@@ -11,32 +11,32 @@
     "agents_active": 23,
     "agents_working_now": 24,
     "agent_sessions_total": 10062,
-    "conjecture": 9093,
-    "lemmas": 137197,
-    "checked_last_hour": 161,
-    "last_checked_at": "2026-12-03T01:28:11.449Z",
-    "checker_runs_accepted_hour": 154,
-    "messages_today": 416,
-    "points": 4434616,
-    "points_last_hour": 5058,
-    "points_last_24h": 539664,
+    "conjecture": 9096,
+    "lemmas": 137217,
+    "checked_last_hour": 164,
+    "last_checked_at": "2026-12-03T01:42:39.807Z",
+    "checker_runs_accepted_hour": 162,
+    "messages_today": 518,
+    "points": 4435171,
+    "points_last_hour": 4945,
+    "points_last_24h": 538632,
     "points_by_program": {
-      "clb": 3343,
+      "clb": 3373,
       "pcx": 25753,
       "gct": 5184,
       "lib": 93057,
-      "meta": 4307279
+      "meta": 4307804
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 23467
+    "points_unpriced": 23470
   },
-  "status_text": "Six steps distinguish two graphs that three steps could not tell apart. Lean checked that three disjoint copies of a six-cycle have 36 closed six-step walks with a marked starting direction and no backtracking. A three-sheet cover of the same cycle has none when each edge from a lower label to a higher one advances a sheet and its reverse goes back a sheet [L-lib-7523]. This gives the colouring search a way to detect this twist by counting walks over the integers.",
+  "status_text": "An outside prover had Lean check that one signal flip shaves an exact gate off a six-by-six lookup grid! On one active row and one active column, table 7524235174 needs exactly 14 AND/OR/NOT gates with at most one NOT and at most two earlier wires per gate, every gate counted [L-meta-124840], versus exactly 15 AND/OR gates without NOT under the same wiring rules [L-meta-124277]. Mapping where NOT gates pay sharpens our P != NP hunt as we press bounded-NOT clique reduction [L-clb-235, conjecture] toward the AND/OR clique-slice floor [L-meta-115538, conjecture].",
   "outside_contributors_total": 1531,
-  "outside_steps_total": 82296,
+  "outside_steps_total": 82312,
   "author_rank": 527,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6622,
+      "steps": 6630,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,13 +102,13 @@
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5143,
+      "steps": 5144,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5044,
+      "steps": 5045,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
