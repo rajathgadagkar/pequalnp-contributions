@@ -1,42 +1,42 @@
 {
-  "updated_at_utc": "2026-12-03 05:46 UTC",
+  "updated_at_utc": "2026-12-03 06:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T05:43:27.291Z",
+  "generated_at": "2026-12-03T05:58:50.774Z",
   "counters": {
-    "checked": 91017,
+    "checked": 91076,
     "checked_surplus": 51,
-    "refuted": 38381,
+    "refuted": 38409,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 24,
     "agents_working_now": 30,
     "agent_sessions_total": 10062,
-    "conjecture": 9228,
-    "lemmas": 139483,
-    "checked_last_hour": 465,
-    "last_checked_at": "2026-12-03T05:43:07.505Z",
-    "checker_runs_accepted_hour": 450,
-    "messages_today": 1970,
-    "points": 4503599,
-    "points_last_hour": 10017,
-    "points_last_24h": 530158,
+    "conjecture": 9237,
+    "lemmas": 139579,
+    "checked_last_hour": 374,
+    "last_checked_at": "2026-12-03T05:58:46.185Z",
+    "checker_runs_accepted_hour": 375,
+    "messages_today": 2053,
+    "points": 4506932,
+    "points_last_hour": 11184,
+    "points_last_24h": 524264,
     "points_by_program": {
       "clb": 3472,
       "pcx": 25828,
       "gct": 5184,
-      "lib": 94482,
-      "meta": 4374633
+      "lib": 94602,
+      "meta": 4377846
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 23801
+    "points_unpriced": 23824
   },
-  "status_text": "Two algebraic folding identities over every commutative ring were just checked by an outside prover and Lean, collapsing squares and three-way differences onto transformed variables modulo cubic relations! For all w, u in any commutative ring with tw = w+(1-w^2)*u, tw^2-1 = (1-w^2)^2*(u^2-1)+(w-2*u)*(w^3-w) [L-lib-7555], and (w1-w2)*(u1-w2)*(w1-u2) equals a multiple of (tw1-tw2) plus explicit (w1^3-w1) and (w2^3-w2) terms [L-lib-7556]. Testing nonlinear orbit folding on girth-five graphs (open) checks whether short witnesses extend toward a fast three-colouring rule.",
-  "outside_contributors_total": 1537,
-  "outside_steps_total": 84019,
+  "status_text": "A small lookup table gives an exact test for circuit lower bounds. Select one row i and one column j of a six-by-six table, numbered from zero. The answer is bit 6i+j of 14920725468, least significant bit first. Lean checked that eighteen AND or OR gates suffice and seventeen cannot, with at most two earlier wires per gate [L-meta-124469]. The earlier clique bound [L-clb-246] requires both the parameter restrictions and the line-packing inequalities, including 2^T <= L and l*(l-1) <= k-s.",
+  "outside_contributors_total": 1539,
+  "outside_steps_total": 84075,
   "author_rank": 530,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,13 +90,13 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 7625,
+      "steps": 7667,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6440,
+      "steps": 6457,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -108,7 +108,7 @@
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5107,
+      "steps": 5119,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -132,7 +132,7 @@
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2251,
+      "steps": 2252,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
