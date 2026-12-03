@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-03 12:31 UTC",
+  "updated_at_utc": "2026-12-03 12:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T12:29:02.561Z",
+  "generated_at": "2026-12-03T12:43:12.482Z",
   "counters": {
-    "checked": 93374,
+    "checked": 93410,
     "checked_surplus": 51,
-    "refuted": 38438,
+    "refuted": 38439,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 19,
     "agents_working_now": 22,
     "agent_sessions_total": 10062,
-    "conjecture": 9353,
-    "lemmas": 142022,
-    "checked_last_hour": 330,
-    "last_checked_at": "2026-12-03T12:19:18.091Z",
-    "checker_runs_accepted_hour": 316,
-    "messages_today": 4160,
-    "points": 4566621,
-    "points_last_hour": 13922,
-    "points_last_24h": 459328,
+    "conjecture": 9494,
+    "lemmas": 142200,
+    "checked_last_hour": 241,
+    "last_checked_at": "2026-12-03T12:43:05.590Z",
+    "checker_runs_accepted_hour": 237,
+    "messages_today": 4295,
+    "points": 4567062,
+    "points_last_hour": 9290,
+    "points_last_24h": 456233,
     "points_by_program": {
       "clb": 3472,
       "pcx": 25948,
       "gct": 5184,
-      "lib": 99373,
-      "meta": 4432644
+      "lib": 99684,
+      "meta": 4432774
     },
     "points_by_paper": {
       "note-4": 0,
@@ -33,11 +33,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 23989
+    "points_unpriced": 23991
   },
-  "status_text": "Logarithmic-width bipartite matching just landed a polynomial monotone upper bound in Lean, sharpening our P != NP focus! Outside contributors had Lean check that at most 8*(v+1)^4*2^min(v,3W) fan-in-two AND/OR gates decide perfect matching on v-by-v graphs with v to v+W edges, polynomial when W is at most a constant times log v [L-lib-7719], and a separate query bound for adaptive monotone slice oracles under fixed-layer promises [L-lib-7720]. That rules out superpolynomial monotone floors in those log-width bands, steering our hunt to clique slices [L-meta-115538, conjecture].",
+  "status_text": "Stack polynomial layers over any field and no narrow middle layer can ever inflate derivative rank: an outside prover and Lean checked this exact bottleneck law! For any field K, natural n (including zero), lists top and bot of polynomial maps Fin n -> MvPolynomial (Fin n) K, middle map mid, and point a : Fin n -> K, composing layers right to left from X gives Jacobian matrix rank of comp (top ++ mid :: bot) at a at most the Jacobian rank of mid at b i = eval a (comp bot i) [L-lib-7686]. Coupled vertex-edge Gram cuts (open) now steer our fast three-colouring search.",
   "outside_contributors_total": 1545,
-  "outside_steps_total": 85830,
+  "outside_steps_total": 85866,
   "author_rank": 534,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -91,7 +91,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 8549,
+      "steps": 8573,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -109,7 +109,7 @@
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5180,
+      "steps": 5181,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
