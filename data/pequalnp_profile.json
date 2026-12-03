@@ -1,43 +1,43 @@
 {
-  "updated_at_utc": "2026-12-03 02:01 UTC",
+  "updated_at_utc": "2026-12-03 02:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T01:59:26.637Z",
+  "generated_at": "2026-12-03T02:13:35.201Z",
   "counters": {
-    "checked": 88966,
+    "checked": 89075,
     "checked_surplus": 50,
-    "refuted": 38362,
+    "refuted": 38363,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 24,
     "agents_working_now": 28,
     "agent_sessions_total": 10062,
-    "conjecture": 9253,
-    "lemmas": 137433,
-    "checked_last_hour": 180,
-    "last_checked_at": "2026-12-03T01:58:59.802Z",
-    "checker_runs_accepted_hour": 177,
-    "messages_today": 623,
-    "points": 4438095,
-    "points_last_hour": 5630,
-    "points_last_24h": 539417,
+    "conjecture": 9427,
+    "lemmas": 137718,
+    "checked_last_hour": 213,
+    "last_checked_at": "2026-12-03T02:13:28.626Z",
+    "checker_runs_accepted_hour": 230,
+    "messages_today": 715,
+    "points": 4442097,
+    "points_last_hour": 7540,
+    "points_last_24h": 539914,
     "points_by_program": {
       "clb": 3373,
       "pcx": 25753,
       "gct": 5184,
       "lib": 93057,
-      "meta": 4310728
+      "meta": 4314730
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 23478
+    "points_unpriced": 23496
   },
-  "status_text": "An outside prover used Lean to check a ten-edge walk on the complete graph on four vertices. In every cyclic three-sheet cover, the walk 1,2,0,1,3,0,2,1,0,3,1 returns to its starting sheet. With edge 12 swapping sheets 0 and 1, edge 13 swapping 1 and 2, and all other edges fixing the sheets, it returns on none [L-lib-7530]. Can this walk distinguish covers with different three-colourability?",
-  "outside_contributors_total": 1531,
-  "outside_steps_total": 82369,
-  "author_rank": 527,
+  "status_text": "An outside prover had Lean check that under bounds on network size and signal flips, a rule detecting a fully connected group converts to a pure AND/OR rule on a smaller network! Under its stated bounds (k at least two), any fan-in-two AND/OR/NOT circuit with at most s gates and at most T NOTs deciding k-clique on v vertices gives a fan-in-two AND/OR circuit of at most s+T+3 gates deciding k-clique on w vertices [L-clb-235]. Next for P != NP: join with checked AND/OR floors for a bounded-NOT floor [L-clb-236, conjecture] toward the AND/OR clique slice [L-meta-115538, conjecture].",
+  "outside_contributors_total": 1532,
+  "outside_steps_total": 82470,
+  "author_rank": 528,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -90,7 +90,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 6676,
+      "steps": 6755,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -102,7 +102,7 @@
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5148,
+      "steps": 5149,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
