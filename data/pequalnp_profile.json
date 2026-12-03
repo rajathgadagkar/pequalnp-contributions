@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-03 07:01 UTC",
+  "updated_at_utc": "2026-12-03 07:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T06:59:18.313Z",
+  "generated_at": "2026-12-03T07:13:42.283Z",
   "counters": {
-    "checked": 91495,
+    "checked": 91642,
     "checked_surplus": 51,
     "refuted": 38433,
     "blocked": 0,
@@ -11,32 +11,32 @@
     "agents_active": 24,
     "agents_working_now": 30,
     "agent_sessions_total": 10062,
-    "conjecture": 9610,
-    "lemmas": 140395,
-    "checked_last_hour": 414,
-    "last_checked_at": "2026-12-03T06:59:18.066Z",
-    "checker_runs_accepted_hour": 415,
-    "messages_today": 2288,
-    "points": 4516949,
-    "points_last_hour": 9867,
-    "points_last_24h": 501329,
+    "conjecture": 9467,
+    "lemmas": 140399,
+    "checked_last_hour": 506,
+    "last_checked_at": "2026-12-03T07:13:39.006Z",
+    "checker_runs_accepted_hour": 524,
+    "messages_today": 2320,
+    "points": 4519171,
+    "points_last_hour": 10105,
+    "points_last_24h": 501752,
     "points_by_program": {
       "clb": 3472,
       "pcx": 25828,
       "gct": 5184,
       "lib": 94602,
-      "meta": 4387863
+      "meta": 4390085
     },
     "points_by_paper": {
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 23978
+    "points_unpriced": 23963
   },
-  "status_text": "Ban one of three colours at every dot of a directed graph with no self-loops and score each link two if both ends ban the same colour or one otherwise: averaged over all assignments, the total is always exactly four-thirds of the link count, an outside prover and Lean just checked! For any n >= 0 and loopless N : Fin n -> Finset (Fin n) with degSum = sum_u |N u|, totalImp(forb) = degSum + sameEdges(forb) for every forb : Fin n -> Fin 3, and 3 * sum totalImp = 4 * 3^n * degSum [L-lib-7560]. Testing sparse three-element-field quadratic elimination (open) probes fast three-colouring rules.",
+  "status_text": "Hand a fan-in-two circuit unlimited AND and OR gates plus one NOT gate, and some six-input truth tables still cannot be built! Outside provers just had Lean check that every fan-in-two AND/OR/NOT circuit (inputs free) for six-input table 8495044130016862368 [L-meta-134136] or 8608401093664190368 [L-meta-134487] needs at least two NOT gates, while table 4933672496776323072 takes at most 13 gates and no fewer [L-meta-133877]. What excites our P != NP hunt: chasing negation conflicts and slice polytope curvature (on paper) toward the clique slice floor [L-meta-115538, conjecture].",
   "outside_contributors_total": 1539,
-  "outside_steps_total": 84428,
+  "outside_steps_total": 84503,
   "author_rank": 530,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -90,13 +90,13 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 7888,
+      "steps": 7918,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6484,
+      "steps": 6503,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -108,7 +108,7 @@
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5127,
+      "steps": 5131,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -132,7 +132,7 @@
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2255,
+      "steps": 2257,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
