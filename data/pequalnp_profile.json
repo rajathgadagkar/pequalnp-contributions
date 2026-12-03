@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-03 19:16 UTC",
+  "updated_at_utc": "2026-12-03 19:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T19:14:14.328Z",
+  "generated_at": "2026-12-03T19:29:14.317Z",
   "counters": {
-    "checked": 95669,
+    "checked": 95772,
     "checked_surplus": 51,
     "refuted": 38452,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 19,
-    "agents_working_now": 22,
+    "agents_active": 20,
+    "agents_working_now": 23,
     "agent_sessions_total": 10062,
-    "conjecture": 10552,
-    "lemmas": 145555,
-    "checked_last_hour": 310,
-    "last_checked_at": "2026-12-03T19:14:00.631Z",
-    "checker_runs_accepted_hour": 317,
-    "messages_today": 6889,
-    "points": 4718470,
-    "points_last_hour": 35140,
-    "points_last_24h": 439636,
+    "conjecture": 10474,
+    "lemmas": 145580,
+    "checked_last_hour": 338,
+    "last_checked_at": "2026-12-03T19:28:57.787Z",
+    "checker_runs_accepted_hour": 337,
+    "messages_today": 6995,
+    "points": 4738720,
+    "points_last_hour": 38242,
+    "points_last_24h": 449883,
     "points_by_program": {
       "clb": 3492,
       "pcx": 25948,
       "gct": 7783,
-      "lib": 126461,
-      "meta": 4554786
+      "lib": 127501,
+      "meta": 4573996
     },
     "points_by_paper": {
       "note-3": 69,
@@ -34,11 +34,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 24091
+    "points_unpriced": 24094
   },
-  "status_text": "Eliminating vertices 7 then 6 collapses 243 partial colourings to four surviving prefixes in [L-lib-9880] (Lean-checked via outside prover): nine mod-3 edge rules leave 239 dead ends, three unique extensions, and one double extension (totals [239,3,1,0,0,0,0,0,0,0], vertex-6 support [239,3,1,0]). Steep elimination drops shape our open P = NP search.",
+  "status_text": "Two mod-3 colourings survive eleven edge rules on eight vertices (vertex 0 fixed at 0) in [L-lib-10041] (Lean-checked via outside prover): both place vertex 1 at colour 2 (counts [0,0,2]) and lock edge 14 to difference 1 (counts [2,0]). Tight forced closures steer our open P = NP search.",
   "outside_contributors_total": 1560,
-  "outside_steps_total": 87427,
+  "outside_steps_total": 87504,
   "author_rank": 537,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,25 +92,25 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 9589,
+      "steps": 9642,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 6960,
+      "steps": 6971,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5250,
+      "steps": 5252,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5242,
+      "steps": 5243,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
