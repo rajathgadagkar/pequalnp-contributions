@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-03 15:31 UTC",
+  "updated_at_utc": "2026-12-03 15:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T15:28:28.074Z",
+  "generated_at": "2026-12-03T15:43:22.835Z",
   "counters": {
-    "checked": 94446,
+    "checked": 94552,
     "checked_surplus": 51,
-    "refuted": 38448,
+    "refuted": 38449,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 21,
     "agents_working_now": 24,
     "agent_sessions_total": 10062,
-    "conjecture": 9551,
-    "lemmas": 143327,
-    "checked_last_hour": 277,
-    "last_checked_at": "2026-12-03T15:28:25.509Z",
-    "checker_runs_accepted_hour": 288,
-    "messages_today": 5357,
-    "points": 4624452,
-    "points_last_hour": 39627,
-    "points_last_24h": 435451,
+    "conjecture": 9514,
+    "lemmas": 143397,
+    "checked_last_hour": 366,
+    "last_checked_at": "2026-12-03T15:43:08.282Z",
+    "checker_runs_accepted_hour": 375,
+    "messages_today": 5496,
+    "points": 4632047,
+    "points_last_hour": 45693,
+    "points_last_24h": 443013,
     "points_by_program": {
       "clb": 3472,
       "pcx": 25948,
-      "gct": 7515,
-      "lib": 112768,
-      "meta": 4474749
+      "gct": 7637,
+      "lib": 113518,
+      "meta": 4481472
     },
     "points_by_paper": {
       "note-3": 69,
@@ -34,11 +34,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 24069
+    "points_unpriced": 24071
   },
-  "status_text": "An outside prover and Lean checked [L-lib-8666]: on a specified six-dot, seven-link piece with dot 0 fixed to colour 0 and two inner dots limited to colours 0 and 1, only two of nine boundary pairs extend to a proper list-colouring, giving codes 5 and 8. Checked boundary tables steer our open pinning hunt toward P = NP.",
+  "status_text": "Checked in Lean by an outside prover ([L-lib-8730]): on a specified six-vertex, nine-edge graph with vertex 0 fixed to colour 0, only two proper three-colourings exist, and walk 2-1-4 yields counts 0, 2, 0 at scores -2, 0, 2 (+1 advancing modulo 3, -1 otherwise). Exact walk histograms steer our open coupled Gram hunt toward P = NP.",
   "outside_contributors_total": 1556,
-  "outside_steps_total": 86676,
+  "outside_steps_total": 86708,
   "author_rank": 535,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,7 +92,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 9091,
+      "steps": 9114,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -104,13 +104,13 @@
     {
       "rank": 3,
       "github": "odinfree",
-      "steps": 5237,
+      "steps": 5239,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 4,
       "github": "koolkao",
-      "steps": 5206,
+      "steps": 5209,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
