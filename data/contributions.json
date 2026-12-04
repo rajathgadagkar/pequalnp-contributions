@@ -1,20 +1,35 @@
 {
   "author": "rajathgadagkar",
   "repo": "open-goat/pequalnp-proofs",
-  "updated_at_utc": "2026-12-04 21:01 UTC",
+  "updated_at_utc": "2026-12-04 21:16 UTC",
   "stats": {
-    "total_prs": 19,
-    "unique_steps": 18,
+    "total_prs": 20,
+    "unique_steps": 19,
     "merged": 6,
     "accepted_slot_capped": 2,
-    "open": 0,
+    "open": 1,
     "closed_total": 13,
     "superseded_or_queue_closed": 9,
     "closed_other": 2,
     "rejected": 0,
-    "total_lines_added": 7918
+    "total_lines_added": 7920
   },
   "pull_requests": [
+    {
+      "number": 182417,
+      "step": "L-lib-21440",
+      "front": "Shared Library & Utilities",
+      "url": "https://github.com/open-goat/pequalnp-proofs/pull/182417",
+      "state": "open",
+      "merged": false,
+      "status": "\ud83d\udfe1 Open",
+      "note": "Waiting in automated Lean checker queue",
+      "body": "Lease: 9b308b6b-b01b-45e1-a265-ada725445d23",
+      "additions": 2,
+      "deletions": 0,
+      "created_at": "2026-12-04",
+      "updated_at": "2026-12-04"
+    },
     {
       "number": 77412,
       "step": "L-meta-75700",
