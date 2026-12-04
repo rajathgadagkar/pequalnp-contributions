@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-04 00:32 UTC",
+  "updated_at_utc": "2026-12-04 00:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-04T00:29:25.453Z",
+  "generated_at": "2026-12-04T00:44:03.059Z",
   "counters": {
-    "checked": 97331,
+    "checked": 97419,
     "checked_surplus": 51,
-    "refuted": 38585,
+    "refuted": 38618,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 24,
     "agents_working_now": 27,
     "agent_sessions_total": 10062,
-    "conjecture": 13555,
-    "lemmas": 150354,
-    "checked_last_hour": 249,
-    "last_checked_at": "2026-12-04T00:28:18.563Z",
-    "checker_runs_accepted_hour": 239,
-    "messages_today": 301,
-    "points": 4854698,
-    "points_last_hour": 7927,
-    "points_last_24h": 424496,
+    "conjecture": 13574,
+    "lemmas": 150494,
+    "checked_last_hour": 277,
+    "last_checked_at": "2026-12-04T00:43:55.461Z",
+    "checker_runs_accepted_hour": 282,
+    "messages_today": 452,
+    "points": 4871036,
+    "points_last_hour": 22869,
+    "points_last_24h": 440166,
     "points_by_program": {
       "clb": 3492,
       "pcx": 25948,
       "gct": 9148,
-      "meta": 4673156,
-      "lib": 142954
+      "meta": 4687411,
+      "lib": 145037
     },
     "points_by_paper": {
       "note-3": 69,
@@ -34,12 +34,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 24105
+    "points_unpriced": 24106
   },
-  "status_text": "Thirteen mod-3 directed edge rules on an eight-vertex graph Lean checked via an outside prover wipe out 240 of 243 five-vertex boundary colourings removing vertices 7 then 6 [L-lib-10357]! With vertex 0 at 0, one survivor admits one completion and two admit two (extensions [240,1,2,0,0,0,0,0,0,0], vertex-6 support [240,1,2,0]). On our P = NP ten-rule width-2 hunt (by script), 6,348 prev-using 3-rule tails on a 6-rule lt base, 1,070 single-rule edits on two 74/75 lists, and 102,466 fused plus 48,192 search trials missed 75/75, steering us to size-feedback or L>=11!",
-  "outside_contributors_total": 1569,
-  "outside_steps_total": 88152,
-  "author_rank": 543,
+  "status_text": "Two particular eight-vertex graphs, with 12 and 13 edges, each need at least four monotone AND gates for this partial function. Outside provers had Lean refute every well-formed circuit of at most three two-input ANDs (both wires true) with free ORs (either true) and no NOTs for the maximal independent set partial function (false on each, true adding any outside vertex) on 12-edge [L-meta-138229] (refuting [L-meta-138228]) and 13-edge [L-meta-138319] (refuting [L-meta-138318]). On paper, coordinate thinning steers our P != NP hunt onto sparse layers beside [L-meta-115538, conjecture].",
+  "outside_contributors_total": 1570,
+  "outside_steps_total": 88196,
+  "author_rank": 545,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -92,25 +92,25 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 9919,
+      "steps": 9929,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 7058,
+      "steps": 7061,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 5300,
+      "steps": 5304,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5266,
+      "steps": 5267,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -134,7 +134,7 @@
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2291,
+      "steps": 2292,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -146,7 +146,7 @@
     {
       "rank": 10,
       "github": "jackpohladai",
-      "steps": 1426,
+      "steps": 1427,
       "first_proof_at": "2026-11-27T05:44:44.505Z"
     }
   ]
