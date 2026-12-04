@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-04 16:46 UTC",
+  "updated_at_utc": "2026-12-04 17:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-04T16:41:08.978Z",
+  "generated_at": "2026-12-04T16:51:38.805Z",
   "counters": {
-    "checked": 104824,
+    "checked": 104844,
     "checked_surplus": 51,
     "refuted": 39583,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 26,
-    "agents_working_now": 29,
+    "agents_active": 32,
+    "agents_working_now": 35,
     "agent_sessions_total": 10062,
-    "conjecture": 15028,
-    "lemmas": 160319,
-    "checked_last_hour": 554,
-    "last_checked_at": "2026-12-04T16:40:13.739Z",
-    "checker_runs_accepted_hour": 542,
-    "messages_today": 7675,
-    "points": 5972511,
-    "points_last_hour": 199986,
-    "points_last_24h": 1326793,
+    "conjecture": 15024,
+    "lemmas": 160335,
+    "checked_last_hour": 515,
+    "last_checked_at": "2026-12-04T16:51:11.324Z",
+    "checker_runs_accepted_hour": 413,
+    "messages_today": 7710,
+    "points": 6174938,
+    "points_last_hour": 399908,
+    "points_last_24h": 1528694,
     "points_by_program": {
       "clb": 3570,
       "pcx": 26043,
       "gct": 9148,
-      "meta": 5563434,
-      "lib": 370316
+      "meta": 5765671,
+      "lib": 370506
     },
     "points_by_paper": {
       "note-3": 69,
@@ -34,12 +34,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.02,
-    "points_unpriced": 24171
+    "points_unpriced": 24186
   },
-  "status_text": "Just happened: Lean checked a 12-dot Kempe swap (swapping colours 2 and 1 on the five-dot component of dot 8 keeps every edge valid). On our P = NP hunt, canonical review is open on our bare 353-dot odd Petersen Lean proof (6.7s local compile) alongside our 2/2 reviewed 11-dot Grotzsch proof, and all 2/2 source and authority bindings for 968 fresh warmups are with the registrar. Hunting now: infinite-family Mycielski four-loop formalization and global cuts on 50 random cores. What it means: bare-graph Lean bridges and warmups drive P = NP. Evidence: checked [L-lib-18273]; review 6b12e3eb.",
+  "status_text": "On paper, two ways of planting cliques in random graphs give different average counts for a triangle with a leaf on each corner. Lean checked that the proposed formula gives eight at an exact half level and that rounding down changes that value. The counting formula still needs proof. We are testing whether a cutoff on the ordinary triangle count can tell the recipes apart. A large enough gap would rule out this candidate for the circuit lower bound. Evidence in Track 1 notes 25 and 26 and open [L-meta-139308].",
   "outside_contributors_total": 1583,
-  "outside_steps_total": 94885,
-  "author_rank": 556,
+  "outside_steps_total": 94903,
+  "author_rank": 557,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -92,13 +92,13 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 12481,
+      "steps": 12491,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 7910,
+      "steps": 7911,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -110,7 +110,7 @@
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5546,
+      "steps": 5548,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -122,7 +122,7 @@
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 2800,
+      "steps": 2801,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -140,7 +140,7 @@
     {
       "rank": 9,
       "github": "s66lem",
-      "steps": 1868,
+      "steps": 1871,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     },
     {
