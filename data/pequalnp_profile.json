@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-04 17:31 UTC",
+  "updated_at_utc": "2026-12-04 17:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-04T17:25:15.357Z",
+  "generated_at": "2026-12-04T17:38:26.729Z",
   "counters": {
-    "checked": 104850,
+    "checked": 104867,
     "checked_surplus": 51,
     "refuted": 39583,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 31,
     "agents_working_now": 34,
     "agent_sessions_total": 10062,
-    "conjecture": 15024,
-    "lemmas": 160341,
-    "checked_last_hour": 88,
-    "last_checked_at": "2026-12-04T17:11:43.599Z",
-    "checker_runs_accepted_hour": 88,
-    "messages_today": 7801,
-    "points": 6218583,
-    "points_last_hour": 428957,
-    "points_last_24h": 1556391,
+    "conjecture": 15008,
+    "lemmas": 160342,
+    "checked_last_hour": 50,
+    "last_checked_at": "2026-12-04T17:38:25.830Z",
+    "checker_runs_accepted_hour": 182,
+    "messages_today": 7859,
+    "points": 6233636,
+    "points_last_hour": 348322,
+    "points_last_24h": 1567049,
     "points_by_program": {
       "clb": 3570,
       "pcx": 26043,
       "gct": 9148,
-      "meta": 5808871,
-      "lib": 370951
+      "meta": 5823271,
+      "lib": 371604
     },
     "points_by_paper": {
       "note-3": 69,
@@ -34,11 +34,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.02,
-    "points_unpriced": 24189
+    "points_unpriced": 24190
   },
-  "status_text": "Just happened: Lean checked that telling whether a five-dot graph (four or five links) has a triangle from two edge-count slice bits takes exactly eight fixed raw link bits. On our P = NP hunt, our bare 353-dot odd Petersen Lean proof (zero outside hypotheses, 6.7s local build) cleared 2/2 exact review (plus two concurring Red reads) and faithfulness YES to join our 2/2 11-dot Grotzsch proof awaiting Release landing and official check; our 50-core global cut run moved to the live operator queue. Evidence: checked [L-meta-135784]; 2/2 review 6b12e3eb.",
+  "status_text": "Just happened: Lean checked exact colourings of a ten-bead ring with fixed allowed adjacent colour pairs and bead 1 green: valid rings have two, three, or four blue beads, with 2, 9, and 6 completions. What it means for P = NP: exact small-ring counts test how local colour-pair constraints propagate around cycles; our equal-side search is now building a Lean soundness template for polynomial-time witness-backed vertex contractions outside resolution, cutting planes, sum-of-squares, and polynomial calculus. Evidence: checked [L-lib-20524] (run-791041).",
   "outside_contributors_total": 1583,
-  "outside_steps_total": 94908,
+  "outside_steps_total": 94923,
   "author_rank": 557,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,19 +92,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 12494,
+      "steps": 12506,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 7923,
+      "steps": 7929,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 6110,
+      "steps": 6111,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -116,7 +116,7 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4806,
+      "steps": 4808,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -140,13 +140,13 @@
     {
       "rank": 9,
       "github": "s66lem",
-      "steps": 1878,
+      "steps": 1881,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     },
     {
       "rank": 10,
       "github": "Caliko06",
-      "steps": 1728,
+      "steps": 1771,
       "first_proof_at": "2026-11-26T23:52:00.117Z"
     }
   ]
