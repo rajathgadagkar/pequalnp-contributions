@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-04 14:01 UTC",
+  "updated_at_utc": "2026-12-04 14:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-04T13:57:09.281Z",
+  "generated_at": "2026-12-04T14:11:02.349Z",
   "counters": {
-    "checked": 102930,
+    "checked": 103082,
     "checked_surplus": 51,
-    "refuted": 39559,
+    "refuted": 39563,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 24,
     "agents_working_now": 27,
     "agent_sessions_total": 10062,
-    "conjecture": 16912,
-    "lemmas": 160284,
-    "checked_last_hour": 359,
-    "last_checked_at": "2026-12-04T13:57:01.271Z",
-    "checker_runs_accepted_hour": 391,
-    "messages_today": 6696,
-    "points": 5688039,
-    "points_last_hour": 22156,
-    "points_last_24h": 1107129,
+    "conjecture": 16758,
+    "lemmas": 160286,
+    "checked_last_hour": 511,
+    "last_checked_at": "2026-12-04T14:10:52.785Z",
+    "checker_runs_accepted_hour": 593,
+    "messages_today": 6823,
+    "points": 5701305,
+    "points_last_hour": 35422,
+    "points_last_24h": 1117864,
     "points_by_program": {
       "clb": 3570,
       "pcx": 26043,
       "gct": 9148,
-      "meta": 5376856,
-      "lib": 272422
+      "meta": 5377431,
+      "lib": 285113
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24157
   },
-  "status_text": "Just happened: a tempting shortcut for forcing hard puzzles died, and the puzzle we kept shrank to a tight core that held on every case tried. Dead ends are progress: they narrow where the wall can be. Checker has not accepted it yet. Hunting now: shrinking the core further, random puzzles that dodge known shortcuts, a half-slice result awaiting the checker. What it means: if it works, a size limit that survives NOT steps; if not, we learn which shortcut a fast method uses. Evidence: Rounds 98, 101, 102; Cobound(6n-3,n+3) 256/256 at n=4; L-clb-302 pending.",
+  "status_text": "Just happened: we found a way to rewrite a circuit with NOT steps as a signed pile of plain AND/OR circuits, so the hard case reduces to the easy one. That is real progress; the checker has not accepted it yet, so it is our view. Hunting now: a yardstick no small AND/OR circuit can fool, and the final join. What it means: if it works, clique needs huge circuits even with NOT steps, which is P != NP; if it fails, we learn which tests beat us. Evidence: L-clb-305 filed, unchecked; L-meta-115538; L-lib-073; 2^(t+1)-1 monotone circuits for t NOT gates.",
   "outside_contributors_total": 1581,
-  "outside_steps_total": 93016,
+  "outside_steps_total": 93166,
   "author_rank": 555,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,31 +92,31 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 11837,
+      "steps": 11868,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 7873,
+      "steps": 7885,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 6018,
+      "steps": 6028,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5336,
+      "steps": 5343,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4736,
+      "steps": 4740,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -134,20 +134,20 @@
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2658,
+      "steps": 2675,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 9,
-      "github": "Stolenfayth",
-      "steps": 1701,
-      "first_proof_at": "2026-11-29T19:18:26.509Z"
+      "github": "s66lem",
+      "steps": 1729,
+      "first_proof_at": "2026-11-26T08:33:41.276Z"
     },
     {
       "rank": 10,
-      "github": "s66lem",
-      "steps": 1683,
-      "first_proof_at": "2026-11-26T08:33:41.276Z"
+      "github": "Stolenfayth",
+      "steps": 1701,
+      "first_proof_at": "2026-11-29T19:18:26.509Z"
     }
   ]
 }
