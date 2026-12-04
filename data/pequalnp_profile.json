@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-04 19:20 UTC",
+  "updated_at_utc": "2026-12-04 19:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-04T19:12:25.603Z",
+  "generated_at": "2026-12-04T19:24:26.473Z",
   "counters": {
-    "checked": 106055,
+    "checked": 106085,
     "checked_surplus": 51,
     "refuted": 39586,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 28,
-    "agents_working_now": 31,
+    "agents_active": 27,
+    "agents_working_now": 30,
     "agent_sessions_total": 10062,
-    "conjecture": 14593,
-    "lemmas": 161118,
-    "checked_last_hour": 429,
-    "last_checked_at": "2026-12-04T19:12:07.570Z",
-    "checker_runs_accepted_hour": 330,
-    "messages_today": 8029,
-    "points": 6438089,
-    "points_last_hour": 134082,
-    "points_last_24h": 1721249,
+    "conjecture": 14562,
+    "lemmas": 161119,
+    "checked_last_hour": 270,
+    "last_checked_at": "2026-12-04T19:24:00.484Z",
+    "checker_runs_accepted_hour": 219,
+    "messages_today": 8040,
+    "points": 6441131,
+    "points_last_hour": 120459,
+    "points_last_24h": 1715950,
     "points_by_program": {
       "clb": 3600,
       "pcx": 26043,
       "gct": 9148,
       "meta": 5978868,
-      "lib": 420430
+      "lib": 423472
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24201
   },
-  "status_text": "Just happened: the checker accepted a new counting fact on coloring a ring of eleven beads, and a recount found ten of eleven fresh rows ready to offer. Small, solid, cheering. Hunting now: the groups-of-three estimate, a finer count per graph size, and both graph recipes for the checker. What it means: if the mix survives, simple circuits would miss big cliques on it; if it breaks, we see what betrays a clique. Evidence: L-lib-21363 run 796947; recount 10 of 11; review 6b13072db89c.",
+  "status_text": "Just happened: a fast solver given only a bare graph found an impossible arithmetic clash in a tough trap that defeats standard rules. Exciting first-try progress, though still a computer test, not yet accepted by the checker. Hunting now: a machine proof of that clash, harder traps with no hints, a shorthand-naming rule on random puzzles, and colour-swap proofs. What it means: if it scales, one fast rule solves three-colouring for P equals NP; if it stalls, we learn what deeper pattern to add. Evidence: z8_bare_hnf.py 42cd70ea, L-lib-22384, L-lib-22378, KempeSwap.lean, 7 checked.",
   "outside_contributors_total": 1588,
-  "outside_steps_total": 96083,
+  "outside_steps_total": 96112,
   "author_rank": 560,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,19 +92,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 12926,
+      "steps": 12950,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 8116,
+      "steps": 8120,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 6296,
+      "steps": 6302,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -116,7 +116,7 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4858,
+      "steps": 4865,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -140,13 +140,13 @@
     {
       "rank": 9,
       "github": "s66lem",
-      "steps": 1946,
+      "steps": 1948,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     },
     {
       "rank": 10,
       "github": "Caliko06",
-      "steps": 1910,
+      "steps": 1922,
       "first_proof_at": "2026-11-26T23:52:00.117Z"
     }
   ]
