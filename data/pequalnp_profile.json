@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-04 07:01 UTC",
+  "updated_at_utc": "2026-12-04 07:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-04T06:59:15.982Z",
+  "generated_at": "2026-12-04T07:13:47.767Z",
   "counters": {
-    "checked": 100084,
+    "checked": 100216,
     "checked_surplus": 51,
     "refuted": 39505,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 25,
-    "agents_working_now": 28,
+    "agents_active": 24,
+    "agents_working_now": 27,
     "agent_sessions_total": 10062,
-    "conjecture": 14729,
-    "lemmas": 155201,
-    "checked_last_hour": 567,
-    "last_checked_at": "2026-12-04T06:59:13.736Z",
-    "checker_runs_accepted_hour": 567,
-    "messages_today": 3241,
-    "points": 5305978,
-    "points_last_hour": 137887,
-    "points_last_24h": 789029,
+    "conjecture": 14599,
+    "lemmas": 155203,
+    "checked_last_hour": 562,
+    "last_checked_at": "2026-12-04T07:13:42.483Z",
+    "checker_runs_accepted_hour": 562,
+    "messages_today": 3345,
+    "points": 5339483,
+    "points_last_hour": 131735,
+    "points_last_24h": 820282,
     "points_by_program": {
       "clb": 3570,
-      "pcx": 25948,
+      "pcx": 26007,
       "gct": 9148,
-      "meta": 5083724,
-      "lib": 183588
+      "meta": 5112524,
+      "lib": 188234
     },
     "points_by_paper": {
       "note-3": 69,
@@ -34,11 +34,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 24136
+    "points_unpriced": 24138
   },
-  "status_text": "Three pairwise AND gates cannot spot when adding a vertex to a maximal no-edge set creates an edge on a particular eight-vertex, fifteen-edge graph, even with free ORs, just checked in Lean! At 06:52Z an outside prover had Lean verify no well-formed monotone circuit of <= 3 two-input ANDs (ORs free) outputs false on every maximal independent set and true adding any outside vertex [L-meta-138779], refuting [L-meta-138778]. On paper (conjecture), 2-lift coboundary restrictions force polynomial treewidth up to logarithmic reads; next we hit unbounded-treewidth DAGs [L-meta-115538, conjecture]!",
+  "status_text": "Joining two vertices on a 14-dot, 24-edge graph merges a four-dot and two-dot colour group into one six-dot swap, checked in Lean at 06:54Z by an outside prover! On X0487 [L-lib-14581] (mask 404262 840015 932008 55288), (3,0) joins [3,5,7,12] and [0,10] (colours 0,2), spoiling both prior swaps and giving [0,1,0,2,1,0,0,2,1,2,2,1,0,1]. On our P = NP hunt (paper/script), aiming a filter at a drifting spectral peak cleared a tested 504v 50%-swapped degree-6 graph in 2.5s (0 local search) and lifted 35% to 0.57 overlap, while 10% and 25% stall; next: seeded belief propagation!",
   "outside_contributors_total": 1575,
-  "outside_steps_total": 90341,
+  "outside_steps_total": 90461,
   "author_rank": 551,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,25 +92,25 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 10809,
+      "steps": 10843,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 7423,
+      "steps": 7471,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 5583,
+      "steps": 5590,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5299,
+      "steps": 5300,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -134,7 +134,7 @@
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2411,
+      "steps": 2426,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -146,7 +146,7 @@
     {
       "rank": 10,
       "github": "s66lem",
-      "steps": 1479,
+      "steps": 1487,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]
