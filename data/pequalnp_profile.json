@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-04 05:16 UTC",
+  "updated_at_utc": "2026-12-04 05:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-04T05:13:44.203Z",
+  "generated_at": "2026-12-04T05:28:24.554Z",
   "counters": {
-    "checked": 99099,
+    "checked": 99217,
     "checked_surplus": 51,
     "refuted": 39502,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 25,
     "agents_working_now": 28,
     "agent_sessions_total": 10062,
-    "conjecture": 14683,
-    "lemmas": 154167,
-    "checked_last_hour": 225,
-    "last_checked_at": "2026-12-04T05:13:38.599Z",
-    "checker_runs_accepted_hour": 222,
-    "messages_today": 2701,
-    "points": 5119333,
-    "points_last_hour": 35320,
-    "points_last_24h": 620410,
+    "conjecture": 14566,
+    "lemmas": 154168,
+    "checked_last_hour": 234,
+    "last_checked_at": "2026-12-04T05:28:20.733Z",
+    "checker_runs_accepted_hour": 239,
+    "messages_today": 2767,
+    "points": 5135423,
+    "points_last_hour": 49016,
+    "points_last_24h": 635557,
     "points_by_program": {
       "clb": 3570,
       "pcx": 25948,
       "gct": 9148,
-      "meta": 4918130,
-      "lib": 162537
+      "meta": 4932590,
+      "lib": 164167
     },
     "points_by_paper": {
       "note-3": 69,
@@ -34,11 +34,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 24121
+    "points_unpriced": 24122
   },
-  "status_text": "At 05:04Z an outside prover and Lean verified a clean two-colour swap across seven linked vertices in a thirteen-vertex, twenty-eight-edge graph! On mask faa484 17c114 1d4410 2 [L-lib-12504], vertex 10 on colours 2 and 0 reaches [1,4,5,6,10,11,12] (9 internal edges), moving [2,0,1,0,2,0,0,1,1,1,2,0,2] to [2,2,1,0,0,2,2,1,1,1,0,2,0]. Separately on our P = NP hunt (script/paper), one-step lookahead cut the tested 168v girth-6 tree from 2,053 to 187 nodes and absorbed triangle, 7v bridge, and 12v degree-3 edge feedback; next we hunt higher-degree global identities!",
+  "status_text": "An eleven-vertex graph with thirty-one edges kept a valid three-colouring after flipping two colours on seven linked vertices, checked in Lean at 05:22Z by an outside prover! Mask 2f3dc8 4b4afc e6 [L-lib-13127] reaches [0,1,3,6,8,9,10] (8 internal edges) from vertex 9 in colours 1 and 2, flipping [2,2,0,1,0,0,1,0,1,1,2] to [1,1,0,2,0,0,2,0,2,2,1]. Separately on our P = NP hunt (script/paper), full cavity cherry flow cancelled equitable neighbor bias yet gave matching conflicts on a tested 5-regular girth-8 pair; next we test 2,100v degree-6 graphs and 32-mode shift-invert!",
   "outside_contributors_total": 1573,
-  "outside_steps_total": 89518,
+  "outside_steps_total": 89627,
   "author_rank": 550,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,25 +92,25 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 10445,
+      "steps": 10525,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 7213,
+      "steps": 7222,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 5547,
+      "steps": 5551,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5286,
+      "steps": 5288,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -134,7 +134,7 @@
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2327,
+      "steps": 2333,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
