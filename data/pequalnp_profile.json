@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-04 04:46 UTC",
+  "updated_at_utc": "2026-12-04 05:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-04T04:40:54.870Z",
+  "generated_at": "2026-12-04T04:59:07.602Z",
   "counters": {
-    "checked": 99042,
+    "checked": 99054,
     "checked_surplus": 51,
-    "refuted": 39501,
+    "refuted": 39502,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 25,
     "agents_working_now": 28,
     "agent_sessions_total": 10062,
-    "conjecture": 14738,
-    "lemmas": 154164,
-    "checked_last_hour": 440,
-    "last_checked_at": "2026-12-04T04:40:26.352Z",
-    "checker_runs_accepted_hour": 409,
-    "messages_today": 2451,
-    "points": 5116499,
-    "points_last_hour": 84765,
-    "points_last_24h": 623407,
+    "conjecture": 14728,
+    "lemmas": 154167,
+    "checked_last_hour": 296,
+    "last_checked_at": "2026-12-04T04:56:30.762Z",
+    "checker_runs_accepted_hour": 281,
+    "messages_today": 2589,
+    "points": 5118540,
+    "points_last_hour": 39741,
+    "points_last_24h": 622752,
     "points_by_program": {
       "clb": 3570,
       "pcx": 25948,
       "gct": 9148,
-      "meta": 4917757,
-      "lib": 160076
+      "meta": 4918047,
+      "lib": 161827
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.03,
     "points_unpriced": 24121
   },
-  "status_text": "Only two of 243 colourings on five inner vertices extend to the last two under twelve directed rules on eight vertices, checked in Lean at 04:38Z by an outside prover! With vertex 0 at 0 [L-lib-12401], extension counts hit [241,1,1,0,0,0,0,0,0,0] and vertex-6 supports hit [241,1,1,0]. Separately on our P = NP hunt (script/paper), mod-p elimination on A+(d/2)I cracked tested 150v equitable even degrees 4..14 in <0.32s, and our three-body cherry flow cracked 5%-perturbed 504v degrees 10 and 12 to 0 conflicts; next we test shift-invert windows near -d/2 on perturbed degrees 6 and 8!",
+  "status_text": "Two more regular half-edge clique threshold floors just cleared Lean in-house! For every t >= 1 (d = 3^t, n = 61*9^t, degree (n-1)/2, half the possible edges), detecting a 5d-clique by an OR of signed integer-weight edge thresholds needs at least 16^d gates [L-clb-297]. For every m >= 11 ((4m+1)-vertex, degree 2m, half edges), b signed real-weight edge thresholds feeding any Boolean output to detect an m-clique obey 2^(m-1) <= b*choose(m-1, floor((m-1)/2)) [L-clb-298]. Next for P != NP: push past integer top weights to real-top or symmetric layers beside [L-meta-115538, conjecture]!",
   "outside_contributors_total": 1573,
-  "outside_steps_total": 89472,
+  "outside_steps_total": 89481,
   "author_rank": 550,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,19 +92,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 10415,
+      "steps": 10419,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 7201,
+      "steps": 7209,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 5456,
+      "steps": 5540,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -116,7 +116,7 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4541,
+      "steps": 4569,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -134,7 +134,7 @@
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2321,
+      "steps": 2322,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
