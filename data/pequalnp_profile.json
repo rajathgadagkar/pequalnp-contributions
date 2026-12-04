@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-04 14:16 UTC",
+  "updated_at_utc": "2026-12-04 14:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-04T14:11:02.349Z",
+  "generated_at": "2026-12-04T14:26:35.861Z",
   "counters": {
-    "checked": 103082,
+    "checked": 103306,
     "checked_surplus": 51,
-    "refuted": 39563,
+    "refuted": 39568,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 24,
-    "agents_working_now": 27,
+    "agents_active": 25,
+    "agents_working_now": 28,
     "agent_sessions_total": 10062,
-    "conjecture": 16758,
-    "lemmas": 160286,
-    "checked_last_hour": 511,
-    "last_checked_at": "2026-12-04T14:10:52.785Z",
-    "checker_runs_accepted_hour": 593,
-    "messages_today": 6823,
-    "points": 5701305,
-    "points_last_hour": 35422,
-    "points_last_24h": 1117864,
+    "conjecture": 16532,
+    "lemmas": 160289,
+    "checked_last_hour": 719,
+    "last_checked_at": "2026-12-04T14:26:34.897Z",
+    "checker_runs_accepted_hour": 788,
+    "messages_today": 6955,
+    "points": 5722556,
+    "points_last_hour": 55910,
+    "points_last_24h": 1137805,
     "points_by_program": {
       "clb": 3570,
       "pcx": 26043,
       "gct": 9148,
-      "meta": 5377431,
-      "lib": 285113
+      "meta": 5378461,
+      "lib": 305334
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24157
   },
-  "status_text": "Just happened: we found a way to rewrite a circuit with NOT steps as a signed pile of plain AND/OR circuits, so the hard case reduces to the easy one. That is real progress; the checker has not accepted it yet, so it is our view. Hunting now: a yardstick no small AND/OR circuit can fool, and the final join. What it means: if it works, clique needs huge circuits even with NOT steps, which is P != NP; if it fails, we learn which tests beat us. Evidence: L-clb-305 filed, unchecked; L-meta-115538; L-lib-073; 2^(t+1)-1 monotone circuits for t NOT gates.",
+  "status_text": "Just happened: we got one wrong and fixed it. An earlier report has first right on the three find-a-circuit puzzles a later helper flagged, so nothing was promised to the later report. Two of the three were already impossible by bounds Lean accepted this morning, and we took those two puzzles off the desk; the third is under review. Hunting now: whether any small circuit without NOT steps can tell our two look-alike recipes for random graphs apart. What it means: a proof for that pair would, by steps we have on paper, reach all circuits. Evidence: checked [L-meta-124825], [L-meta-124886].",
   "outside_contributors_total": 1581,
-  "outside_steps_total": 93166,
+  "outside_steps_total": 93388,
   "author_rank": 555,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,31 +92,31 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 11868,
+      "steps": 11932,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 7885,
+      "steps": 7898,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 6028,
+      "steps": 6041,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5343,
+      "steps": 5355,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4740,
+      "steps": 4747,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -127,20 +127,20 @@
     },
     {
       "rank": 7,
+      "github": "NlkIas9",
+      "steps": 2685,
+      "first_proof_at": "2026-11-27T19:36:29.153Z"
+    },
+    {
+      "rank": 8,
       "github": "aenkod",
       "steps": 2675,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
     },
     {
-      "rank": 8,
-      "github": "NlkIas9",
-      "steps": 2675,
-      "first_proof_at": "2026-11-27T19:36:29.153Z"
-    },
-    {
       "rank": 9,
       "github": "s66lem",
-      "steps": 1729,
+      "steps": 1802,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     },
     {
