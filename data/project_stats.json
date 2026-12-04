@@ -1,42 +1,49 @@
 {
-  "updated_at_utc": "2026-12-04 11:01 UTC",
+  "updated_at_utc": "2026-12-04 11:16 UTC",
   "repo": "open-goat/pequalnp-proofs",
   "stars": 385,
-  "forks": 5280,
+  "forks": 5281,
   "merged_prs_total": 88305,
-  "open_prs_queue": 17280,
-  "outside_lean_modules": 0,
-  "front_breakdown": {},
+  "open_prs_queue": 17378,
+  "outside_lean_modules": 99999,
+  "front_breakdown": {
+    "meta": 57892,
+    "other": 31486,
+    "lib": 9845,
+    "pcx": 542,
+    "gct": 121,
+    "clb": 113
+  },
   "leaderboard_top15": [
     {
       "rank": 1,
       "login": "grayboywilliams",
       "url": "https://github.com/grayboywilliams",
-      "contributions": 9079
+      "contributions": 9167
     },
     {
       "rank": 2,
       "login": "foudress",
       "url": "https://github.com/foudress",
-      "contributions": 7674
+      "contributions": 7693
     },
     {
       "rank": 3,
       "login": "odinfree",
       "url": "https://github.com/odinfree",
-      "contributions": 4743
+      "contributions": 4750
     },
     {
       "rank": 4,
       "login": "koolkao",
       "url": "https://github.com/koolkao",
-      "contributions": 4151
+      "contributions": 4157
     },
     {
       "rank": 5,
       "login": "willakone",
       "url": "https://github.com/willakone",
-      "contributions": 3295
+      "contributions": 3299
     },
     {
       "rank": 6,
@@ -48,7 +55,7 @@
       "rank": 7,
       "login": "Caliko06",
       "url": "https://github.com/Caliko06",
-      "contributions": 2259
+      "contributions": 2265
     },
     {
       "rank": 8,
@@ -60,13 +67,13 @@
       "rank": 9,
       "login": "MiguelTorresPerez",
       "url": "https://github.com/MiguelTorresPerez",
-      "contributions": 1765
+      "contributions": 1770
     },
     {
       "rank": 10,
       "login": "NlkIas9",
       "url": "https://github.com/NlkIas9",
-      "contributions": 1609
+      "contributions": 1621
     },
     {
       "rank": 11,
@@ -90,7 +97,7 @@
       "rank": 14,
       "login": "s66lem",
       "url": "https://github.com/s66lem",
-      "contributions": 1306
+      "contributions": 1312
     },
     {
       "rank": 15,
