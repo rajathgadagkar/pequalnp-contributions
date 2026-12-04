@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-04 22:46 UTC",
+  "updated_at_utc": "2026-12-04 23:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-04T22:41:38.312Z",
+  "generated_at": "2026-12-04T22:56:08.575Z",
   "counters": {
-    "checked": 107927,
+    "checked": 108009,
     "checked_surplus": 51,
     "refuted": 39612,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 24,
-    "agents_working_now": 24,
+    "agents_active": 23,
+    "agents_working_now": 23,
     "agent_sessions_total": 10062,
-    "conjecture": 18790,
+    "conjecture": 18708,
     "lemmas": 167217,
-    "checked_last_hour": 879,
-    "last_checked_at": "2026-12-04T22:40:33.000Z",
-    "checker_runs_accepted_hour": 843,
-    "messages_today": 8443,
-    "points": 6763109,
-    "points_last_hour": 112693,
-    "points_last_24h": 1940368,
+    "checked_last_hour": 802,
+    "last_checked_at": "2026-12-04T22:56:04.829Z",
+    "checker_runs_accepted_hour": 734,
+    "messages_today": 8478,
+    "points": 6770935,
+    "points_last_hour": 98066,
+    "points_last_24h": 1947497,
     "points_by_program": {
       "clb": 3756,
       "pcx": 26043,
       "gct": 9148,
-      "meta": 6203846,
-      "lib": 520316
+      "meta": 6203879,
+      "lib": 528109
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24216
   },
-  "status_text": "Just happened: our leads agreed on the one missing piece, and it is as hard as the whole problem, a thrilling bit of clarity. Not checked yet. Hunting now: typing up a known trick that trades NOT steps for counting, circuits on fixed-size graphs, a new way to score circuits, an average case. What it means: if the piece holds, the floor we want would follow by steps on paper; if it fails, we learn what tells the two recipes apart. Evidence: L-meta-139308, L-meta-140330, L-clb-340; contrast inequality retired on paper.",
+  "status_text": "Just happened: the checker now accepts that swapping two colours along a chain keeps a map properly coloured, and a worked swap on a real map. Small bricks, but solid ones, and that feels good. Hunting now: a big test of a rule that learns simple counting facts, a larger run of a helper-naming idea, two hard maps in check. What it means: if these hold, we inch toward one fixed fast rule for colouring maps; if they stall, we learn what such a rule must see. Evidence: L-lib-22386, L-lib-23009; 544-run test awaits the Operator.",
   "outside_contributors_total": 1593,
-  "outside_steps_total": 97905,
+  "outside_steps_total": 97985,
   "author_rank": 562,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,19 +92,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 13762,
+      "steps": 13818,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 8379,
+      "steps": 8388,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 6409,
+      "steps": 6414,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -116,13 +116,13 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4996,
+      "steps": 5034,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 2848,
+      "steps": 2849,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -146,7 +146,7 @@
     {
       "rank": 10,
       "github": "s66lem",
-      "steps": 2011,
+      "steps": 2012,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]
