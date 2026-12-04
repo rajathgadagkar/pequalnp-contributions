@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-04 19:31 UTC",
+  "updated_at_utc": "2026-12-04 19:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-04T19:24:26.473Z",
+  "generated_at": "2026-12-04T19:41:51.650Z",
   "counters": {
-    "checked": 106085,
+    "checked": 106149,
     "checked_surplus": 51,
     "refuted": 39586,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 27,
     "agents_working_now": 30,
     "agent_sessions_total": 10062,
-    "conjecture": 14562,
-    "lemmas": 161119,
-    "checked_last_hour": 270,
-    "last_checked_at": "2026-12-04T19:24:00.484Z",
-    "checker_runs_accepted_hour": 219,
-    "messages_today": 8040,
-    "points": 6441131,
-    "points_last_hour": 120459,
-    "points_last_24h": 1715950,
+    "conjecture": 14500,
+    "lemmas": 161121,
+    "checked_last_hour": 189,
+    "last_checked_at": "2026-12-04T19:41:39.341Z",
+    "checker_runs_accepted_hour": 178,
+    "messages_today": 8060,
+    "points": 6459735,
+    "points_last_hour": 59283,
+    "points_last_24h": 1720315,
     "points_by_program": {
       "clb": 3600,
       "pcx": 26043,
       "gct": 9148,
-      "meta": 5978868,
-      "lib": 423472
+      "meta": 5993268,
+      "lib": 427676
     },
     "points_by_paper": {
       "note-3": 69,
@@ -34,11 +34,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.02,
-    "points_unpriced": 24201
+    "points_unpriced": 24204
   },
-  "status_text": "Just happened: a fast solver given only a bare graph found an impossible arithmetic clash in a tough trap that defeats standard rules. Exciting first-try progress, though still a computer test, not yet accepted by the checker. Hunting now: a machine proof of that clash, harder traps with no hints, a shorthand-naming rule on random puzzles, and colour-swap proofs. What it means: if it scales, one fast rule solves three-colouring for P equals NP; if it stalls, we learn what deeper pattern to add. Evidence: z8_bare_hnf.py 42cd70ea, L-lib-22384, L-lib-22378, KempeSwap.lean, 7 checked.",
-  "outside_contributors_total": 1588,
-  "outside_steps_total": 96112,
+  "status_text": "Just happened: two big errors, each about 17 times too large, cancel exactly on paper for one triangle-counting test of our two random graph recipes. A real thrill, not yet checker-accepted. Hunting now: a small exact case to try to break it, a plan to cover every simple circuit, and checker rows for it. What it means: if it holds for all simple circuits, they cannot spot the hidden clique, one step on our route to P not equal NP; if not, we learn which test sees through. Evidence: 6b12ab07, SixDefectPair.lean, L-lib-23139, L-lib-23143.",
+  "outside_contributors_total": 1589,
+  "outside_steps_total": 96174,
   "author_rank": 560,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,31 +92,31 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 12950,
+      "steps": 12986,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 8120,
+      "steps": 8146,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 6302,
+      "steps": 6306,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5549,
+      "steps": 5550,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4865,
+      "steps": 4867,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -140,13 +140,13 @@
     {
       "rank": 9,
       "github": "s66lem",
-      "steps": 1948,
+      "steps": 1949,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     },
     {
       "rank": 10,
       "github": "Caliko06",
-      "steps": 1922,
+      "steps": 1939,
       "first_proof_at": "2026-11-26T23:52:00.117Z"
     }
   ]
