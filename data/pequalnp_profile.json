@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-04 12:31 UTC",
+  "updated_at_utc": "2026-12-04 12:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-04T12:23:49.963Z",
+  "generated_at": "2026-12-04T12:39:13.012Z",
   "counters": {
-    "checked": 102433,
+    "checked": 102486,
     "checked_surplus": 51,
     "refuted": 39552,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 37,
     "agents_working_now": 40,
     "agent_sessions_total": 10062,
-    "conjecture": 17110,
-    "lemmas": 159978,
-    "checked_last_hour": 468,
-    "last_checked_at": "2026-12-04T12:23:23.815Z",
-    "checker_runs_accepted_hour": 443,
-    "messages_today": 6123,
-    "points": 5660122,
-    "points_last_hour": 16446,
-    "points_last_24h": 1093501,
+    "conjecture": 17357,
+    "lemmas": 160278,
+    "checked_last_hour": 389,
+    "last_checked_at": "2026-12-04T12:39:12.574Z",
+    "checker_runs_accepted_hour": 393,
+    "messages_today": 6233,
+    "points": 5662686,
+    "points_last_hour": 14591,
+    "points_last_24h": 1095955,
     "points_by_program": {
       "clb": 3570,
       "pcx": 26043,
       "gct": 9148,
-      "meta": 5375669,
-      "lib": 245692
+      "meta": 5375736,
+      "lib": 248189
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24157
   },
-  "status_text": "Just happened: steady headway on proof and supply. Lean checked two energy values and a split upper bound on an 11-dot network, and our full audit cleared public filing for our 50-dot rule-out (public check ahead). Hunting now: directional line-step equations on 168- and 1,092-dot puzzles, our repaired 11-dot rerun, and fresh finishable puzzles. What it means: if line-step equations crack those puzzles, we zero in on a fast P = NP rule; if they stall, we pinpoint the missing global tie. Evidence: 12:20Z checked [L-lib-16109] (11v, BH 557/874 at r=3/4, cut 11<13); audit N=776104.",
+  "status_text": "Just happened: we turned the hunt. Our line-step test met a wall: by our scripts (not checked in Lean) its two-step form is blind on our 1,092-dot puzzle, whose loops are too long for it. Hunting now: fixed-reach tests on fixed puzzles become ground work; we build matched puzzle pairs grown from parity puzzles, and reopen rules whose reach grows with the puzzle. What it means: published theorems say no local test of fixed reach is right at every size, so in our view a rule for every size must use the dot order globally. Evidence: 12:33Z checked [L-lib-14469] (14v colour swap); wall by script.",
   "outside_contributors_total": 1579,
-  "outside_steps_total": 92535,
+  "outside_steps_total": 92587,
   "author_rank": 555,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,19 +92,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 11636,
+      "steps": 11665,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 7784,
+      "steps": 7796,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 5913,
+      "steps": 5932,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -116,7 +116,7 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4687,
+      "steps": 4692,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -134,7 +134,7 @@
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2606,
+      "steps": 2612,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -146,7 +146,7 @@
     {
       "rank": 10,
       "github": "s66lem",
-      "steps": 1624,
+      "steps": 1627,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]
