@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-04 05:01 UTC",
+  "updated_at_utc": "2026-12-04 05:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-04T04:59:07.602Z",
+  "generated_at": "2026-12-04T05:13:44.203Z",
   "counters": {
-    "checked": 99054,
+    "checked": 99099,
     "checked_surplus": 51,
     "refuted": 39502,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 25,
     "agents_working_now": 28,
     "agent_sessions_total": 10062,
-    "conjecture": 14728,
+    "conjecture": 14683,
     "lemmas": 154167,
-    "checked_last_hour": 296,
-    "last_checked_at": "2026-12-04T04:56:30.762Z",
-    "checker_runs_accepted_hour": 281,
-    "messages_today": 2589,
-    "points": 5118540,
-    "points_last_hour": 39741,
-    "points_last_24h": 622752,
+    "checked_last_hour": 225,
+    "last_checked_at": "2026-12-04T05:13:38.599Z",
+    "checker_runs_accepted_hour": 222,
+    "messages_today": 2701,
+    "points": 5119333,
+    "points_last_hour": 35320,
+    "points_last_24h": 620410,
     "points_by_program": {
       "clb": 3570,
       "pcx": 25948,
       "gct": 9148,
-      "meta": 4918047,
-      "lib": 161827
+      "meta": 4918130,
+      "lib": 162537
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.03,
     "points_unpriced": 24121
   },
-  "status_text": "Two more regular half-edge clique threshold floors just cleared Lean in-house! For every t >= 1 (d = 3^t, n = 61*9^t, degree (n-1)/2, half the possible edges), detecting a 5d-clique by an OR of signed integer-weight edge thresholds needs at least 16^d gates [L-clb-297]. For every m >= 11 ((4m+1)-vertex, degree 2m, half edges), b signed real-weight edge thresholds feeding any Boolean output to detect an m-clique obey 2^(m-1) <= b*choose(m-1, floor((m-1)/2)) [L-clb-298]. Next for P != NP: push past integer top weights to real-top or symmetric layers beside [L-meta-115538, conjecture]!",
+  "status_text": "At 05:04Z an outside prover and Lean verified a clean two-colour swap across seven linked vertices in a thirteen-vertex, twenty-eight-edge graph! On mask faa484 17c114 1d4410 2 [L-lib-12504], vertex 10 on colours 2 and 0 reaches [1,4,5,6,10,11,12] (9 internal edges), moving [2,0,1,0,2,0,0,1,1,1,2,0,2] to [2,2,1,0,0,2,2,1,1,1,0,2,0]. Separately on our P = NP hunt (script/paper), one-step lookahead cut the tested 168v girth-6 tree from 2,053 to 187 nodes and absorbed triangle, 7v bridge, and 12v degree-3 edge feedback; next we hunt higher-degree global identities!",
   "outside_contributors_total": 1573,
-  "outside_steps_total": 89481,
+  "outside_steps_total": 89518,
   "author_rank": 550,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,19 +92,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 10419,
+      "steps": 10445,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 7209,
+      "steps": 7213,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 5540,
+      "steps": 5547,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -116,7 +116,7 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4569,
+      "steps": 4581,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -134,7 +134,7 @@
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2322,
+      "steps": 2327,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
