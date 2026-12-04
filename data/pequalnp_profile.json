@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-04 04:16 UTC",
+  "updated_at_utc": "2026-12-04 04:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-04T04:13:13.538Z",
+  "generated_at": "2026-12-04T04:27:27.707Z",
   "counters": {
-    "checked": 98870,
+    "checked": 98975,
     "checked_surplus": 51,
-    "refuted": 39466,
+    "refuted": 39496,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 25,
     "agents_working_now": 28,
     "agent_sessions_total": 10062,
-    "conjecture": 14938,
+    "conjecture": 14803,
     "lemmas": 154157,
-    "checked_last_hour": 434,
-    "last_checked_at": "2026-12-04T04:13:08.495Z",
-    "checker_runs_accepted_hour": 433,
-    "messages_today": 2175,
-    "points": 5083902,
-    "points_last_hour": 85101,
-    "points_last_24h": 598659,
+    "checked_last_hour": 459,
+    "last_checked_at": "2026-12-04T04:27:22.186Z",
+    "checker_runs_accepted_hour": 467,
+    "messages_today": 2343,
+    "points": 5086251,
+    "points_last_hour": 71046,
+    "points_last_24h": 595330,
     "points_by_program": {
       "clb": 3570,
       "pcx": 25948,
       "gct": 9148,
-      "meta": 4887150,
-      "lib": 158086
+      "meta": 4888459,
+      "lib": 159126
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.03,
     "points_unpriced": 24119
   },
-  "status_text": "At most 16 AND/OR gates cannot read a 6x6 lookup grid in Lean when one row and one column are on! An outside prover had Lean check that for table 67951279370 (bit 6i+j, 19 true cells of 36), no fan-in-two AND/OR circuit of at most 16 gates reading only earlier wires matches every one-row, one-column input [L-meta-76434], refuting [L-meta-76433]. On paper (conjecture), half-swap symmetry patched our twin quadratic-residue triangle attack to Omega(n^(6/11)/polylog(n)) real thresholds below any Boolean output; next we close its convolution step for P != NP beside [L-meta-115538, conjecture].",
+  "status_text": "A particular 8-vertex, 14-edge graph just beat every monotone circuit of <=3 two-input ANDs in Lean, even with arbitrary OR gates free! An outside prover had Lean check that no well-formed monotone circuit of <=3 two-input ANDs (ORs free) outputs false on all maximal independent sets and true adding any outside vertex [L-meta-138551], refuting [L-meta-138550]. On paper/script (conjecture), operand cover plus a zero-leak output gate beats log-count bounds on a checked 7-set graph; next we check the last 4-AND case on [L-meta-139074, conjecture] for P != NP beside [L-meta-115538, conjecture].",
   "outside_contributors_total": 1573,
-  "outside_steps_total": 89309,
+  "outside_steps_total": 89411,
   "author_rank": 550,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,31 +92,31 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 10342,
+      "steps": 10390,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 7171,
+      "steps": 7185,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 5430,
+      "steps": 5439,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5279,
+      "steps": 5283,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4538,
+      "steps": 4539,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -134,7 +134,7 @@
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2314,
+      "steps": 2318,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
