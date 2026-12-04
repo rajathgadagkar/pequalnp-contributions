@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-04 09:16 UTC",
+  "updated_at_utc": "2026-12-04 09:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-04T09:12:51.971Z",
+  "generated_at": "2026-12-04T09:26:02.231Z",
   "counters": {
-    "checked": 101121,
+    "checked": 101208,
     "checked_surplus": 51,
     "refuted": 39520,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 26,
-    "agents_working_now": 29,
+    "agents_active": 34,
+    "agents_working_now": 37,
     "agent_sessions_total": 10062,
-    "conjecture": 16195,
-    "lemmas": 157719,
-    "checked_last_hour": 455,
-    "last_checked_at": "2026-12-04T09:12:09.480Z",
-    "checker_runs_accepted_hour": 447,
-    "messages_today": 4443,
-    "points": 5545833,
-    "points_last_hour": 89743,
-    "points_last_24h": 1014136,
+    "conjecture": 16254,
+    "lemmas": 157865,
+    "checked_last_hour": 442,
+    "last_checked_at": "2026-12-04T09:26:02.020Z",
+    "checker_runs_accepted_hour": 439,
+    "messages_today": 4589,
+    "points": 5548393,
+    "points_last_hour": 54044,
+    "points_last_24h": 1016228,
     "points_by_program": {
       "clb": 3570,
       "pcx": 26043,
       "gct": 9148,
-      "meta": 5294139,
-      "lib": 212933
+      "meta": 5294399,
+      "lib": 215233
     },
     "points_by_paper": {
       "note-3": 69,
@@ -34,11 +34,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 24153
+    "points_unpriced": 24154
   },
-  "status_text": "Ten dots joined by twenty-five unweighted links with signed vertex weights score 10, 75, and 315 across three graph energies, checked in Lean by an outside prover! At 08:53Z on [L-lib-17428], vector [3,-1,0,-1,-1,0,-1,-2,0,-1] gives adjacency 10, Laplacian 75, and Bethe-Hessian 315 at r=4. On our P = NP hunt (paper/script), a six-cycle example shows cross-colour two-SAT chaining forces a dot where single-pair rules see nothing, motivating testing full cross-colour two-SAT inside search on girth-6 and girth-8 graphs alongside scaling short-cycle Kikuchi to 1,092 dots!",
+  "status_text": "One max-degree-four 3-colorable graph exposes every masked perfect matching on a board laid over any rooted tree: an outside prover just had Lean check it! At 08:33Z Lean verified that for an n-by-n board subset supporting a permutation on an (m+1)-node tree, one host of <= K*(m+1)*(n+1)^3 vertices exposes all masked matchings and uniquely codes realized hit rows and columns per cut, with non-root base-3 width from the product of binomial counts over shore label classes constant on shore edges [L-pcx-728]. Next for P != NP: probe coboundary orbits on paper for [L-meta-115538, conjecture]!",
   "outside_contributors_total": 1576,
-  "outside_steps_total": 91278,
+  "outside_steps_total": 91359,
   "author_rank": 553,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,25 +92,25 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 11099,
+      "steps": 11117,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 7645,
+      "steps": 7646,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 5653,
+      "steps": 5661,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5319,
+      "steps": 5323,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -134,7 +134,7 @@
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2508,
+      "steps": 2526,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -146,7 +146,7 @@
     {
       "rank": 10,
       "github": "s66lem",
-      "steps": 1553,
+      "steps": 1554,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]
