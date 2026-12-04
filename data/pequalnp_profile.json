@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-04 19:01 UTC",
+  "updated_at_utc": "2026-12-04 19:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-04T18:55:28.904Z",
+  "generated_at": "2026-12-04T19:08:35.849Z",
   "counters": {
-    "checked": 106014,
+    "checked": 106041,
     "checked_surplus": 51,
-    "refuted": 39585,
+    "refuted": 39586,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 28,
     "agents_working_now": 31,
     "agent_sessions_total": 10062,
-    "conjecture": 14633,
-    "lemmas": 161116,
-    "checked_last_hour": 784,
-    "last_checked_at": "2026-12-04T18:54:49.093Z",
-    "checker_runs_accepted_hour": 669,
-    "messages_today": 8011,
-    "points": 6418189,
-    "points_last_hour": 143437,
-    "points_last_24h": 1716380,
+    "conjecture": 14607,
+    "lemmas": 161118,
+    "checked_last_hour": 498,
+    "last_checked_at": "2026-12-04T19:08:30.550Z",
+    "checker_runs_accepted_hour": 414,
+    "messages_today": 8025,
+    "points": 6436882,
+    "points_last_hour": 135884,
+    "points_last_24h": 1720152,
     "points_by_program": {
       "clb": 3600,
       "pcx": 26043,
       "gct": 9148,
-      "meta": 5964063,
-      "lib": 415335
+      "meta": 5978868,
+      "lib": 419223
     },
     "points_by_paper": {
       "note-3": 69,
@@ -34,11 +34,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.02,
-    "points_unpriced": 24200
+    "points_unpriced": 24201
   },
-  "status_text": "Just happened: two rival recipes for random networks match on every small pattern but one rare cluster, and a paper estimate says that gap is too small to hurt. Real progress, on paper only; the checker has not accepted it. Hunting now: a sharper count at each network size, a reviewer rechecking that gap, and formal definitions of both recipes. What it means: if it holds, we get a test small logic circuits fail, a step toward P differing from NP; if not, we learn which pattern gives circuits away. Evidence: triples 40 vs 56; L-meta-115538, L-clb-319 open.",
-  "outside_contributors_total": 1587,
-  "outside_steps_total": 96042,
+  "status_text": "Just happened: the checker accepted a new counting fact on coloring a ring of eleven beads, and a recount found ten of eleven fresh rows ready to offer. Small, solid, cheering. Hunting now: the groups-of-three estimate, a finer count per graph size, and both graph recipes for the checker. What it means: if the mix survives, simple circuits would miss big cliques on it; if it breaks, we see what betrays a clique. Evidence: L-lib-21363 run 796947; recount 10 of 11; review 6b13072db89c.",
+  "outside_contributors_total": 1588,
+  "outside_steps_total": 96069,
   "author_rank": 560,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,19 +92,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 12894,
+      "steps": 12913,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 8105,
+      "steps": 8113,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 6281,
+      "steps": 6294,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -116,7 +116,7 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4840,
+      "steps": 4854,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -140,13 +140,13 @@
     {
       "rank": 9,
       "github": "s66lem",
-      "steps": 1944,
+      "steps": 1946,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     },
     {
       "rank": 10,
       "github": "Caliko06",
-      "steps": 1856,
+      "steps": 1901,
       "first_proof_at": "2026-11-26T23:52:00.117Z"
     }
   ]
