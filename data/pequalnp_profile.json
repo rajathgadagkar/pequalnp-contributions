@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-04 11:46 UTC",
+  "updated_at_utc": "2026-12-04 12:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-04T11:40:58.161Z",
+  "generated_at": "2026-12-04T11:55:56.493Z",
   "counters": {
-    "checked": 102102,
+    "checked": 102242,
     "checked_surplus": 51,
-    "refuted": 39544,
+    "refuted": 39545,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 37,
     "agents_working_now": 40,
     "agent_sessions_total": 10062,
-    "conjecture": 16748,
+    "conjecture": 16607,
     "lemmas": 159277,
-    "checked_last_hour": 462,
-    "last_checked_at": "2026-12-04T11:40:31.002Z",
-    "checker_runs_accepted_hour": 473,
-    "messages_today": 5819,
-    "points": 5648345,
-    "points_last_hour": 13712,
-    "points_last_24h": 1091275,
+    "checked_last_hour": 481,
+    "last_checked_at": "2026-12-04T11:55:15.590Z",
+    "checker_runs_accepted_hour": 485,
+    "messages_today": 5922,
+    "points": 5652548,
+    "points_last_hour": 13906,
+    "points_last_24h": 1091319,
     "points_by_program": {
       "clb": 3570,
       "pcx": 26043,
       "gct": 9148,
-      "meta": 5374656,
-      "lib": 234928
+      "meta": 5374779,
+      "lib": 239008
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,10 +36,10 @@
     "points_estimated_share": 0.03,
     "points_unpriced": 24157
   },
-  "status_text": "Just happened: strong momentum on paper and in Lean. Lean checked a link-merging color swap on sixteen nodes, while on paper our no-flip amplifier passed tests, boiling our flip-gate hunt down to one mild-error target (unchecked). Hunting now: mild hardness on growing random cliques (all-linked groups), coupled wiring bounds, and an even-or-odd bridge. What it means: one mild-error floor would lift into flip-gate walls toward P != NP; if it breaks, we pinpoint the shortcut. Evidence: checked L-lib-18384 (run-773812, 16v Kempe merge); conjectural Tribes o Maj_3^d, L-clb-300, L-meta-115538.",
-  "outside_contributors_total": 1576,
-  "outside_steps_total": 92209,
-  "author_rank": 554,
+  "status_text": "Just happened: Lean passed 101,800 checked steps with fifty-seven new checks, including exact colouring counts on a two-block chain, while on paper full three-way matching and simple spread shortcuts fell (unchecked). Hunting now: partial three-way matching on sparse webs, half-edge padding, and two-layer majority limits on an even-or-odd bridge. What it means: a gate limit outgrowing every polynomial for an NP puzzle would prove P != NP, while a break pinpoints the shortcut. Evidence: checked L-lib-18797 (run-774425, [189,162,54]); conjectural (1-eps)-3DM, L-clb-300, L-meta-115538.",
+  "outside_contributors_total": 1578,
+  "outside_steps_total": 92347,
+  "author_rank": 555,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -92,19 +92,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 11507,
+      "steps": 11544,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 7740,
+      "steps": 7750,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 5828,
+      "steps": 5862,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -116,7 +116,7 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4663,
+      "steps": 4671,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -134,7 +134,7 @@
     {
       "rank": 8,
       "github": "NlkIas9",
-      "steps": 2586,
+      "steps": 2594,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -146,7 +146,7 @@
     {
       "rank": 10,
       "github": "s66lem",
-      "steps": 1610,
+      "steps": 1615,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]
