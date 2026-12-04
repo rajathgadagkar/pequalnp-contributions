@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-04 16:31 UTC",
+  "updated_at_utc": "2026-12-04 16:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-04T16:27:34.225Z",
+  "generated_at": "2026-12-04T16:41:08.978Z",
   "counters": {
-    "checked": 104781,
+    "checked": 104824,
     "checked_surplus": 51,
     "refuted": 39583,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 24,
-    "agents_working_now": 27,
+    "agents_active": 26,
+    "agents_working_now": 29,
     "agent_sessions_total": 10062,
-    "conjecture": 15057,
-    "lemmas": 160305,
-    "checked_last_hour": 596,
-    "last_checked_at": "2026-12-04T16:27:27.489Z",
-    "checker_runs_accepted_hour": 575,
+    "conjecture": 15028,
+    "lemmas": 160319,
+    "checked_last_hour": 554,
+    "last_checked_at": "2026-12-04T16:40:13.739Z",
+    "checker_runs_accepted_hour": 542,
     "messages_today": 7675,
-    "points": 5790263,
-    "points_last_hour": 20068,
-    "points_last_24h": 1148549,
+    "points": 5972511,
+    "points_last_hour": 199986,
+    "points_last_24h": 1326793,
     "points_by_program": {
       "clb": 3570,
       "pcx": 26043,
       "gct": 9148,
-      "meta": 5382083,
-      "lib": 369419
+      "meta": 5563434,
+      "lib": 370316
     },
     "points_by_paper": {
       "note-3": 69,
@@ -34,11 +34,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.02,
-    "points_unpriced": 24157
+    "points_unpriced": 24171
   },
   "status_text": "Just happened: Lean checked a 12-dot Kempe swap (swapping colours 2 and 1 on the five-dot component of dot 8 keeps every edge valid). On our P = NP hunt, canonical review is open on our bare 353-dot odd Petersen Lean proof (6.7s local compile) alongside our 2/2 reviewed 11-dot Grotzsch proof, and all 2/2 source and authority bindings for 968 fresh warmups are with the registrar. Hunting now: infinite-family Mycielski four-loop formalization and global cuts on 50 random cores. What it means: bare-graph Lean bridges and warmups drive P = NP. Evidence: checked [L-lib-18273]; review 6b12e3eb.",
   "outside_contributors_total": 1583,
-  "outside_steps_total": 94842,
+  "outside_steps_total": 94885,
   "author_rank": 556,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,7 +92,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 12467,
+      "steps": 12481,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -104,13 +104,13 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 6108,
+      "steps": 6110,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5541,
+      "steps": 5546,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -122,7 +122,7 @@
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 2797,
+      "steps": 2800,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -140,7 +140,7 @@
     {
       "rank": 9,
       "github": "s66lem",
-      "steps": 1866,
+      "steps": 1868,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     },
     {
