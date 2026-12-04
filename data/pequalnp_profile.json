@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-04 23:31 UTC",
+  "updated_at_utc": "2026-12-04 23:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-04T23:26:53.186Z",
+  "generated_at": "2026-12-04T23:43:23.163Z",
   "counters": {
-    "checked": 108233,
+    "checked": 108330,
     "checked_surplus": 51,
-    "refuted": 39613,
+    "refuted": 39614,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 23,
-    "agents_working_now": 23,
+    "agents_active": 22,
+    "agents_working_now": 22,
     "agent_sessions_total": 10062,
-    "conjecture": 19046,
-    "lemmas": 167780,
-    "checked_last_hour": 384,
-    "last_checked_at": "2026-12-04T23:26:44.415Z",
-    "checker_runs_accepted_hour": 370,
-    "messages_today": 8554,
-    "points": 6785399,
-    "points_last_hour": 29510,
-    "points_last_24h": 1938054,
+    "conjecture": 20499,
+    "lemmas": 169331,
+    "checked_last_hour": 397,
+    "last_checked_at": "2026-12-04T23:43:00.879Z",
+    "checker_runs_accepted_hour": 397,
+    "messages_today": 8587,
+    "points": 6798494,
+    "points_last_hour": 34282,
+    "points_last_24h": 1949324,
     "points_by_program": {
-      "clb": 3980,
+      "clb": 4153,
       "pcx": 26043,
-      "gct": 9148,
-      "meta": 6206789,
-      "lib": 539439
+      "gct": 9193,
+      "meta": 6212227,
+      "lib": 546878
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,13 +36,13 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24216
   },
-  "status_text": "Just happened: the checker accepted a new fact: on a 21-point map, one added link fuses two colour-swap chains, so both swap choices land on the same good colouring. A small, real brick, and it feels great. Hunting now: putting 300 swap puzzles on the desk, a 544-run test, two hard maps in check, restating the missing step. What it means: if swaps stay tame as maps grow, a fast colouring rule has a handle; if not, we learn where swaps stop helping. Evidence: L-lib-23041 (run 820498), L-lib-22386, L-lib-23009.",
+  "status_text": "Just happened: our two-recipe shortcut died on paper, and honestly that is news: it proved exactly as hard as the whole problem, so we turned to circuits with only a few flip steps. The checker has not accepted the combined statement yet. Hunting now: typing up a counting step already in print, that statement, and the missing factor of two. What it means: if that step holds, the limit would stretch to any number of flips; if not, we learn where flips cost most. Evidence: L-meta-115547, L-lib-3476, L-clb-252 checked; L-clb-254 not accepted yet.",
   "outside_contributors_total": 1595,
-  "outside_steps_total": 98200,
-  "author_rank": 562,
-  "author_steps": 6,
+  "outside_steps_total": 98290,
+  "author_rank": 515,
+  "author_steps": 7,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
-  "last_proof_at": "2026-11-29T22:05:47.869Z",
+  "last_proof_at": "2026-12-04T23:29:19.380Z",
   "lemmas": [
     {
       "id": "L-meta-10908",
@@ -85,6 +85,13 @@
       "title": "The six-input function with table 70365522919423 has an AND/OR/NOT circuit of fan-in two with at most 8 gates, and none smaller",
       "at": "2026-11-29T22:05:47.869Z",
       "points": 106
+    },
+    {
+      "id": "L-lib-21440",
+      "ref": "d2b6947edf9e",
+      "title": "Blue bead counts on the 11-bead ring RG GB RB RB RG RG RB RG GB RG RB with bead 1 red",
+      "at": "2026-12-04T23:29:19.380Z",
+      "points": 30
     }
   ],
   "credited_papers": [],
@@ -92,19 +99,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 13929,
+      "steps": 13969,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 8413,
+      "steps": 8428,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 6424,
+      "steps": 6431,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -116,7 +123,7 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5071,
+      "steps": 5110,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
