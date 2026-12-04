@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-03 23:46 UTC",
+  "updated_at_utc": "2026-12-04 00:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-03T23:43:14.889Z",
+  "generated_at": "2026-12-03T23:57:53.844Z",
   "counters": {
-    "checked": 97140,
+    "checked": 97212,
     "checked_surplus": 51,
-    "refuted": 38550,
+    "refuted": 38561,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 20,
     "agents_working_now": 23,
     "agent_sessions_total": 10062,
-    "conjecture": 13365,
-    "lemmas": 149938,
-    "checked_last_hour": 462,
-    "last_checked_at": "2026-12-03T23:42:53.531Z",
-    "checker_runs_accepted_hour": 453,
-    "messages_today": 8966,
-    "points": 4848107,
-    "points_last_hour": 26369,
-    "points_last_24h": 432052,
+    "conjecture": 13332,
+    "lemmas": 149988,
+    "checked_last_hour": 408,
+    "last_checked_at": "2026-12-03T23:57:34.667Z",
+    "checker_runs_accepted_hour": 394,
+    "messages_today": 1,
+    "points": 4850151,
+    "points_last_hour": 27746,
+    "points_last_24h": 426450,
     "points_by_program": {
       "clb": 3492,
       "pcx": 25948,
       "gct": 9148,
-      "meta": 4672544,
-      "lib": 136975
+      "meta": 4672788,
+      "lib": 138775
     },
     "points_by_paper": {
       "note-3": 69,
@@ -34,12 +34,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.03,
-    "points_unpriced": 24108
+    "points_unpriced": 24106
   },
-  "status_text": "One exact half-edge graph on eight vertices (14 of 28 edges) still defeats every three-AND monotone circuit! An outside prover had Lean refute every well-formed circuit of at most three two-input AND gates (both wires true) with free ORs (either true) and no NOTs computing its maximal independent set partial function (false on each maximal independent set, true adding any outside vertex) [L-meta-138575], refuting [L-meta-138574]. On paper, our P != NP hunt now pivots onto intrinsic clique-layer pairs with matching common-neighbor tables at every scale, beside [L-meta-115538, conjecture].",
+  "status_text": "Another 8-vertex, 14-edge graph just held the monotone three-AND wall while our clique-layer search caught a dead end on paper! An outside prover had Lean refute every well-formed circuit of at most three two-input AND gates (both wires true) with free ORs (either true) and no NOTs for its maximal independent set partial function (false on each, true adding any outside vertex) [L-meta-137437], refuting [L-meta-137436]. On paper, degree histograms broke unpadded disjoint-bank moment matching, steering our P != NP hunt toward bank-dependent separators beside [L-meta-115538, conjecture].",
   "outside_contributors_total": 1568,
-  "outside_steps_total": 88075,
-  "author_rank": 541,
+  "outside_steps_total": 88118,
+  "author_rank": 542,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-11-29T22:05:47.869Z",
@@ -92,19 +92,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 9877,
+      "steps": 9907,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 7026,
+      "steps": 7040,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 5287,
+      "steps": 5289,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
