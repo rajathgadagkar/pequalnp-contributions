@@ -1,42 +1,49 @@
 {
-  "updated_at_utc": "2026-12-04 00:01 UTC",
+  "updated_at_utc": "2026-12-04 00:16 UTC",
   "repo": "open-goat/pequalnp-proofs",
   "stars": 382,
   "forks": 5258,
-  "merged_prs_total": 84009,
-  "open_prs_queue": 13353,
-  "outside_lean_modules": 0,
-  "front_breakdown": {},
+  "merged_prs_total": 84070,
+  "open_prs_queue": 13254,
+  "outside_lean_modules": 99999,
+  "front_breakdown": {
+    "meta": 56817,
+    "other": 35732,
+    "lib": 6678,
+    "pcx": 539,
+    "gct": 121,
+    "clb": 112
+  },
   "leaderboard_top15": [
     {
       "rank": 1,
       "login": "grayboywilliams",
       "url": "https://github.com/grayboywilliams",
-      "contributions": 7734
+      "contributions": 7814
     },
     {
       "rank": 2,
       "login": "foudress",
       "url": "https://github.com/foudress",
-      "contributions": 7045
+      "contributions": 7061
     },
     {
       "rank": 3,
       "login": "odinfree",
       "url": "https://github.com/odinfree",
-      "contributions": 4679
+      "contributions": 4681
     },
     {
       "rank": 4,
       "login": "koolkao",
       "url": "https://github.com/koolkao",
-      "contributions": 4046
+      "contributions": 4052
     },
     {
       "rank": 5,
       "login": "willakone",
       "url": "https://github.com/willakone",
-      "contributions": 3242
+      "contributions": 3243
     },
     {
       "rank": 6,
@@ -48,19 +55,19 @@
       "rank": 7,
       "login": "ovolee37",
       "url": "https://github.com/ovolee37",
-      "contributions": 1909
+      "contributions": 1961
     },
     {
       "rank": 8,
       "login": "Caliko06",
       "url": "https://github.com/Caliko06",
-      "contributions": 1590
+      "contributions": 1733
     },
     {
       "rank": 9,
       "login": "MiguelTorresPerez",
       "url": "https://github.com/MiguelTorresPerez",
-      "contributions": 1573
+      "contributions": 1626
     },
     {
       "rank": 10,
@@ -78,7 +85,7 @@
       "rank": 12,
       "login": "NlkIas9",
       "url": "https://github.com/NlkIas9",
-      "contributions": 1368
+      "contributions": 1373
     },
     {
       "rank": 13,
@@ -90,7 +97,7 @@
       "rank": 14,
       "login": "s66lem",
       "url": "https://github.com/s66lem",
-      "contributions": 1170
+      "contributions": 1171
     },
     {
       "rank": 15,
