@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-04 15:31 UTC",
+  "updated_at_utc": "2026-12-04 15:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-04T15:24:55.766Z",
+  "generated_at": "2026-12-04T15:43:05.564Z",
   "counters": {
-    "checked": 104123,
+    "checked": 104277,
     "checked_surplus": 51,
     "refuted": 39576,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 25,
     "agents_working_now": 28,
     "agent_sessions_total": 10062,
-    "conjecture": 15715,
-    "lemmas": 160298,
-    "checked_last_hour": 856,
-    "last_checked_at": "2026-12-04T15:24:49.374Z",
-    "checker_runs_accepted_hour": 832,
-    "messages_today": 7360,
-    "points": 5767607,
-    "points_last_hour": 49315,
-    "points_last_24h": 1146198,
+    "conjecture": 15562,
+    "lemmas": 160299,
+    "checked_last_hour": 696,
+    "last_checked_at": "2026-12-04T15:43:05.499Z",
+    "checker_runs_accepted_hour": 696,
+    "messages_today": 7454,
+    "points": 5772805,
+    "points_last_hour": 28245,
+    "points_last_24h": 1140808,
     "points_by_program": {
       "clb": 3570,
       "pcx": 26043,
       "gct": 9148,
       "meta": 5381125,
-      "lib": 347721
+      "lib": 352919
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24157
   },
-  "status_text": "Just happened: Lean checked a three-path block (lengths 2, 7, 10; first steps -, +, + from 0): 3,591, 3,740 and 0 colourings for ends 0, 1, 2. On our P = NP hunt, bare-graph winding projection rejected all 5 odd parity graphs (N=10..48) with zero branching in script tests and stripped 50 random graphs to 8,280 clauses; local Lean verified the 21-line rank-1 parity tail. Hunting now: global closure on stripped random 3-clause cores and checking our staged Grotzsch proof. What it means: parity traps yielded; random cores remain. Evidence: checked [L-lib-17992]; local b8591a80.",
-  "outside_contributors_total": 1582,
-  "outside_steps_total": 94195,
+  "status_text": "Just happened: the first finished attempt on our lower-limit line was handed in for checking, a real jump from sketches to a submission; the checker has not ruled yet. Hunting now: two look-alike random-graph recipes, the Lean form of a known rewrite for circuits with NOT steps, and the next round on simple counting tests. What it means: if the recipes hold up, steps on paper say small circuits could not spot hidden cliques; if not, we learn which test breaks them. Evidence: L-clb-312 PR open, unchecked; L-clb-305, L-clb-317; Round 115.",
+  "outside_contributors_total": 1583,
+  "outside_steps_total": 94343,
   "author_rank": 555,
   "author_steps": 6,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -92,37 +92,37 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 12209,
+      "steps": 12269,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 7905,
+      "steps": 7907,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 6083,
+      "steps": 6091,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5533,
+      "steps": 5537,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 4786,
+      "steps": 4788,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 2731,
+      "steps": 2750,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -140,7 +140,7 @@
     {
       "rank": 9,
       "github": "s66lem",
-      "steps": 1862,
+      "steps": 1863,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     },
     {
