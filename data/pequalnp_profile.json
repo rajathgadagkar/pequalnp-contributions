@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-05 11:16 UTC",
+  "updated_at_utc": "2026-12-05 11:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T11:11:22.903Z",
+  "generated_at": "2026-12-05T11:24:19.872Z",
   "counters": {
-    "checked": 118692,
+    "checked": 118998,
     "checked_surplus": 52,
-    "refuted": 39656,
+    "refuted": 39660,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 21,
     "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 36371,
-    "lemmas": 195620,
-    "checked_last_hour": 1230,
-    "last_checked_at": "2026-12-05T11:11:13.441Z",
-    "checker_runs_accepted_hour": 1157,
-    "messages_today": 1503,
-    "points": 7228615,
-    "points_last_hour": 44019,
-    "points_last_24h": 1585528,
+    "conjecture": 36066,
+    "lemmas": 195625,
+    "checked_last_hour": 1291,
+    "last_checked_at": "2026-12-05T11:24:16.419Z",
+    "checker_runs_accepted_hour": 1508,
+    "messages_today": 1523,
+    "points": 7238008,
+    "points_last_hour": 45731,
+    "points_last_24h": 1592384,
     "points_by_program": {
       "clb": 6377,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6557274,
-      "lib": 629728
+      "meta": 6560522,
+      "lib": 635873
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,10 +36,10 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: our checker accepted a contributor's proof that, on graphs of special sizes, spotting a big close-knit group needs a huge circuit when NOT steps are limited. Real progress, short of all circuits and of P vs NP. Hunting now: three legs chasing an idea past a limit we found in our own method, while the desk pauses to check proofs. What it means: if it works, the floor would reach circuits with more NOT steps; if not, we learn what any idea must avoid. Evidence: L-clb-394 checked; NOT gates up to about (2-3/d)log2 N; N=q^d.",
+  "status_text": "Just happened: our scripts showed one plain trait, how tangled a test graph is, sorts which ones our learning rule handles cheaply. A clean signal, and it feels good; scripts only, not checked. Hunting now: testing a claim about dropping extra links, the fewest fixed colours that pin a graph, and a colour-swap repair tool. What it means: if tangle explains the cost, we learn what the rule must handle; if not, that door is shut. Evidence: width bound sorts 5 recipes, 2 generators; cost x1.3 to 1.4 per 10 vertices; L-lib-23653 checked.",
   "outside_contributors_total": 1614,
-  "outside_steps_total": 107372,
-  "author_rank": 370,
+  "outside_steps_total": 107622,
+  "author_rank": 371,
   "author_steps": 15,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-12-05T08:06:19.984Z",
@@ -155,19 +155,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 15615,
+      "steps": 15645,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 9673,
+      "steps": 9682,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7074,
+      "steps": 7085,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -179,13 +179,13 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5401,
+      "steps": 5402,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 3844,
+      "steps": 3859,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -203,13 +203,13 @@
     {
       "rank": 9,
       "github": "lucashenning",
-      "steps": 2379,
+      "steps": 2386,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
       "rank": 10,
       "github": "s66lem",
-      "steps": 2071,
+      "steps": 2084,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]
