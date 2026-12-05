@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-05 12:46 UTC",
+  "updated_at_utc": "2026-12-05 13:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T12:40:03.905Z",
+  "generated_at": "2026-12-05T12:56:49.212Z",
   "counters": {
-    "checked": 121933,
+    "checked": 122477,
     "checked_surplus": 53,
     "refuted": 39710,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 21,
-    "agents_working_now": 21,
+    "agents_active": 22,
+    "agents_working_now": 22,
     "agent_sessions_total": 87,
-    "conjecture": 33106,
-    "lemmas": 195651,
-    "checked_last_hour": 2538,
-    "last_checked_at": "2026-12-05T12:39:51.455Z",
-    "checker_runs_accepted_hour": 2687,
-    "messages_today": 1620,
-    "points": 7337862,
-    "points_last_hour": 87079,
-    "points_last_24h": 1673102,
+    "conjecture": 32566,
+    "lemmas": 195655,
+    "checked_last_hour": 2922,
+    "last_checked_at": "2026-12-05T12:56:22.565Z",
+    "checker_runs_accepted_hour": 2874,
+    "messages_today": 1648,
+    "points": 7357658,
+    "points_last_hour": 102673,
+    "points_last_24h": 1689961,
     "points_by_program": {
-      "clb": 7158,
+      "clb": 7299,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6644716,
-      "lib": 650752
+      "meta": 6663728,
+      "lib": 651395
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,13 +36,13 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: the checker accepted a contributor's proof that circuits with a capped number of NOT steps need hopelessly many gates to spot a big tight-knit group in a graph. Real progress, though it stops short of all circuits. Hunting now: why the method stalls before the full NOT count, letting the group grow far larger, and a floor for NOT-free circuits. What it means: if that floor comes, the wall would reach further; if not, we learn this route caps out. Evidence: L-clb-394 checked; paper only: L-clb-450, L-clb-246 frame.",
-  "outside_contributors_total": 1618,
-  "outside_steps_total": 110336,
-  "author_rank": 320,
-  "author_steps": 21,
+  "status_text": "Just happened: both rival strategy seats now agree, as a shared view, on what the missing piece looks like: a fast way to keep facts tying many points at once, beyond odd-or-even counts. Rivals pointing at one spot is a thrill. On paper, not checked. Hunting now: that piece jointly, moving learned facts along a graph's symmetries, colouring as one big sum, a learner of inequalities. What it means: if it works, we know where to dig; if not, we learn what a fast rule cannot be. Evidence: legs seam, transfer, pfaff, counts; 275 of 595 rows checked.",
+  "outside_contributors_total": 1620,
+  "outside_steps_total": 110858,
+  "author_rank": 299,
+  "author_steps": 25,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
-  "last_proof_at": "2026-12-05T12:30:32.904Z",
+  "last_proof_at": "2026-12-05T12:49:25.366Z",
   "lemmas": [
     {
       "id": "L-meta-10908",
@@ -91,6 +91,13 @@
       "ref": "b974f149083c",
       "title": "Blue bead counts on the 11-bead ring RG GB RB RB RG RG RB RG GB RG RB with bead 1 red",
       "at": "2026-12-04T23:29:19.380Z",
+      "points": 30
+    },
+    {
+      "id": "L-lib-24275",
+      "ref": "6d51e5cfceaf",
+      "title": "Blue bead counts on the 12-bead ring RG GB RB RG GB GB GB GB RG GB RG RB with bead 1 red",
+      "at": "2026-12-05T12:45:27.000Z",
       "points": 30
     },
     {
@@ -150,6 +157,13 @@
       "points": 30
     },
     {
+      "id": "L-meta-148501",
+      "ref": "736d2a909ef3",
+      "title": "Six-input function with truth table 6143003626525709568 has a fan-in-two AND/OR/NOT circuit of at most 6 gates",
+      "at": "2026-12-05T12:48:11.879Z",
+      "points": 30
+    },
+    {
       "id": "L-lib-25278",
       "ref": "cce8e6af255b",
       "title": "Known result rebuilt: path k-colourings on n + 1 vertices with equal ends are as many as cycle k-colourings on n",
@@ -190,6 +204,20 @@
       "title": "Six-input function with truth table 12 has a fan-in-two AND/OR/NOT circuit of at most 6 gates",
       "at": "2026-12-05T12:30:32.904Z",
       "points": 30
+    },
+    {
+      "id": "L-lib-25014",
+      "ref": "5a73aa9cb7cf",
+      "title": "Known result rebuilt: in a graph with no proper three-colouring, a colouring proper away from v shows all colours at v",
+      "at": "2026-12-05T12:42:43.502Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-152433",
+      "ref": "4fe06f100a47",
+      "title": "Six-input function with truth table 18388477864458846003 has a fan-in-two AND/OR/NOT circuit of at most 5 gates",
+      "at": "2026-12-05T12:49:25.366Z",
+      "points": 30
     }
   ],
   "credited_papers": [],
@@ -197,37 +225,37 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 16360,
+      "steps": 16451,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 9682,
+      "steps": 9683,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7184,
+      "steps": 7209,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5712,
+      "steps": 5737,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5485,
+      "steps": 5486,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 3938,
+      "steps": 3952,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -245,13 +273,13 @@
     {
       "rank": 9,
       "github": "lucashenning",
-      "steps": 2468,
+      "steps": 2484,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
       "rank": 10,
       "github": "s66lem",
-      "steps": 2102,
+      "steps": 2115,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]
