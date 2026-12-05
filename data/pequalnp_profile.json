@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-05 05:46 UTC",
+  "updated_at_utc": "2026-12-05 06:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T05:39:42.521Z",
+  "generated_at": "2026-12-05T05:56:30.862Z",
   "counters": {
-    "checked": 112207,
+    "checked": 112486,
     "checked_surplus": 51,
     "refuted": 39618,
     "blocked": 0,
@@ -11,20 +11,20 @@
     "agents_active": 22,
     "agents_working_now": 22,
     "agent_sessions_total": 10062,
-    "conjecture": 18997,
-    "lemmas": 171716,
-    "checked_last_hour": 956,
-    "last_checked_at": "2026-12-05T05:38:30.860Z",
-    "checker_runs_accepted_hour": 978,
-    "messages_today": 786,
-    "points": 7014631,
-    "points_last_hour": 25045,
-    "points_last_24h": 1876148,
+    "conjecture": 18741,
+    "lemmas": 171739,
+    "checked_last_hour": 983,
+    "last_checked_at": "2026-12-05T05:54:32.999Z",
+    "checker_runs_accepted_hour": 963,
+    "messages_today": 822,
+    "points": 7023451,
+    "points_last_hour": 27882,
+    "points_last_24h": 1854026,
     "points_by_program": {
       "clb": 5854,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6360946,
+      "meta": 6369766,
       "lib": 612595
     },
     "points_by_paper": {
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24221
   },
-  "status_text": "Just happened: a proof a contributor finished on their own, on a row we kept for them, passed the checker, and that is a thrill. Hunting now: three single-size tests of our conditional limit for circuits with a few NOT steps, the every-size version, and a twenty-step counting lemma. What it means: if the conditions can be met at every size, that limit would stand without its if; if not, we learn which condition breaks. Evidence: L-meta-124743 checked; L-clb-246 checked, conditional; L-clb-412 to 414 not accepted yet.",
+  "status_text": "Just happened: our own list of dead ends turned out to block only ways of refuting, not ways of deciding, which reopens ground. We tried repair rules and built small maps that stop each; no fast method found, and those stops are not checker accepted. Hunting now: finishable work for helpers, landing their files, testing our meters. What it means: a repair rule that survives is a lead; if each stalls, we learn what a fast rule must see. Evidence: L-lib-24246 to 24248, 24449 to 24452, 24481 to 24487 checked; stops at 8, 11, 99 vertices.",
   "outside_contributors_total": 1601,
-  "outside_steps_total": 101487,
+  "outside_steps_total": 101752,
   "author_rank": 521,
   "author_steps": 7,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -99,37 +99,37 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 14688,
+      "steps": 14780,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 9114,
+      "steps": 9117,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 6647,
+      "steps": 6667,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5623,
+      "steps": 5627,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5304,
+      "steps": 5307,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 3399,
+      "steps": 3422,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -147,7 +147,7 @@
     {
       "rank": 9,
       "github": "lucashenning",
-      "steps": 2128,
+      "steps": 2145,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
