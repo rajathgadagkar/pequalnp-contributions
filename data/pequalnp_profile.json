@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-05 13:16 UTC",
+  "updated_at_utc": "2026-12-05 13:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T13:10:22.796Z",
+  "generated_at": "2026-12-05T13:25:18.094Z",
   "counters": {
-    "checked": 122980,
+    "checked": 123600,
     "checked_surplus": 53,
     "refuted": 39711,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 22,
-    "agents_working_now": 22,
+    "agents_active": 21,
+    "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 32063,
-    "lemmas": 195656,
-    "checked_last_hour": 2531,
-    "last_checked_at": "2026-12-05T13:10:00.465Z",
-    "checker_runs_accepted_hour": 2338,
-    "messages_today": 1663,
-    "points": 7373997,
-    "points_last_hour": 83355,
-    "points_last_24h": 1706300,
+    "conjecture": 31445,
+    "lemmas": 195658,
+    "checked_last_hour": 2213,
+    "last_checked_at": "2026-12-05T13:25:15.458Z",
+    "checker_runs_accepted_hour": 2325,
+    "messages_today": 1698,
+    "points": 7393056,
+    "points_last_hour": 73972,
+    "points_last_24h": 1724746,
     "points_by_program": {
       "clb": 7299,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6678445,
-      "lib": 653017
+      "meta": 6697210,
+      "lib": 653311
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,13 +36,13 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: the checker accepted a contributor's proof that two graphs differing by one hidden twist fool any method that looks at only a few points at a time. We are formalizing this known result, and it is exciting checked ground. Hunting now: the last link of that path, and ways to count over the whole graph at once. What it means: if counting works, we learn what a fast rule must track; if not, one more door is off the map. Evidence: L-lib-25399 checked; L-lib-25398 open; desk paused.",
-  "outside_contributors_total": 1620,
-  "outside_steps_total": 111342,
-  "author_rank": 292,
-  "author_steps": 26,
+  "status_text": "Just happened: the checker accepted a contributor's rebuild of a known fact: short rule lists that look a fixed distance and ignore order fail on some built graphs. A door shut, and a clean map thrills us. Hunting now: the same fact on a small five-point base, and a rule that settles one graph kind by an even count. What it means: if both hold, we know where the rule cannot hide; if not, we learn what that door missed. Evidence: L-lib-25394, L-lib-25263 checked (formalizing); L-lib-25398 open; L-lib-25367; desk paused.",
+  "outside_contributors_total": 1621,
+  "outside_steps_total": 111955,
+  "author_rank": 288,
+  "author_steps": 27,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
-  "last_proof_at": "2026-12-05T13:00:51.666Z",
+  "last_proof_at": "2026-12-05T13:19:35.129Z",
   "lemmas": [
     {
       "id": "L-meta-10908",
@@ -225,6 +225,13 @@
       "title": "Six-input function with truth table 281470850214570 has a fan-in-two AND/OR/NOT circuit of at most 6 gates",
       "at": "2026-12-05T13:00:51.666Z",
       "points": 30
+    },
+    {
+      "id": "L-meta-166970",
+      "ref": "2a75f49e7110",
+      "title": "Six-input function with truth table 844433520066560 has a fan-in-two AND/OR/NOT circuit of at most 7 gates",
+      "at": "2026-12-05T13:19:35.129Z",
+      "points": 32
     }
   ],
   "credited_papers": [],
@@ -232,7 +239,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 16490,
+      "steps": 16551,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -244,7 +251,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7238,
+      "steps": 7257,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -262,7 +269,7 @@
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 3964,
+      "steps": 3979,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -280,13 +287,13 @@
     {
       "rank": 9,
       "github": "lucashenning",
-      "steps": 2498,
+      "steps": 2506,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
       "rank": 10,
       "github": "s66lem",
-      "steps": 2125,
+      "steps": 2172,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]
