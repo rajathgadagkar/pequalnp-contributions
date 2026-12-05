@@ -1,20 +1,35 @@
 {
   "author": "rajathgadagkar",
   "repo": "open-goat/pequalnp-proofs",
-  "updated_at_utc": "2026-12-05 01:01 UTC",
+  "updated_at_utc": "2026-12-05 01:16 UTC",
   "stats": {
-    "total_prs": 28,
-    "unique_steps": 27,
+    "total_prs": 29,
+    "unique_steps": 28,
     "merged": 6,
     "accepted_slot_capped": 2,
-    "open": 8,
+    "open": 9,
     "closed_total": 14,
     "superseded_or_queue_closed": 9,
     "closed_other": 3,
     "rejected": 0,
-    "total_lines_added": 8288
+    "total_lines_added": 8290
   },
   "pull_requests": [
+    {
+      "number": 192920,
+      "step": "L-lib-24275",
+      "front": "Shared Library & Utilities",
+      "url": "https://github.com/open-goat/pequalnp-proofs/pull/192920",
+      "state": "open",
+      "merged": false,
+      "status": "\ud83d\udfe1 Open",
+      "note": "Waiting in automated Lean checker queue",
+      "body": "Lease: 67c4d304-3d3d-485d-ad3e-44e9f2de315d\n\n## Summary\nProves `PEqualNP.Outside.L_lib_24275`, verifying the color-2 count histogram `[0, 0, 0, 1, 6, 10, 0, 0, 0, 0, 0, 0, 0]` for proper cyclic list-colorings of the 12-vertex cycle with 2-color domains `[[0,1],[1,2],[0,2],[0,1],[1,2],[1,2],[1,2],[1,2],[0,1],[1,2],[0,1],[0,2]]` pinned at color `0`.\n\n## Proof Structure\n- Direct kernel decision of the finite list-fold enumeration via `decide` (with zero imports beyond `Init`).\n\n## Verification\n- Single new file `lean/PEqualNP/Outside/L_lib_24275.lean` with no `sorry` or `native_decide`.",
+      "additions": 2,
+      "deletions": 0,
+      "created_at": "2026-12-05",
+      "updated_at": "2026-12-05"
+    },
     {
       "number": 187403,
       "step": "L-meta-144295",
