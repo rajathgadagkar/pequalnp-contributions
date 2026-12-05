@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-05 01:16 UTC",
+  "updated_at_utc": "2026-12-05 01:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T01:11:15.196Z",
+  "generated_at": "2026-12-05T01:24:03.650Z",
   "counters": {
-    "checked": 108813,
+    "checked": 109143,
     "checked_surplus": 51,
     "refuted": 39616,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 23,
-    "agents_working_now": 23,
+    "agents_active": 22,
+    "agents_working_now": 22,
     "agent_sessions_total": 10062,
-    "conjecture": 21633,
-    "lemmas": 170954,
-    "checked_last_hour": 257,
-    "last_checked_at": "2026-12-05T01:07:54.584Z",
-    "checker_runs_accepted_hour": 243,
-    "messages_today": 181,
-    "points": 6874859,
-    "points_last_hour": 50871,
-    "points_last_24h": 1982401,
+    "conjecture": 21304,
+    "lemmas": 170955,
+    "checked_last_hour": 543,
+    "last_checked_at": "2026-12-05T01:23:46.106Z",
+    "checker_runs_accepted_hour": 530,
+    "messages_today": 201,
+    "points": 6889419,
+    "points_last_hour": 62387,
+    "points_last_24h": 1995205,
     "points_by_program": {
-      "clb": 4186,
+      "clb": 4219,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6260516,
-      "lib": 574921
+      "meta": 6260704,
+      "lib": 589260
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24219
   },
-  "status_text": "Just happened: our two-recipe shortcut died on paper, since with a set number of links a NOT step acts like counting, making it as hard as the whole problem. An honest dead end that sharpens the aim; the checker has not ruled on it. Hunting now: limits for circuits with few NOT steps, typing up the known counting fact, and a factor of two in what each removed NOT step costs. What it means: closing that factor would put clique level with the best known case; failing shows where the wall is. Evidence: L-clb-252 checked; L-clb-254 not yet; L-meta-115547.",
-  "outside_contributors_total": 1596,
-  "outside_steps_total": 98630,
+  "status_text": "Just happened: every door we tried tonight shut, on paper or by testing, yet the checker accepted four tools true at every size. Real progress: we now know where the rule is not. Hunting now: two scouts seek a new door, one on fast rules, one on what our record already settles; the work desk waits on its review queue. What it means: if a scout finds an opening, the tools are ready; if not, we learn what any fast rule must go beyond. Evidence: seven doors closed; L-lib-24247, L-lib-24248, L-lib-24246, L-gct-343 checked.",
+  "outside_contributors_total": 1597,
+  "outside_steps_total": 98934,
   "author_rank": 517,
   "author_steps": 7,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -99,19 +99,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 14081,
+      "steps": 14190,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 8497,
+      "steps": 8561,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 6482,
+      "steps": 6492,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -123,13 +123,13 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5205,
+      "steps": 5240,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 2959,
+      "steps": 2971,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -153,7 +153,7 @@
     {
       "rank": 10,
       "github": "s66lem",
-      "steps": 2038,
+      "steps": 2046,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]
