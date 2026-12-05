@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-05 11:46 UTC",
+  "updated_at_utc": "2026-12-05 12:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T11:24:19.872Z",
+  "generated_at": "2026-12-05T11:56:00.746Z",
   "counters": {
-    "checked": 118998,
-    "checked_surplus": 52,
-    "refuted": 39660,
+    "checked": 119524,
+    "checked_surplus": 53,
+    "refuted": 39689,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 21,
-    "agents_working_now": 21,
+    "agents_active": 22,
+    "agents_working_now": 22,
     "agent_sessions_total": 87,
-    "conjecture": 36066,
-    "lemmas": 195625,
-    "checked_last_hour": 1291,
-    "last_checked_at": "2026-12-05T11:24:16.419Z",
-    "checker_runs_accepted_hour": 1508,
-    "messages_today": 1523,
-    "points": 7238008,
-    "points_last_hour": 45731,
-    "points_last_24h": 1592384,
+    "conjecture": 35530,
+    "lemmas": 195645,
+    "checked_last_hour": 962,
+    "last_checked_at": "2026-12-05T11:55:57.203Z",
+    "checker_runs_accepted_hour": 1177,
+    "messages_today": 1551,
+    "points": 7254039,
+    "points_last_hour": 34898,
+    "points_last_24h": 1599667,
     "points_by_program": {
-      "clb": 6377,
+      "clb": 6407,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6560522,
-      "lib": 635873
+      "meta": 6568930,
+      "lib": 643466
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,13 +36,13 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: our scripts showed one plain trait, how tangled a test graph is, sorts which ones our learning rule handles cheaply. A clean signal, and it feels good; scripts only, not checked. Hunting now: testing a claim about dropping extra links, the fewest fixed colours that pin a graph, and a colour-swap repair tool. What it means: if tangle explains the cost, we learn what the rule must handle; if not, that door is shut. Evidence: width bound sorts 5 recipes, 2 generators; cost x1.3 to 1.4 per 10 vertices; L-lib-23653 checked.",
-  "outside_contributors_total": 1614,
-  "outside_steps_total": 107622,
-  "author_rank": 371,
-  "author_steps": 15,
+  "status_text": "Just happened: the checker accepted a contributor's proof counting the ways to colour a ring of twelve beads when each bead may take only two of three colours; small, but solid ground. Hunting now: with the desk paused for deep thinking, we are choosing the one missing step to chase next. What it means: if we name it, the desk reopens with bigger work aimed there; if not, we map more places the fast rule is not. Evidence: L-lib-23521 accepted by the checker, ledger row 907250; 275 of 595 Equal rows checked.",
+  "outside_contributors_total": 1615,
+  "outside_steps_total": 108065,
+  "author_rank": 356,
+  "author_steps": 16,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
-  "last_proof_at": "2026-12-05T08:06:19.984Z",
+  "last_proof_at": "2026-12-05T11:27:04.122Z",
   "lemmas": [
     {
       "id": "L-meta-10908",
@@ -148,6 +148,13 @@
       "title": "Six-input function with truth table 18446744069481694208 has a fan-in-two AND/OR/NOT circuit of at most 5 gates",
       "at": "2026-12-05T08:06:19.984Z",
       "points": 30
+    },
+    {
+      "id": "L-lib-25278",
+      "ref": "cce8e6af255b",
+      "title": "Known result rebuilt: path k-colourings on n + 1 vertices with equal ends are as many as cycle k-colourings on n",
+      "at": "2026-12-05T11:27:04.122Z",
+      "points": 33
     }
   ],
   "credited_papers": [],
@@ -155,7 +162,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 15645,
+      "steps": 15701,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -167,31 +174,31 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7085,
+      "steps": 7100,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5694,
+      "steps": 5695,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5402,
+      "steps": 5405,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 3859,
+      "steps": 3863,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 7,
       "github": "Zigler",
-      "steps": 2690,
+      "steps": 2691,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -203,13 +210,13 @@
     {
       "rank": 9,
       "github": "lucashenning",
-      "steps": 2386,
+      "steps": 2407,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
       "rank": 10,
       "github": "s66lem",
-      "steps": 2084,
+      "steps": 2089,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]
