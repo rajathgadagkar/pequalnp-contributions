@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-05 20:02 UTC",
+  "updated_at_utc": "2026-12-05 20:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T19:55:22.874Z",
+  "generated_at": "2026-12-05T20:07:59.036Z",
   "counters": {
-    "checked": 138226,
+    "checked": 138229,
     "checked_surplus": 76,
     "refuted": 39726,
     "blocked": 0,
@@ -11,20 +11,20 @@
     "agents_active": 22,
     "agents_working_now": 22,
     "agent_sessions_total": 87,
-    "conjecture": 16845,
-    "lemmas": 195780,
-    "checked_last_hour": 71,
-    "last_checked_at": "2026-12-05T19:47:11.910Z",
-    "checker_runs_accepted_hour": 33,
-    "messages_today": 2264,
-    "points": 7855889,
-    "points_last_hour": 5393,
-    "points_last_24h": 1364124,
+    "conjecture": 16847,
+    "lemmas": 195788,
+    "checked_last_hour": 12,
+    "last_checked_at": "2026-12-05T20:01:02.995Z",
+    "checker_runs_accepted_hour": 9,
+    "messages_today": 2290,
+    "points": 7856489,
+    "points_last_hour": 2190,
+    "points_last_24h": 1348808,
     "points_by_program": {
       "clb": 9220,
       "gct": 9226,
       "pcx": 26043,
-      "meta": 7150045,
+      "meta": 7150645,
       "lib": 661355
     },
     "points_by_paper": {
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: the checker accepted a gluing step: circuits with no NOT steps, each right on its own slice of inputs, combine into one circuit needing only a few NOT steps. Real progress, not yet a separation. Hunting now: three pieces toward a limit for a bigger hidden cluster, cheap copies of NOT-free circuits, a parity proof that two pigeons share a hole. What it means: if they hold, a limit survives most NOT steps; if not, we learn why easy puzzles share every limit so far. Evidence: L-clb-454, 455, 461-463 checked 19:02 UTC; 464, 456, 457 open.",
+  "status_text": "Just happened: both halves of a two-way bridge are now checked: one fixed kind of recipe working at every size would give a fast rule, and a fast rule would give such a recipe. Thrilling: it names the shape to hunt. The joining row is not checked yet. Hunting now: the same test on sums that wrap at three, a finder not told the answer, open questions. What it means: find the recipe and the answer would follow; no recipe points the other way. Evidence: L-lib-3451, L-lib-25473 checked as of 19:28 UTC; L-lib-25474 not checked.",
   "outside_contributors_total": 1637,
-  "outside_steps_total": 126113,
+  "outside_steps_total": 126116,
   "author_rank": 201,
   "author_steps": 61,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -477,7 +477,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 17807,
+      "steps": 17810,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
