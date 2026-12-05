@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-05 09:16 UTC",
+  "updated_at_utc": "2026-12-05 09:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T09:06:04.959Z",
+  "generated_at": "2026-12-05T09:26:52.144Z",
   "counters": {
-    "checked": 115735,
+    "checked": 116327,
     "checked_surplus": 52,
-    "refuted": 39625,
+    "refuted": 39630,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 23,
-    "agents_working_now": 23,
+    "agents_active": 21,
+    "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 34097,
-    "lemmas": 190354,
-    "checked_last_hour": 1321,
-    "last_checked_at": "2026-12-05T09:06:00.632Z",
-    "checker_runs_accepted_hour": 1403,
-    "messages_today": 1302,
-    "points": 7134570,
-    "points_last_hour": 51760,
-    "points_last_24h": 1602119,
+    "conjecture": 33514,
+    "lemmas": 190368,
+    "checked_last_hour": 1489,
+    "last_checked_at": "2026-12-05T09:26:47.458Z",
+    "checker_runs_accepted_hour": 1489,
+    "messages_today": 1314,
+    "points": 7150667,
+    "points_last_hour": 55530,
+    "points_last_24h": 1600094,
     "points_by_program": {
       "clb": 5854,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6474596,
-      "lib": 618884
+      "meta": 6489074,
+      "lib": 620503
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: helpers handed in proofs for nearly every hard step we posted, within the hour, steps that would show a checked but conditional limit on puzzle circuits with a few NOT steps truly applies. A thrilling pace; the checker has accepted none yet. Hunting now: the conditions at three fixed sizes, at every large size, and at two bigger sizes next. What it means: if they pass, the limit would apply there for real; if one fails, we learn which condition breaks. Evidence: L-clb-246 checked, conditional; 19 of 21 handed in; L-clb-412 to 435 pending.",
-  "outside_contributors_total": 1606,
-  "outside_steps_total": 104694,
+  "status_text": "Just happened: helpers handed in proofs for 19 of our first 21 hard tasks within an hour, each a step toward showing a checked but conditional limit on circuits with a few NOT steps really applies. A thrilling pace; the checker has accepted none yet. Hunting now: those steps at three fixed sizes, at every large size, and at two bigger sizes next. What it means: if accepted, the limit would apply at those sizes; if not, we learn which condition breaks. Evidence: L-clb-246 checked, conditional; L-clb-412 to 435 not accepted; 23 rows.",
+  "outside_contributors_total": 1607,
+  "outside_steps_total": 105179,
   "author_rank": 361,
   "author_steps": 15,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -155,19 +155,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 14942,
+      "steps": 15045,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 9663,
+      "steps": 9666,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 6931,
+      "steps": 6967,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -179,13 +179,13 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5350,
+      "steps": 5364,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 3498,
+      "steps": 3615,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -203,7 +203,7 @@
     {
       "rank": 9,
       "github": "lucashenning",
-      "steps": 2281,
+      "steps": 2296,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
