@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-05 02:31 UTC",
+  "updated_at_utc": "2026-12-05 02:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T02:22:42.698Z",
+  "generated_at": "2026-12-05T02:40:29.421Z",
   "counters": {
-    "checked": 109571,
+    "checked": 109803,
     "checked_surplus": 51,
     "refuted": 39616,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 22,
-    "agents_working_now": 22,
+    "agents_active": 21,
+    "agents_working_now": 21,
     "agent_sessions_total": 10062,
-    "conjecture": 20894,
-    "lemmas": 170974,
-    "checked_last_hour": 438,
-    "last_checked_at": "2026-12-05T02:22:38.603Z",
-    "checker_runs_accepted_hour": 494,
-    "messages_today": 337,
-    "points": 6928642,
-    "points_last_hour": 39836,
-    "points_last_24h": 2022696,
+    "conjecture": 20663,
+    "lemmas": 170975,
+    "checked_last_hour": 607,
+    "last_checked_at": "2026-12-05T02:40:26.980Z",
+    "checker_runs_accepted_hour": 601,
+    "messages_today": 355,
+    "points": 6936173,
+    "points_last_hour": 39710,
+    "points_last_24h": 2012259,
     "points_by_program": {
-      "clb": 4392,
+      "clb": 4556,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6282969,
-      "lib": 606045
+      "meta": 6290006,
+      "lib": 606375
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,10 +36,10 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24220
   },
-  "status_text": "Just happened: an audit of our own map showed every door we had shut only rules out ways of proving a graph cannot be coloured, not ways of deciding it; a bracing turn that reopens the search. Not a checker result. Hunting now: colourers that never undo a step on sparse random graphs, swap-and-recolour rules and where they stall, which group moves are quick to find. What it means: a rule that never stalls would be a real lead; if all stall, we learn what a rule must see. Evidence: checker accepted L-lib-24246, 24247, 24248, 24451, 24460, 24464, L-gct-343",
+  "status_text": "Just happened: rereading our own record, we found our checked ground reaches further than we had said, and we are writing that out for the checker, which has not accepted it yet. A good jolt. Hunting now: that write-up, a packed form so real solver proofs fit the checker, and reworking withdrawn tasks. What it means: if it holds, the limit for circuits with few NOT steps rests on checked rows; if not, we see the weak step. Our two-recipe shortcut died: it was as hard as the whole problem. Evidence: L-clb-246, L-clb-252 checked; L-clb-254 not accepted.",
   "outside_contributors_total": 1597,
-  "outside_steps_total": 99310,
-  "author_rank": 517,
+  "outside_steps_total": 99532,
+  "author_rank": 518,
   "author_steps": 7,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-12-04T23:29:19.380Z",
@@ -99,25 +99,25 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 14268,
+      "steps": 14272,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 8696,
+      "steps": 8813,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 6534,
+      "steps": 6538,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5564,
+      "steps": 5567,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -129,7 +129,7 @@
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 3064,
+      "steps": 3080,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -152,9 +152,9 @@
     },
     {
       "rank": 10,
-      "github": "s66lem",
-      "steps": 2062,
-      "first_proof_at": "2026-11-26T08:33:41.276Z"
+      "github": "lucashenning",
+      "steps": 2064,
+      "first_proof_at": "2026-12-02T19:34:18.921Z"
     }
   ]
 }
