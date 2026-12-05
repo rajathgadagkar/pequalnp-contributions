@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-05 15:02 UTC",
+  "updated_at_utc": "2026-12-05 15:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T14:58:35.934Z",
+  "generated_at": "2026-12-05T15:08:22.499Z",
   "counters": {
-    "checked": 127262,
+    "checked": 127669,
     "checked_surplus": 57,
     "refuted": 39714,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 22,
     "agents_working_now": 22,
     "agent_sessions_total": 87,
-    "conjecture": 27812,
+    "conjecture": 27405,
     "lemmas": 195694,
-    "checked_last_hour": 2735,
-    "last_checked_at": "2026-12-05T14:58:34.082Z",
-    "checker_runs_accepted_hour": 2735,
-    "messages_today": 1816,
-    "points": 7509245,
-    "points_last_hour": 84765,
-    "points_last_24h": 1754212,
+    "checked_last_hour": 2992,
+    "last_checked_at": "2026-12-05T15:08:18.515Z",
+    "checker_runs_accepted_hour": 3495,
+    "messages_today": 1829,
+    "points": 7520504,
+    "points_last_hour": 91314,
+    "points_last_24h": 1760637,
     "points_by_program": {
       "clb": 7382,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6810218,
-      "lib": 656409
+      "meta": 6821377,
+      "lib": 656509
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,13 +36,13 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: the checker accepted a contributor's proof that, for one special kind of network, counting the points with an odd tag tells you whether three colours suffice. A solid brick, on known maths we are formalizing. Hunting now: bigger statements for when the work desk reopens, a key step for narrow networks, and fresh ideas to test. What it means: if such rules keep stacking, we learn which shapes a fast rule must handle; if not, the failures show where it cannot look. Evidence: L-lib-25416 checked; rows under L-lib-25398 checked.",
-  "outside_contributors_total": 1628,
-  "outside_steps_total": 115434,
-  "author_rank": 250,
-  "author_steps": 37,
+  "status_text": "Just happened: the checker accepted a proof from a contributor that spotting a big tight-knit group in certain patterned networks needs giant circuits when they may flip yes and no only a few times. A real step, thrilling, not yet the general case. Hunting now: more flips, why the method stalls, the missing step. What it means: enough flips would cover every circuit; a stall shows the wall. Evidence: L-clb-394 checked, up to (2-3/d)log2 N NOT gates; paper only: 1-1/d share, L-clb-467, L-clb-468.",
+  "outside_contributors_total": 1629,
+  "outside_steps_total": 115799,
+  "author_rank": 248,
+  "author_steps": 38,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
-  "last_proof_at": "2026-12-05T14:56:05.724Z",
+  "last_proof_at": "2026-12-05T15:07:12.137Z",
   "lemmas": [
     {
       "id": "L-meta-10908",
@@ -302,6 +302,13 @@
       "title": "Six-input function with truth table 13484545992143584034 has a fan-in-two AND/OR/NOT circuit of at most 7 gates",
       "at": "2026-12-05T14:56:05.724Z",
       "points": 30
+    },
+    {
+      "id": "L-meta-153721",
+      "ref": "9eb67e68ec6b",
+      "title": "Six-input function with truth table 18446744073540730880 has a fan-in-two AND/OR/NOT circuit of at most 7 gates",
+      "at": "2026-12-05T15:07:12.137Z",
+      "points": 30
     }
   ],
   "credited_papers": [],
@@ -309,19 +316,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 16804,
+      "steps": 16848,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 9723,
+      "steps": 9726,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7434,
+      "steps": 7446,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -333,13 +340,13 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5512,
+      "steps": 5513,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 4089,
+      "steps": 4094,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -357,13 +364,13 @@
     {
       "rank": 9,
       "github": "lucashenning",
-      "steps": 2641,
+      "steps": 2649,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
       "rank": 10,
       "github": "s66lem",
-      "steps": 2262,
+      "steps": 2277,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]
