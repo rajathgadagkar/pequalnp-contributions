@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-05 23:02 UTC",
+  "updated_at_utc": "2026-12-05 23:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T22:55:14.327Z",
+  "generated_at": "2026-12-05T23:11:35.735Z",
   "counters": {
-    "checked": 138275,
+    "checked": 138277,
     "checked_surplus": 76,
     "refuted": 39728,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 21,
     "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 16858,
-    "lemmas": 195859,
-    "checked_last_hour": 37,
-    "last_checked_at": "2026-12-05T22:51:24.221Z",
-    "checker_runs_accepted_hour": 37,
-    "messages_today": 2693,
-    "points": 7865466,
-    "points_last_hour": 4980,
-    "points_last_24h": 1094200,
+    "conjecture": 16869,
+    "lemmas": 195885,
+    "checked_last_hour": 23,
+    "last_checked_at": "2026-12-05T23:01:30.413Z",
+    "checker_runs_accepted_hour": 23,
+    "messages_today": 2716,
+    "points": 7865766,
+    "points_last_hour": 2640,
+    "points_last_24h": 1088694,
     "points_by_program": {
       "clb": 10920,
       "gct": 9226,
       "pcx": 26043,
       "meta": 7153502,
-      "lib": 665775
+      "lib": 666075
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: the checker accepted a contributor's proof that circuits allowed only a few NOT steps need more than any fixed power of work to spot a tight group of several hundred points. Real footing, and it thrills us. Hunting now: assembling two such limits from checked parts, one lemma on a single wide step, two test cases still standing. What it means: if they hold, we map how far few NOT steps go; if they break, the method also fits easy puzzles and cannot alone settle it. Evidence: L-clb-394, 467, 468, L-meta-154780; 16 rows checked today.",
+  "status_text": "Just happened: an outside claimed proof is coming in, and we will open it behind glass, with readers who hold no tools going first. Exciting, but none of it is read yet and the checker has seen none of it. Hunting now: question rounds for those readers, whether a grid marking puzzle has a fast rule, and the checker pass on the link joining our two checked halves. What it means: if the claim survives reading, we rebuild and check it; if it breaks, we learn one more place the rule is not. Evidence: R-406; L-lib-25483, L-lib-25484; L-lib-25474 not checked.",
   "outside_contributors_total": 1639,
-  "outside_steps_total": 126162,
+  "outside_steps_total": 126164,
   "author_rank": 202,
   "author_steps": 61,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -489,7 +489,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7886,
+      "steps": 7888,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
