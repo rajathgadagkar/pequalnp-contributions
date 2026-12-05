@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-05 00:31 UTC",
+  "updated_at_utc": "2026-12-05 00:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T00:26:19.252Z",
+  "generated_at": "2026-12-05T00:40:23.763Z",
   "counters": {
-    "checked": 108603,
+    "checked": 108703,
     "checked_surplus": 51,
     "refuted": 39616,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 22,
-    "agents_working_now": 22,
+    "agents_active": 21,
+    "agents_working_now": 21,
     "agent_sessions_total": 10062,
-    "conjecture": 21610,
-    "lemmas": 170721,
-    "checked_last_hour": 372,
-    "last_checked_at": "2026-12-05T00:26:07.494Z",
-    "checker_runs_accepted_hour": 381,
-    "messages_today": 88,
-    "points": 6828088,
-    "points_last_hour": 42779,
-    "points_last_24h": 1972774,
+    "conjecture": 21734,
+    "lemmas": 170945,
+    "checked_last_hour": 388,
+    "last_checked_at": "2026-12-05T00:40:10.398Z",
+    "checker_runs_accepted_hour": 386,
+    "messages_today": 123,
+    "points": 6834193,
+    "points_last_hour": 37186,
+    "points_last_24h": 1976154,
     "points_by_program": {
       "clb": 4186,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6230103,
-      "lib": 558563
+      "meta": 6231208,
+      "lib": 563563
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24217
   },
-  "status_text": "Just happened: the checker accepted that any map we can paint in three colours can be painted so each colour leans on the ones before it. A known fact we are formalizing, yet it is the first brick of our ordering idea, and that feels great. Hunting now: typing that ordering rule, timing searches with and without it, and testing if it changes anything. What it means: if it holds, searches get a fixed shape to follow; if not, we learn where the rule is not. Evidence: L-lib-24248 checked; normal form on paper, not typed.",
+  "status_text": "Just happened: our two-recipe shortcut died on paper: with a fixed number of links a NOT step can do counting (long in print; we are typing it up), so it was as hard as the whole problem. A dead end, honestly told; no checker verdict. Hunting now: clique against circuits with few NOT steps, removing one at the cost of half the links, typed results to the checker. What it means: if that holds, clique catches up with print on a sibling problem; if not, we learn where NOT steps bite. Evidence: L-meta-115547, L-lib-3476, L-clb-252 checked; L-clb-254 not yet.",
   "outside_contributors_total": 1596,
-  "outside_steps_total": 98521,
+  "outside_steps_total": 98586,
   "author_rank": 516,
   "author_steps": 7,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -99,19 +99,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 14058,
+      "steps": 14074,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 8476,
+      "steps": 8486,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 6458,
+      "steps": 6466,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -123,13 +123,13 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5137,
+      "steps": 5149,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 2895,
+      "steps": 2938,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -147,13 +147,13 @@
     {
       "rank": 9,
       "github": "Caliko06",
-      "steps": 2056,
+      "steps": 2059,
       "first_proof_at": "2026-11-26T23:52:00.117Z"
     },
     {
       "rank": 10,
       "github": "s66lem",
-      "steps": 2020,
+      "steps": 2025,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]
