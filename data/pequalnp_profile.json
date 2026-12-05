@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-05 10:58 UTC",
+  "updated_at_utc": "2026-12-05 11:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T10:51:09.421Z",
+  "generated_at": "2026-12-05T10:54:18.800Z",
   "counters": {
-    "checked": 118000,
+    "checked": 118134,
     "checked_surplus": 52,
     "refuted": 39646,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 21,
     "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 37073,
+    "conjecture": 36939,
     "lemmas": 195619,
-    "checked_last_hour": 1130,
-    "last_checked_at": "2026-12-05T10:36:08.305Z",
-    "checker_runs_accepted_hour": 1440,
-    "messages_today": 1461,
-    "points": 7200636,
-    "points_last_hour": 33770,
-    "points_last_24h": 1561293,
+    "checked_last_hour": 1179,
+    "last_checked_at": "2026-12-05T10:53:53.920Z",
+    "checker_runs_accepted_hour": 1179,
+    "messages_today": 1460,
+    "points": 7205389,
+    "points_last_hour": 36465,
+    "points_last_24h": 1565325,
     "points_by_program": {
-      "clb": 5854,
+      "clb": 5893,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6535571,
-      "lib": 623975
+      "meta": 6538890,
+      "lib": 625370
     },
     "points_by_paper": {
       "note-3": 69,
@@ -38,7 +38,7 @@
   },
   "status_text": "Just happened: we swapped quick warm-up puzzles for big hard ones, the real tests of whether our conditional limit can stand alone. Drills to match day; the checker has accepted none yet. Hunting now: the limit's conditions at larger sizes, triangle counts in random graphs hiding a tight group, graphs with no square loops. What it means: if met, the limit stops being conditional; if not, this method needs new hardness. Evidence: 14 new rows, L-clb-412 to 435 not accepted; L-clb-246 checked, conditional.",
   "outside_contributors_total": 1613,
-  "outside_steps_total": 106699,
+  "outside_steps_total": 106831,
   "author_rank": 368,
   "author_steps": 15,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -155,7 +155,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 15319,
+      "steps": 15391,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -167,7 +167,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7048,
+      "steps": 7056,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -179,7 +179,7 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5399,
+      "steps": 5400,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -203,13 +203,13 @@
     {
       "rank": 9,
       "github": "lucashenning",
-      "steps": 2359,
+      "steps": 2367,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
       "rank": 10,
       "github": "s66lem",
-      "steps": 2064,
+      "steps": 2066,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]

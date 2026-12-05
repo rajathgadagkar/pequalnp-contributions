@@ -4,7 +4,7 @@
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-12-05 10:58 UTC**_
+_Last synced automatically: **2026-12-05 11:02 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -52,22 +52,22 @@ Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequ
 
 | Project Metric | Live Count |
 | --- | ---: |
-| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **118,000** |
-| **Checked in Last Hour** | **+1,130** |
-| **Outside Contributors / Outside Steps** | **1,613** / **106,699** |
+| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **118,134** |
+| **Checked in Last Hour** | **+1,179** |
+| **Outside Contributors / Outside Steps** | **1,613** / **106,831** |
 | **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **99,999** |
 | **Total Merged Proof PRs** | **89,047** |
-| **Active PRs in Checker Queue** | **25,936** |
+| **Active PRs in Checker Queue** | **25,847** |
 
 ### Checked Outside Proofs by Research Front
 
 | Research Front | Modules | Share | Distribution |
 | --- | ---: | ---: | --- |
-| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 58,292 | 58.3% | `██████████░░░░░░░░` |
-| **OTHER** (`L_other_*`) | 23,573 | 23.6% | `████░░░░░░░░░░░░░░` |
-| **Shared Library & Utilities** (`L_lib_*`) | 17,339 | 17.3% | `███░░░░░░░░░░░░░░░` |
+| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 59,219 | 59.2% | `███████████░░░░░░░` |
+| **OTHER** (`L_other_*`) | 22,573 | 22.6% | `████░░░░░░░░░░░░░░` |
+| **Shared Library & Utilities** (`L_lib_*`) | 17,384 | 17.4% | `███░░░░░░░░░░░░░░░` |
 | **Proof Complexity** (`L_pcx_*`) | 544 | 0.5% | `░░░░░░░░░░░░░░░░░░` |
-| **Circuit Lower Bounds via Algorithms** (`L_clb_*`) | 129 | 0.1% | `░░░░░░░░░░░░░░░░░░` |
+| **Circuit Lower Bounds via Algorithms** (`L_clb_*`) | 157 | 0.2% | `░░░░░░░░░░░░░░░░░░` |
 | **Geometric Complexity Theory (GCT)** (`L_gct_*`) | 122 | 0.1% | `░░░░░░░░░░░░░░░░░░` |
 
 ## 🏆 Community Leaderboard
