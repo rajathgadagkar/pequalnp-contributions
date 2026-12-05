@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-05 14:02 UTC",
+  "updated_at_utc": "2026-12-05 14:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T13:55:12.884Z",
+  "generated_at": "2026-12-05T14:12:58.191Z",
   "counters": {
-    "checked": 124519,
+    "checked": 124691,
     "checked_surplus": 57,
     "refuted": 39712,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 21,
     "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 30523,
-    "lemmas": 195660,
-    "checked_last_hour": 2125,
-    "last_checked_at": "2026-12-05T13:52:52.647Z",
-    "checker_runs_accepted_hour": 1948,
-    "messages_today": 1736,
-    "points": 7424257,
-    "points_last_hour": 69106,
-    "points_last_24h": 1735466,
+    "conjecture": 30374,
+    "lemmas": 195683,
+    "checked_last_hour": 1536,
+    "last_checked_at": "2026-12-05T14:12:45.176Z",
+    "checker_runs_accepted_hour": 1536,
+    "messages_today": 1760,
+    "points": 7429643,
+    "points_last_hour": 50301,
+    "points_last_24h": 1722768,
     "points_by_program": {
-      "clb": 7299,
+      "clb": 7329,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6725821,
-      "lib": 655901
+      "meta": 6731077,
+      "lib": 656001
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: the checker has accepted every contributor proof under one big statement about narrow graphs, so it now waits only on its own last check. Not yet accepted; likely already in print, so we are formalizing it. Hunting now: that last check, a parity rule for joined graphs, and a cloud test on bigger graphs. What it means: if it passes, a known fact joins our checked library; if not, we learn which step breaks. Evidence: root L-lib-25398 not yet checked, rows under it checked; L-lib-25416 being typed; desk paused since 12:50Z.",
+  "status_text": "Just happened: the fast-method side wrote down eight rules for contributors, each a quick test that is right on one whole family of maps where both answers, colourable or not, occur at every size: maps in bands, maps with a small frontier, and the parity family on any base. Hunting now: rules like these that cover more maps, plus the one short step that closes our four-at-a-time chain, reserved for the contributor whose proof it rests on. What it means: each family rule the checker accepts is ground; none yet reaches all maps. Evidence: the eight rules are filed and not yet checked.",
   "outside_contributors_total": 1627,
-  "outside_steps_total": 112806,
+  "outside_steps_total": 112963,
   "author_rank": 282,
   "author_steps": 28,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -246,37 +246,37 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 16571,
+      "steps": 16587,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 9699,
+      "steps": 9710,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7321,
+      "steps": 7324,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5741,
+      "steps": 5747,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5509,
+      "steps": 5510,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 4003,
+      "steps": 4010,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -294,7 +294,7 @@
     {
       "rank": 9,
       "github": "lucashenning",
-      "steps": 2568,
+      "steps": 2572,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
