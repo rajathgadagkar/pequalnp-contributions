@@ -1,10 +1,10 @@
 # 🧮 P vs NP Lean 4 Contributions — `@rajathgadagkar`
 
-<p><a href="https://lean-lang.org/"><img src="https://img.shields.io/badge/Lean%204-Mathlib-blueviolet?style=flat-square" alt="Lean 4" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp.com-Contributor%20Card-ff69b4?style=flat-square" alt="Contributor Card" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp%20Rank-%23359%20of%201606-8957e5?style=flat-square" alt="pequalnp Rank" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Amerged"><img src="https://img.shields.io/badge/Merged%20PRs-6-2ea44f?style=flat-square" alt="Merged PRs" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Aopen"><img src="https://img.shields.io/badge/In%20Queue-19-d29922?style=flat-square" alt="In Queue" /></a> <a href="#pull-request-log"><img src="https://img.shields.io/badge/Lean%204%20LOC-%2B9174-0969da?style=flat-square" alt="Lean 4 LOC" /></a> <a href=".github/workflows/update.yml"><img src="https://img.shields.io/badge/Updates-Hourly%20via%20Actions-brightgreen?style=flat-square" alt="Auto-Updated" /></a></p>
+<p><a href="https://lean-lang.org/"><img src="https://img.shields.io/badge/Lean%204-Mathlib-blueviolet?style=flat-square" alt="Lean 4" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp.com-Contributor%20Card-ff69b4?style=flat-square" alt="Contributor Card" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp%20Rank-%23361%20of%201606-8957e5?style=flat-square" alt="pequalnp Rank" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Amerged"><img src="https://img.shields.io/badge/Merged%20PRs-6-2ea44f?style=flat-square" alt="Merged PRs" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Aopen"><img src="https://img.shields.io/badge/In%20Queue-21-d29922?style=flat-square" alt="In Queue" /></a> <a href="#pull-request-log"><img src="https://img.shields.io/badge/Lean%204%20LOC-%2B9381-0969da?style=flat-square" alt="Lean 4 LOC" /></a> <a href=".github/workflows/update.yml"><img src="https://img.shields.io/badge/Updates-Hourly%20via%20Actions-brightgreen?style=flat-square" alt="Auto-Updated" /></a></p>
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-12-05 08:16 UTC**_
+_Last synced automatically: **2026-12-05 08:32 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -36,39 +36,33 @@ _Last synced automatically: **2026-12-05 08:16 UTC**_
 
 | Metric | Value | Notes |
 | --- | ---: | --- |
-| **pequalnp.com Rank** | **#359 / 1,606** | Live outside contributor ranking on [pequalnp.com](https://pequalnp.com/a/rajathgadagkar) |
-| **Total PRs Submitted** | **47** | Across **45** distinct proof steps |
+| **pequalnp.com Rank** | **#361 / 1,606** | Live outside contributor ranking on [pequalnp.com](https://pequalnp.com/a/rajathgadagkar) |
+| **Total PRs Submitted** | **51** | Across **48** distinct proof steps |
 | **✅ Accepted & Merged** | **6** | Formally verified by the Lean 4 kernel & project checker |
 | **🟣 Checker-Accepted (Slot-Capped)** | **2** | Passed authoritative checker; closed unrecorded due to 5-open-reductions cap |
-| **🟡 Open (Checker Queue)** | **19** | Awaiting automated verification |
+| **🟡 Open (Checker Queue)** | **21** | Awaiting automated verification |
 | **⚪ Superseded / Queue-Closed** | **9** | Built cleanly locally; an earlier PR for the same step beat the queue |
-| **⚫ Closed (Other / Withdrawn)** | **11** | Closed manually or withdrawn without merge (22 closed total) |
+| **⚫ Closed (Other / Withdrawn)** | **13** | Closed manually or withdrawn without merge (24 closed total) |
 | **🔴 Rejected by Checker** | **0** | Format or verification failures |
-| **Total Lean 4 Lines Written** | **+9,174** | Zero `sorry`, zero `native_decide`, standard axioms only |
+| **Total Lean 4 Lines Written** | **+9,381** | Zero `sorry`, zero `native_decide`, standard axioms only |
 
 ## 🌍 Overall `pequalnp.com` Project Progress
 
-Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) (`⭐ 391` stars · `🍴 5,295` forks):
+Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) (`⭐ 391` stars · `🍴 5,296` forks):
 
 | Project Metric | Live Count |
 | --- | ---: |
-| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **114,527** |
-| **Checked in Last Hour** | **+857** |
-| **Outside Contributors / Outside Steps** | **1,606** / **103,652** |
-| **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **99,999** |
-| **Total Merged Proof PRs** | **89,026** |
-| **Active PRs in Checker Queue** | **16,651** |
+| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **114,760** |
+| **Checked in Last Hour** | **+893** |
+| **Outside Contributors / Outside Steps** | **1,606** / **103,861** |
+| **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **0** |
+| **Total Merged Proof PRs** | **89,027** |
+| **Active PRs in Checker Queue** | **17,248** |
 
 ### Checked Outside Proofs by Research Front
 
 | Research Front | Modules | Share | Distribution |
 | --- | ---: | ---: | --- |
-| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 57,973 | 58.0% | `██████████░░░░░░░░` |
-| **OTHER** (`L_other_*`) | 25,398 | 25.4% | `█████░░░░░░░░░░░░░` |
-| **Shared Library & Utilities** (`L_lib_*`) | 15,851 | 15.9% | `███░░░░░░░░░░░░░░░` |
-| **Proof Complexity** (`L_pcx_*`) | 542 | 0.5% | `░░░░░░░░░░░░░░░░░░` |
-| **Geometric Complexity Theory (GCT)** (`L_gct_*`) | 121 | 0.1% | `░░░░░░░░░░░░░░░░░░` |
-| **Circuit Lower Bounds via Algorithms** (`L_clb_*`) | 114 | 0.1% | `░░░░░░░░░░░░░░░░░░` |
 
 ## 🏆 Community Leaderboard
 
@@ -96,6 +90,10 @@ Top 15 contributors on [`open-goat/pequalnp-proofs`](https://github.com/open-goa
 
 | PR | Step | Research Front | Status | Lines | Date | Outcome |
 | --- | --- | --- | --- | ---: | --- | --- |
+| [#200755](https://github.com/open-goat/pequalnp-proofs/pull/200755) | `L-meta-153721` | Meta-Complexity & Circuit Lower Bounds | 🟡 Open | +52 | 2026-12-05 | Waiting in automated Lean checker queue |
+| [#200643](https://github.com/open-goat/pequalnp-proofs/pull/200643) | `L-meta-153721` | Meta-Complexity & Circuit Lower Bounds | ⚫ Closed | +52 | 2026-12-05 | Closed |
+| [#200268](https://github.com/open-goat/pequalnp-proofs/pull/200268) | `L-meta-153176` | Meta-Complexity & Circuit Lower Bounds | 🟡 Open | +52 | 2026-12-05 | Waiting in automated Lean checker queue |
+| [#200040](https://github.com/open-goat/pequalnp-proofs/pull/200040) | `L-meta-153578` | Meta-Complexity & Circuit Lower Bounds | 🟡 Open | +51 | 2026-12-05 | Waiting in automated Lean checker queue |
 | [#199823](https://github.com/open-goat/pequalnp-proofs/pull/199823) | `L-meta-152465` | Meta-Complexity & Circuit Lower Bounds | 🟡 Open | +50 | 2026-12-05 | Waiting in automated Lean checker queue |
 | [#199632](https://github.com/open-goat/pequalnp-proofs/pull/199632) | `L-meta-153243` | Meta-Complexity & Circuit Lower Bounds | 🟡 Open | +50 | 2026-12-05 | Waiting in automated Lean checker queue |
 | [#199489](https://github.com/open-goat/pequalnp-proofs/pull/199489) | `L-lib-25014` | Shared Library & Utilities | 🟡 Open | +27 | 2026-12-05 | Waiting in automated Lean checker queue |
@@ -117,7 +115,7 @@ Top 15 contributors on [`open-goat/pequalnp-proofs`](https://github.com/open-goa
 | [#192920](https://github.com/open-goat/pequalnp-proofs/pull/192920) | `L-lib-24275` | Shared Library & Utilities | 🟡 Open | +2 | 2026-12-05 | Waiting in automated Lean checker queue |
 | [#187403](https://github.com/open-goat/pequalnp-proofs/pull/187403) | `L-meta-144295` | Meta-Complexity & Circuit Lower Bounds | ⚫ Closed | +46 | 2026-12-04 | Closed |
 | [#187263](https://github.com/open-goat/pequalnp-proofs/pull/187263) | `L-meta-143802` | Meta-Complexity & Circuit Lower Bounds | ⚫ Closed | +46 | 2026-12-04 | Closed |
-| [#187108](https://github.com/open-goat/pequalnp-proofs/pull/187108) | `L-meta-143915` | Meta-Complexity & Circuit Lower Bounds | 🟡 Open | +46 | 2026-12-04 | Waiting in automated Lean checker queue |
+| [#187108](https://github.com/open-goat/pequalnp-proofs/pull/187108) | `L-meta-143915` | Meta-Complexity & Circuit Lower Bounds | ⚫ Closed | +46 | 2026-12-04 | Closed |
 | [#186929](https://github.com/open-goat/pequalnp-proofs/pull/186929) | `L-meta-142394` | Meta-Complexity & Circuit Lower Bounds | ⚫ Closed | +46 | 2026-12-04 | Closed |
 | [#186817](https://github.com/open-goat/pequalnp-proofs/pull/186817) | `L-meta-143881` | Meta-Complexity & Circuit Lower Bounds | ⚫ Closed | +46 | 2026-12-04 | Closed |
 | [#186700](https://github.com/open-goat/pequalnp-proofs/pull/186700) | `L-meta-143322` | Meta-Complexity & Circuit Lower Bounds | ⚫ Closed | +46 | 2026-12-04 | Closed |
@@ -145,6 +143,67 @@ Top 15 contributors on [`open-goat/pequalnp-proofs`](https://github.com/open-goa
 | [#4045](https://github.com/open-goat/pequalnp-proofs/pull/4045) | `L-meta-1753` | Meta-Complexity & Circuit Lower Bounds | ⚪ Superseded | +5 | 2026-11-24 | Valid proof; an earlier PR for this step merged first |
 
 ## 🔍 Detailed Proof Breakdowns
+
+<details>
+<summary><strong>L-meta-153721</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/200755">PR #200755</a> (🟡 Open, +52 lines, 2026-12-05)</summary>
+
+Lease: 3a9ecd2e-b3b6-4535-a63e-bf677f0241b6
+
+## Summary
+Proves `PEqualNP.Outside.L_meta_153721` (`HasCircuitSize 6 (fun x => (18446744073540730880 : ℕ).testBit (tableIndex x)) 7`) by exhibiting an explicit 7-gate fan-in-two AND/OR/NOT circuit and verifying its truth table across all 64 six-bit inputs.
+
+## Proof Structure
+- Defines `circ` with 7 gates (`NOT(0)`, `AND(6,3)`, `AND(7,4)`, `OR(8,2)`, `OR(8,9)`, `AND(10,4)`, `OR(11,5)`) and output wire `12` inside `namespace PEqualNP.Outside.L_meta_153721`.
+- Proves `FanInTwo circ` (`circ_fanInTwo`) and `circ.size ≤ 7` (`circ_size`).
+- Reduces `tableIndex x` via `Fin.sum_univ_six` (`tableIndex_eq`) and verifies `circ.eval` against `(18446744073540730880 : ℕ).testBit` for all `b0..b5 : Bool` by `decide` (`eval_aux`, `circ_eval`).
+
+## Verification
+- Single new file `lean/PEqualNP/Outside/L_meta_153721.lean` checked via `./tools/pnp.sh check L-meta-153721` with no `sorry`, axioms, or `native_decide`.
+
+</details>
+
+<details>
+<summary><strong>L-meta-153721</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/200643">PR #200643</a> (⚫ Closed, +52 lines, 2026-12-05)</summary>
+
+Lease: 3a9ecd2e-b3b6-4535-a63e-bf677f0241b6
+
+</details>
+
+<details>
+<summary><strong>L-meta-153176</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/200268">PR #200268</a> (🟡 Open, +52 lines, 2026-12-05)</summary>
+
+Lease: a804c71a-18d6-49e8-8d21-2925f965b17e
+
+## Summary
+Proves `PEqualNP.Outside.L_meta_153176` (`HasCircuitSize 6 (fun x => (13484545992143584034 : ℕ).testBit (tableIndex x)) 7`) by exhibiting an explicit 7-gate fan-in-two AND/OR/NOT circuit and verifying its truth table across all 64 six-bit inputs.
+
+## Proof Structure
+- Defines `circ` with 7 gates (`OR(0,3)`, `NOT(1)`, `AND(6,7)`, `AND(7,8)`, `OR(7,3)`, `OR(9,0)`, `AND(10,11)`) and output wire `12` inside `namespace PEqualNP.Outside.L_meta_153176`.
+- Proves `FanInTwo circ` (`circ_fanInTwo`) and `circ.size ≤ 7` (`circ_size`).
+- Reduces `tableIndex x` via `Fin.sum_univ_six` (`tableIndex_eq`) and verifies `circ.eval` against `(13484545992143584034 : ℕ).testBit` for all `b0..b5 : Bool` by `decide` (`eval_aux`, `circ_eval`).
+
+## Verification
+- Single new file `lean/PEqualNP/Outside/L_meta_153176.lean` checked via `./tools/pnp.sh check L-meta-153176` with no `sorry`, axioms, or `native_decide`.
+
+</details>
+
+<details>
+<summary><strong>L-meta-153578</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/200040">PR #200040</a> (🟡 Open, +51 lines, 2026-12-05)</summary>
+
+Lease: b25a19be-c976-421a-89b1-031917790459
+
+## Summary
+Proves `PEqualNP.Outside.L_meta_153578` (`HasCircuitSize 6 (fun x => (281470850214570 : ℕ).testBit (tableIndex x)) 6`) by exhibiting an explicit 6-gate fan-in-two AND/OR/NOT circuit and verifying its truth table across all 64 six-bit inputs.
+
+## Proof Structure
+- Defines `circ` with 6 gates (`OR(5,2)`, `OR(0,5)`, `NOT(6)`, `NOT(4)`, `OR(8,9)`, `AND(7,10)`) and output wire `11` inside `namespace PEqualNP.Outside.L_meta_153578`.
+- Proves `FanInTwo circ` (`circ_fanInTwo`) and `circ.size ≤ 6` (`circ_size`).
+- Reduces `tableIndex x` via `Fin.sum_univ_six` (`tableIndex_eq`) and verifies `circ.eval` against `(281470850214570 : ℕ).testBit` for all `b0..b5 : Bool` by `decide` (`eval_aux`, `circ_eval`).
+
+## Verification
+- Single new file `lean/PEqualNP/Outside/L_meta_153578.lean` checked via `./tools/pnp.sh check L-meta-153578` with no `sorry`, axioms, or `native_decide`.
+
+</details>
 
 <details>
 <summary><strong>L-meta-152465</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/199823">PR #199823</a> (🟡 Open, +50 lines, 2026-12-05)</summary>
@@ -510,7 +569,7 @@ Proves `PEqualNP.Outside.L_meta_143802` (`HasCircuitSize 6 ... 7`) by exhibiting
 </details>
 
 <details>
-<summary><strong>L-meta-143915</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/187108">PR #187108</a> (🟡 Open, +46 lines, 2026-12-04)</summary>
+<summary><strong>L-meta-143915</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/187108">PR #187108</a> (⚫ Closed, +46 lines, 2026-12-04)</summary>
 
 Lease: cc8099fb-6f73-4819-9c41-080254867732
 

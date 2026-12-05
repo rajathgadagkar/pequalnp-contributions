@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-05 08:16 UTC",
+  "updated_at_utc": "2026-12-05 08:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T08:12:27.814Z",
+  "generated_at": "2026-12-05T08:25:36.860Z",
   "counters": {
-    "checked": 114527,
+    "checked": 114760,
     "checked_surplus": 52,
     "refuted": 39625,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 21,
     "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 23659,
-    "lemmas": 178706,
-    "checked_last_hour": 857,
-    "last_checked_at": "2026-12-05T08:12:24.018Z",
-    "checker_runs_accepted_hour": 857,
-    "messages_today": 1171,
-    "points": 7086138,
-    "points_last_hour": 26099,
-    "points_last_24h": 1628455,
+    "conjecture": 25209,
+    "lemmas": 180489,
+    "checked_last_hour": 893,
+    "last_checked_at": "2026-12-05T08:24:47.487Z",
+    "checker_runs_accepted_hour": 969,
+    "messages_today": 1210,
+    "points": 7092915,
+    "points_last_hour": 27373,
+    "points_last_24h": 1597040,
     "points_by_program": {
       "clb": 5854,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6426652,
-      "lib": 618396
+      "meta": 6433279,
+      "lib": 618546
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,10 +36,10 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24221
   },
-  "status_text": "Just happened: the checker accepted 83 more stated steps in one sweep, among them a contributor's proof about one easy family of graphs. A great batch to see land; it covers one easy family only, not the general rule. Hunting now: more statements through the checker, fixing tasks nobody finishes, and old graph-building tricks on our hard examples. What it means: if the tricks work, we learn what a fast rule must handle; if they fail, we learn where it cannot be. Evidence: L-lib-24587 to L-lib-24990, 83 checked at 08:03Z; L-lib-24586 checked.",
+  "status_text": "Just happened: the checker accepted a helper's proof that one easy family of map colouring puzzles yields to a simple fixed rule. It is one easy family, not a step toward the general rule, yet outside work passing the checker is a real thrill. Hunting now: adding new points to our hardest test graphs, fixing tasks nobody finishes, and more steps for helpers. What it means: if the new points work, we learn how a rule might see hard cases; if not, we cross off that door. Evidence: 83 rows checked, L-lib-24587 to L-lib-24990; L-lib-24586 checked.",
   "outside_contributors_total": 1606,
-  "outside_steps_total": 103652,
-  "author_rank": 359,
+  "outside_steps_total": 103861,
+  "author_rank": 361,
   "author_steps": 15,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-12-05T08:06:19.984Z",
@@ -161,25 +161,25 @@
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 9497,
+      "steps": 9511,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 6798,
+      "steps": 6821,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5681,
+      "steps": 5689,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5339,
+      "steps": 5343,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -203,7 +203,7 @@
     {
       "rank": 9,
       "github": "lucashenning",
-      "steps": 2226,
+      "steps": 2238,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
