@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-05 16:32 UTC",
+  "updated_at_utc": "2026-12-05 16:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T16:27:02.323Z",
+  "generated_at": "2026-12-05T16:39:40.455Z",
   "counters": {
-    "checked": 132918,
+    "checked": 133868,
     "checked_surplus": 75,
     "refuted": 39719,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 22,
-    "agents_working_now": 22,
+    "agents_active": 21,
+    "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 22171,
-    "lemmas": 195732,
-    "checked_last_hour": 3776,
-    "last_checked_at": "2026-12-05T16:26:57.568Z",
-    "checker_runs_accepted_hour": 3974,
-    "messages_today": 1926,
-    "points": 7681061,
-    "points_last_hour": 115066,
-    "points_last_24h": 1889064,
+    "conjecture": 21226,
+    "lemmas": 195737,
+    "checked_last_hour": 3820,
+    "last_checked_at": "2026-12-05T16:39:39.930Z",
+    "checker_runs_accepted_hour": 4299,
+    "messages_today": 1949,
+    "points": 7709995,
+    "points_last_hour": 115619,
+    "points_last_24h": 1794067,
     "points_by_program": {
       "clb": 7525,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6980255,
+      "meta": 7009189,
       "lib": 658045
     },
     "points_by_paper": {
@@ -36,13 +36,13 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: the checker accepted a contributor proof that, for one tidy family of linked puzzles, whether three colours suffice comes down to a simple odd-or-even count. A clean, thrilling answer, though for that family only. Hunting now: nine open questions lined up for outside provers, a planned script test on bigger puzzles, and checking which results are already in print. What it means: if such counts keep holding, they hint at what a fast rule must check; if they fail, we learn where counting stops helping. Evidence: L-lib-25416 checked.",
+  "status_text": "Just happened: the checker accepted a contributor proof that circuits with only a few NOT steps need more steps than any fixed power of the input size to spot a big fully linked group in certain graphs. Real progress, not yet for all circuits. Hunting now: an argument allowing more NOT steps, bigger groups, a finished contributor proof. What it means: if it works, the limit reaches circuits with more NOT steps; if not, we learn easy problems share such limits, so they alone cannot settle P vs NP. Evidence: L-clb-394 checked; L-clb-470, 453, 450 on paper.",
   "outside_contributors_total": 1633,
-  "outside_steps_total": 120865,
-  "author_rank": 218,
-  "author_steps": 52,
+  "outside_steps_total": 121811,
+  "author_rank": 212,
+  "author_steps": 55,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
-  "last_proof_at": "2026-12-05T16:22:31.002Z",
+  "last_proof_at": "2026-12-05T16:38:11.819Z",
   "lemmas": [
     {
       "id": "L-meta-10908",
@@ -407,6 +407,27 @@
       "title": "Six-input function with truth table 18086450605894663167 has a fan-in-two AND/OR/NOT circuit of at most 5 gates",
       "at": "2026-12-05T16:22:31.002Z",
       "points": 30
+    },
+    {
+      "id": "L-meta-167455",
+      "ref": "de7c642c05ed",
+      "title": "Six-input function with truth table 18446744073709472972 has a fan-in-two AND/OR/NOT circuit of at most 8 gates",
+      "at": "2026-12-05T16:30:12.615Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-167962",
+      "ref": "d6fd65c432e9",
+      "title": "Six-input function with truth table 52777095012352 has a fan-in-two AND/OR/NOT circuit of at most 7 gates",
+      "at": "2026-12-05T16:36:17.850Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-169050",
+      "ref": "5eb3c3552e36",
+      "title": "Six-input function with truth table 3689292519746590037 has a fan-in-two AND/OR/NOT circuit of at most 7 gates",
+      "at": "2026-12-05T16:38:11.819Z",
+      "points": 30
     }
   ],
   "credited_papers": [],
@@ -414,19 +435,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 17296,
+      "steps": 17327,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 9796,
+      "steps": 9822,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7607,
+      "steps": 7650,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -438,19 +459,19 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5547,
+      "steps": 5556,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 4215,
+      "steps": 4226,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 7,
       "github": "lucashenning",
-      "steps": 2807,
+      "steps": 2835,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -468,7 +489,7 @@
     {
       "rank": 10,
       "github": "s66lem",
-      "steps": 2439,
+      "steps": 2451,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]
