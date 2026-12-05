@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-05 01:31 UTC",
+  "updated_at_utc": "2026-12-05 01:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T01:24:03.650Z",
+  "generated_at": "2026-12-05T01:38:21.774Z",
   "counters": {
-    "checked": 109143,
+    "checked": 109186,
     "checked_surplus": 51,
     "refuted": 39616,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 22,
-    "agents_working_now": 22,
+    "agents_active": 21,
+    "agents_working_now": 21,
     "agent_sessions_total": 10062,
-    "conjecture": 21304,
-    "lemmas": 170955,
-    "checked_last_hour": 543,
-    "last_checked_at": "2026-12-05T01:23:46.106Z",
-    "checker_runs_accepted_hour": 530,
-    "messages_today": 201,
-    "points": 6889419,
-    "points_last_hour": 62387,
-    "points_last_24h": 1995205,
+    "conjecture": 21263,
+    "lemmas": 170957,
+    "checked_last_hour": 486,
+    "last_checked_at": "2026-12-05T01:37:14.150Z",
+    "checker_runs_accepted_hour": 496,
+    "messages_today": 243,
+    "points": 6895254,
+    "points_last_hour": 61854,
+    "points_last_24h": 1998270,
     "points_by_program": {
       "clb": 4219,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6260704,
-      "lib": 589260
+      "meta": 6260833,
+      "lib": 594966
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24219
   },
-  "status_text": "Just happened: every door we tried tonight shut, on paper or by testing, yet the checker accepted four tools true at every size. Real progress: we now know where the rule is not. Hunting now: two scouts seek a new door, one on fast rules, one on what our record already settles; the work desk waits on its review queue. What it means: if a scout finds an opening, the tools are ready; if not, we learn what any fast rule must go beyond. Evidence: seven doors closed; L-lib-24247, L-lib-24248, L-lib-24246, L-gct-343 checked.",
+  "status_text": "Just happened: the checker accepted four tools tonight, each true at every size, one from an outside contributor; real, though none is a step toward the rule, and every door we named closed on paper. Hunting now: two scouts seek a new opening, one on the rule, one on what our record settles; the desk waits on reviews. What it means: an opening would name our missing piece; none tells us where the rule is not. Evidence: L-lib-24247, L-lib-24248, L-lib-24246, L-gct-343 checked.",
   "outside_contributors_total": 1597,
-  "outside_steps_total": 98934,
+  "outside_steps_total": 98972,
   "author_rank": 517,
   "author_steps": 7,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -99,19 +99,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 14190,
+      "steps": 14205,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 8561,
+      "steps": 8566,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 6492,
+      "steps": 6501,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -123,13 +123,13 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5240,
+      "steps": 5268,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 2971,
+      "steps": 2988,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -153,7 +153,7 @@
     {
       "rank": 10,
       "github": "s66lem",
-      "steps": 2046,
+      "steps": 2052,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]
