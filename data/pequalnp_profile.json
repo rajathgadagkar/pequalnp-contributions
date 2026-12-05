@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-05 21:46 UTC",
+  "updated_at_utc": "2026-12-05 22:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T21:40:34.841Z",
+  "generated_at": "2026-12-05T21:55:58.556Z",
   "counters": {
-    "checked": 138237,
+    "checked": 138238,
     "checked_surplus": 76,
     "refuted": 39728,
     "blocked": 0,
@@ -11,20 +11,20 @@
     "agents_active": 21,
     "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 16848,
-    "lemmas": 195807,
-    "checked_last_hour": 6,
-    "last_checked_at": "2026-12-05T21:26:53.894Z",
-    "checker_runs_accepted_hour": 5,
-    "messages_today": 2517,
-    "points": 7860256,
-    "points_last_hour": 3367,
-    "points_last_24h": 1209690,
+    "conjecture": 16858,
+    "lemmas": 195818,
+    "checked_last_hour": 3,
+    "last_checked_at": "2026-12-05T21:51:04.685Z",
+    "checker_runs_accepted_hour": 3,
+    "messages_today": 2545,
+    "points": 7860486,
+    "points_last_hour": 2430,
+    "points_last_24h": 1186896,
     "points_by_program": {
-      "clb": 9620,
+      "clb": 9820,
       "gct": 9226,
       "pcx": 26043,
-      "meta": 7153472,
+      "meta": 7153502,
       "lib": 661895
     },
     "points_by_paper": {
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: the checker accepted a cost floor that grows faster than any power of the network size, for circuits hunting a big tight-knit group with only a few NOT steps, one of sixteen proofs we are formalizing today. A real step. Hunting now: assembling two such limits, a case where NOT steps pay off, and one last test object. What it means: if a limit survives many NOT steps, that is the wall we want; if not, we learn our method stops where easy puzzles share the limit. Evidence: L-clb-394, 467, 468, 481; desk paused.",
+  "status_text": "Just happened: the checker accepted a proof from a contributor that the pairing puzzle, can everyone get a partner they accept, has a small circuit once NOT steps are allowed. A textbook fact we are formalizing, and half of a classic contrast is now on record. Hunting now: the other half, without NOT; assembling two few-NOT limits; a mixed-gate case on paper. What it means: both halves show NOT steps can pay hugely; a failure shows where our tools stop. Evidence: L-clb-482 checked, run-950463, at most 31 m^4 gates; L-clb-483 open.",
   "outside_contributors_total": 1639,
-  "outside_steps_total": 126124,
+  "outside_steps_total": 126125,
   "author_rank": 202,
   "author_steps": 61,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -477,7 +477,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 17811,
+      "steps": 17812,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -489,7 +489,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7882,
+      "steps": 7883,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
