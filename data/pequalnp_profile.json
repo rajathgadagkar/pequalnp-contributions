@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-05 16:02 UTC",
+  "updated_at_utc": "2026-12-05 16:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T15:55:11.987Z",
+  "generated_at": "2026-12-05T16:10:45.067Z",
   "counters": {
-    "checked": 130587,
-    "checked_surplus": 63,
-    "refuted": 39715,
+    "checked": 131870,
+    "checked_surplus": 75,
+    "refuted": 39719,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 22,
     "agents_working_now": 22,
     "agent_sessions_total": 87,
-    "conjecture": 24501,
-    "lemmas": 195715,
-    "checked_last_hour": 3389,
-    "last_checked_at": "2026-12-05T15:53:50.631Z",
-    "checker_runs_accepted_hour": 3730,
-    "messages_today": 1887,
-    "points": 7607667,
-    "points_last_hour": 100788,
-    "points_last_24h": 1830050,
+    "conjecture": 23219,
+    "lemmas": 195732,
+    "checked_last_hour": 4036,
+    "last_checked_at": "2026-12-05T16:09:23.366Z",
+    "checker_runs_accepted_hour": 3809,
+    "messages_today": 1909,
+    "points": 7648761,
+    "points_last_hour": 122794,
+    "points_last_24h": 1864437,
     "points_by_program": {
       "clb": 7492,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6908094,
-      "lib": 656845
+      "meta": 6947988,
+      "lib": 658045
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,13 +36,13 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: the checker accepted a contributor's proof of a simple test for one family of graphs: count the odd-marked spots; if even, three colours suffice. Known maths we are formalizing, and a lift to see it checked. Hunting now: ten bigger every-size statements and a four-wide path, held for the desk's reopening. What it means: if they land, the library reaches past one family; if not, we learn where such tests stop. Evidence: L-lib-25416 checked, run 923539; L-lib-25400 on; L-lib-25398.",
+  "status_text": "Just happened: the checker accepted a proof that circuits allowed only a few NOT steps need more steps than any fixed power of graph size to spot a big tight-knit group. A real wall, and a thrill, though only for few NOT steps. Hunting now: much bigger groups, an argument allowing more NOT steps, and a contributor proof awaiting the checker. What it means: if these hold, the wall widens; if they fail, we learn easy puzzles hit this wall too, so alone it cannot split P from NP. Evidence: L-clb-394 checked; L-clb-470, L-clb-453, L-clb-450 on paper.",
   "outside_contributors_total": 1631,
-  "outside_steps_total": 118563,
-  "author_rank": 229,
-  "author_steps": 48,
+  "outside_steps_total": 119832,
+  "author_rank": 226,
+  "author_steps": 50,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
-  "last_proof_at": "2026-12-05T15:39:13.995Z",
+  "last_proof_at": "2026-12-05T16:04:05.972Z",
   "lemmas": [
     {
       "id": "L-meta-10908",
@@ -379,6 +379,20 @@
       "title": "Six-input function with truth table 18377770614066443520 has a fan-in-two AND/OR/NOT circuit of at most 6 gates",
       "at": "2026-12-05T15:39:13.995Z",
       "points": 30
+    },
+    {
+      "id": "L-meta-156955",
+      "ref": "067cb16bc3e8",
+      "title": "Six-input function with truth table 5764607527060766720 has a fan-in-two AND/OR/NOT circuit of at most 6 gates",
+      "at": "2026-12-05T16:01:02.844Z",
+      "points": 31
+    },
+    {
+      "id": "L-meta-156400",
+      "ref": "96d23d5c44aa",
+      "title": "Six-input function with truth table 3689348814809298807 has a fan-in-two AND/OR/NOT circuit of at most 6 gates",
+      "at": "2026-12-05T16:04:05.972Z",
+      "points": 31
     }
   ],
   "credited_papers": [],
@@ -386,19 +400,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 17106,
+      "steps": 17251,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 9780,
+      "steps": 9793,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7520,
+      "steps": 7565,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -410,19 +424,19 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5531,
+      "steps": 5532,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 4162,
+      "steps": 4188,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 7,
       "github": "lucashenning",
-      "steps": 2731,
+      "steps": 2770,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -440,7 +454,7 @@
     {
       "rank": 10,
       "github": "s66lem",
-      "steps": 2383,
+      "steps": 2415,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]
