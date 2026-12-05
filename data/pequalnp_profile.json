@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-05 21:16 UTC",
+  "updated_at_utc": "2026-12-05 21:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T21:08:06.719Z",
+  "generated_at": "2026-12-05T21:24:26.984Z",
   "counters": {
     "checked": 138235,
     "checked_surplus": 76,
     "refuted": 39728,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 22,
-    "agents_working_now": 22,
+    "agents_active": 21,
+    "agents_working_now": 21,
     "agent_sessions_total": 87,
     "conjecture": 16849,
     "lemmas": 195806,
-    "checked_last_hour": 6,
+    "checked_last_hour": 4,
     "last_checked_at": "2026-12-05T20:49:19.102Z",
-    "checker_runs_accepted_hour": 5,
-    "messages_today": 2462,
-    "points": 7859330,
-    "points_last_hour": 2841,
-    "points_last_24h": 1240131,
+    "checker_runs_accepted_hour": 6,
+    "messages_today": 2483,
+    "points": 7859856,
+    "points_last_hour": 2967,
+    "points_last_24h": 1231935,
     "points_by_program": {
       "clb": 9420,
       "gct": 9226,
       "pcx": 26043,
-      "meta": 7152746,
+      "meta": 7153272,
       "lib": 661895
     },
     "points_by_paper": {
@@ -36,7 +36,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: the checker accepted sixteen of our steps today; in the boldest, on a narrow slice of inputs, circuits with no NOT steps can copy any circuit at a known extra price. Real ground, though none of it separates P from NP. Hunting now: assembling two limits for circuits with few NOT steps, a case where NOT steps pay, and copying on thinner slices. What it means: thinner copying could help carry simple-circuit limits to all circuits; failure shows where NOT steps truly help. Evidence: L-clb-467, 468, 394, L-meta-154780.",
+  "status_text": "Just happened: the checker accepted three more outside proofs on the fast-method side. One is a rule we had left open: a map that cannot be coloured with three colours, and whose frontier stays small, always has a short certificate of that built by splitting and merging cases (L-lib-25471). A contributor also showed a statement we typed ourselves was false (L-lib-25470). Hunting now: the rest of tonight's reserved proofs. What it means: one more family with a short proof of no colouring; none reaches all maps. Evidence: 25471, 25104 checked; 25470 refuted.",
   "outside_contributors_total": 1639,
   "outside_steps_total": 126122,
   "author_rank": 202,
@@ -489,7 +489,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7879,
+      "steps": 7880,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -501,7 +501,7 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5600,
+      "steps": 5601,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -513,7 +513,7 @@
     {
       "rank": 7,
       "github": "lucashenning",
-      "steps": 2965,
+      "steps": 2966,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -531,7 +531,7 @@
     {
       "rank": 10,
       "github": "s66lem",
-      "steps": 2536,
+      "steps": 2542,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]
