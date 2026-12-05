@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-05 10:03 UTC",
+  "updated_at_utc": "2026-12-05 10:18 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T09:56:34.817Z",
+  "generated_at": "2026-12-05T10:10:31.536Z",
   "counters": {
-    "checked": 117040,
+    "checked": 117425,
     "checked_surplus": 52,
-    "refuted": 39641,
+    "refuted": 39642,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 21,
     "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 36206,
-    "lemmas": 193787,
-    "checked_last_hour": 1473,
-    "last_checked_at": "2026-12-05T09:56:33.592Z",
-    "checker_runs_accepted_hour": 1510,
-    "messages_today": 1378,
-    "points": 7171562,
-    "points_last_hour": 41814,
-    "points_last_24h": 1591992,
+    "conjecture": 37251,
+    "lemmas": 195218,
+    "checked_last_hour": 1605,
+    "last_checked_at": "2026-12-05T10:10:30.311Z",
+    "checker_runs_accepted_hour": 1598,
+    "messages_today": 1419,
+    "points": 7183473,
+    "points_last_hour": 46180,
+    "points_last_24h": 1573937,
     "points_by_program": {
       "clb": 5854,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6508163,
-      "lib": 622309
+      "meta": 6519974,
+      "lib": 622409
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,10 +36,10 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: six in ten tasks our helpers take now come back with a finished attempt, and the work is pouring in. Exciting, but the checker has not accepted most of it yet. Hunting now: two teams each inventing twelve fresh ideas and trying to break them, one pairing case a notch wider, and large search batches. What it means: ideas that survive become steps for the checker; each one that dies shows where the rule is not. Evidence: 60.7% of 6573 ended leases ended in a hand-in; 84 checked rows in L-lib-24587 to 25360 at 09:01Z.",
-  "outside_contributors_total": 1607,
-  "outside_steps_total": 105815,
-  "author_rank": 365,
+  "status_text": "Just happened: our flood of tiny tasks jammed the work desk, so we switched to fewer, bigger ones and it bounced back, a real shift in gear. None is accepted by the checker yet. Hunting now: whole one-size cases of our limit for circuits with few NOT steps, a puzzle with no four-sided loops, a denser clique case. What it means: if those cases check, our checked but conditional limit would apply at that size; if they fail, its conditions cannot be met there. Evidence: L-clb-246 checked, conditional; L-clb-412 to 435 open; 7,110 rows withdrawn.",
+  "outside_contributors_total": 1608,
+  "outside_steps_total": 106182,
+  "author_rank": 368,
   "author_steps": 15,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-12-05T08:06:19.984Z",
@@ -155,7 +155,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 15159,
+      "steps": 15250,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -167,7 +167,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7001,
+      "steps": 7024,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -179,13 +179,13 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5367,
+      "steps": 5371,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 3742,
+      "steps": 3798,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -203,7 +203,7 @@
     {
       "rank": 9,
       "github": "lucashenning",
-      "steps": 2312,
+      "steps": 2326,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
