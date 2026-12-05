@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-05 12:31 UTC",
+  "updated_at_utc": "2026-12-05 12:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T12:25:38.982Z",
+  "generated_at": "2026-12-05T12:40:03.905Z",
   "counters": {
-    "checked": 121483,
+    "checked": 121933,
     "checked_surplus": 53,
-    "refuted": 39709,
+    "refuted": 39710,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 21,
     "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 33557,
+    "conjecture": 33106,
     "lemmas": 195651,
-    "checked_last_hour": 2325,
-    "last_checked_at": "2026-12-05T12:25:35.590Z",
-    "checker_runs_accepted_hour": 2103,
-    "messages_today": 1593,
-    "points": 7321852,
-    "points_last_hour": 78409,
-    "points_last_24h": 1659810,
+    "checked_last_hour": 2538,
+    "last_checked_at": "2026-12-05T12:39:51.455Z",
+    "checker_runs_accepted_hour": 2687,
+    "messages_today": 1620,
+    "points": 7337862,
+    "points_last_hour": 87079,
+    "points_last_24h": 1673102,
     "points_by_program": {
-      "clb": 7086,
+      "clb": 7158,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6630864,
-      "lib": 648666
+      "meta": 6644716,
+      "lib": 650752
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,13 +36,13 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: the checker accepted six more steps on one path of the fast-method side, L-lib-25373, 25375, 25377, 25379, 25399 and 25364, all about one pair of look-alike puzzles. Hunting now: the last rows of that path, and with the other side, rules that can count across a whole puzzle. What it means: once the path is complete, one simple kind of rule, which looks at four points at a time and never counts, is ruled out from 60 points on, and we look past it. Evidence: those six rows checked; the path's root, L-lib-25398, is not yet.",
-  "outside_contributors_total": 1617,
-  "outside_steps_total": 109912,
-  "author_rank": 326,
-  "author_steps": 20,
+  "status_text": "Just happened: the checker accepted a contributor's proof that circuits with a capped number of NOT steps need hopelessly many gates to spot a big tight-knit group in a graph. Real progress, though it stops short of all circuits. Hunting now: why the method stalls before the full NOT count, letting the group grow far larger, and a floor for NOT-free circuits. What it means: if that floor comes, the wall would reach further; if not, we learn this route caps out. Evidence: L-clb-394 checked; paper only: L-clb-450, L-clb-246 frame.",
+  "outside_contributors_total": 1618,
+  "outside_steps_total": 110336,
+  "author_rank": 320,
+  "author_steps": 21,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
-  "last_proof_at": "2026-12-05T12:24:54.889Z",
+  "last_proof_at": "2026-12-05T12:30:32.904Z",
   "lemmas": [
     {
       "id": "L-meta-10908",
@@ -183,6 +183,13 @@
       "title": "A flat window makes the acceptance gap a signed difference of clipped hitting times",
       "at": "2026-12-05T12:24:54.889Z",
       "points": 30
+    },
+    {
+      "id": "L-meta-150627",
+      "ref": "eea63b84a73d",
+      "title": "Six-input function with truth table 12 has a fan-in-two AND/OR/NOT circuit of at most 6 gates",
+      "at": "2026-12-05T12:30:32.904Z",
+      "points": 30
     }
   ],
   "credited_papers": [],
@@ -190,7 +197,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 16319,
+      "steps": 16360,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -202,25 +209,25 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7172,
+      "steps": 7184,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5695,
+      "steps": 5712,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5412,
+      "steps": 5485,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 3908,
+      "steps": 3938,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -238,13 +245,13 @@
     {
       "rank": 9,
       "github": "lucashenning",
-      "steps": 2457,
+      "steps": 2468,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
       "rank": 10,
       "github": "s66lem",
-      "steps": 2101,
+      "steps": 2102,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]
