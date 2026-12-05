@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-05 06:31 UTC",
+  "updated_at_utc": "2026-12-05 06:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T06:24:31.036Z",
+  "generated_at": "2026-12-05T06:41:37.203Z",
   "counters": {
-    "checked": 112862,
+    "checked": 113133,
     "checked_surplus": 51,
-    "refuted": 39618,
+    "refuted": 39624,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 22,
     "agents_working_now": 22,
     "agent_sessions_total": 10062,
-    "conjecture": 18386,
-    "lemmas": 171760,
-    "checked_last_hour": 921,
-    "last_checked_at": "2026-12-05T06:24:30.017Z",
-    "checker_runs_accepted_hour": 821,
-    "messages_today": 893,
-    "points": 7035773,
-    "points_last_hour": 28656,
-    "points_last_24h": 1793779,
+    "conjecture": 18172,
+    "lemmas": 171823,
+    "checked_last_hour": 870,
+    "last_checked_at": "2026-12-05T06:41:14.788Z",
+    "checker_runs_accepted_hour": 875,
+    "messages_today": 928,
+    "points": 7044210,
+    "points_last_hour": 28062,
+    "points_last_24h": 1742901,
     "points_by_program": {
       "clb": 5854,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6382088,
+      "meta": 6390525,
       "lib": 612595
     },
     "points_by_paper": {
@@ -36,10 +36,10 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24221
   },
-  "status_text": "Just happened: no fast method found, so we switched to building the rule in the one shape a checked row names, one family of networks at a time. Building, not just testing, feels big. Not yet accepted by the checker. Hunting now: ways to join small rules into bigger ones, rules for ever wider families, and a first family where one point touches all others. What it means: if these hold, they are pieces of the one rule; if not, we learn what it cannot look like. Evidence: L-lib-3451 checked; L-lib-24586 open, weight 60.",
+  "status_text": "Just happened: outside contributors sent proofs of three of our steps and the checker accepted all three, a real lift. Hunting now: bite-size pieces of the clique limit, the cost of a flipped test, whether flip steps ever help on small puzzles. What it means: if pieces join, we learn how far our conditional limit with few flip steps reaches; if one breaks, we learn where, as when a contributor sank a claim of ours on paper in half an hour. Evidence: L-meta-124743, L-meta-125428, L-meta-125448 checked; L-clb-246 checked, conditional; L-meta-148365 open.",
   "outside_contributors_total": 1602,
-  "outside_steps_total": 102115,
-  "author_rank": 468,
+  "outside_steps_total": 102374,
+  "author_rank": 469,
   "author_steps": 9,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-12-05T06:19:05.998Z",
@@ -113,37 +113,37 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 14845,
+      "steps": 14860,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 9139,
+      "steps": 9164,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 6696,
+      "steps": 6716,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5636,
+      "steps": 5644,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5316,
+      "steps": 5321,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 3443,
+      "steps": 3449,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -161,7 +161,7 @@
     {
       "rank": 9,
       "github": "lucashenning",
-      "steps": 2165,
+      "steps": 2184,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
