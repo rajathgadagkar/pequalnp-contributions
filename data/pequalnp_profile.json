@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-05 12:02 UTC",
+  "updated_at_utc": "2026-12-05 12:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T11:56:00.746Z",
+  "generated_at": "2026-12-05T12:08:03.835Z",
   "counters": {
-    "checked": 119524,
+    "checked": 120347,
     "checked_surplus": 53,
-    "refuted": 39689,
+    "refuted": 39706,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 22,
-    "agents_working_now": 22,
+    "agents_active": 21,
+    "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 35530,
-    "lemmas": 195645,
-    "checked_last_hour": 962,
-    "last_checked_at": "2026-12-05T11:55:57.203Z",
-    "checker_runs_accepted_hour": 1177,
-    "messages_today": 1551,
-    "points": 7254039,
-    "points_last_hour": 34898,
-    "points_last_24h": 1599667,
+    "conjecture": 34691,
+    "lemmas": 195646,
+    "checked_last_hour": 1678,
+    "last_checked_at": "2026-12-05T12:07:52.690Z",
+    "checker_runs_accepted_hour": 2126,
+    "messages_today": 1567,
+    "points": 7287549,
+    "points_last_hour": 59752,
+    "points_last_24h": 1627853,
     "points_by_program": {
-      "clb": 6407,
+      "clb": 7056,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6568930,
-      "lib": 643466
+      "meta": 6597242,
+      "lib": 648015
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: the checker accepted a contributor's proof counting the ways to colour a ring of twelve beads when each bead may take only two of three colours; small, but solid ground. Hunting now: with the desk paused for deep thinking, we are choosing the one missing step to chase next. What it means: if we name it, the desk reopens with bigger work aimed there; if not, we map more places the fast rule is not. Evidence: L-lib-23521 accepted by the checker, ledger row 907250; 275 of 595 Equal rows checked.",
-  "outside_contributors_total": 1615,
-  "outside_steps_total": 108065,
+  "status_text": "Just happened: both sides now share one view of the missing piece: a fast way to remember facts tying ever more points at once, beyond odd-even counts. A real turn, and exciting; our view, not checked. Hunting now: a joint attack with the other side, copying learned facts across matching parts of a graph, one big sum for the colouring, a learner of inequalities. What it means: if one works, we know what the rule must keep; if all fail, we learn where that road ends. Evidence: 275 of 595 rows checked; legs seam, transfer, pfaff, counts; L-lib-25398.",
+  "outside_contributors_total": 1616,
+  "outside_steps_total": 108829,
   "author_rank": 356,
   "author_steps": 16,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -162,7 +162,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 15701,
+      "steps": 16094,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -174,7 +174,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7100,
+      "steps": 7130,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -186,13 +186,13 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5405,
+      "steps": 5410,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 3863,
+      "steps": 3871,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -210,7 +210,7 @@
     {
       "rank": 9,
       "github": "lucashenning",
-      "steps": 2407,
+      "steps": 2423,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
