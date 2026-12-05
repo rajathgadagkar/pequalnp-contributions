@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-05 15:32 UTC",
+  "updated_at_utc": "2026-12-05 15:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T15:23:50.775Z",
+  "generated_at": "2026-12-05T15:38:09.446Z",
   "counters": {
-    "checked": 128997,
-    "checked_surplus": 57,
+    "checked": 129820,
+    "checked_surplus": 58,
     "refuted": 39714,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 22,
     "agents_working_now": 22,
     "agent_sessions_total": 87,
-    "conjecture": 26077,
-    "lemmas": 195694,
-    "checked_last_hour": 4093,
-    "last_checked_at": "2026-12-05T15:23:37.969Z",
-    "checker_runs_accepted_hour": 4100,
-    "messages_today": 1853,
-    "points": 7560580,
-    "points_last_hour": 124136,
-    "points_last_24h": 1791589,
+    "conjecture": 25266,
+    "lemmas": 195707,
+    "checked_last_hour": 3958,
+    "last_checked_at": "2026-12-05T15:38:09.022Z",
+    "checker_runs_accepted_hour": 3682,
+    "messages_today": 1868,
+    "points": 7586573,
+    "points_last_hour": 120139,
+    "points_last_24h": 1812562,
     "points_by_program": {
       "clb": 7382,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6861317,
-      "lib": 656645
+      "meta": 6887110,
+      "lib": 656845
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,13 +36,13 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: the checker accepted a proof from a contributor that one special family of graphs can be coloured with three colours exactly when an even number of its points carry an odd tag. Known math we are formalizing, one family only, and still a joy. Hunting now: ten larger statements for every size, ready for when the work desk reopens. What it means: if they hold, we map where a fast rule can look; if they fail, we learn what it cannot lean on. Evidence: L-lib-25416 checked, run 923539, parity-block graphs.",
+  "status_text": "Just happened: the checker accepted a proof from a contributor that circuits allowed only a few NOT steps must grow huge to spot a large tight-knit group in a graph. Real progress, though not yet for all circuits. Hunting now: a second paper argument allowing more NOT steps, with our red team; and the unmapped middle range of edge counts. What it means: if it holds, the wall reaches closer to all circuits; if not, we learn where this method stops. Evidence: L-clb-394 checked, few-NOT clique bound; second argument on paper.",
   "outside_contributors_total": 1630,
-  "outside_steps_total": 117106,
-  "author_rank": 238,
-  "author_steps": 43,
+  "outside_steps_total": 117902,
+  "author_rank": 231,
+  "author_steps": 47,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
-  "last_proof_at": "2026-12-05T15:23:37.969Z",
+  "last_proof_at": "2026-12-05T15:32:06.147Z",
   "lemmas": [
     {
       "id": "L-meta-10908",
@@ -344,6 +344,34 @@
       "title": "Six-input function with truth table 6124895494651052032 has a fan-in-two AND/OR/NOT circuit of at most 7 gates",
       "at": "2026-12-05T15:23:37.969Z",
       "points": 30
+    },
+    {
+      "id": "L-meta-155734",
+      "ref": "ce01d4b388f2",
+      "title": "Six-input function with truth table 18446739679904332800 has a fan-in-two AND/OR/NOT circuit of at most 8 gates",
+      "at": "2026-12-05T15:29:17.497Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-170514",
+      "ref": "b24de4fbdb35",
+      "title": "Six-input function with truth table 3746713415817560064 has a fan-in-two AND/OR/NOT circuit of at most 6 gates",
+      "at": "2026-12-05T15:31:30.442Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-167756",
+      "ref": "652f83797d92",
+      "title": "Six-input function with truth table 94553708385791 has a fan-in-two AND/OR/NOT circuit of at most 6 gates",
+      "at": "2026-12-05T15:31:38.947Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-162318",
+      "ref": "537befabe69e",
+      "title": "Six-input function with truth table 18446691297151356927 has a fan-in-two AND/OR/NOT circuit of at most 5 gates",
+      "at": "2026-12-05T15:32:06.147Z",
+      "points": 30
     }
   ],
   "credited_papers": [],
@@ -351,19 +379,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 16914,
+      "steps": 17031,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 9740,
+      "steps": 9761,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7497,
+      "steps": 7509,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -375,26 +403,26 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5520,
+      "steps": 5529,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 4132,
+      "steps": 4150,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 7,
-      "github": "Zigler",
-      "steps": 2691,
-      "first_proof_at": "2026-11-25T17:56:15.571Z"
+      "github": "lucashenning",
+      "steps": 2713,
+      "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
       "rank": 8,
-      "github": "lucashenning",
-      "steps": 2683,
-      "first_proof_at": "2026-12-02T19:34:18.921Z"
+      "github": "Zigler",
+      "steps": 2691,
+      "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 9,
@@ -405,7 +433,7 @@
     {
       "rank": 10,
       "github": "s66lem",
-      "steps": 2340,
+      "steps": 2369,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]
