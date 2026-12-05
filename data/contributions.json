@@ -1,16 +1,16 @@
 {
   "author": "rajathgadagkar",
   "repo": "open-goat/pequalnp-proofs",
-  "updated_at_utc": "2026-12-05 07:01 UTC",
+  "updated_at_utc": "2026-12-05 07:16 UTC",
   "stats": {
     "total_prs": 30,
     "unique_steps": 29,
     "merged": 6,
     "accepted_slot_capped": 2,
-    "open": 6,
-    "closed_total": 18,
+    "open": 4,
+    "closed_total": 20,
     "superseded_or_queue_closed": 9,
-    "closed_other": 7,
+    "closed_other": 9,
     "rejected": 0,
     "total_lines_added": 8344
   },
@@ -65,15 +65,15 @@
       "step": "L-meta-143802",
       "front": "Meta-Complexity & Circuit Lower Bounds",
       "url": "https://github.com/open-goat/pequalnp-proofs/pull/187263",
-      "state": "open",
+      "state": "closed",
       "merged": false,
-      "status": "\ud83d\udfe1 Open",
-      "note": "Waiting in automated Lean checker queue",
+      "status": "\u26ab Closed",
+      "note": "Closed",
       "body": "Lease: fb75cca7-521c-4987-9d4b-285a0530786c\n\n## Summary\nProves `PEqualNP.Outside.L_meta_143802` (`HasCircuitSize 6 ... 7`) by exhibiting an explicit 5-gate fan-in-2 AND/OR/NOT circuit (`size = 5 \u2264 7`) computing the 6-input Boolean truth table `14757414024538750975`.\n\n## Proof Structure\n- `PEqualNP.Outside.L_meta_143802.circ`: explicit 5-gate circuit with output wire `10` implementing `x1 \u2228 \u00ac(x5 \u2227 (x0 \u2228 x1 \u2228 x4))` (`[\u27e8.or, [1, 4]\u27e9, \u27e8.or, [0, 6]\u27e9, \u27e8.and, [5, 7]\u27e9, \u27e8.not, [8]\u27e9, \u27e8.or, [9, 1]\u27e9]`).\n- `fan`, `sz`: verify `FanInTwo circ` by gate case split and `circ.size \u2264 7` via `decide`.\n- `eval_bits`, `tableIndex_eq`, `ofFn_eq`, `eval_ok`: verify `circ.eval (List.ofFn x) = (14757414024538750975 : \u2115).testBit (tableIndex x)` across all 64 inputs by exhaustive Boolean case split (`rfl`).\n\n## Verification\n- Single new file `lean/PEqualNP/Outside/L_meta_143802.lean` with no `sorry` or `native_decide`.",
       "additions": 46,
       "deletions": 0,
       "created_at": "2026-12-04",
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-05"
     },
     {
       "number": 187108,
@@ -140,15 +140,15 @@
       "step": "L-meta-142261",
       "front": "Meta-Complexity & Circuit Lower Bounds",
       "url": "https://github.com/open-goat/pequalnp-proofs/pull/186547",
-      "state": "open",
+      "state": "closed",
       "merged": false,
-      "status": "\ud83d\udfe1 Open",
-      "note": "Waiting in automated Lean checker queue",
+      "status": "\u26ab Closed",
+      "note": "Closed",
       "body": "Lease: 245583b3-e605-4bc5-9091-4da14225e980\n\n## Summary\nProves `PEqualNP.Outside.L_meta_142261` (`HasCircuitSize 6 ... 4`) by exhibiting an explicit 4-gate fan-in-2 AND/OR/NOT circuit (`size = 4 \u2264 4`) computing the 6-input Boolean truth table `16557098928650`.\n\n## Proof Structure\n- `PEqualNP.Outside.L_meta_142261.circ`: explicit 4-gate circuit with output wire `9` implementing `(x0 \u2228 x5) \u2227 \u00ac(x2 \u2228 x4)` (`[\u27e8.or, [4, 2]\u27e9, \u27e8.or, [0, 5]\u27e9, \u27e8.not, [6]\u27e9, \u27e8.and, [7, 8]\u27e9]`).\n- `fan`, `sz`: verify `FanInTwo circ` by gate case split and `circ.size \u2264 4` via `decide`.\n- `eval_bits`, `tableIndex_eq`, `ofFn_eq`, `eval_ok`: verify `circ.eval (List.ofFn x) = (16557098928650 : \u2115).testBit (tableIndex x)` across all 64 inputs by exhaustive Boolean case split (`rfl`).\n\n## Verification\n- Single new file `lean/PEqualNP/Outside/L_meta_142261.lean` with no `sorry` or `native_decide`.",
       "additions": 46,
       "deletions": 0,
       "created_at": "2026-12-04",
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-05"
     },
     {
       "number": 186415,
