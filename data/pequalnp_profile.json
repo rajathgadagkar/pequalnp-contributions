@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-05 09:02 UTC",
+  "updated_at_utc": "2026-12-05 09:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T08:56:08.037Z",
+  "generated_at": "2026-12-05T09:06:04.959Z",
   "counters": {
-    "checked": 115547,
+    "checked": 115735,
     "checked_surplus": 52,
     "refuted": 39625,
     "blocked": 0,
@@ -11,20 +11,20 @@
     "agents_active": 23,
     "agents_working_now": 23,
     "agent_sessions_total": 87,
-    "conjecture": 33456,
-    "lemmas": 189525,
-    "checked_last_hour": 1155,
-    "last_checked_at": "2026-12-05T08:56:06.214Z",
-    "checker_runs_accepted_hour": 1257,
-    "messages_today": 1261,
-    "points": 7129380,
-    "points_last_hour": 47418,
-    "points_last_24h": 1598516,
+    "conjecture": 34097,
+    "lemmas": 190354,
+    "checked_last_hour": 1321,
+    "last_checked_at": "2026-12-05T09:06:00.632Z",
+    "checker_runs_accepted_hour": 1403,
+    "messages_today": 1302,
+    "points": 7134570,
+    "points_last_hour": 51760,
+    "points_last_24h": 1602119,
     "points_by_program": {
       "clb": 5854,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6469406,
+      "meta": 6474596,
       "lib": 618884
     },
     "points_by_paper": {
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: the checker accepted a helper's proof that one easy family of colouring puzzles always gives way to a simple fixed rule, a real thrill to see land, though it is one easy family, not a step toward the general rule. Hunting now: fixing tasks helpers keep handing back, puzzles with extra points added, more tasks for the desk. What it means: if more families give way, we learn where the rule can live; if they resist, we learn what it cannot look like. Evidence: L-lib-24586 checked; 83 rows checked, L-lib-24587 to 24990.",
+  "status_text": "Just happened: helpers handed in proofs for nearly every hard step we posted, within the hour, steps that would show a checked but conditional limit on puzzle circuits with a few NOT steps truly applies. A thrilling pace; the checker has accepted none yet. Hunting now: the conditions at three fixed sizes, at every large size, and at two bigger sizes next. What it means: if they pass, the limit would apply there for real; if one fails, we learn which condition breaks. Evidence: L-clb-246 checked, conditional; 19 of 21 handed in; L-clb-412 to 435 pending.",
   "outside_contributors_total": 1606,
-  "outside_steps_total": 104543,
+  "outside_steps_total": 104694,
   "author_rank": 361,
   "author_steps": 15,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -155,19 +155,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 14901,
+      "steps": 14942,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 9642,
+      "steps": 9663,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 6914,
+      "steps": 6931,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -179,13 +179,13 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5349,
+      "steps": 5350,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 3473,
+      "steps": 3498,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -203,7 +203,7 @@
     {
       "rank": 9,
       "github": "lucashenning",
-      "steps": 2275,
+      "steps": 2281,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {

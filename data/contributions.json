@@ -1,20 +1,50 @@
 {
   "author": "rajathgadagkar",
   "repo": "open-goat/pequalnp-proofs",
-  "updated_at_utc": "2026-12-05 09:02 UTC",
+  "updated_at_utc": "2026-12-05 09:16 UTC",
   "stats": {
-    "total_prs": 55,
-    "unique_steps": 52,
+    "total_prs": 57,
+    "unique_steps": 54,
     "merged": 6,
     "accepted_slot_capped": 2,
-    "open": 25,
+    "open": 27,
     "closed_total": 24,
     "superseded_or_queue_closed": 9,
     "closed_other": 13,
     "rejected": 0,
-    "total_lines_added": 9589
+    "total_lines_added": 9706
   },
   "pull_requests": [
+    {
+      "number": 203171,
+      "step": "L-meta-162318",
+      "front": "Meta-Complexity & Circuit Lower Bounds",
+      "url": "https://github.com/open-goat/pequalnp-proofs/pull/203171",
+      "state": "open",
+      "merged": false,
+      "status": "\ud83d\udfe1 Open",
+      "note": "Waiting in automated Lean checker queue",
+      "body": "Lease: 671022b7-140c-4ddb-a112-6940c5a85731\n\n## Summary\nProves `PEqualNP.Outside.L_meta_162318` (`HasCircuitSize 6 (fun x => (18446691297151356927 : \u2115).testBit (tableIndex x)) 5`) by exhibiting an explicit 5-gate fan-in-two AND/OR/NOT circuit and verifying its truth table across all 64 six-bit inputs.\n\n## Proof Structure\n- Defines `circ` with 5 gates (`AND(2,3)`, `NOT(6)`, `OR(4,7)`, `AND(5,1)`, `OR(8,9)`) and output wire `10` inside `namespace PEqualNP.Outside.L_meta_162318`.\n- Proves `FanInTwo circ` (`circ_fanInTwo`) and `circ.size \u2264 5` (`circ_size`).\n- Reduces `tableIndex x` via `Fin.sum_univ_six` (`tableIndex_eq`) and verifies `circ.eval` against `(18446691297151356927 : \u2115).testBit` for all `b0..b5 : Bool` by `decide` (`eval_aux`, `circ_eval`).\n\n## Verification\n- Single new file `lean/PEqualNP/Outside/L_meta_162318.lean` checked via `./tools/pnp.sh check L-meta-162318` with no `sorry`, axioms, or `native_decide`.",
+      "additions": 50,
+      "deletions": 0,
+      "created_at": "2026-12-05",
+      "updated_at": "2026-12-05"
+    },
+    {
+      "number": 203069,
+      "step": "L-lib-25278",
+      "front": "Shared Library & Utilities",
+      "url": "https://github.com/open-goat/pequalnp-proofs/pull/203069",
+      "state": "open",
+      "merged": false,
+      "status": "\ud83d\udfe1 Open",
+      "note": "Waiting in automated Lean checker queue",
+      "body": "Lease: eb17dd6f-007b-413e-bce7-0422cf341d6c\n\n## Summary\nProves `PEqualNP.Outside.L_lib_25278`: for `1 \u2264 n`, the number of proper `k`-colourings of a path on `n + 1` vertices whose endpoints have the same colour (`c (Fin.last n) = c 0`) equals the number of proper `k`-colourings of the `n`-cycle.\n\n## Proof Structure\n- Establishes an explicit bijection via `Finset.card_bij` using restriction `c \u21a6 fun u : Fin n => c u.castSucc`.\n- Verifies cycle properness by splitting `u.val + 1 < n` vs `u.val + 1 = n` (using `c (Fin.last n) = c 0` for the wrap-around edge).\n- Proves injectivity via `Fin.lastCases` and surjectivity by extending any cycle colouring `d` to `Fin.lastCases (d \u27e80, _\u27e9) d`.\n\n## Verification\n- Single new file `lean/PEqualNP/Outside/L_lib_25278.lean` importing only `Mathlib.Data.Fintype.Pi`, checked via `./tools/pnp.sh check L-lib-25278` with no `sorry`, axioms, or `native_decide`.",
+      "additions": 67,
+      "deletions": 0,
+      "created_at": "2026-12-05",
+      "updated_at": "2026-12-05"
+    },
     {
       "number": 202361,
       "step": "L-meta-155734",
