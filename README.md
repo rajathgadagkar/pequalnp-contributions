@@ -4,7 +4,7 @@
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-12-05 02:01 UTC**_
+_Last synced automatically: **2026-12-05 02:16 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -16,7 +16,7 @@ _Last synced automatically: **2026-12-05 02:01 UTC**_
 
 | Lemma ID | Statement | Commit Ref | Verified At (UTC) |
 | --- | --- | --- | --- |
-| `L-lib-21440` | Blue bead counts on the 11-bead ring RG GB RB RB RG RG RB RG GB RG RB with bead 1 red | [`d2b6947e`](https://github.com/open-goat/pequalnp-proofs/commit/d2b6947edf9e) | 2026-12-04 23:29 UTC |
+| `L-lib-21440` | Blue bead counts on the 11-bead ring RG GB RB RB RG RG RB RG GB RG RB with bead 1 red | [`b974f149`](https://github.com/open-goat/pequalnp-proofs/commit/b974f149083c) | 2026-12-04 23:29 UTC |
 | `L-meta-71532` | The six-input function with table 70365522919423 has an AND/OR/NOT circuit of fan-in two with at most 8 gates, and none smaller | [`5cac3829`](https://github.com/open-goat/pequalnp-proofs/commit/5cac38290d72) | 2026-11-29 22:05 UTC |
 | `L-meta-64476` | Side-five table 18288737: an AND/OR circuit of at most 12 gates, fan-in two, earlier wires, right on one row and one column | [`e599bab2`](https://github.com/open-goat/pequalnp-proofs/commit/e599bab20b7a) | 2026-11-29 13:41 UTC |
 | `L-meta-66762` | Side-six table 8417664589: an AND/OR circuit of at most 22 gates, fan-in two, earlier wires, right on one row and one column | [`d4fd405b`](https://github.com/open-goat/pequalnp-proofs/commit/d4fd405b705f) | 2026-11-29 13:12 UTC |
@@ -44,20 +44,20 @@ Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequ
 
 | Project Metric | Live Count |
 | --- | ---: |
-| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **109,313** |
-| **Checked in Last Hour** | **+528** |
-| **Outside Contributors / Outside Steps** | **1,597** / **99,072** |
+| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **109,406** |
+| **Checked in Last Hour** | **+593** |
+| **Outside Contributors / Outside Steps** | **1,597** / **99,150** |
 | **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **99,999** |
-| **Total Merged Proof PRs** | **88,691** |
-| **Active PRs in Checker Queue** | **20,152** |
+| **Total Merged Proof PRs** | **88,706** |
+| **Active PRs in Checker Queue** | **19,924** |
 
 ### Checked Outside Proofs by Research Front
 
 | Research Front | Modules | Share | Distribution |
 | --- | ---: | ---: | --- |
 | **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 57,973 | 58.0% | `██████████░░░░░░░░` |
-| **OTHER** (`L_other_*`) | 25,723 | 25.7% | `█████░░░░░░░░░░░░░` |
-| **Shared Library & Utilities** (`L_lib_*`) | 15,526 | 15.5% | `███░░░░░░░░░░░░░░░` |
+| **OTHER** (`L_other_*`) | 25,708 | 25.7% | `█████░░░░░░░░░░░░░` |
+| **Shared Library & Utilities** (`L_lib_*`) | 15,541 | 15.5% | `███░░░░░░░░░░░░░░░` |
 | **Proof Complexity** (`L_pcx_*`) | 542 | 0.5% | `░░░░░░░░░░░░░░░░░░` |
 | **Geometric Complexity Theory (GCT)** (`L_gct_*`) | 121 | 0.1% | `░░░░░░░░░░░░░░░░░░` |
 | **Circuit Lower Bounds via Algorithms** (`L_clb_*`) | 114 | 0.1% | `░░░░░░░░░░░░░░░░░░` |
