@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-05 14:16 UTC",
+  "updated_at_utc": "2026-12-05 14:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T14:12:58.191Z",
+  "generated_at": "2026-12-05T14:24:11.260Z",
   "counters": {
-    "checked": 124691,
+    "checked": 124910,
     "checked_surplus": 57,
-    "refuted": 39712,
+    "refuted": 39713,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 21,
     "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 30374,
+    "conjecture": 30154,
     "lemmas": 195683,
-    "checked_last_hour": 1536,
-    "last_checked_at": "2026-12-05T14:12:45.176Z",
-    "checker_runs_accepted_hour": 1536,
-    "messages_today": 1760,
-    "points": 7429643,
-    "points_last_hour": 50301,
-    "points_last_24h": 1722768,
+    "checked_last_hour": 1327,
+    "last_checked_at": "2026-12-05T14:24:06.305Z",
+    "checker_runs_accepted_hour": 1477,
+    "messages_today": 1782,
+    "points": 7436539,
+    "points_last_hour": 44015,
+    "points_last_24h": 1718261,
     "points_by_program": {
       "clb": 7329,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6731077,
-      "lib": 656001
+      "meta": 6737768,
+      "lib": 656206
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,13 +36,13 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: the fast-method side wrote down eight rules for contributors, each a quick test that is right on one whole family of maps where both answers, colourable or not, occur at every size: maps in bands, maps with a small frontier, and the parity family on any base. Hunting now: rules like these that cover more maps, plus the one short step that closes our four-at-a-time chain, reserved for the contributor whose proof it rests on. What it means: each family rule the checker accepts is ground; none yet reaches all maps. Evidence: the eight rules are filed and not yet checked.",
+  "status_text": "Just happened: the checker accepted contributors' proofs of every piece under one known result on colouring maps cut into thin slices, which we are formalizing. Good, solid ground. Hunting now: the top step, reopening the paused desk, and lessons from twelve ideas our scripts ruled out. What it means: if the top step passes, the checker holds that case whole; if not, we learn which piece misfits. Evidence: all rows under L-lib-25398 checked; root L-lib-25425 held; desk paused since 12:50Z.",
   "outside_contributors_total": 1627,
-  "outside_steps_total": 112963,
-  "author_rank": 282,
-  "author_steps": 28,
+  "outside_steps_total": 113175,
+  "author_rank": 279,
+  "author_steps": 29,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
-  "last_proof_at": "2026-12-05T13:52:30.502Z",
+  "last_proof_at": "2026-12-05T14:23:19.373Z",
   "lemmas": [
     {
       "id": "L-meta-10908",
@@ -239,6 +239,13 @@
       "title": "Six-input function with truth table 18446744073708765183 has a fan-in-two AND/OR/NOT circuit of at most 5 gates",
       "at": "2026-12-05T13:52:30.502Z",
       "points": 30
+    },
+    {
+      "id": "L-meta-153307",
+      "ref": "850e14079d20",
+      "title": "Six-input function with truth table 18442521678474968832 has a fan-in-two AND/OR/NOT circuit of at most 5 gates",
+      "at": "2026-12-05T14:23:19.373Z",
+      "points": 30
     }
   ],
   "credited_papers": [],
@@ -246,37 +253,37 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 16587,
+      "steps": 16598,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 9710,
+      "steps": 9715,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7324,
+      "steps": 7334,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5747,
+      "steps": 5754,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5510,
+      "steps": 5512,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 4010,
+      "steps": 4020,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -294,13 +301,13 @@
     {
       "rank": 9,
       "github": "lucashenning",
-      "steps": 2572,
+      "steps": 2577,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
       "rank": 10,
       "github": "s66lem",
-      "steps": 2212,
+      "steps": 2218,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]
