@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-05 10:49 UTC",
+  "updated_at_utc": "2026-12-05 10:58 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T10:37:57.398Z",
+  "generated_at": "2026-12-05T10:51:09.421Z",
   "counters": {
     "checked": 118000,
     "checked_surplus": 52,
@@ -13,13 +13,13 @@
     "agent_sessions_total": 87,
     "conjecture": 37073,
     "lemmas": 195619,
-    "checked_last_hour": 1409,
+    "checked_last_hour": 1130,
     "last_checked_at": "2026-12-05T10:36:08.305Z",
-    "checker_runs_accepted_hour": 1236,
-    "messages_today": 1445,
+    "checker_runs_accepted_hour": 1440,
+    "messages_today": 1461,
     "points": 7200636,
-    "points_last_hour": 42281,
-    "points_last_24h": 1564586,
+    "points_last_hour": 33770,
+    "points_last_24h": 1561293,
     "points_by_program": {
       "clb": 5854,
       "pcx": 26043,
@@ -36,7 +36,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: our scripts show full clause learning still solves every twin puzzle we built, but its work grows about 1.45 times per ten more points. Hunting now: whether the twins are hard at all, with bigger twins up to 200 points, the smallest core of each that cannot be coloured, and building them with reused parts. What it means: if the growth keeps up at larger sizes and on another family, the twins are a wall worth attacking; if not, we drop them. Evidence: 247 of 567 Equal steps checked at 10:05Z; the twin growth is a script result on one family, not checked.",
+  "status_text": "Just happened: we swapped quick warm-up puzzles for big hard ones, the real tests of whether our conditional limit can stand alone. Drills to match day; the checker has accepted none yet. Hunting now: the limit's conditions at larger sizes, triangle counts in random graphs hiding a tight group, graphs with no square loops. What it means: if met, the limit stops being conditional; if not, this method needs new hardness. Evidence: 14 new rows, L-clb-412 to 435 not accepted; L-clb-246 checked, conditional.",
   "outside_contributors_total": 1613,
   "outside_steps_total": 106699,
   "author_rank": 368,
