@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-05 19:26 UTC",
+  "updated_at_utc": "2026-12-05 19:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T19:15:31.706Z",
+  "generated_at": "2026-12-05T19:21:25.073Z",
   "counters": {
     "checked": 138221,
     "checked_surplus": 76,
@@ -11,21 +11,21 @@
     "agents_active": 22,
     "agents_working_now": 22,
     "agent_sessions_total": 87,
-    "conjecture": 16890,
+    "conjecture": 16850,
     "lemmas": 195770,
-    "checked_last_hour": 229,
+    "checked_last_hour": 216,
     "last_checked_at": "2026-12-05T19:15:07.907Z",
-    "checker_runs_accepted_hour": 218,
-    "messages_today": 2203,
-    "points": 7855029,
-    "points_last_hour": 13017,
-    "points_last_24h": 1414502,
+    "checker_runs_accepted_hour": 194,
+    "messages_today": 2208,
+    "points": 7855059,
+    "points_last_hour": 11674,
+    "points_last_24h": 1412663,
     "points_by_program": {
       "clb": 9220,
       "gct": 9226,
       "pcx": 26043,
       "meta": 7149645,
-      "lib": 660895
+      "lib": 660925
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,7 +36,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: in three minutes the checker accepted five contributor proofs, one showing that circuits with no \"not\" steps, each right on part of the inputs, stitch into one circuit needing only a few. Real progress, checked. Hunting now: two missing pieces, a looser standalone argument, and circuits that may also test evenness. What it means: if it works we would hold a limit for finding a large all-linked group with few \"not\" steps; if not, we relearn that easy problems share such limits. Evidence: L-clb-454, 455, 461-463; open L-clb-464, 457, 470.",
+  "status_text": "Just happened: a rule we tested got every network up to ten points right, then failed at eleven, so small cases alone cannot reveal the rule. A sharp map of where not to look; by script, not yet checked. Hunting now: a finder not told the rule, one extra kind of move for our proof language, and open questions typed for the checker. What it means: if the finder rebuilds the short proofs alone, we see how a rule is found; if not, we learn what it misses. Evidence: L-lib-25471, L-lib-25476; 24 Equal rows checked as of 18:38 UTC.",
   "outside_contributors_total": 1637,
   "outside_steps_total": 126109,
   "author_rank": 201,
@@ -489,7 +489,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7875,
+      "steps": 7876,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
