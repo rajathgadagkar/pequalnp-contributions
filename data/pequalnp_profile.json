@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-05 10:33 UTC",
+  "updated_at_utc": "2026-12-05 10:49 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T10:24:58.835Z",
+  "generated_at": "2026-12-05T10:37:57.398Z",
   "counters": {
-    "checked": 117725,
+    "checked": 118000,
     "checked_surplus": 52,
-    "refuted": 39642,
+    "refuted": 39646,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 21,
     "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 37352,
+    "conjecture": 37073,
     "lemmas": 195619,
-    "checked_last_hour": 1486,
-    "last_checked_at": "2026-12-05T10:24:58.300Z",
-    "checker_runs_accepted_hour": 1434,
-    "messages_today": 1439,
-    "points": 7192700,
-    "points_last_hour": 44388,
-    "points_last_24h": 1559144,
+    "checked_last_hour": 1409,
+    "last_checked_at": "2026-12-05T10:36:08.305Z",
+    "checker_runs_accepted_hour": 1236,
+    "messages_today": 1445,
+    "points": 7200636,
+    "points_last_hour": 42281,
+    "points_last_24h": 1564586,
     "points_by_program": {
       "clb": 5854,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6528291,
-      "lib": 623319
+      "meta": 6535571,
+      "lib": 623975
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: the checker accepted a contributor's proof that one six-switch on/off pattern can be wired from just six simple logic gates. A small brick, but checked, and that feels good. Hunting now: the 60-point puzzle pair written as steps to prove, and testing ideas on the hard twin puzzles. What it means: if the pair holds, rules that read four points at a time in any order are out; if it breaks, that family stays open. Evidence: L-meta-147347 checked, run 902801; 152 of 567 Equal rows checked at 09:56Z; the pair is a script result, unchecked.",
-  "outside_contributors_total": 1609,
-  "outside_steps_total": 106465,
+  "status_text": "Just happened: our scripts show full clause learning still solves every twin puzzle we built, but its work grows about 1.45 times per ten more points. Hunting now: whether the twins are hard at all, with bigger twins up to 200 points, the smallest core of each that cannot be coloured, and building them with reused parts. What it means: if the growth keeps up at larger sizes and on another family, the twins are a wall worth attacking; if not, we drop them. Evidence: 247 of 567 Equal steps checked at 10:05Z; the twin growth is a script result on one family, not checked.",
+  "outside_contributors_total": 1613,
+  "outside_steps_total": 106699,
   "author_rank": 368,
   "author_steps": 15,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -155,7 +155,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 15307,
+      "steps": 15319,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -167,7 +167,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7034,
+      "steps": 7048,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -179,13 +179,13 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5382,
+      "steps": 5399,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 3831,
+      "steps": 3839,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -203,14 +203,14 @@
     {
       "rank": 9,
       "github": "lucashenning",
-      "steps": 2339,
+      "steps": 2359,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
       "rank": 10,
-      "github": "Caliko06",
+      "github": "s66lem",
       "steps": 2064,
-      "first_proof_at": "2026-11-26T23:52:00.117Z"
+      "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]
 }

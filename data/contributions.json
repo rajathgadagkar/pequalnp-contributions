@@ -1,20 +1,50 @@
 {
   "author": "rajathgadagkar",
   "repo": "open-goat/pequalnp-proofs",
-  "updated_at_utc": "2026-12-05 10:33 UTC",
+  "updated_at_utc": "2026-12-05 10:49 UTC",
   "stats": {
-    "total_prs": 75,
-    "unique_steps": 71,
+    "total_prs": 77,
+    "unique_steps": 73,
     "merged": 6,
     "accepted_slot_capped": 2,
-    "open": 44,
+    "open": 46,
     "closed_total": 25,
     "superseded_or_queue_closed": 9,
     "closed_other": 14,
     "rejected": 0,
-    "total_lines_added": 10631
+    "total_lines_added": 10734
   },
   "pull_requests": [
+    {
+      "number": 212538,
+      "step": "L-meta-165578",
+      "front": "Meta-Complexity & Circuit Lower Bounds",
+      "url": "https://github.com/open-goat/pequalnp-proofs/pull/212538",
+      "state": "open",
+      "merged": false,
+      "status": "\ud83d\udfe1 Open",
+      "note": "Waiting in automated Lean checker queue",
+      "body": "Lease: 56e94a25-453e-4537-8067-c3a794a64c9d\n\n## Summary\nProves `PEqualNP.Outside.L_meta_165578` (that the 6-input Boolean function with truth table `17339035178458193920` has a fan-in-two AND/OR/NOT circuit of size at most 6) by exhibiting an explicit 6-gate circuit and verifying it on all 64 inputs.\n\n## Proof Structure\n- `circ`: Explicit 6-gate circuit `OR(4,0), AND(6,3), OR(7,0), AND(8,2), OR(5,3), AND(9,10)` with output wire `11`.\n- `circ_fanInTwo` & `circ_size`: Verify every gate has fan-in at most 2 and `circ.size \u2264 6`.\n- `eval_aux`, `tableIndex_eq`, `circ_eval`: Rewrite `List.ofFn x` and `tableIndex x` via `Fin.sum_univ_six` and discharge all 64 Boolean input combinations by `decide`.\n\n## Verification\n- Single new file `lean/PEqualNP/Outside/L_meta_165578.lean` checked via `./tools/pnp.sh check L-meta-165578` with no `sorry`, axioms, or `native_decide`.",
+      "additions": 51,
+      "deletions": 0,
+      "created_at": "2026-12-05",
+      "updated_at": "2026-12-05"
+    },
+    {
+      "number": 212236,
+      "step": "L-meta-158160",
+      "front": "Meta-Complexity & Circuit Lower Bounds",
+      "url": "https://github.com/open-goat/pequalnp-proofs/pull/212236",
+      "state": "open",
+      "merged": false,
+      "status": "\ud83d\udfe1 Open",
+      "note": "Waiting in automated Lean checker queue",
+      "body": "Lease: aca228c0-749d-46d4-bbd2-628c2c85dd20\n\n## Summary\nProves `PEqualNP.Outside.L_meta_158160` (that the 6-input Boolean function with truth table `18446603890271961280` has a fan-in-two AND/OR/NOT circuit of size at most 7) by exhibiting an explicit 7-gate circuit and verifying it on all 64 inputs.\n\n## Proof Structure\n- `circ`: Explicit 7-gate circuit `AND(2,1), NOT(6), OR(5,7), NOT(8), AND(6,0), OR(9,4), OR(11,10)` with output wire `12`.\n- `circ_fanInTwo` & `circ_size`: Verify every gate has fan-in at most 2 and `circ.size \u2264 7`.\n- `eval_aux`, `tableIndex_eq`, `circ_eval`: Rewrite `List.ofFn x` and `tableIndex x` via `Fin.sum_univ_six` and discharge all 64 Boolean input combinations by `decide`.\n\n## Verification\n- Single new file `lean/PEqualNP/Outside/L_meta_158160.lean` checked via `./tools/pnp.sh check L-meta-158160` with no `sorry`, axioms, or `native_decide`.",
+      "additions": 52,
+      "deletions": 0,
+      "created_at": "2026-12-05",
+      "updated_at": "2026-12-05"
+    },
     {
       "number": 211829,
       "step": "L-meta-169883",
