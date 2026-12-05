@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-05 07:16 UTC",
+  "updated_at_utc": "2026-12-05 07:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T07:11:52.001Z",
+  "generated_at": "2026-12-05T07:27:03.653Z",
   "counters": {
-    "checked": 113664,
-    "checked_surplus": 51,
-    "refuted": 39624,
+    "checked": 113885,
+    "checked_surplus": 52,
+    "refuted": 39625,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 21,
     "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 18068,
-    "lemmas": 172250,
-    "checked_last_hour": 996,
-    "last_checked_at": "2026-12-05T07:11:51.823Z",
-    "checker_runs_accepted_hour": 967,
-    "messages_today": 1009,
-    "points": 7059813,
-    "points_last_hour": 30518,
-    "points_last_24h": 1719227,
+    "conjecture": 18953,
+    "lemmas": 173358,
+    "checked_last_hour": 1008,
+    "last_checked_at": "2026-12-05T07:26:59.497Z",
+    "checker_runs_accepted_hour": 980,
+    "messages_today": 1051,
+    "points": 7066063,
+    "points_last_hour": 29767,
+    "points_last_24h": 1688319,
     "points_by_program": {
       "clb": 5854,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6405950,
-      "lib": 612773
+      "meta": 6408939,
+      "lib": 616034
     },
     "points_by_paper": {
       "note-3": 69,
@@ -34,12 +34,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.02,
-    "points_unpriced": 24224
+    "points_unpriced": 24221
   },
-  "status_text": "Just happened: helpers are finishing our every-size steps within the hour; none has landed with the checker yet. On paper, three ideas died: one target was the question restated, a ladder of easy cases stops a rung up, and a search trick was old weak tools renamed. No fast method found. Hunting now: puzzles of plain sums hidden inside coloring, counting and chance, a map of dead ends. What it means: a hit shows where the rule hides; a miss crosses off a door. Evidence: L-lib-24548 to 24724 on desk; L-lib-3451 checked; 32 of 193 leases handed in.",
-  "outside_contributors_total": 1602,
-  "outside_steps_total": 102877,
-  "author_rank": 368,
+  "status_text": "Just happened: the checker accepted a row: one fixed short rule settles three-colouring at every size, for graphs whose points line up so linked points sit close. A real lift, though more hand-ins wait unlanded. Hunting now: what lining points up buys, rule by rule; a deduction rule that may reuse and merge steps. What it means: if these hold, we learn how far a fixed rule reaches; if they fail, we learn what it cannot look like. No fast method found. Evidence: L-lib-24595 checked, run 848473, 160 rules, gap 3; 8 files wait.",
+  "outside_contributors_total": 1605,
+  "outside_steps_total": 103063,
+  "author_rank": 373,
   "author_steps": 14,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-12-05T07:08:25.701Z",
@@ -148,31 +148,31 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 14864,
+      "steps": 14869,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 9216,
+      "steps": 9226,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 6766,
+      "steps": 6769,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5665,
+      "steps": 5667,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5327,
+      "steps": 5331,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -196,7 +196,7 @@
     {
       "rank": 9,
       "github": "lucashenning",
-      "steps": 2199,
+      "steps": 2202,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
