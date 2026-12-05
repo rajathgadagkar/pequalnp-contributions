@@ -1,16 +1,16 @@
 {
   "author": "rajathgadagkar",
   "repo": "open-goat/pequalnp-proofs",
-  "updated_at_utc": "2026-12-05 06:01 UTC",
+  "updated_at_utc": "2026-12-05 06:16 UTC",
   "stats": {
     "total_prs": 29,
     "unique_steps": 28,
     "merged": 6,
     "accepted_slot_capped": 2,
-    "open": 9,
-    "closed_total": 14,
+    "open": 8,
+    "closed_total": 15,
     "superseded_or_queue_closed": 9,
-    "closed_other": 3,
+    "closed_other": 4,
     "rejected": 0,
     "total_lines_added": 8290
   },
@@ -110,15 +110,15 @@
       "step": "L-meta-143322",
       "front": "Meta-Complexity & Circuit Lower Bounds",
       "url": "https://github.com/open-goat/pequalnp-proofs/pull/186700",
-      "state": "open",
+      "state": "closed",
       "merged": false,
-      "status": "\ud83d\udfe1 Open",
-      "note": "Waiting in automated Lean checker queue",
+      "status": "\u26ab Closed",
+      "note": "Closed",
       "body": "Lease: 4847a608-1b7a-4b01-a3cb-1e956936db15\n\n## Summary\nProves `PEqualNP.Outside.L_meta_143322` (`HasCircuitSize 6 ... 4`) by exhibiting an explicit 3-gate fan-in-2 AND/OR/NOT circuit (`size = 3 \u2264 4`) computing the 6-input Boolean truth table `18446744073692708606`.\n\n## Proof Structure\n- `PEqualNP.Outside.L_meta_143322.circ`: explicit 3-gate circuit with output wire `8` implementing `x0 \u2228 x1 \u2228 x2 \u2228 x5` (`[\u27e8.or, [0, 5]\u27e9, \u27e8.or, [6, 1]\u27e9, \u27e8.or, [7, 2]\u27e9]`).\n- `fan`, `sz`: verify `FanInTwo circ` by gate case split and `circ.size \u2264 4` via `decide`.\n- `eval_bits`, `tableIndex_eq`, `ofFn_eq`, `eval_ok`: verify `circ.eval (List.ofFn x) = (18446744073692708606 : \u2115).testBit (tableIndex x)` across all 64 inputs by exhaustive Boolean case split (`rfl`).\n\n## Verification\n- Single new file `lean/PEqualNP/Outside/L_meta_143322.lean` with no `sorry` or `native_decide`.",
       "additions": 46,
       "deletions": 0,
       "created_at": "2026-12-04",
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-05"
     },
     {
       "number": 186547,
