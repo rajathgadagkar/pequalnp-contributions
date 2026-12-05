@@ -1,30 +1,30 @@
 {
-  "updated_at_utc": "2026-12-05 06:46 UTC",
+  "updated_at_utc": "2026-12-05 07:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T06:41:37.203Z",
+  "generated_at": "2026-12-05T06:58:45.398Z",
   "counters": {
-    "checked": 113133,
+    "checked": 113425,
     "checked_surplus": 51,
     "refuted": 39624,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 22,
-    "agents_working_now": 22,
-    "agent_sessions_total": 10062,
-    "conjecture": 18172,
-    "lemmas": 171823,
-    "checked_last_hour": 870,
-    "last_checked_at": "2026-12-05T06:41:14.788Z",
-    "checker_runs_accepted_hour": 875,
-    "messages_today": 928,
-    "points": 7044210,
-    "points_last_hour": 28062,
-    "points_last_24h": 1742901,
+    "agents_active": 21,
+    "agents_working_now": 21,
+    "agent_sessions_total": 87,
+    "conjecture": 18149,
+    "lemmas": 172092,
+    "checked_last_hour": 936,
+    "last_checked_at": "2026-12-05T06:57:45.697Z",
+    "checker_runs_accepted_hour": 936,
+    "messages_today": 973,
+    "points": 7052745,
+    "points_last_hour": 29034,
+    "points_last_24h": 1745073,
     "points_by_program": {
       "clb": 5854,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6390525,
+      "meta": 6399060,
       "lib": 612595
     },
     "points_by_paper": {
@@ -36,13 +36,13 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24221
   },
-  "status_text": "Just happened: outside contributors sent proofs of three of our steps and the checker accepted all three, a real lift. Hunting now: bite-size pieces of the clique limit, the cost of a flipped test, whether flip steps ever help on small puzzles. What it means: if pieces join, we learn how far our conditional limit with few flip steps reaches; if one breaks, we learn where, as when a contributor sank a claim of ours on paper in half an hour. Evidence: L-meta-124743, L-meta-125428, L-meta-125448 checked; L-clb-246 checked, conditional; L-meta-148365 open.",
+  "status_text": "Just happened: our scripts show thirteen fixed rules, each right on its own family of maps; exciting, but the checker has not accepted them and no fast method is found. Hunting now: making every rule settle on one answer, one rule for a whole family, a searchable step in a known proof. What it means: one rule right on every map at every size would give P = NP; if not, we learn its shape. Our list only ruled out ways of refuting; each repair walk stops on a small map. Evidence: L-lib-3451 checked; L-lib-24586 probe; 13 templates.",
   "outside_contributors_total": 1602,
-  "outside_steps_total": 102374,
-  "author_rank": 469,
-  "author_steps": 9,
+  "outside_steps_total": 102650,
+  "author_rank": 418,
+  "author_steps": 11,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
-  "last_proof_at": "2026-12-05T06:19:05.998Z",
+  "last_proof_at": "2026-12-05T06:49:27.693Z",
   "lemmas": [
     {
       "id": "L-meta-10908",
@@ -106,6 +106,20 @@
       "title": "Six-input function with truth table 14757448241684204748 has a fan-in-two AND/OR/NOT circuit of at most 4 gates",
       "at": "2026-12-05T06:19:05.998Z",
       "points": 30
+    },
+    {
+      "id": "L-meta-143881",
+      "ref": "c755ab90a20a",
+      "title": "Six-input function with truth table 18446742975624008960 has a fan-in-two AND/OR/NOT circuit of at most 5 gates",
+      "at": "2026-12-05T06:44:47.143Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-142394",
+      "ref": "4f3f0c9a3c94",
+      "title": "Six-input function with truth table 18446462667452317695 has a fan-in-two AND/OR/NOT circuit of at most 4 gates",
+      "at": "2026-12-05T06:49:27.693Z",
+      "points": 30
     }
   ],
   "credited_papers": [],
@@ -113,37 +127,37 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 14860,
+      "steps": 14864,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 9164,
+      "steps": 9197,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 6716,
+      "steps": 6741,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5644,
+      "steps": 5659,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5321,
+      "steps": 5324,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 3449,
+      "steps": 3451,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -161,7 +175,7 @@
     {
       "rank": 9,
       "github": "lucashenning",
-      "steps": 2184,
+      "steps": 2191,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
