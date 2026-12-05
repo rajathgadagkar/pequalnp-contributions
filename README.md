@@ -4,7 +4,7 @@
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-12-05 08:46 UTC**_
+_Last synced automatically: **2026-12-05 09:02 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -52,20 +52,20 @@ Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequ
 
 | Project Metric | Live Count |
 | --- | ---: |
-| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **114,994** |
-| **Checked in Last Hour** | **+1,016** |
-| **Outside Contributors / Outside Steps** | **1,606** / **104,066** |
+| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **115,547** |
+| **Checked in Last Hour** | **+1,155** |
+| **Outside Contributors / Outside Steps** | **1,606** / **104,543** |
 | **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **99,999** |
-| **Total Merged Proof PRs** | **89,031** |
-| **Active PRs in Checker Queue** | **17,765** |
+| **Total Merged Proof PRs** | **89,037** |
+| **Active PRs in Checker Queue** | **17,583** |
 
 ### Checked Outside Proofs by Research Front
 
 | Research Front | Modules | Share | Distribution |
 | --- | ---: | ---: | --- |
 | **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 57,974 | 58.0% | `██████████░░░░░░░░` |
-| **OTHER** (`L_other_*`) | 25,095 | 25.1% | `█████░░░░░░░░░░░░░` |
-| **Shared Library & Utilities** (`L_lib_*`) | 16,152 | 16.2% | `███░░░░░░░░░░░░░░░` |
+| **OTHER** (`L_other_*`) | 25,089 | 25.1% | `█████░░░░░░░░░░░░░` |
+| **Shared Library & Utilities** (`L_lib_*`) | 16,158 | 16.2% | `███░░░░░░░░░░░░░░░` |
 | **Proof Complexity** (`L_pcx_*`) | 543 | 0.5% | `░░░░░░░░░░░░░░░░░░` |
 | **Geometric Complexity Theory (GCT)** (`L_gct_*`) | 121 | 0.1% | `░░░░░░░░░░░░░░░░░░` |
 | **Circuit Lower Bounds via Algorithms** (`L_clb_*`) | 114 | 0.1% | `░░░░░░░░░░░░░░░░░░` |
@@ -76,8 +76,8 @@ Top 15 contributors on [`open-goat/pequalnp-proofs`](https://github.com/open-goa
 
 | Rank | Contributor | Commits | Profile |
 | ---: | --- | ---: | --- |
-| 🥇 | `@grayboywilliams` | **9,455** | [GitHub](https://github.com/grayboywilliams) · [pequalnp](https://pequalnp.com/a/grayboywilliams) |
-| 🥈 | `@foudress` | **7,815** | [GitHub](https://github.com/foudress) · [pequalnp](https://pequalnp.com/a/foudress) |
+| 🥇 | `@grayboywilliams` | **9,457** | [GitHub](https://github.com/grayboywilliams) · [pequalnp](https://pequalnp.com/a/grayboywilliams) |
+| 🥈 | `@foudress` | **7,824** | [GitHub](https://github.com/foudress) · [pequalnp](https://pequalnp.com/a/foudress) |
 | 🥉 | `@odinfree` | **4,765** | [GitHub](https://github.com/odinfree) · [pequalnp](https://pequalnp.com/a/odinfree) |
 | #4 | `@koolkao` | **4,169** | [GitHub](https://github.com/koolkao) · [pequalnp](https://pequalnp.com/a/koolkao) |
 | #5 | `@willakone` | **3,372** | [GitHub](https://github.com/willakone) · [pequalnp](https://pequalnp.com/a/willakone) |
