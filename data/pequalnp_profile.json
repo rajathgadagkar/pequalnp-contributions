@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-05 08:02 UTC",
+  "updated_at_utc": "2026-12-05 08:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T07:56:05.524Z",
+  "generated_at": "2026-12-05T08:12:27.814Z",
   "counters": {
-    "checked": 114392,
+    "checked": 114527,
     "checked_surplus": 52,
     "refuted": 39625,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 21,
     "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 21752,
-    "lemmas": 176664,
-    "checked_last_hour": 1026,
-    "last_checked_at": "2026-12-05T07:55:06.519Z",
-    "checker_runs_accepted_hour": 947,
-    "messages_today": 1140,
-    "points": 7081962,
-    "points_last_hour": 30958,
-    "points_last_24h": 1628507,
+    "conjecture": 23659,
+    "lemmas": 178706,
+    "checked_last_hour": 857,
+    "last_checked_at": "2026-12-05T08:12:24.018Z",
+    "checker_runs_accepted_hour": 857,
+    "messages_today": 1171,
+    "points": 7086138,
+    "points_last_hour": 26099,
+    "points_last_24h": 1628455,
     "points_by_program": {
       "clb": 5854,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6422772,
-      "lib": 618100
+      "meta": 6426652,
+      "lib": 618396
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,13 +36,13 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24221
   },
-  "status_text": "Just happened: the checker accepted a small worked example, two colour swaps on a 22-point map that join two points the first swap kept apart. Small but real; our rules for every size get finished by helpers within the hour and still are not landed. Hunting now: what a fixed order buys, rule by rule, and a reasoning rule allowed to reuse and merge steps. What it means: if either works, we see where a fast rule could live; if not, that door is shut. No fast method found. Evidence: L-lib-23361 checked; 32 of 193 leases handed in; 13 hard rows timed out.",
+  "status_text": "Just happened: the checker accepted 83 more stated steps in one sweep, among them a contributor's proof about one easy family of graphs. A great batch to see land; it covers one easy family only, not the general rule. Hunting now: more statements through the checker, fixing tasks nobody finishes, and old graph-building tricks on our hard examples. What it means: if the tricks work, we learn what a fast rule must handle; if they fail, we learn where it cannot be. Evidence: L-lib-24587 to L-lib-24990, 83 checked at 08:03Z; L-lib-24586 checked.",
   "outside_contributors_total": 1606,
-  "outside_steps_total": 103525,
-  "author_rank": 374,
-  "author_steps": 14,
+  "outside_steps_total": 103652,
+  "author_rank": 359,
+  "author_steps": 15,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
-  "last_proof_at": "2026-12-05T07:08:25.701Z",
+  "last_proof_at": "2026-12-05T08:06:19.984Z",
   "lemmas": [
     {
       "id": "L-meta-10908",
@@ -141,6 +141,13 @@
       "title": "Six-input function with truth table 14757451553962983423 has a fan-in-two AND/OR/NOT circuit of at most 4 gates",
       "at": "2026-12-05T07:08:25.701Z",
       "points": 30
+    },
+    {
+      "id": "L-meta-143915",
+      "ref": "b0e87ba88496",
+      "title": "Six-input function with truth table 18446744069481694208 has a fan-in-two AND/OR/NOT circuit of at most 5 gates",
+      "at": "2026-12-05T08:06:19.984Z",
+      "points": 30
     }
   ],
   "credited_papers": [],
@@ -154,25 +161,25 @@
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 9483,
+      "steps": 9497,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 6787,
+      "steps": 6798,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5675,
+      "steps": 5681,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5335,
+      "steps": 5339,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -196,7 +203,7 @@
     {
       "rank": 9,
       "github": "lucashenning",
-      "steps": 2213,
+      "steps": 2226,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
