@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-05 07:31 UTC",
+  "updated_at_utc": "2026-12-05 07:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T07:27:03.653Z",
+  "generated_at": "2026-12-05T07:41:42.912Z",
   "counters": {
-    "checked": 113885,
+    "checked": 114041,
     "checked_surplus": 52,
     "refuted": 39625,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 21,
     "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 18953,
-    "lemmas": 173358,
-    "checked_last_hour": 1008,
-    "last_checked_at": "2026-12-05T07:26:59.497Z",
-    "checker_runs_accepted_hour": 980,
-    "messages_today": 1051,
-    "points": 7066063,
-    "points_last_hour": 29767,
-    "points_last_24h": 1688319,
+    "conjecture": 19998,
+    "lemmas": 174559,
+    "checked_last_hour": 907,
+    "last_checked_at": "2026-12-05T07:41:42.338Z",
+    "checker_runs_accepted_hour": 970,
+    "messages_today": 1111,
+    "points": 7070654,
+    "points_last_hour": 26381,
+    "points_last_24h": 1660014,
     "points_by_program": {
       "clb": 5854,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6408939,
-      "lib": 616034
+      "meta": 6412264,
+      "lib": 617300
     },
     "points_by_paper": {
       "note-3": 69,
@@ -34,11 +34,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.02,
-    "points_unpriced": 24221
+    "points_unpriced": 24224
   },
-  "status_text": "Just happened: the checker accepted a row: one fixed short rule settles three-colouring at every size, for graphs whose points line up so linked points sit close. A real lift, though more hand-ins wait unlanded. Hunting now: what lining points up buys, rule by rule; a deduction rule that may reuse and merge steps. What it means: if these hold, we learn how far a fixed rule reaches; if they fail, we learn what it cannot look like. No fast method found. Evidence: L-lib-24595 checked, run 848473, 160 rules, gap 3; 8 files wait.",
+  "status_text": "Just happened: helpers tripled their pace in one hour, handing in steps meant to show that a checked, conditional limit on circuits with a few NOT steps really applies. Thrilling, but the checker has accepted none yet. Hunting now: the number conditions at a few fixed sizes, then at every large size, plus steps at bigger sizes. What it means: if they hold, that limit applies for real; if not, we learn which condition breaks. Many NOT steps stay out of reach. Evidence: L-clb-246 checked, conditional; L-clb-412 to 435 not accepted; 22 in, 48 back.",
   "outside_contributors_total": 1605,
-  "outside_steps_total": 103063,
+  "outside_steps_total": 103202,
   "author_rank": 373,
   "author_steps": 14,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -148,37 +148,37 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 14869,
+      "steps": 14875,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 9226,
+      "steps": 9237,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 6769,
+      "steps": 6778,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5667,
+      "steps": 5672,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5331,
+      "steps": 5333,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 3451,
+      "steps": 3453,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -196,7 +196,7 @@
     {
       "rank": 9,
       "github": "lucashenning",
-      "steps": 2202,
+      "steps": 2207,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
