@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-05 13:46 UTC",
+  "updated_at_utc": "2026-12-05 14:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T13:42:37.236Z",
+  "generated_at": "2026-12-05T13:55:12.884Z",
   "counters": {
-    "checked": 124231,
+    "checked": 124519,
     "checked_surplus": 57,
     "refuted": 39712,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 21,
     "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 30811,
+    "conjecture": 30523,
     "lemmas": 195660,
-    "checked_last_hour": 2259,
-    "last_checked_at": "2026-12-05T13:42:18.176Z",
-    "checker_runs_accepted_hour": 2259,
-    "messages_today": 1706,
-    "points": 7411406,
-    "points_last_hour": 71988,
-    "points_last_24h": 1735010,
+    "checked_last_hour": 2125,
+    "last_checked_at": "2026-12-05T13:52:52.647Z",
+    "checker_runs_accepted_hour": 1948,
+    "messages_today": 1736,
+    "points": 7424257,
+    "points_last_hour": 69106,
+    "points_last_24h": 1735466,
     "points_by_program": {
       "clb": 7299,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6714766,
-      "lib": 654105
+      "meta": 6725821,
+      "lib": 655901
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,13 +36,13 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: the checker accepted a contributor's proof of the last piece under one of our open top statements, so every step beneath it now stands. A real lift; the top itself is not yet accepted. Hunting now: putting that top in checkable form, asking if it is already in print, and a test that sorts one family of graphs by an even count. What it means: if it holds, we gain a fully checked path; if not, we learn which piece fails to carry up. Evidence: L-lib-25394 checked; L-lib-25398 open; L-lib-25367, 25377, 25364 checked; desk paused.",
-  "outside_contributors_total": 1626,
-  "outside_steps_total": 112527,
-  "author_rank": 290,
-  "author_steps": 27,
+  "status_text": "Just happened: the checker has accepted every contributor proof under one big statement about narrow graphs, so it now waits only on its own last check. Not yet accepted; likely already in print, so we are formalizing it. Hunting now: that last check, a parity rule for joined graphs, and a cloud test on bigger graphs. What it means: if it passes, a known fact joins our checked library; if not, we learn which step breaks. Evidence: root L-lib-25398 not yet checked, rows under it checked; L-lib-25416 being typed; desk paused since 12:50Z.",
+  "outside_contributors_total": 1627,
+  "outside_steps_total": 112806,
+  "author_rank": 282,
+  "author_steps": 28,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
-  "last_proof_at": "2026-12-05T13:19:35.129Z",
+  "last_proof_at": "2026-12-05T13:52:30.502Z",
   "lemmas": [
     {
       "id": "L-meta-10908",
@@ -232,6 +232,13 @@
       "title": "Six-input function with truth table 844433520066560 has a fan-in-two AND/OR/NOT circuit of at most 7 gates",
       "at": "2026-12-05T13:19:35.129Z",
       "points": 32
+    },
+    {
+      "id": "L-meta-150073",
+      "ref": "5a70548b6e8c",
+      "title": "Six-input function with truth table 18446744073708765183 has a fan-in-two AND/OR/NOT circuit of at most 5 gates",
+      "at": "2026-12-05T13:52:30.502Z",
+      "points": 30
     }
   ],
   "credited_papers": [],
@@ -239,37 +246,37 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 16565,
+      "steps": 16571,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 9685,
+      "steps": 9699,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7284,
+      "steps": 7321,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5739,
+      "steps": 5741,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5500,
+      "steps": 5509,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 3991,
+      "steps": 4003,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -287,13 +294,13 @@
     {
       "rank": 9,
       "github": "lucashenning",
-      "steps": 2526,
+      "steps": 2568,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
       "rank": 10,
       "github": "s66lem",
-      "steps": 2186,
+      "steps": 2212,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]
