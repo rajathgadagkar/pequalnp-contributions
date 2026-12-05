@@ -4,7 +4,7 @@
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-12-05 20:31 UTC**_
+_Last synced automatically: **2026-12-05 20:47 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -94,7 +94,7 @@ _Last synced automatically: **2026-12-05 20:31 UTC**_
 
 ## 🌍 Overall `pequalnp.com` Project Progress
 
-Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) (`⭐ 395` stars · `🍴 5,303` forks):
+Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) (`⭐ 395` stars · `🍴 5,304` forks):
 
 | Project Metric | Live Count |
 | --- | ---: |
@@ -102,8 +102,8 @@ Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequ
 | **Checked in Last Hour** | **+6** |
 | **Outside Contributors / Outside Steps** | **1,638** / **126,118** |
 | **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **100,000** |
-| **Total Merged Proof PRs** | **89,086** |
-| **Active PRs in Checker Queue** | **4,722** |
+| **Total Merged Proof PRs** | **89,087** |
+| **Active PRs in Checker Queue** | **4,697** |
 
 ### Checked Outside Proofs by Research Front
 
@@ -120,7 +120,7 @@ Top 15 contributors on [`open-goat/pequalnp-proofs`](https://github.com/open-goa
 
 | Rank | Contributor | Commits | Profile |
 | ---: | --- | ---: | --- |
-| 🥇 | `@grayboywilliams` | **9,486** | [GitHub](https://github.com/grayboywilliams) · [pequalnp](https://pequalnp.com/a/grayboywilliams) |
+| 🥇 | `@grayboywilliams` | **9,490** | [GitHub](https://github.com/grayboywilliams) · [pequalnp](https://pequalnp.com/a/grayboywilliams) |
 | 🥈 | `@foudress` | **7,824** | [GitHub](https://github.com/foudress) · [pequalnp](https://pequalnp.com/a/foudress) |
 | 🥉 | `@odinfree` | **4,766** | [GitHub](https://github.com/odinfree) · [pequalnp](https://pequalnp.com/a/odinfree) |
 | #4 | `@koolkao` | **4,171** | [GitHub](https://github.com/koolkao) · [pequalnp](https://pequalnp.com/a/koolkao) |
