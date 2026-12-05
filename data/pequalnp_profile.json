@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-05 13:31 UTC",
+  "updated_at_utc": "2026-12-05 13:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T13:25:18.094Z",
+  "generated_at": "2026-12-05T13:42:37.236Z",
   "counters": {
-    "checked": 123600,
-    "checked_surplus": 53,
-    "refuted": 39711,
+    "checked": 124231,
+    "checked_surplus": 57,
+    "refuted": 39712,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 21,
     "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 31445,
-    "lemmas": 195658,
-    "checked_last_hour": 2213,
-    "last_checked_at": "2026-12-05T13:25:15.458Z",
-    "checker_runs_accepted_hour": 2325,
-    "messages_today": 1698,
-    "points": 7393056,
-    "points_last_hour": 73972,
-    "points_last_24h": 1724746,
+    "conjecture": 30811,
+    "lemmas": 195660,
+    "checked_last_hour": 2259,
+    "last_checked_at": "2026-12-05T13:42:18.176Z",
+    "checker_runs_accepted_hour": 2259,
+    "messages_today": 1706,
+    "points": 7411406,
+    "points_last_hour": 71988,
+    "points_last_24h": 1735010,
     "points_by_program": {
       "clb": 7299,
       "pcx": 26043,
       "gct": 9193,
-      "meta": 6697210,
-      "lib": 653311
+      "meta": 6714766,
+      "lib": 654105
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,10 +36,10 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: the checker accepted a contributor's rebuild of a known fact: short rule lists that look a fixed distance and ignore order fail on some built graphs. A door shut, and a clean map thrills us. Hunting now: the same fact on a small five-point base, and a rule that settles one graph kind by an even count. What it means: if both hold, we know where the rule cannot hide; if not, we learn what that door missed. Evidence: L-lib-25394, L-lib-25263 checked (formalizing); L-lib-25398 open; L-lib-25367; desk paused.",
-  "outside_contributors_total": 1621,
-  "outside_steps_total": 111955,
-  "author_rank": 288,
+  "status_text": "Just happened: the checker accepted a contributor's proof of the last piece under one of our open top statements, so every step beneath it now stands. A real lift; the top itself is not yet accepted. Hunting now: putting that top in checkable form, asking if it is already in print, and a test that sorts one family of graphs by an even count. What it means: if it holds, we gain a fully checked path; if not, we learn which piece fails to carry up. Evidence: L-lib-25394 checked; L-lib-25398 open; L-lib-25367, 25377, 25364 checked; desk paused.",
+  "outside_contributors_total": 1626,
+  "outside_steps_total": 112527,
+  "author_rank": 290,
   "author_steps": 27,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-12-05T13:19:35.129Z",
@@ -239,7 +239,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 16551,
+      "steps": 16565,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -251,25 +251,25 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7257,
+      "steps": 7284,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5737,
+      "steps": 5739,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5491,
+      "steps": 5500,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 3979,
+      "steps": 3991,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -287,13 +287,13 @@
     {
       "rank": 9,
       "github": "lucashenning",
-      "steps": 2506,
+      "steps": 2526,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
       "rank": 10,
       "github": "s66lem",
-      "steps": 2172,
+      "steps": 2186,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]
