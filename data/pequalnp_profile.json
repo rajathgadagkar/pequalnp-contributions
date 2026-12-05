@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-05 17:31 UTC",
+  "updated_at_utc": "2026-12-05 17:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T17:26:59.859Z",
+  "generated_at": "2026-12-05T17:40:29.433Z",
   "counters": {
-    "checked": 136082,
-    "checked_surplus": 75,
+    "checked": 136749,
+    "checked_surplus": 76,
     "refuted": 39720,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 21,
     "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 19020,
+    "conjecture": 18352,
     "lemmas": 195750,
-    "checked_last_hour": 3164,
-    "last_checked_at": "2026-12-05T17:26:47.532Z",
-    "checker_runs_accepted_hour": 3164,
-    "messages_today": 1972,
-    "points": 7779087,
-    "points_last_hour": 98026,
-    "points_last_24h": 1558660,
+    "checked_last_hour": 2877,
+    "last_checked_at": "2026-12-05T17:40:20.648Z",
+    "checker_runs_accepted_hour": 2346,
+    "messages_today": 2015,
+    "points": 7801357,
+    "points_last_hour": 91176,
+    "points_last_24h": 1565365,
     "points_by_program": {
-      "clb": 7615,
+      "clb": 7677,
       "gct": 9226,
       "pcx": 26043,
-      "meta": 7077958,
-      "lib": 658245
+      "meta": 7099846,
+      "lib": 658565
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,10 +36,10 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: the checker signed off on a small six-switch puzzle built from just six simple logic steps, one more brick in our map of small cases, and each checked brick counts. Hunting now: a steeper wall for bigger tight-knit groups, an argument that tolerates more NOT steps, and a reported proof of our ceiling. What it means: a wall that survives enough NOT steps would cover every circuit; if it cannot, easy problems hit it too and we need a new idea. Evidence: L-meta-170585 checked, at most 6 gates; L-clb-394 checked; L-clb-453, 470, 450 on paper.",
+  "status_text": "Just happened: the checker accepted a contributor's proof that circuits allowed only a few NOT steps need hugely many steps to spot a big close-knit group in a graph. A real wall, thrilling, though only for that limited kind of circuit. Hunting now: the smallest claim that would finish the job, how thin a slice of graphs is costly to imitate, and working back from a supposed small circuit. What it means: if it works, a limit could reach every circuit; if not, we learn which arguments easy problems pass too. Evidence: L-clb-394 checked; L-clb-467, 470 on paper.",
   "outside_contributors_total": 1634,
-  "outside_steps_total": 124007,
-  "author_rank": 204,
+  "outside_steps_total": 124659,
+  "author_rank": 205,
   "author_steps": 59,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-12-05T16:54:39.427Z",
@@ -463,43 +463,43 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 17549,
+      "steps": 17598,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 9861,
+      "steps": 9942,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7738,
+      "steps": 7828,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5816,
+      "steps": 5819,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5565,
+      "steps": 5568,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 4265,
+      "steps": 4269,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 7,
       "github": "lucashenning",
-      "steps": 2902,
+      "steps": 2936,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -517,7 +517,7 @@
     {
       "rank": 10,
       "github": "s66lem",
-      "steps": 2489,
+      "steps": 2502,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]
