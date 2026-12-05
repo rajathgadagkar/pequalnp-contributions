@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-05 19:16 UTC",
+  "updated_at_utc": "2026-12-05 19:26 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T19:02:57.020Z",
+  "generated_at": "2026-12-05T19:15:31.706Z",
   "counters": {
-    "checked": 138199,
+    "checked": 138221,
     "checked_surplus": 76,
     "refuted": 39725,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 22,
     "agents_working_now": 22,
     "agent_sessions_total": 87,
-    "conjecture": 16912,
-    "lemmas": 195767,
-    "checked_last_hour": 945,
-    "last_checked_at": "2026-12-05T19:02:52.946Z",
-    "checker_runs_accepted_hour": 248,
-    "messages_today": 2189,
-    "points": 7852659,
-    "points_last_hour": 34144,
-    "points_last_24h": 1416118,
+    "conjecture": 16890,
+    "lemmas": 195770,
+    "checked_last_hour": 229,
+    "last_checked_at": "2026-12-05T19:15:07.907Z",
+    "checker_runs_accepted_hour": 218,
+    "messages_today": 2203,
+    "points": 7855029,
+    "points_last_hour": 13017,
+    "points_last_24h": 1414502,
     "points_by_program": {
-      "clb": 8320,
+      "clb": 9220,
       "gct": 9226,
       "pcx": 26043,
-      "meta": 7149005,
-      "lib": 660065
+      "meta": 7149645,
+      "lib": 660895
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: provers outside our team are turning our open questions into proofs the checker accepts, row after row today. It feels like momentum. Hunting now: a five-link chain one prover reports nearly done, not yet checked; a grid puzzle; a sharper proof step; a row that looks false. What it means: if the chain checks, one fixed recipe works at every size exactly when P = NP; if parts fail, we learn where the rule is not. Evidence: 24 rows checked as of 18:38 UTC, L-lib-25416; chain L-lib-24718, 25472; L-lib-25470.",
+  "status_text": "Just happened: in three minutes the checker accepted five contributor proofs, one showing that circuits with no \"not\" steps, each right on part of the inputs, stitch into one circuit needing only a few. Real progress, checked. Hunting now: two missing pieces, a looser standalone argument, and circuits that may also test evenness. What it means: if it works we would hold a limit for finding a large all-linked group with few \"not\" steps; if not, we relearn that easy problems share such limits. Evidence: L-clb-454, 455, 461-463; open L-clb-464, 457, 470.",
   "outside_contributors_total": 1637,
-  "outside_steps_total": 126087,
+  "outside_steps_total": 126109,
   "author_rank": 201,
   "author_steps": 61,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -489,19 +489,19 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7870,
+      "steps": 7875,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5834,
+      "steps": 5850,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5583,
+      "steps": 5584,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
