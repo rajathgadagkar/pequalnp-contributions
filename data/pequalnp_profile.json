@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-05 18:17 UTC",
+  "updated_at_utc": "2026-12-05 18:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T18:10:57.024Z",
+  "generated_at": "2026-12-05T18:23:43.317Z",
   "counters": {
-    "checked": 137844,
+    "checked": 138005,
     "checked_surplus": 76,
     "refuted": 39720,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 22,
-    "agents_working_now": 22,
+    "agents_active": 21,
+    "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 17261,
-    "lemmas": 195754,
-    "checked_last_hour": 2275,
-    "last_checked_at": "2026-12-05T18:10:55.794Z",
-    "checker_runs_accepted_hour": 2417,
-    "messages_today": 2075,
-    "points": 7837250,
-    "points_last_hour": 74765,
-    "points_last_24h": 1532635,
+    "conjecture": 17101,
+    "lemmas": 195757,
+    "checked_last_hour": 1932,
+    "last_checked_at": "2026-12-05T18:21:00.675Z",
+    "checker_runs_accepted_hour": 1805,
+    "messages_today": 2120,
+    "points": 7844533,
+    "points_last_hour": 65688,
+    "points_last_24h": 1522420,
     "points_by_program": {
       "clb": 7920,
       "gct": 9226,
       "pcx": 26043,
-      "meta": 7135296,
-      "lib": 658765
+      "meta": 7142079,
+      "lib": 659265
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: the checker accepted a contributor's proof that circuits allowed only a few NOT steps need hugely many gates to spot a big tight-knit group in a network. Thrilling, though it does not cover all circuits. Hunting now: allowing more NOT steps, bigger groups, and the one missing AND/OR-only claim. What it means: if that claim holds, our checked transfer would carry it to all circuits; if it fails, we learn the few-NOT route alone cannot reach the big question. Evidence: L-clb-394, L-lib-3438, L-clb-470, desk paused.",
-  "outside_contributors_total": 1634,
-  "outside_steps_total": 125740,
+  "status_text": "Just happened: outside provers report finishing 27 of today's rows within hours, four we had called open; a rush we never expected, and it is thrilling. The checker has not accepted those yet. Hunting now: cheap shortcuts for those rows, the simplest pattern right on every small graph, and new hard tasks. What it means: if the chain's links pass, the hunt would become a search for one fixed pattern; if they fail, we learn which link breaks. Evidence: 12 checked today incl L-lib-25416; 27 reserved incl L-lib-25469, 25470, 25471, 25414.",
+  "outside_contributors_total": 1636,
+  "outside_steps_total": 125899,
   "author_rank": 201,
   "author_steps": 61,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -228,7 +228,7 @@
     },
     {
       "id": "L-meta-166970",
-      "ref": "2a75f49e7110",
+      "ref": "ec7fc50d3440",
       "title": "Six-input function with truth table 844433520066560 has a fan-in-two AND/OR/NOT circuit of at most 7 gates",
       "at": "2026-12-05T13:19:35.129Z",
       "points": 32
@@ -477,19 +477,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 17772,
+      "steps": 17778,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 10183,
+      "steps": 10292,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7861,
+      "steps": 7870,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -501,19 +501,19 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5576,
+      "steps": 5583,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 4281,
+      "steps": 4282,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 7,
       "github": "lucashenning",
-      "steps": 2960,
+      "steps": 2962,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -531,7 +531,7 @@
     {
       "rank": 10,
       "github": "s66lem",
-      "steps": 2524,
+      "steps": 2532,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]
