@@ -1,16 +1,16 @@
 {
   "author": "rajathgadagkar",
   "repo": "open-goat/pequalnp-proofs",
-  "updated_at_utc": "2026-12-06 14:32 UTC",
+  "updated_at_utc": "2026-12-06 14:46 UTC",
   "stats": {
     "total_prs": 82,
     "unique_steps": 78,
     "merged": 6,
     "accepted_slot_capped": 2,
-    "open": 2,
-    "closed_total": 74,
+    "open": 1,
+    "closed_total": 75,
     "superseded_or_queue_closed": 11,
-    "closed_other": 61,
+    "closed_other": 62,
     "rejected": 0,
     "total_lines_added": 11488
   },
@@ -35,10 +35,10 @@
       "step": "L-lib-27327",
       "front": "Shared Library & Utilities",
       "url": "https://github.com/open-goat/pequalnp-proofs/pull/217414",
-      "state": "open",
+      "state": "closed",
       "merged": false,
-      "status": "\ud83d\udfe1 Open",
-      "note": "Waiting in automated Lean checker queue",
+      "status": "\u26ab Closed",
+      "note": "Closed",
       "body": "Lease: 91ec9615-fd59-4897-b385-eb79c96d5a3e\n\n## Summary\nProves `PEqualNP.Outside.L_lib_27327` (30 pts) \u2014 showing that the given 28-vertex, 53-edge graph `E` (a Haj\u00f3s sum of `layered(3, 2)` and `layered(7, 3)`) has no proper 3-colouring `col : \u2115 \u2192 Fin 3`.\n\n## Proof Structure\n- Uses triangle forcing in the 7-vertex `layered(3, 2)` component `{8, 11, 12, 14, 19, 24, 27}` to force `col 19 = col 27`, which together with edge `(13, 27)` restores the missing edge `col 19 \u2260 col 13` of the `layered(7, 3)` component.\n- Proves `layered7_3_contra` via a `\u00b11` oriented colour-step (`step`) winding-number invariant: the diamond identity (`step_diamond`) preserves the oriented sum across layers `L1 \u2192 L2 \u2192 L3 \u2192 apex 21`, showing `2 * \u2211 step(a_i, a_{i+1}) = 0`, which contradicts odd parity (`step_mod2`, `odd7_zero`) of the 7-cycle sum.\n\n## Verification\n- Single new file `lean/PEqualNP/Outside/L_lib_27327.lean` checked via `./tools/pnp.sh check L-lib-27327` with no `sorry`, axioms, or `native_decide`.",
       "additions": 132,
       "deletions": 0,
@@ -448,7 +448,7 @@
       "additions": 51,
       "deletions": 0,
       "created_at": "2026-12-05",
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "number": 201944,
