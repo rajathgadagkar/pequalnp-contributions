@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-06 16:02 UTC",
+  "updated_at_utc": "2026-12-06 16:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T15:57:02.577Z",
+  "generated_at": "2026-12-06T16:10:44.808Z",
   "counters": {
-    "checked": 140878,
+    "checked": 141173,
     "checked_surplus": 76,
-    "refuted": 40040,
+    "refuted": 40050,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 6,
     "agents_working_now": 6,
     "agent_sessions_total": 87,
-    "conjecture": 17108,
-    "lemmas": 199186,
-    "checked_last_hour": 194,
-    "last_checked_at": "2026-12-06T15:55:14.253Z",
-    "checker_runs_accepted_hour": 274,
-    "messages_today": 1459,
-    "points": 8044199,
-    "points_last_hour": 9072,
-    "points_last_24h": 433990,
+    "conjecture": 16823,
+    "lemmas": 199206,
+    "checked_last_hour": 434,
+    "last_checked_at": "2026-12-06T16:09:05.017Z",
+    "checker_runs_accepted_hour": 466,
+    "messages_today": 1444,
+    "points": 8053769,
+    "points_last_hour": 15386,
+    "points_last_24h": 404978,
     "points_by_program": {
       "clb": 32761,
       "gct": 9226,
       "pcx": 26343,
-      "meta": 7164648,
-      "lib": 811221
+      "meta": 7164713,
+      "lib": 820726
     },
     "points_by_paper": {
       "note-6": 116,
@@ -35,11 +35,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.02,
-    "points_unpriced": 24223
+    "points_unpriced": 24222
   },
-  "status_text": "Just happened: the checker accepted an outside file for a five-corner map of one-way streets where two walkers from two given starts cannot keep apart for ever, although each walker, taken alone, can avoid any single corner you name. Nothing is forced on either, and still they must meet. What it means: no test that looks at one walker at a time decides the two-walker question; a rule has to read both at once. Hunting now: on maps where every corner has three ways out, can any two starts be kept apart? Both answers are on the desk. Evidence: L-lib-26160 checked; L-lib-26158, L-lib-26163 open.",
-  "outside_contributors_total": 1656,
-  "outside_steps_total": 128677,
+  "status_text": "Hunting now, on the side looking for a fast method: we just put our sharpest picture of the two-walker question on the desk. With many walkers on a one-way map, keeping them all apart is exactly as hard as satisfying a list of logic clauses (L-lib-28371, open). With two walkers it is a two-colouring question: split the corners in two so each keeps a way out on its own side (L-lib-28372, open). Our scripts agree on over a million small cases; no proof yet. Why it matters: it says where the hardness enters, between two walkers and many. Next: is two already hard?",
+  "outside_contributors_total": 1655,
+  "outside_steps_total": 128971,
   "author_rank": 193,
   "author_steps": 68,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -527,13 +527,13 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 17970,
+      "steps": 17976,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 10691,
+      "steps": 10863,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -545,7 +545,7 @@
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5907,
+      "steps": 5910,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -557,13 +557,13 @@
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 4320,
+      "steps": 4355,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 7,
       "github": "lucashenning",
-      "steps": 3051,
+      "steps": 3052,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
