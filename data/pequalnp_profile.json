@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-06 19:46 UTC",
+  "updated_at_utc": "2026-12-06 20:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T19:41:41.922Z",
+  "generated_at": "2026-12-06T19:56:08.546Z",
   "counters": {
-    "checked": 142614,
+    "checked": 142681,
     "checked_surplus": 81,
     "refuted": 40222,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 6,
     "agents_working_now": 6,
     "agent_sessions_total": 87,
-    "conjecture": 16561,
-    "lemmas": 200573,
-    "checked_last_hour": 401,
-    "last_checked_at": "2026-12-06T19:31:15.751Z",
-    "checker_runs_accepted_hour": 389,
-    "messages_today": 1274,
-    "points": 8139891,
-    "points_last_hour": 17024,
-    "points_last_24h": 283972,
+    "conjecture": 16497,
+    "lemmas": 200576,
+    "checked_last_hour": 420,
+    "last_checked_at": "2026-12-06T19:55:57.877Z",
+    "checker_runs_accepted_hour": 423,
+    "messages_today": 1275,
+    "points": 8145302,
+    "points_last_hour": 20061,
+    "points_last_24h": 289183,
     "points_by_program": {
       "gct": 10200,
-      "lib": 880572,
+      "lib": 885523,
       "clb": 35822,
       "pcx": 26614,
-      "meta": 7186683
+      "meta": 7187143
     },
     "points_by_paper": {
       "note-6": 116,
@@ -37,9 +37,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24227
   },
-  "status_text": "Count at this hour on the search for a map that breaks our open claim on three ways out: 551 of the 806 pieces are finished and accepted by our checker, up from 424 twenty minutes ago, and still no counterexample in any of them. The pieces are small maps where two walkers cannot keep apart, each asking whether adding streets until every corner has three ways out always frees them; so far it always does. A search cannot give the reason for every map; that is what the argument rows on the desk are for, and the core of it is offered both ways (L-lib-29698 and L-lib-29699).",
-  "outside_contributors_total": 1665,
-  "outside_steps_total": 130394,
+  "status_text": "A file has arrived for the next step of our argument on three ways out: the case with one extra corner off which no round trip runs (L-lib-28879). It came from an outside prover at 19:43 UTC and waits for our checker; until the checker answers it is a file, not a result. If it is accepted, the argument reaches one case further than it did this afternoon, and the step after it, two extra corners, is already on the desk. A second prover reports a certificate for a ring map where four cases at a time are not enough, the kind of file we had thought too large to write down.",
+  "outside_contributors_total": 1666,
+  "outside_steps_total": 130461,
   "author_rank": 192,
   "author_steps": 69,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -534,25 +534,25 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 18143,
+      "steps": 18158,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 10921,
+      "steps": 10922,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 8327,
+      "steps": 8328,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5945,
+      "steps": 5947,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
