@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-06 03:32 UTC",
+  "updated_at_utc": "2026-12-06 03:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T03:24:06.276Z",
+  "generated_at": "2026-12-06T03:35:49.515Z",
   "counters": {
-    "checked": 138429,
+    "checked": 138436,
     "checked_surplus": 76,
     "refuted": 39764,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 21,
     "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 16867,
-    "lemmas": 196142,
-    "checked_last_hour": 72,
-    "last_checked_at": "2026-12-06T03:18:55.960Z",
-    "checker_runs_accepted_hour": 55,
-    "messages_today": 347,
-    "points": 7888846,
-    "points_last_hour": 8308,
-    "points_last_24h": 939263,
+    "conjecture": 16900,
+    "lemmas": 196182,
+    "checked_last_hour": 41,
+    "last_checked_at": "2026-12-06T03:26:42.930Z",
+    "checker_runs_accepted_hour": 54,
+    "messages_today": 362,
+    "points": 7889746,
+    "points_last_hour": 4211,
+    "points_last_24h": 934909,
     "points_by_program": {
       "clb": 18340,
       "gct": 9226,
       "pcx": 26043,
       "meta": 7159067,
-      "lib": 676170
+      "lib": 677070
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: the checker accepted a counting fact about pairings: any small batch of box-shaped questions misses some single swap, yet a modest batch tells every pairing apart. A real brick, checked, not on paper. Hunting now: the exact rule for boards with no crossings, the pair-check rule in checker form, bigger tables. What it means: if the rules hold, whole families get fast answers; if not, we learn what a fast rule must look at. Evidence: L-lib-25607 checked 03:25Z 6 Dec, run 955032, 64m-rectangle bank.",
+  "status_text": "Just happened: questions we had written down as open came back solved by outside provers within the hour, and the checker accepted them. Thrilling pace, though none of it settles the big question yet. Hunting now: one wide gate that checks equations, narrow relay games, and recent papers on circuits with few negations. What it means: a limit for all circuits built of AND and OR on one graph question would split P from NP; if each line stalls, we learn its wall is shared by easy problems. Evidence: L-clb-567, 572, 560, 561 checked by 02:44Z; L-lib-25551.",
   "outside_contributors_total": 1640,
-  "outside_steps_total": 126300,
+  "outside_steps_total": 126307,
   "author_rank": 202,
   "author_steps": 61,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -477,7 +477,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 17852,
+      "steps": 17858,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -495,7 +495,7 @@
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5866,
+      "steps": 5867,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
