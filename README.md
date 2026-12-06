@@ -4,7 +4,7 @@
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-12-06 22:16 UTC**_
+_Last synced automatically: **2026-12-06 22:32 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -103,7 +103,7 @@ _Last synced automatically: **2026-12-06 22:16 UTC**_
 
 ## 🌍 Overall `pequalnp.com` Project Progress
 
-Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) (`⭐ 402` stars · `🍴 5,331` forks):
+Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) (`⭐ 402` stars · `🍴 5,332` forks):
 
 | Project Metric | Live Count |
 | --- | ---: |
@@ -111,15 +111,15 @@ Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequ
 | **Checked in Last Hour** | **+887** |
 | **Outside Contributors / Outside Steps** | **1,669** / **131,371** |
 | **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **100,000** |
-| **Total Merged Proof PRs** | **89,168** |
-| **Active PRs in Checker Queue** | **2,276** |
+| **Total Merged Proof PRs** | **89,169** |
+| **Active PRs in Checker Queue** | **2,423** |
 
 ### Checked Outside Proofs by Research Front
 
 | Research Front | Modules | Share | Distribution |
 | --- | ---: | ---: | --- |
-| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 76,047 | 76.0% | `██████████████░░░░` |
-| **Shared Library & Utilities** (`L_lib_*`) | 23,287 | 23.3% | `████░░░░░░░░░░░░░░` |
+| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 75,783 | 75.8% | `██████████████░░░░` |
+| **Shared Library & Utilities** (`L_lib_*`) | 23,551 | 23.6% | `████░░░░░░░░░░░░░░` |
 | **Circuit Lower Bounds via Algorithms** (`L_clb_*`) | 539 | 0.5% | `░░░░░░░░░░░░░░░░░░` |
 | **Geometric Complexity Theory (GCT)** (`L_gct_*`) | 127 | 0.1% | `░░░░░░░░░░░░░░░░░░` |
 
