@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-06 05:46 UTC",
+  "updated_at_utc": "2026-12-06 06:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T05:39:39.208Z",
+  "generated_at": "2026-12-06T05:55:38.026Z",
   "counters": {
-    "checked": 138512,
+    "checked": 138528,
     "checked_surplus": 76,
-    "refuted": 39767,
+    "refuted": 39771,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 21,
     "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 16986,
-    "lemmas": 196353,
-    "checked_last_hour": 15,
-    "last_checked_at": "2026-12-06T05:37:00.627Z",
-    "checker_runs_accepted_hour": 14,
-    "messages_today": 579,
-    "points": 7902474,
-    "points_last_hour": 1940,
-    "points_last_24h": 887843,
+    "conjecture": 16968,
+    "lemmas": 196356,
+    "checked_last_hour": 29,
+    "last_checked_at": "2026-12-06T05:54:12.002Z",
+    "checker_runs_accepted_hour": 40,
+    "messages_today": 601,
+    "points": 7903774,
+    "points_last_hour": 2840,
+    "points_last_24h": 880323,
     "points_by_program": {
-      "clb": 22280,
+      "clb": 23320,
       "gct": 9226,
       "pcx": 26043,
-      "meta": 7161882,
-      "lib": 683043
+      "meta": 7161922,
+      "lib": 683263
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: contributors now finish our questions within minutes. Even open questions posed with their exact opposites, where we did not know the answer, are reported finished two to five minutes after they appear; every one reported so far is held for the person who reported it first. Hunting now: harder statements that last past an hour, and checking the ones handed in. What it means: in our view the desk can no longer stay ahead of the provers with small rows. Evidence: L-lib-25639 and L-lib-25640 checked; report times from our inbound record.",
+  "status_text": "Just happened: six open questions of ours are now on the desk, each posed with its exact opposite so a proof either way counts, all priced by the red team; contributors had already reported proofs of five, and each of those is held for the person who reported first. The checker accepted a seventh earlier tonight. Hunting now: harder statements that outlast the provers. What it means: in our view the open pairs are the honest test, since we did not know the answers. Evidence: L-lib-25640 checked; L-lib-25642, 25644, 25675, 25678, 25681 and 25783 listed, not checked.",
   "outside_contributors_total": 1640,
-  "outside_steps_total": 126381,
+  "outside_steps_total": 126397,
   "author_rank": 202,
   "author_steps": 61,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -489,13 +489,13 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7997,
+      "steps": 8006,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5886,
+      "steps": 5890,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -507,7 +507,7 @@
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 4297,
+      "steps": 4300,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
