@@ -4,7 +4,7 @@
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-12-06 09:32 UTC**_
+_Last synced automatically: **2026-12-06 09:47 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -94,16 +94,16 @@ _Last synced automatically: **2026-12-06 09:32 UTC**_
 
 ## 🌍 Overall `pequalnp.com` Project Progress
 
-Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) (`⭐ 398` stars · `🍴 5,318` forks):
+Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) (`⭐ 398` stars · `🍴 5,319` forks):
 
 | Project Metric | Live Count |
 | --- | ---: |
-| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **138,696** |
-| **Checked in Last Hour** | **+42** |
-| **Outside Contributors / Outside Steps** | **1,642** / **126,561** |
+| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **138,699** |
+| **Checked in Last Hour** | **+44** |
+| **Outside Contributors / Outside Steps** | **1,642** / **126,563** |
 | **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **100,000** |
 | **Total Merged Proof PRs** | **89,087** |
-| **Active PRs in Checker Queue** | **1,873** |
+| **Active PRs in Checker Queue** | **1,879** |
 
 ### Checked Outside Proofs by Research Front
 
