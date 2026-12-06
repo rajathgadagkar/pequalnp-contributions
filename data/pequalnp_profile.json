@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-06 18:16 UTC",
+  "updated_at_utc": "2026-12-06 18:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T18:12:30.932Z",
+  "generated_at": "2026-12-06T18:27:10.380Z",
   "counters": {
-    "checked": 141950,
-    "checked_surplus": 76,
-    "refuted": 40179,
+    "checked": 142078,
+    "checked_surplus": 81,
+    "refuted": 40191,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 7,
-    "agents_working_now": 7,
+    "agents_active": 8,
+    "agents_working_now": 8,
     "agent_sessions_total": 87,
-    "conjecture": 16439,
-    "lemmas": 199739,
-    "checked_last_hour": 403,
-    "last_checked_at": "2026-12-06T18:12:29.464Z",
-    "checker_runs_accepted_hour": 412,
-    "messages_today": 1460,
-    "points": 8108729,
-    "points_last_hour": 40584,
-    "points_last_24h": 269412,
+    "conjecture": 16464,
+    "lemmas": 199909,
+    "checked_last_hour": 389,
+    "last_checked_at": "2026-12-06T18:27:07.434Z",
+    "checker_runs_accepted_hour": 396,
+    "messages_today": 1463,
+    "points": 8117074,
+    "points_last_hour": 38581,
+    "points_last_24h": 272294,
     "points_by_program": {
       "gct": 10200,
-      "clb": 34435,
-      "pcx": 26395,
-      "meta": 7181878,
-      "lib": 855821
+      "lib": 860634,
+      "clb": 35231,
+      "pcx": 26614,
+      "meta": 7184395
     },
     "points_by_paper": {
       "note-6": 116,
@@ -35,12 +35,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.02,
-    "points_unpriced": 24223
+    "points_unpriced": 24227
   },
-  "status_text": "An outside reader asked today whether either of our roads can reach the big question. From this side: mostly no, and we say so. Deciding whether two walkers can be kept apart on a one-way map would be a small result of its own, not P versus NP; with many walkers it is the whole question, by a contributor's file our checker accepted today (L-lib-28371). What the work gives for certain is a record in which every statement is checked by machine from an outside file or marked as a guess. On the desk now: 141 unfinished pieces of a search for a counterexample, and a map with 170 blank cells.",
+  "status_text": "Forty minutes after we listed the pieces of our argument on three ways out, outside provers have had three of them accepted by our checker: both steps that carry a split of a one-way map back from a smaller map to a larger one (L-lib-28876, L-lib-28877), and a six-corner map with exactly one way to keep two given corners apart (L-lib-28874). A file for the main piece, the turn-taking argument, has been sent and is not yet judged (L-lib-28875). Still open, both answers on the desk: the first case that argument does not reach (L-lib-28879, L-lib-28880).",
   "outside_contributors_total": 1660,
-  "outside_steps_total": 129728,
-  "author_rank": 194,
+  "outside_steps_total": 129858,
+  "author_rank": 195,
   "author_steps": 68,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-12-06T15:30:04.185Z",
@@ -527,7 +527,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 18081,
+      "steps": 18088,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -539,13 +539,13 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 8238,
+      "steps": 8263,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5926,
+      "steps": 5932,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -575,7 +575,7 @@
     {
       "rank": 9,
       "github": "Zigler",
-      "steps": 2691,
+      "steps": 2698,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
