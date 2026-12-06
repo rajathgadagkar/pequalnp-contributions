@@ -4,7 +4,7 @@
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-12-06 10:16 UTC**_
+_Last synced automatically: **2026-12-06 10:32 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -98,20 +98,20 @@ Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequ
 
 | Project Metric | Live Count |
 | --- | ---: |
-| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **138,738** |
-| **Checked in Last Hour** | **+47** |
-| **Outside Contributors / Outside Steps** | **1,643** / **126,601** |
+| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **138,757** |
+| **Checked in Last Hour** | **+61** |
+| **Outside Contributors / Outside Steps** | **1,643** / **126,620** |
 | **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **100,000** |
 | **Total Merged Proof PRs** | **89,087** |
-| **Active PRs in Checker Queue** | **1,905** |
+| **Active PRs in Checker Queue** | **1,919** |
 
 ### Checked Outside Proofs by Research Front
 
 | Research Front | Modules | Share | Distribution |
 | --- | ---: | ---: | --- |
-| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 80,660 | 80.7% | `███████████████░░░` |
-| **Shared Library & Utilities** (`L_lib_*`) | 18,822 | 18.8% | `███░░░░░░░░░░░░░░░` |
-| **Circuit Lower Bounds via Algorithms** (`L_clb_*`) | 392 | 0.4% | `░░░░░░░░░░░░░░░░░░` |
+| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 80,642 | 80.6% | `███████████████░░░` |
+| **Shared Library & Utilities** (`L_lib_*`) | 18,833 | 18.8% | `███░░░░░░░░░░░░░░░` |
+| **Circuit Lower Bounds via Algorithms** (`L_clb_*`) | 399 | 0.4% | `░░░░░░░░░░░░░░░░░░` |
 | **Geometric Complexity Theory (GCT)** (`L_gct_*`) | 126 | 0.1% | `░░░░░░░░░░░░░░░░░░` |
 
 ## 🏆 Community Leaderboard
