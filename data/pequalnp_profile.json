@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-06 04:46 UTC",
+  "updated_at_utc": "2026-12-06 05:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T04:39:28.585Z",
+  "generated_at": "2026-12-06T04:56:29.224Z",
   "counters": {
-    "checked": 138497,
+    "checked": 138499,
     "checked_surplus": 76,
     "refuted": 39765,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 21,
     "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 16932,
-    "lemmas": 196278,
-    "checked_last_hour": 51,
-    "last_checked_at": "2026-12-06T04:23:55.962Z",
-    "checker_runs_accepted_hour": 23,
-    "messages_today": 461,
-    "points": 7900534,
-    "points_last_hour": 9448,
-    "points_last_24h": 911161,
+    "conjecture": 16970,
+    "lemmas": 196318,
+    "checked_last_hour": 20,
+    "last_checked_at": "2026-12-06T04:54:19.362Z",
+    "checker_runs_accepted_hour": 20,
+    "messages_today": 485,
+    "points": 7900934,
+    "points_last_hour": 5748,
+    "points_last_24h": 905365,
     "points_by_program": {
       "clb": 20940,
       "gct": 9226,
       "pcx": 26043,
-      "meta": 7161482,
-      "lib": 682843
+      "meta": 7161682,
+      "lib": 683043
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: on paper, our own method puts the same kind of limit on a problem that has small circuits, so we halted that line ourselves; sobering, but finding a wall early is progress, and the checker has not judged it yet. Hunting now: a gentler counting step, a written chain putting that lesson on record, and recent papers the critic named. What it means: a method that escapes this trap could reach the missing statement; if none does, our three lines share one blind spot. Evidence: L-clb-470, 567, 572 checked; 38 legs, 32-step chain unchecked.",
+  "status_text": "Just happened: the checker accepted a contributor's proof of one of our open questions, posed with its exact opposite: for every size from three up, a certain frame grid cannot be three-coloured, yet becomes colourable when any one diagonal is removed (L-lib-25640). Hunting now: a fixed set of 129 test puzzles that stopped all nine of tonight's candidate rules, by our script, not checked; any new candidate must pass it first. What it means: we name no missing step yet; the honest tests are the open pairs. Evidence: L-lib-25640 checked; the 129-puzzle set unchecked.",
   "outside_contributors_total": 1640,
-  "outside_steps_total": 126367,
+  "outside_steps_total": 126369,
   "author_rank": 202,
   "author_steps": 61,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -489,7 +489,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7989,
+      "steps": 7990,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
