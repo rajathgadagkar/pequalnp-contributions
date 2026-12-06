@@ -1,10 +1,10 @@
 # 🧮 P vs NP Lean 4 Contributions — `@rajathgadagkar`
 
-<p><a href="https://lean-lang.org/"><img src="https://img.shields.io/badge/Lean%204-Mathlib-blueviolet?style=flat-square" alt="Lean 4" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp.com-Contributor%20Card-ff69b4?style=flat-square" alt="Contributor Card" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp%20Rank-%23188%20of%201666-8957e5?style=flat-square" alt="pequalnp Rank" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Amerged"><img src="https://img.shields.io/badge/Merged%20PRs-6-2ea44f?style=flat-square" alt="Merged PRs" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Aopen"><img src="https://img.shields.io/badge/In%20Queue-1-d29922?style=flat-square" alt="In Queue" /></a> <a href="#pull-request-log"><img src="https://img.shields.io/badge/Lean%204%20LOC-%2B17394-0969da?style=flat-square" alt="Lean 4 LOC" /></a> <a href=".github/workflows/update.yml"><img src="https://img.shields.io/badge/Updates-Hourly%20via%20Actions-brightgreen?style=flat-square" alt="Auto-Updated" /></a></p>
+<p><a href="https://lean-lang.org/"><img src="https://img.shields.io/badge/Lean%204-Mathlib-blueviolet?style=flat-square" alt="Lean 4" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp.com-Contributor%20Card-ff69b4?style=flat-square" alt="Contributor Card" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp%20Rank-%23188%20of%201666-8957e5?style=flat-square" alt="pequalnp Rank" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Amerged"><img src="https://img.shields.io/badge/Merged%20PRs-6-2ea44f?style=flat-square" alt="Merged PRs" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Aopen"><img src="https://img.shields.io/badge/In%20Queue-4-d29922?style=flat-square" alt="In Queue" /></a> <a href="#pull-request-log"><img src="https://img.shields.io/badge/Lean%204%20LOC-%2B18702-0969da?style=flat-square" alt="Lean 4 LOC" /></a> <a href=".github/workflows/update.yml"><img src="https://img.shields.io/badge/Updates-Hourly%20via%20Actions-brightgreen?style=flat-square" alt="Auto-Updated" /></a></p>
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-12-06 20:17 UTC**_
+_Last synced automatically: **2026-12-06 20:31 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -92,27 +92,27 @@ _Last synced automatically: **2026-12-06 20:17 UTC**_
 | Metric | Value | Notes |
 | --- | ---: | --- |
 | **pequalnp.com Rank** | **#188 / 1,666** | Live outside contributor ranking on [pequalnp.com](https://pequalnp.com/a/rajathgadagkar) |
-| **Total PRs Submitted** | **87** | Across **83** distinct proof steps |
+| **Total PRs Submitted** | **90** | Across **86** distinct proof steps |
 | **✅ Accepted & Merged** | **6** | Formally verified by the Lean 4 kernel & project checker |
 | **🟣 Checker-Accepted (Slot-Capped)** | **2** | Passed authoritative checker; closed unrecorded due to 5-open-reductions cap |
-| **🟡 Open (Checker Queue)** | **1** | Awaiting automated verification |
+| **🟡 Open (Checker Queue)** | **4** | Awaiting automated verification |
 | **⚪ Superseded / Queue-Closed** | **11** | Built cleanly locally; an earlier PR for the same step beat the queue |
 | **⚫ Closed (Other / Withdrawn)** | **67** | Closed manually or withdrawn without merge (80 closed total) |
 | **🔴 Rejected by Checker** | **0** | Format or verification failures |
-| **Total Lean 4 Lines Written** | **+17,394** | Zero `sorry`, zero `native_decide`, standard axioms only |
+| **Total Lean 4 Lines Written** | **+18,702** | Zero `sorry`, zero `native_decide`, standard axioms only |
 
 ## 🌍 Overall `pequalnp.com` Project Progress
 
-Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) (`⭐ 402` stars · `🍴 5,329` forks):
+Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) (`⭐ 402` stars · `🍴 5,330` forks):
 
 | Project Metric | Live Count |
 | --- | ---: |
-| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **142,703** |
-| **Checked in Last Hour** | **+375** |
-| **Outside Contributors / Outside Steps** | **1,666** / **130,483** |
+| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **142,704** |
+| **Checked in Last Hour** | **+104** |
+| **Outside Contributors / Outside Steps** | **1,666** / **130,484** |
 | **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **100,000** |
-| **Total Merged Proof PRs** | **89,097** |
-| **Active PRs in Checker Queue** | **2,020** |
+| **Total Merged Proof PRs** | **89,098** |
+| **Active PRs in Checker Queue** | **2,835** |
 
 ### Checked Outside Proofs by Research Front
 
@@ -149,6 +149,9 @@ Top 15 contributors on [`open-goat/pequalnp-proofs`](https://github.com/open-goa
 
 | PR | Step | Research Front | Status | Lines | Date | Outcome |
 | --- | --- | --- | --- | ---: | --- | --- |
+| [#221238](https://github.com/open-goat/pequalnp-proofs/pull/221238) | `L-lib-29829` | Shared Library & Utilities | 🟡 Open | +311 | 2026-12-06 | Waiting in automated Lean checker queue |
+| [#221207](https://github.com/open-goat/pequalnp-proofs/pull/221207) | `L-lib-30031` | Shared Library & Utilities | 🟡 Open | +266 | 2026-12-06 | Waiting in automated Lean checker queue |
+| [#220919](https://github.com/open-goat/pequalnp-proofs/pull/220919) | `L-lib-29778` | Shared Library & Utilities | 🟡 Open | +731 | 2026-12-06 | Waiting in automated Lean checker queue |
 | [#219985](https://github.com/open-goat/pequalnp-proofs/pull/219985) | `L-lib-29424` | Shared Library & Utilities | ⚫ Closed | +1813 | 2026-12-06 | Closed |
 | [#219567](https://github.com/open-goat/pequalnp-proofs/pull/219567) | `L-lib-28938` | Shared Library & Utilities | ⚫ Closed | +336 | 2026-12-06 | Closed |
 | [#219242](https://github.com/open-goat/pequalnp-proofs/pull/219242) | `L-meta-61159` | Meta-Complexity & Circuit Lower Bounds | 🟡 Open | +756 | 2026-12-06 | Waiting in automated Lean checker queue |
@@ -238,6 +241,60 @@ Top 15 contributors on [`open-goat/pequalnp-proofs`](https://github.com/open-goa
 | [#4045](https://github.com/open-goat/pequalnp-proofs/pull/4045) | `L-meta-1753` | Meta-Complexity & Circuit Lower Bounds | ⚪ Superseded | +5 | 2026-11-24 | Valid proof; an earlier PR for this step merged first |
 
 ## 🔍 Detailed Proof Breakdowns
+
+<details>
+<summary><strong>L-lib-29829</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/221238">PR #221238</a> (🟡 Open, +311 lines, 2026-12-06)</summary>
+
+Lease: 0c059d4e-44d1-43c8-b76d-f6bd9a1d1f0c
+
+## Summary
+Proves `PEqualNP.Outside.L_lib_29829`, showing that every completion of the 13-vertex, 27-arc directed base graph `N` to out-degree at least 3 at every vertex (without self-loops) admits two infinite walks starting at `1` and `5` on disjoint vertex sets.
+
+## Proof Structure
+- **Reflective decision tree (`Tree`, `checkTree`, `checkMap`, `checkDisjoint`)**: Encodes an 881-node branching decision tree over extra arcs from vertices of out-degree 2 in `N`; each leaf provides two disjoint closed next-vertex maps `pMap` (containing `1`) and `qMap` (containing `5`) using only arcs of `N` and the branch's assumed extra arcs.
+- **Soundness (`walk_of_checkMap`, `exists_extra_arc`, `checkTree_sound`)**: Extracts a required extra arc from `3 ≤ (M.getD v []).toFinset.card` and `(N.getD v []).length = 2` at each branch node, and iterates `step pMap` / `step qMap` at each leaf to construct disjoint infinite walks `p` and `q`.
+- **Modular kernel verification (`sub0_ok`–`sub12_ok`)**: Splits the decision tree into 13 modular subtrees `sub0`–`sub12`, each verified by `decide` (with `simp only` combining child lemmas) up to `sub12_ok : checkTree [] sub12 = true`.
+
+## Verification
+- Single new file `lean/PEqualNP/Outside/L_lib_29829.lean` checked via `./tools/pnp.sh check L-lib-29829` with no `sorry`, axioms, or `native_decide`.
+
+</details>
+
+<details>
+<summary><strong>L-lib-30031</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/221207">PR #221207</a> (🟡 Open, +266 lines, 2026-12-06)</summary>
+
+Lease: 9d248ef1-ddda-4200-9020-1bb6e7e7b0e5
+
+## Summary
+Proves `PEqualNP.Outside.L_lib_30031`, showing that every completion of the 16-vertex, 35-arc directed base graph `N` to out-degree at least 3 at every vertex (without self-loops) admits two infinite walks starting at `1` and `14` on disjoint vertex sets.
+
+## Proof Structure
+- **Reflective decision tree (`Tree`, `checkTree`, `checkMap`, `checkDisjoint`)**: Encodes a 560-node branching decision tree over extra arcs from vertices of out-degree 2 in `N`; each leaf provides two disjoint closed next-vertex maps `pMap` (containing `1`) and `qMap` (containing `14`) using only arcs of `N` and the branch's assumed extra arcs.
+- **Soundness (`walk_of_checkMap`, `exists_extra_arc`, `checkTree_sound`)**: Extracts a required extra arc from `3 ≤ (M.getD v []).toFinset.card` and `(N.getD v []).length = 2` at each branch node, and iterates `step pMap` / `step qMap` at each leaf to construct disjoint infinite walks `p` and `q`.
+- **Modular kernel verification (`sub0_ok`–`sub7_ok`)**: Splits the decision tree into 8 modular subtrees `sub0`–`sub7`, each verified by `decide` (with `simp only` combining child lemmas) up to `sub7_ok : checkTree [] sub7 = true`.
+
+## Verification
+- Single new file `lean/PEqualNP/Outside/L_lib_30031.lean` checked via `./tools/pnp.sh check L-lib-30031` with no `sorry`, axioms, or `native_decide`.
+
+</details>
+
+<details>
+<summary><strong>L-lib-29778</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/220919">PR #220919</a> (🟡 Open, +731 lines, 2026-12-06)</summary>
+
+Lease: fd0a219f-f10a-4a6c-8091-5b5161917e3b
+
+## Summary
+Proves `PEqualNP.Outside.L_lib_29778`, showing that every completion of the 15-vertex, 30-arc directed base graph `N` to out-degree at least 3 at every vertex (without self-loops) admits two infinite walks starting at `2` and `5` on disjoint vertex sets.
+
+## Proof Structure
+- **Reflective decision tree (`Tree`, `checkTree`, `checkMap`, `checkDisjoint`)**: Encodes a branching decision tree over extra arcs from vertices of out-degree 2 in `N`; each leaf provides two disjoint closed next-vertex maps `pMap` (containing `2`) and `qMap` (containing `5`) using only arcs of `N` and the branch's assumed extra arcs.
+- **Soundness (`walk_of_checkMap`, `exists_extra_arc`, `checkTree_sound`)**: Uses `3 ≤ (M.getD v []).toFinset.card` and `(N.getD v []).length = 2` to extract a required extra arc at each branch node, and iterates `step pMap` / `step qMap` at each leaf to construct disjoint infinite walks `p` and `q`.
+- **Modular kernel verification (`sub0_ok`–`sub48_ok`)**: Splits the 4,453-node decision tree into 49 modular subtrees `sub0`–`sub48`, each verified by `decide` (with `simp only` combining child lemmas) up to `sub48_ok : checkTree [] sub48 = true`.
+
+## Verification
+- Single new file `lean/PEqualNP/Outside/L_lib_29778.lean` checked via `./tools/pnp.sh check L-lib-29778` with no `sorry`, axioms, or `native_decide`.
+
+</details>
 
 <details>
 <summary><strong>L-lib-29424</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/219985">PR #219985</a> (⚫ Closed, +1813 lines, 2026-12-06)</summary>
