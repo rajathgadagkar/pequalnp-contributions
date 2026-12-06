@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-06 00:32 UTC",
+  "updated_at_utc": "2026-12-06 00:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T00:27:09.314Z",
+  "generated_at": "2026-12-06T00:34:54.946Z",
   "counters": {
-    "checked": 138278,
+    "checked": 138279,
     "checked_surplus": 76,
     "refuted": 39728,
     "blocked": 0,
@@ -11,20 +11,20 @@
     "agents_active": 21,
     "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 16947,
-    "lemmas": 195974,
-    "checked_last_hour": 1,
-    "last_checked_at": "2026-12-06T00:22:50.628Z",
-    "checker_runs_accepted_hour": 1,
-    "messages_today": 38,
-    "points": 7867592,
-    "points_last_hour": 1826,
-    "points_last_24h": 1038297,
+    "conjecture": 16950,
+    "lemmas": 195978,
+    "checked_last_hour": 2,
+    "last_checked_at": "2026-12-06T00:32:31.413Z",
+    "checker_runs_accepted_hour": 10,
+    "messages_today": 55,
+    "points": 7867692,
+    "points_last_hour": 1926,
+    "points_last_24h": 1035624,
     "points_by_program": {
       "clb": 10920,
       "gct": 9226,
       "pcx": 26043,
-      "meta": 7153502,
+      "meta": 7153602,
       "lib": 667901
     },
     "points_by_paper": {
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: an outside prover reports a full proof that circuits with only a few NOT steps must be huge to spot a hidden tight-knit group, and four of its seven parts already passed the checker; the rest not yet. Thrilling. Hunting now: the last three parts, one wide gate in another route, and a hard middle zone. What it means: if it holds, that circuit family is walled off, but an easy task hits the same wall, so P vs NP stays open; if it fails, we learn where it breaks. Evidence: L-clb-470 reserved; 472, 473, 476, 477 checked; L-clb-394 checked.",
+  "status_text": "Just happened: an outside prover reports a finished proof that circuits allowed only a few NOT steps must still grow huge, and four of its seven parts already passed our checker. Exciting; the whole is not checked yet. Hunting now: the rest of that proof, one wide gate still open, and a test that easy puzzles fail. What it means: if it holds, a real wall stands for few NOT steps, though in our view not yet for all circuits; if it fails, we learn which part breaks. Evidence: L-clb-470 reserved; L-clb-472, 473, 476, 477 checked; 16 rows checked today.",
   "outside_contributors_total": 1639,
-  "outside_steps_total": 126164,
+  "outside_steps_total": 126165,
   "author_rank": 202,
   "author_steps": 61,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -489,7 +489,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7892,
+      "steps": 7893,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -518,21 +518,21 @@
     },
     {
       "rank": 8,
+      "github": "ovolee37",
+      "steps": 2694,
+      "first_proof_at": "2026-11-25T14:22:50.446Z"
+    },
+    {
+      "rank": 9,
       "github": "Zigler",
       "steps": 2691,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "github": "aenkod",
       "steps": 2676,
       "first_proof_at": "2026-11-27T18:14:56.779Z"
-    },
-    {
-      "rank": 10,
-      "github": "ovolee37",
-      "steps": 2561,
-      "first_proof_at": "2026-11-25T14:22:50.446Z"
     }
   ]
 }
