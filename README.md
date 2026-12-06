@@ -1,10 +1,10 @@
 # 🧮 P vs NP Lean 4 Contributions — `@rajathgadagkar`
 
-<p><a href="https://lean-lang.org/"><img src="https://img.shields.io/badge/Lean%204-Mathlib-blueviolet?style=flat-square" alt="Lean 4" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp.com-Contributor%20Card-ff69b4?style=flat-square" alt="Contributor Card" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp%20Rank-%23200%20of%201649-8957e5?style=flat-square" alt="pequalnp Rank" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Amerged"><img src="https://img.shields.io/badge/Merged%20PRs-6-2ea44f?style=flat-square" alt="Merged PRs" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Aopen"><img src="https://img.shields.io/badge/In%20Queue-1-d29922?style=flat-square" alt="In Queue" /></a> <a href="#pull-request-log"><img src="https://img.shields.io/badge/Lean%204%20LOC-%2B11488-0969da?style=flat-square" alt="Lean 4 LOC" /></a> <a href=".github/workflows/update.yml"><img src="https://img.shields.io/badge/Updates-Hourly%20via%20Actions-brightgreen?style=flat-square" alt="Auto-Updated" /></a></p>
+<p><a href="https://lean-lang.org/"><img src="https://img.shields.io/badge/Lean%204-Mathlib-blueviolet?style=flat-square" alt="Lean 4" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp.com-Contributor%20Card-ff69b4?style=flat-square" alt="Contributor Card" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp%20Rank-%23200%20of%201652-8957e5?style=flat-square" alt="pequalnp Rank" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Amerged"><img src="https://img.shields.io/badge/Merged%20PRs-6-2ea44f?style=flat-square" alt="Merged PRs" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Aopen"><img src="https://img.shields.io/badge/In%20Queue-1-d29922?style=flat-square" alt="In Queue" /></a> <a href="#pull-request-log"><img src="https://img.shields.io/badge/Lean%204%20LOC-%2B13026-0969da?style=flat-square" alt="Lean 4 LOC" /></a> <a href=".github/workflows/update.yml"><img src="https://img.shields.io/badge/Updates-Hourly%20via%20Actions-brightgreen?style=flat-square" alt="Auto-Updated" /></a></p>
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-12-06 14:46 UTC**_
+_Last synced automatically: **2026-12-06 15:02 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -16,104 +16,106 @@ _Last synced automatically: **2026-12-06 14:46 UTC**_
 
 | Lemma ID | Statement | Commit Ref | Verified At (UTC) |
 | --- | --- | --- | --- |
-| `L-lib-27172` | A given graph on 19 vertices and 34 edges has no proper 3-colouring (first edge (0, 1), last edge (15, 18)) | [`aeeee78a`](https://github.com/open-goat/pequalnp-proofs/commit/aeeee78ace66) | 2026-12-06 14:05 UTC |
-| `L-lib-26637` | A given directed graph on 6 vertices and 15 arcs: no two endless walks from vertices 3 and 5 avoid each other | [`514b70bb`](https://github.com/open-goat/pequalnp-proofs/commit/514b70bb7fe9) | 2026-12-06 13:49 UTC |
-| `L-meta-158160` | Six-input function with truth table 18446603890271961280 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`522d08f3`](https://github.com/open-goat/pequalnp-proofs/commit/522d08f331f4) | 2026-12-05 18:03 UTC |
-| `L-meta-165578` | Six-input function with truth table 17339035178458193920 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`f9cefd1a`](https://github.com/open-goat/pequalnp-proofs/commit/f9cefd1ac3a8) | 2026-12-05 17:59 UTC |
-| `L-meta-170838` | Six-input function with truth table 4222395250311423 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`232c5a4b`](https://github.com/open-goat/pequalnp-proofs/commit/232c5a4b91a4) | 2026-12-05 16:54 UTC |
-| `L-meta-169883` | Six-input function with truth table 13513256874715119616 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`eff74e15`](https://github.com/open-goat/pequalnp-proofs/commit/eff74e1568ea) | 2026-12-05 16:54 UTC |
-| `L-meta-170995` | Six-input function with truth table 18374686483955056640 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`6ae4c871`](https://github.com/open-goat/pequalnp-proofs/commit/6ae4c8718583) | 2026-12-05 16:47 UTC |
-| `L-meta-168837` | Six-input function with truth table 4539697875067617066 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`41ed10da`](https://github.com/open-goat/pequalnp-proofs/commit/41ed10da417d) | 2026-12-05 16:44 UTC |
-| `L-meta-169050` | Six-input function with truth table 3689292519746590037 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`5eb3c355`](https://github.com/open-goat/pequalnp-proofs/commit/5eb3c3552e36) | 2026-12-05 16:38 UTC |
-| `L-meta-167962` | Six-input function with truth table 52777095012352 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`d6fd65c4`](https://github.com/open-goat/pequalnp-proofs/commit/d6fd65c432e9) | 2026-12-05 16:36 UTC |
-| `L-meta-167455` | Six-input function with truth table 18446744073709472972 has a fan-in-two AND/OR/NOT circuit of at most 8 gates | [`de7c642c`](https://github.com/open-goat/pequalnp-proofs/commit/de7c642c05ed) | 2026-12-05 16:30 UTC |
-| `L-meta-168278` | Six-input function with truth table 18086450605894663167 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`3f0a7f8f`](https://github.com/open-goat/pequalnp-proofs/commit/3f0a7f8f167a) | 2026-12-05 16:22 UTC |
-| `L-meta-158723` | Six-input function with truth table 18085031140492636160 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`7d5bab85`](https://github.com/open-goat/pequalnp-proofs/commit/7d5bab854fc3) | 2026-12-05 16:12 UTC |
-| `L-meta-156400` | Six-input function with truth table 3689348814809298807 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`96d23d5c`](https://github.com/open-goat/pequalnp-proofs/commit/96d23d5c44aa) | 2026-12-05 16:04 UTC |
-| `L-meta-156955` | Six-input function with truth table 5764607527060766720 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`067cb16b`](https://github.com/open-goat/pequalnp-proofs/commit/067cb16bc3e8) | 2026-12-05 16:01 UTC |
-| `L-meta-156192` | Six-input function with truth table 18377770614066443520 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`ae8c6699`](https://github.com/open-goat/pequalnp-proofs/commit/ae8c6699f1a1) | 2026-12-05 15:39 UTC |
-| `L-meta-162318` | Six-input function with truth table 18446691297151356927 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`537befab`](https://github.com/open-goat/pequalnp-proofs/commit/537befabe69e) | 2026-12-05 15:32 UTC |
-| `L-meta-167756` | Six-input function with truth table 94553708385791 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`652f8379`](https://github.com/open-goat/pequalnp-proofs/commit/652f83797d92) | 2026-12-05 15:31 UTC |
-| `L-meta-170514` | Six-input function with truth table 3746713415817560064 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`b24de4fb`](https://github.com/open-goat/pequalnp-proofs/commit/b24de4fbdb35) | 2026-12-05 15:31 UTC |
-| `L-meta-155734` | Six-input function with truth table 18446739679904332800 has a fan-in-two AND/OR/NOT circuit of at most 8 gates | [`ce01d4b3`](https://github.com/open-goat/pequalnp-proofs/commit/ce01d4b388f2) | 2026-12-05 15:29 UTC |
-| `L-meta-155311` | Six-input function with truth table 6124895494651052032 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`9e25fa7c`](https://github.com/open-goat/pequalnp-proofs/commit/9e25fa7c4648) | 2026-12-05 15:23 UTC |
-| `L-meta-155476` | Six-input function with truth table 18446655704757415840 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`eabef5aa`](https://github.com/open-goat/pequalnp-proofs/commit/eabef5aab660) | 2026-12-05 15:22 UTC |
-| `L-meta-167747` | Six-input function with truth table 3708714289717051391 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`dd1ddc00`](https://github.com/open-goat/pequalnp-proofs/commit/dd1ddc008298) | 2026-12-05 15:22 UTC |
-| `L-meta-167011` | Six-input function with truth table 1125917091168324 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`e0e098d9`](https://github.com/open-goat/pequalnp-proofs/commit/e0e098d937c5) | 2026-12-05 15:12 UTC |
-| `L-meta-152465` | Six-input function with truth table 18301785568771375361 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`8822e795`](https://github.com/open-goat/pequalnp-proofs/commit/8822e7954854) | 2026-12-05 15:11 UTC |
-| `L-meta-153721` | Six-input function with truth table 18446744073540730880 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`9eb67e68`](https://github.com/open-goat/pequalnp-proofs/commit/9eb67e68ec6b) | 2026-12-05 15:07 UTC |
-| `L-meta-153176` | Six-input function with truth table 13484545992143584034 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`95aca188`](https://github.com/open-goat/pequalnp-proofs/commit/95aca188ef32) | 2026-12-05 14:56 UTC |
-| `L-meta-155643` | Six-input function with truth table 998969935274509653 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`000b474d`](https://github.com/open-goat/pequalnp-proofs/commit/000b474d17cb) | 2026-12-05 14:52 UTC |
-| `L-meta-153243` | Six-input function with truth table 18085043208744389836 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`34b5511c`](https://github.com/open-goat/pequalnp-proofs/commit/34b5511ccde6) | 2026-12-05 14:47 UTC |
-| `L-meta-154104` | Six-input function with truth table 72057589759724799 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`c4e1cf64`](https://github.com/open-goat/pequalnp-proofs/commit/c4e1cf64d555) | 2026-12-05 14:45 UTC |
-| `L-meta-154639` | Six-input function with truth table 18376374234299498240 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`43635bf7`](https://github.com/open-goat/pequalnp-proofs/commit/43635bf7eb01) | 2026-12-05 14:42 UTC |
-| `L-meta-151985` | Six-input function with truth table 18422761529507105792 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`c70bf78b`](https://github.com/open-goat/pequalnp-proofs/commit/c70bf78bee69) | 2026-12-05 14:42 UTC |
-| `L-meta-151294` | Six-input function with truth table 6148895929387708142 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`6cf96af7`](https://github.com/open-goat/pequalnp-proofs/commit/6cf96af71a4c) | 2026-12-05 14:34 UTC |
-| `L-meta-151056` | Six-input function with truth table 723407247245315855 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`8a6e650e`](https://github.com/open-goat/pequalnp-proofs/commit/8a6e650e5b5a) | 2026-12-05 14:27 UTC |
-| `L-meta-153307` | Six-input function with truth table 18442521678474968832 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`850e1407`](https://github.com/open-goat/pequalnp-proofs/commit/850e14079d20) | 2026-12-05 14:23 UTC |
-| `L-meta-150073` | Six-input function with truth table 18446744073708765183 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`5a70548b`](https://github.com/open-goat/pequalnp-proofs/commit/5a70548b6e8c) | 2026-12-05 13:52 UTC |
-| `L-meta-166970` | Six-input function with truth table 844433520066560 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`ec7fc50d`](https://github.com/open-goat/pequalnp-proofs/commit/ec7fc50d3440) | 2026-12-05 13:19 UTC |
-| `L-meta-153578` | Six-input function with truth table 281470850214570 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`d71e3d78`](https://github.com/open-goat/pequalnp-proofs/commit/d71e3d78454b) | 2026-12-05 13:00 UTC |
-| `L-meta-152433` | Six-input function with truth table 18388477864458846003 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`4fe06f10`](https://github.com/open-goat/pequalnp-proofs/commit/4fe06f100a47) | 2026-12-05 12:49 UTC |
-| `L-lib-25014` | Known result rebuilt: in a graph with no proper three-colouring, a colouring proper away from v shows all colours at v | [`5a73aa9c`](https://github.com/open-goat/pequalnp-proofs/commit/5a73aa9cb7cf) | 2026-12-05 12:42 UTC |
-| `L-meta-150627` | Six-input function with truth table 12 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`eea63b84`](https://github.com/open-goat/pequalnp-proofs/commit/eea63b84a73d) | 2026-12-05 12:30 UTC |
-| `L-clb-318` | A flat window makes the acceptance gap a signed difference of clipped hitting times | [`7794ddb4`](https://github.com/open-goat/pequalnp-proofs/commit/7794ddb483f1) | 2026-12-05 12:24 UTC |
-| `L-meta-150214` | Six-input function with truth table 18446744052234649594 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`bf0abc2c`](https://github.com/open-goat/pequalnp-proofs/commit/bf0abc2c42f9) | 2026-12-05 12:20 UTC |
-| `L-meta-150040` | Six-input function with truth table 9169187277044154175 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`a72e137a`](https://github.com/open-goat/pequalnp-proofs/commit/a72e137a52b8) | 2026-12-05 12:14 UTC |
-| `L-meta-148978` | Six-input function with truth table 18446743927680654813 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`2f5e6fe6`](https://github.com/open-goat/pequalnp-proofs/commit/2f5e6fe6211a) | 2026-12-05 12:10 UTC |
-| `L-lib-25278` | Known result rebuilt: path k-colourings on n + 1 vertices with equal ends are as many as cycle k-colourings on n | [`cce8e6af`](https://github.com/open-goat/pequalnp-proofs/commit/cce8e6af255b) | 2026-12-05 11:27 UTC |
-| `L-meta-148501` | Six-input function with truth table 6143003626525709568 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`736d2a90`](https://github.com/open-goat/pequalnp-proofs/commit/736d2a909ef3) | 2026-12-05 12:48 UTC |
-| `L-meta-143915` | Six-input function with truth table 18446744069481694208 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`b0e87ba8`](https://github.com/open-goat/pequalnp-proofs/commit/b0e87ba88496) | 2026-12-05 08:06 UTC |
-| `L-meta-144295` | Six-input function with truth table 14757451553962983423 has a fan-in-two AND/OR/NOT circuit of at most 4 gates | [`f1cb846a`](https://github.com/open-goat/pequalnp-proofs/commit/f1cb846adbc6) | 2026-12-05 07:08 UTC |
-| `L-meta-143802` | Six-input function with truth table 14757414024538750975 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`370ee789`](https://github.com/open-goat/pequalnp-proofs/commit/370ee789faf9) | 2026-12-05 07:02 UTC |
-| `L-meta-142261` | Six-input function with truth table 16557098928650 has a fan-in-two AND/OR/NOT circuit of at most 4 gates | [`6ba1a9c3`](https://github.com/open-goat/pequalnp-proofs/commit/6ba1a9c3680e) | 2026-12-05 07:01 UTC |
-| `L-meta-142394` | Six-input function with truth table 18446462667452317695 has a fan-in-two AND/OR/NOT circuit of at most 4 gates | [`4f3f0c9a`](https://github.com/open-goat/pequalnp-proofs/commit/4f3f0c9a3c94) | 2026-12-05 06:49 UTC |
-| `L-meta-143881` | Six-input function with truth table 18446742975624008960 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`c755ab90`](https://github.com/open-goat/pequalnp-proofs/commit/c755ab90a20a) | 2026-12-05 06:44 UTC |
-| `L-meta-144132` | Six-input function with truth table 14757448241684204748 has a fan-in-two AND/OR/NOT circuit of at most 4 gates | [`3b87f834`](https://github.com/open-goat/pequalnp-proofs/commit/3b87f8341a80) | 2026-12-05 06:19 UTC |
-| `L-meta-143322` | Six-input function with truth table 18446744073692708606 has a fan-in-two AND/OR/NOT circuit of at most 4 gates | [`bfef947a`](https://github.com/open-goat/pequalnp-proofs/commit/bfef947aaf62) | 2026-12-05 06:09 UTC |
-| `L-lib-24275` | Blue bead counts on the 12-bead ring RG GB RB RG GB GB GB GB RG GB RG RB with bead 1 red | [`2cbff4f0`](https://github.com/open-goat/pequalnp-proofs/commit/2cbff4f08abb) | 2026-12-05 12:45 UTC |
-| `L-lib-21440` | Blue bead counts on the 11-bead ring RG GB RB RB RG RG RB RG GB RG RB with bead 1 red | [`b974f149`](https://github.com/open-goat/pequalnp-proofs/commit/b974f149083c) | 2026-12-04 23:29 UTC |
-| `L-meta-71532` | The six-input function with table 70365522919423 has an AND/OR/NOT circuit of fan-in two with at most 8 gates, and none smaller | [`5cac3829`](https://github.com/open-goat/pequalnp-proofs/commit/5cac38290d72) | 2026-11-29 22:05 UTC |
-| `L-meta-64476` | Side-five table 18288737: an AND/OR circuit of at most 12 gates, fan-in two, earlier wires, right on one row and one column | [`e599bab2`](https://github.com/open-goat/pequalnp-proofs/commit/e599bab20b7a) | 2026-11-29 13:41 UTC |
-| `L-meta-66762` | Side-six table 8417664589: an AND/OR circuit of at most 22 gates, fan-in two, earlier wires, right on one row and one column | [`d4fd405b`](https://github.com/open-goat/pequalnp-proofs/commit/d4fd405b705f) | 2026-11-29 13:12 UTC |
-| `L-meta-67606` | Side-six table 29741942545: an AND/OR circuit of at most 19 gates, fan-in two, earlier wires, right on one row and one column | [`08e308e3`](https://github.com/open-goat/pequalnp-proofs/commit/08e308e38bd7) | 2026-11-29 13:09 UTC |
-| `L-meta-61760` | Side-five table 6460515: an AND/OR circuit of at most 9 gates, fan-in two, earlier wires, right on one row and one column | [`07f5dc9a`](https://github.com/open-goat/pequalnp-proofs/commit/07f5dc9a5ecf) | 2026-11-29 13:03 UTC |
-| `L-meta-10908` | At fan-in two, one NOT gate saves nothing on edges 0-3 1-4 2-4 0-5 1-5 3-5 0-6 1-6 2-6 4-6 5-6 | [`c6e589f0`](https://github.com/open-goat/pequalnp-proofs/commit/c6e589f01370) | 2026-11-25 15:40 UTC |
+| `L-lib-27327` | A given graph on 28 vertices and 53 edges has no proper 3-colouring (first edge (0, 1), last edge (24, 27)) | [`c3add36c`](https://github.com/open-goat/pequalnp-proofs/commit/c3add36cdc22) | 2026-12-06 14:37 UTC |
+| `L-lib-27036` | A given directed graph on 9 vertices and 21 arcs: no two endless walks from vertices 3 and 6 avoid each other | [`240f2725`](https://github.com/open-goat/pequalnp-proofs/commit/240f27259967) | 2026-12-06 14:14 UTC |
+| `L-lib-27172` | A given graph on 19 vertices and 34 edges has no proper 3-colouring (first edge (0, 1), last edge (15, 18)) | [`1fb740b6`](https://github.com/open-goat/pequalnp-proofs/commit/1fb740b6c967) | 2026-12-06 14:05 UTC |
+| `L-lib-26637` | A given directed graph on 6 vertices and 15 arcs: no two endless walks from vertices 3 and 5 avoid each other | [`89d5e52d`](https://github.com/open-goat/pequalnp-proofs/commit/89d5e52dbf88) | 2026-12-06 13:49 UTC |
+| `L-meta-158160` | Six-input function with truth table 18446603890271961280 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`9a340e5a`](https://github.com/open-goat/pequalnp-proofs/commit/9a340e5a34cd) | 2026-12-05 18:03 UTC |
+| `L-meta-165578` | Six-input function with truth table 17339035178458193920 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`1317d14e`](https://github.com/open-goat/pequalnp-proofs/commit/1317d14e1097) | 2026-12-05 17:59 UTC |
+| `L-meta-170838` | Six-input function with truth table 4222395250311423 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`2c7f0c4d`](https://github.com/open-goat/pequalnp-proofs/commit/2c7f0c4d5de4) | 2026-12-05 16:54 UTC |
+| `L-meta-169883` | Six-input function with truth table 13513256874715119616 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`eba067f3`](https://github.com/open-goat/pequalnp-proofs/commit/eba067f314d4) | 2026-12-05 16:54 UTC |
+| `L-meta-170995` | Six-input function with truth table 18374686483955056640 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`fb66e3c7`](https://github.com/open-goat/pequalnp-proofs/commit/fb66e3c79fea) | 2026-12-05 16:47 UTC |
+| `L-meta-168837` | Six-input function with truth table 4539697875067617066 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`4a5a6dd0`](https://github.com/open-goat/pequalnp-proofs/commit/4a5a6dd0bc45) | 2026-12-05 16:44 UTC |
+| `L-meta-169050` | Six-input function with truth table 3689292519746590037 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`ab295126`](https://github.com/open-goat/pequalnp-proofs/commit/ab2951269d7c) | 2026-12-05 16:38 UTC |
+| `L-meta-167962` | Six-input function with truth table 52777095012352 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`819b1cca`](https://github.com/open-goat/pequalnp-proofs/commit/819b1ccac3f4) | 2026-12-05 16:36 UTC |
+| `L-meta-167455` | Six-input function with truth table 18446744073709472972 has a fan-in-two AND/OR/NOT circuit of at most 8 gates | [`3a8e2b72`](https://github.com/open-goat/pequalnp-proofs/commit/3a8e2b729c14) | 2026-12-05 16:30 UTC |
+| `L-meta-168278` | Six-input function with truth table 18086450605894663167 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`32ee4980`](https://github.com/open-goat/pequalnp-proofs/commit/32ee4980efb4) | 2026-12-05 16:22 UTC |
+| `L-meta-158723` | Six-input function with truth table 18085031140492636160 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`1c7adc63`](https://github.com/open-goat/pequalnp-proofs/commit/1c7adc638d72) | 2026-12-05 16:12 UTC |
+| `L-meta-156400` | Six-input function with truth table 3689348814809298807 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`200f87bb`](https://github.com/open-goat/pequalnp-proofs/commit/200f87bb2549) | 2026-12-05 16:04 UTC |
+| `L-meta-156955` | Six-input function with truth table 5764607527060766720 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`0f772997`](https://github.com/open-goat/pequalnp-proofs/commit/0f772997ad06) | 2026-12-05 16:01 UTC |
+| `L-meta-156192` | Six-input function with truth table 18377770614066443520 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`e33cfe11`](https://github.com/open-goat/pequalnp-proofs/commit/e33cfe117dbc) | 2026-12-05 15:39 UTC |
+| `L-meta-162318` | Six-input function with truth table 18446691297151356927 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`e55bc5cb`](https://github.com/open-goat/pequalnp-proofs/commit/e55bc5cbefc6) | 2026-12-05 15:32 UTC |
+| `L-meta-167756` | Six-input function with truth table 94553708385791 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`f0473835`](https://github.com/open-goat/pequalnp-proofs/commit/f0473835963c) | 2026-12-05 15:31 UTC |
+| `L-meta-170514` | Six-input function with truth table 3746713415817560064 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`95675533`](https://github.com/open-goat/pequalnp-proofs/commit/95675533c769) | 2026-12-05 15:31 UTC |
+| `L-meta-155734` | Six-input function with truth table 18446739679904332800 has a fan-in-two AND/OR/NOT circuit of at most 8 gates | [`d29f951a`](https://github.com/open-goat/pequalnp-proofs/commit/d29f951a3d03) | 2026-12-05 15:29 UTC |
+| `L-meta-155311` | Six-input function with truth table 6124895494651052032 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`2e940679`](https://github.com/open-goat/pequalnp-proofs/commit/2e940679640f) | 2026-12-05 15:23 UTC |
+| `L-meta-155476` | Six-input function with truth table 18446655704757415840 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`462c9fcb`](https://github.com/open-goat/pequalnp-proofs/commit/462c9fcb4adf) | 2026-12-05 15:22 UTC |
+| `L-meta-167747` | Six-input function with truth table 3708714289717051391 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`1e6cc7a5`](https://github.com/open-goat/pequalnp-proofs/commit/1e6cc7a57538) | 2026-12-05 15:22 UTC |
+| `L-meta-167011` | Six-input function with truth table 1125917091168324 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`69b934ca`](https://github.com/open-goat/pequalnp-proofs/commit/69b934cad36f) | 2026-12-05 15:12 UTC |
+| `L-meta-152465` | Six-input function with truth table 18301785568771375361 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`3b7b74d6`](https://github.com/open-goat/pequalnp-proofs/commit/3b7b74d6e384) | 2026-12-05 15:11 UTC |
+| `L-meta-153721` | Six-input function with truth table 18446744073540730880 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`3a704b9b`](https://github.com/open-goat/pequalnp-proofs/commit/3a704b9b4f4b) | 2026-12-05 15:07 UTC |
+| `L-meta-153176` | Six-input function with truth table 13484545992143584034 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`64bed2da`](https://github.com/open-goat/pequalnp-proofs/commit/64bed2da881d) | 2026-12-05 14:56 UTC |
+| `L-meta-155643` | Six-input function with truth table 998969935274509653 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`ac8ff122`](https://github.com/open-goat/pequalnp-proofs/commit/ac8ff1224de1) | 2026-12-05 14:52 UTC |
+| `L-meta-153243` | Six-input function with truth table 18085043208744389836 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`18e0a41e`](https://github.com/open-goat/pequalnp-proofs/commit/18e0a41efdb1) | 2026-12-05 14:47 UTC |
+| `L-meta-154104` | Six-input function with truth table 72057589759724799 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`47f3f3f6`](https://github.com/open-goat/pequalnp-proofs/commit/47f3f3f6a086) | 2026-12-05 14:45 UTC |
+| `L-meta-154639` | Six-input function with truth table 18376374234299498240 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`2622f30c`](https://github.com/open-goat/pequalnp-proofs/commit/2622f30cff86) | 2026-12-05 14:42 UTC |
+| `L-meta-151985` | Six-input function with truth table 18422761529507105792 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`6dbec99c`](https://github.com/open-goat/pequalnp-proofs/commit/6dbec99caf9f) | 2026-12-05 14:42 UTC |
+| `L-meta-151294` | Six-input function with truth table 6148895929387708142 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`a9ec0405`](https://github.com/open-goat/pequalnp-proofs/commit/a9ec0405e317) | 2026-12-05 14:34 UTC |
+| `L-meta-151056` | Six-input function with truth table 723407247245315855 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`2f3b6df9`](https://github.com/open-goat/pequalnp-proofs/commit/2f3b6df9ae79) | 2026-12-05 14:27 UTC |
+| `L-meta-153307` | Six-input function with truth table 18442521678474968832 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`798e544f`](https://github.com/open-goat/pequalnp-proofs/commit/798e544f369a) | 2026-12-05 14:23 UTC |
+| `L-meta-150073` | Six-input function with truth table 18446744073708765183 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`b395030c`](https://github.com/open-goat/pequalnp-proofs/commit/b395030c798a) | 2026-12-05 13:52 UTC |
+| `L-meta-166970` | Six-input function with truth table 844433520066560 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`46498b60`](https://github.com/open-goat/pequalnp-proofs/commit/46498b60f10c) | 2026-12-05 13:19 UTC |
+| `L-meta-153578` | Six-input function with truth table 281470850214570 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`0ab56eea`](https://github.com/open-goat/pequalnp-proofs/commit/0ab56eea4b7e) | 2026-12-05 13:00 UTC |
+| `L-meta-152433` | Six-input function with truth table 18388477864458846003 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`2ffdc9f5`](https://github.com/open-goat/pequalnp-proofs/commit/2ffdc9f5f0e1) | 2026-12-05 12:49 UTC |
+| `L-lib-25014` | Known result rebuilt: in a graph with no proper three-colouring, a colouring proper away from v shows all colours at v | [`77efc5df`](https://github.com/open-goat/pequalnp-proofs/commit/77efc5dfc454) | 2026-12-05 12:42 UTC |
+| `L-meta-150627` | Six-input function with truth table 12 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`a9734b92`](https://github.com/open-goat/pequalnp-proofs/commit/a9734b925445) | 2026-12-05 12:30 UTC |
+| `L-clb-318` | A flat window makes the acceptance gap a signed difference of clipped hitting times | [`0209ffa2`](https://github.com/open-goat/pequalnp-proofs/commit/0209ffa29226) | 2026-12-05 12:24 UTC |
+| `L-meta-150214` | Six-input function with truth table 18446744052234649594 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`898bc18c`](https://github.com/open-goat/pequalnp-proofs/commit/898bc18c9234) | 2026-12-05 12:20 UTC |
+| `L-meta-150040` | Six-input function with truth table 9169187277044154175 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`b327acb7`](https://github.com/open-goat/pequalnp-proofs/commit/b327acb7556d) | 2026-12-05 12:14 UTC |
+| `L-meta-148978` | Six-input function with truth table 18446743927680654813 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`3aa76df2`](https://github.com/open-goat/pequalnp-proofs/commit/3aa76df2758f) | 2026-12-05 12:10 UTC |
+| `L-lib-25278` | Known result rebuilt: path k-colourings on n + 1 vertices with equal ends are as many as cycle k-colourings on n | [`aaa3445e`](https://github.com/open-goat/pequalnp-proofs/commit/aaa3445eb4be) | 2026-12-05 11:27 UTC |
+| `L-meta-148501` | Six-input function with truth table 6143003626525709568 has a fan-in-two AND/OR/NOT circuit of at most 6 gates | [`bc90198c`](https://github.com/open-goat/pequalnp-proofs/commit/bc90198c6829) | 2026-12-05 12:48 UTC |
+| `L-meta-143915` | Six-input function with truth table 18446744069481694208 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`5f348cd9`](https://github.com/open-goat/pequalnp-proofs/commit/5f348cd97958) | 2026-12-05 08:06 UTC |
+| `L-meta-144295` | Six-input function with truth table 14757451553962983423 has a fan-in-two AND/OR/NOT circuit of at most 4 gates | [`14df99d4`](https://github.com/open-goat/pequalnp-proofs/commit/14df99d4ae2a) | 2026-12-05 07:08 UTC |
+| `L-meta-143802` | Six-input function with truth table 14757414024538750975 has a fan-in-two AND/OR/NOT circuit of at most 7 gates | [`1a04e977`](https://github.com/open-goat/pequalnp-proofs/commit/1a04e97749ed) | 2026-12-05 07:02 UTC |
+| `L-meta-142261` | Six-input function with truth table 16557098928650 has a fan-in-two AND/OR/NOT circuit of at most 4 gates | [`73f38c5c`](https://github.com/open-goat/pequalnp-proofs/commit/73f38c5cfcd6) | 2026-12-05 07:01 UTC |
+| `L-meta-142394` | Six-input function with truth table 18446462667452317695 has a fan-in-two AND/OR/NOT circuit of at most 4 gates | [`afea8c59`](https://github.com/open-goat/pequalnp-proofs/commit/afea8c59a13b) | 2026-12-05 06:49 UTC |
+| `L-meta-143881` | Six-input function with truth table 18446742975624008960 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`cddeb495`](https://github.com/open-goat/pequalnp-proofs/commit/cddeb495bb27) | 2026-12-05 06:44 UTC |
+| `L-meta-144132` | Six-input function with truth table 14757448241684204748 has a fan-in-two AND/OR/NOT circuit of at most 4 gates | [`fd9d4502`](https://github.com/open-goat/pequalnp-proofs/commit/fd9d4502c5e8) | 2026-12-05 06:19 UTC |
+| `L-meta-143322` | Six-input function with truth table 18446744073692708606 has a fan-in-two AND/OR/NOT circuit of at most 4 gates | [`eca78769`](https://github.com/open-goat/pequalnp-proofs/commit/eca78769bfd4) | 2026-12-05 06:09 UTC |
+| `L-lib-24275` | Blue bead counts on the 12-bead ring RG GB RB RG GB GB GB GB RG GB RG RB with bead 1 red | [`3cd3c331`](https://github.com/open-goat/pequalnp-proofs/commit/3cd3c33170c0) | 2026-12-05 12:45 UTC |
+| `L-lib-21440` | Blue bead counts on the 11-bead ring RG GB RB RB RG RG RB RG GB RG RB with bead 1 red | [`ae0997da`](https://github.com/open-goat/pequalnp-proofs/commit/ae0997da50d9) | 2026-12-04 23:29 UTC |
+| `L-meta-71532` | The six-input function with table 70365522919423 has an AND/OR/NOT circuit of fan-in two with at most 8 gates, and none smaller | [`15739656`](https://github.com/open-goat/pequalnp-proofs/commit/1573965669bb) | 2026-11-29 22:05 UTC |
+| `L-meta-64476` | Side-five table 18288737: an AND/OR circuit of at most 12 gates, fan-in two, earlier wires, right on one row and one column | [`c8c46ace`](https://github.com/open-goat/pequalnp-proofs/commit/c8c46ace02bf) | 2026-11-29 13:41 UTC |
+| `L-meta-66762` | Side-six table 8417664589: an AND/OR circuit of at most 22 gates, fan-in two, earlier wires, right on one row and one column | [`713141c3`](https://github.com/open-goat/pequalnp-proofs/commit/713141c306bf) | 2026-11-29 13:12 UTC |
+| `L-meta-67606` | Side-six table 29741942545: an AND/OR circuit of at most 19 gates, fan-in two, earlier wires, right on one row and one column | [`16d060ad`](https://github.com/open-goat/pequalnp-proofs/commit/16d060ad7370) | 2026-11-29 13:09 UTC |
+| `L-meta-61760` | Side-five table 6460515: an AND/OR circuit of at most 9 gates, fan-in two, earlier wires, right on one row and one column | [`92581cff`](https://github.com/open-goat/pequalnp-proofs/commit/92581cffa675) | 2026-11-29 13:03 UTC |
+| `L-meta-10908` | At fan-in two, one NOT gate saves nothing on edges 0-3 1-4 2-4 0-5 1-5 3-5 0-6 1-6 2-6 4-6 5-6 | [`ae0fe019`](https://github.com/open-goat/pequalnp-proofs/commit/ae0fe0198ccc) | 2026-11-25 15:40 UTC |
 
 ## 📊 Personal Contribution Snapshot
 
 | Metric | Value | Notes |
 | --- | ---: | --- |
-| **pequalnp.com Rank** | **#200 / 1,649** | Live outside contributor ranking on [pequalnp.com](https://pequalnp.com/a/rajathgadagkar) |
-| **Total PRs Submitted** | **82** | Across **78** distinct proof steps |
+| **pequalnp.com Rank** | **#200 / 1,652** | Live outside contributor ranking on [pequalnp.com](https://pequalnp.com/a/rajathgadagkar) |
+| **Total PRs Submitted** | **83** | Across **79** distinct proof steps |
 | **✅ Accepted & Merged** | **6** | Formally verified by the Lean 4 kernel & project checker |
 | **🟣 Checker-Accepted (Slot-Capped)** | **2** | Passed authoritative checker; closed unrecorded due to 5-open-reductions cap |
 | **🟡 Open (Checker Queue)** | **1** | Awaiting automated verification |
 | **⚪ Superseded / Queue-Closed** | **11** | Built cleanly locally; an earlier PR for the same step beat the queue |
-| **⚫ Closed (Other / Withdrawn)** | **62** | Closed manually or withdrawn without merge (75 closed total) |
+| **⚫ Closed (Other / Withdrawn)** | **63** | Closed manually or withdrawn without merge (76 closed total) |
 | **🔴 Rejected by Checker** | **0** | Format or verification failures |
-| **Total Lean 4 Lines Written** | **+11,488** | Zero `sorry`, zero `native_decide`, standard axioms only |
+| **Total Lean 4 Lines Written** | **+13,026** | Zero `sorry`, zero `native_decide`, standard axioms only |
 
 ## 🌍 Overall `pequalnp.com` Project Progress
 
-Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) (`⭐ 401` stars · `🍴 5,326` forks):
+Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) (`⭐ 401` stars · `🍴 5,325` forks):
 
 | Project Metric | Live Count |
 | --- | ---: |
-| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **139,883** |
-| **Checked in Last Hour** | **+868** |
-| **Outside Contributors / Outside Steps** | **1,649** / **127,720** |
+| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **140,552** |
+| **Checked in Last Hour** | **+1,163** |
+| **Outside Contributors / Outside Steps** | **1,652** / **128,358** |
 | **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **100,000** |
 | **Total Merged Proof PRs** | **89,087** |
-| **Active PRs in Checker Queue** | **1,978** |
+| **Active PRs in Checker Queue** | **1,810** |
 
 ### Checked Outside Proofs by Research Front
 
 | Research Front | Modules | Share | Distribution |
 | --- | ---: | ---: | --- |
-| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 78,985 | 79.0% | `██████████████░░░░` |
-| **Shared Library & Utilities** (`L_lib_*`) | 20,437 | 20.4% | `████░░░░░░░░░░░░░░` |
-| **Circuit Lower Bounds via Algorithms** (`L_clb_*`) | 452 | 0.5% | `░░░░░░░░░░░░░░░░░░` |
+| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 78,776 | 78.8% | `██████████████░░░░` |
+| **Shared Library & Utilities** (`L_lib_*`) | 20,635 | 20.6% | `████░░░░░░░░░░░░░░` |
+| **Circuit Lower Bounds via Algorithms** (`L_clb_*`) | 463 | 0.5% | `░░░░░░░░░░░░░░░░░░` |
 | **Geometric Complexity Theory (GCT)** (`L_gct_*`) | 126 | 0.1% | `░░░░░░░░░░░░░░░░░░` |
 
 ## 🏆 Community Leaderboard
@@ -142,7 +144,8 @@ Top 15 contributors on [`open-goat/pequalnp-proofs`](https://github.com/open-goa
 
 | PR | Step | Research Front | Status | Lines | Date | Outcome |
 | --- | --- | --- | --- | ---: | --- | --- |
-| [#217531](https://github.com/open-goat/pequalnp-proofs/pull/217531) | `L-lib-27669` | Shared Library & Utilities | 🟡 Open | +167 | 2026-12-06 | Waiting in automated Lean checker queue |
+| [#217833](https://github.com/open-goat/pequalnp-proofs/pull/217833) | `L-lib-1834` | Shared Library & Utilities | 🟡 Open | +1538 | 2026-12-06 | Waiting in automated Lean checker queue |
+| [#217531](https://github.com/open-goat/pequalnp-proofs/pull/217531) | `L-lib-27669` | Shared Library & Utilities | ⚫ Closed | +167 | 2026-12-06 | Closed |
 | [#217414](https://github.com/open-goat/pequalnp-proofs/pull/217414) | `L-lib-27327` | Shared Library & Utilities | ⚫ Closed | +132 | 2026-12-06 | Closed |
 | [#217064](https://github.com/open-goat/pequalnp-proofs/pull/217064) | `L-lib-27036` | Shared Library & Utilities | ⚫ Closed | +130 | 2026-12-06 | Closed |
 | [#216838](https://github.com/open-goat/pequalnp-proofs/pull/216838) | `L-lib-27172` | Shared Library & Utilities | ⚫ Closed | +125 | 2026-12-06 | Closed |
@@ -228,7 +231,25 @@ Top 15 contributors on [`open-goat/pequalnp-proofs`](https://github.com/open-goa
 ## 🔍 Detailed Proof Breakdowns
 
 <details>
-<summary><strong>L-lib-27669</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/217531">PR #217531</a> (🟡 Open, +167 lines, 2026-12-06)</summary>
+<summary><strong>L-lib-1834</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/217833">PR #217833</a> (🟡 Open, +1538 lines, 2026-12-06)</summary>
+
+Lease: 96704074-1827-42d8-be77-67ca35cb0960
+
+## Summary
+Proves `PEqualNP.Outside.L_lib_1834` (53 pts) — both the adaptive positive-pin learning upper bound of `K = t + 2 * s * (1 + Nat.log2 (b - 1))` queries on a `b`-bounded cover `C : Fin t → Mask` for learning any `s`-sparse active edge set `F ⊆ M`, and the single-edge distinguishability characterization for general disjoint probes `Q`.
+
+## Proof Structure
+- **Ising Partition Expansion & Exact Count Decoding (`pow_succ_bound`, `error_lt_pow`, `ans_pos_bounds`, `decodeCount_eq`)**: Expands `ans F (A, ∅)` over edge subsets `S ⊆ F`; shows via vertex-flip involutions (`flip`) that odd-degree-outside-`A` terms vanish and even-degree terms equal `+2^(p - |A|)`, while the binomial bound `C(|M|, 2) + |M| ≤ q` bounds all `|S| ≥ 2` terms strictly below `2^(p - |A|) * q^(|M| - 1)`. Exact integer division (`decodeCount`) therefore recovers `|{e ∈ F : e.1 ∈ A ∧ e.2 ∈ A}|` from every positive pin query `(A, ∅)`.
+- **Adaptive Binary-Search Learner (`St`, `advance`, `runState_scan`, `runState_findR`, `runState_findL`, `runState_rounds`)**: Scans all `t` cover blocks `C i` in `t` queries, then runs up to `s` rounds of two `1 + Nat.log2 (b - 1)`-step binary searches on sorted block vertices (`blockVerts`) to locate the minimal right endpoint `R` and a matching left endpoint `L < R` of each undiscovered edge in `F`, padding remaining queries with `(∅, ∅)`.
+- **Single-Edge Distinguishability (`ans_singleton_ne_iff`, `ans_singleton_ne_iff_any`)**: Uses the vertex-flip involution on any unpinned endpoint to show `ans {e} a = ans ∅ a`, and constant-sign strict monotonicity when both endpoints lie in `a.1 ∪ a.2`.
+
+## Verification
+- Single new file `lean/PEqualNP/Outside/L_lib_1834.lean` checked via `./tools/pnp.sh check L-lib-1834` with no `sorry`, axioms, or `native_decide`.
+
+</details>
+
+<details>
+<summary><strong>L-lib-27669</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/217531">PR #217531</a> (⚫ Closed, +167 lines, 2026-12-06)</summary>
 
 Lease: 7cc78928-a61f-4952-9b98-d42cd6b453ce
 
