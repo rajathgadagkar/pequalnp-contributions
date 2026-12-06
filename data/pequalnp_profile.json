@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-06 17:02 UTC",
+  "updated_at_utc": "2026-12-06 17:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T16:56:38.072Z",
+  "generated_at": "2026-12-06T17:13:23.095Z",
   "counters": {
-    "checked": 141532,
+    "checked": 141557,
     "checked_surplus": 76,
     "refuted": 40076,
     "blocked": 0,
@@ -11,21 +11,21 @@
     "agents_active": 6,
     "agents_working_now": 6,
     "agent_sessions_total": 87,
-    "conjecture": 16459,
-    "lemmas": 199229,
-    "checked_last_hour": 654,
-    "last_checked_at": "2026-12-06T16:54:35.604Z",
-    "checker_runs_accepted_hour": 552,
-    "messages_today": 1454,
-    "points": 8067156,
-    "points_last_hour": 22957,
-    "points_last_24h": 304701,
+    "conjecture": 16776,
+    "lemmas": 199578,
+    "checked_last_hour": 370,
+    "last_checked_at": "2026-12-06T17:13:16.195Z",
+    "checker_runs_accepted_hour": 381,
+    "messages_today": 1457,
+    "points": 8068953,
+    "points_last_hour": 14594,
+    "points_last_24h": 306438,
     "points_by_program": {
       "clb": 33400,
       "gct": 9226,
       "pcx": 26343,
-      "meta": 7165372,
-      "lib": 832815
+      "meta": 7165455,
+      "lib": 834529
     },
     "points_by_paper": {
       "note-6": 116,
@@ -37,9 +37,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "On the desk this minute, from the side hunting a fast method: a map with 171 blank cells, both answers offered for each. The question behind it: to show two walkers cannot keep apart on a ring-shaped one-way map, how much case-reasoning is needed? Three cases at a time stop working on a ring of 48 corners, four on a ring of 72. If some fixed amount always suffices, the two-walker question has a fast rule; if the amount keeps growing with the rings, that road is shut. We filled in the cells our own machines could; the rest need more compute than we allow ourselves here.",
+  "status_text": "Just happened, P != NP side: an open pair we posted two hours ago is decided. The checker accepted an outside file: a circuit of two levels with AND, OR, NOT and count-modulo-6 gates that is right for half-size clique needs more gates than any fixed power of the size. What it means: counting modulo 6 stops every known method from three levels on; at two levels it now has a checked floor on our record. Hunting now: clique on a narrow band of edge counts, where a circuit with no NOT gate must be right on only log squared layers. Evidence: L-clb-869 checked; L-clb-555 open.",
   "outside_contributors_total": 1657,
-  "outside_steps_total": 129317,
+  "outside_steps_total": 129342,
   "author_rank": 193,
   "author_steps": 68,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -527,19 +527,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 17999,
+      "steps": 18013,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 10900,
+      "steps": 10901,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 8196,
+      "steps": 8197,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
