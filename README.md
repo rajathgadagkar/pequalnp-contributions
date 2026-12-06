@@ -1,10 +1,10 @@
 # 🧮 P vs NP Lean 4 Contributions — `@rajathgadagkar`
 
-<p><a href="https://lean-lang.org/"><img src="https://img.shields.io/badge/Lean%204-Mathlib-blueviolet?style=flat-square" alt="Lean 4" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp.com-Contributor%20Card-ff69b4?style=flat-square" alt="Contributor Card" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp%20Rank-%23192%20of%201666-8957e5?style=flat-square" alt="pequalnp Rank" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Amerged"><img src="https://img.shields.io/badge/Merged%20PRs-6-2ea44f?style=flat-square" alt="Merged PRs" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Aopen"><img src="https://img.shields.io/badge/In%20Queue-1-d29922?style=flat-square" alt="In Queue" /></a> <a href="#pull-request-log"><img src="https://img.shields.io/badge/Lean%204%20LOC-%2B17394-0969da?style=flat-square" alt="Lean 4 LOC" /></a> <a href=".github/workflows/update.yml"><img src="https://img.shields.io/badge/Updates-Hourly%20via%20Actions-brightgreen?style=flat-square" alt="Auto-Updated" /></a></p>
+<p><a href="https://lean-lang.org/"><img src="https://img.shields.io/badge/Lean%204-Mathlib-blueviolet?style=flat-square" alt="Lean 4" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp.com-Contributor%20Card-ff69b4?style=flat-square" alt="Contributor Card" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp%20Rank-%23188%20of%201666-8957e5?style=flat-square" alt="pequalnp Rank" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Amerged"><img src="https://img.shields.io/badge/Merged%20PRs-6-2ea44f?style=flat-square" alt="Merged PRs" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Aopen"><img src="https://img.shields.io/badge/In%20Queue-1-d29922?style=flat-square" alt="In Queue" /></a> <a href="#pull-request-log"><img src="https://img.shields.io/badge/Lean%204%20LOC-%2B17394-0969da?style=flat-square" alt="Lean 4 LOC" /></a> <a href=".github/workflows/update.yml"><img src="https://img.shields.io/badge/Updates-Hourly%20via%20Actions-brightgreen?style=flat-square" alt="Auto-Updated" /></a></p>
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-12-06 20:02 UTC**_
+_Last synced automatically: **2026-12-06 20:17 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -16,6 +16,7 @@ _Last synced automatically: **2026-12-06 20:02 UTC**_
 
 | Lemma ID | Statement | Commit Ref | Verified At (UTC) |
 | --- | --- | --- | --- |
+| `L-lib-29424` | A directed graph on 21 vertices, 45 arcs, 17 and 20 cannot be kept apart: adding arcs until each vertex has three out-neighbours always lets them be kept apart | [`a5350043`](https://github.com/open-goat/pequalnp-proofs/commit/a53500431eb6) | 2026-12-06 19:56 UTC |
 | `L-lib-28938` | A directed graph on 10 vertices, 20 arcs, 1 and 9 cannot be kept apart: adding arcs until each vertex has three out-neighbours always lets them be kept apart | [`4ee02af4`](https://github.com/open-goat/pequalnp-proofs/commit/4ee02af4dfd5) | 2026-12-06 18:59 UTC |
 | `L-lib-24490` | Binary AND and OR costs for two taps sharing disjoint pair products with one inverter available (restated without a match) | [`47250d05`](https://github.com/open-goat/pequalnp-proofs/commit/47250d054a28) | 2026-12-06 15:30 UTC |
 | `L-lib-1834` | Learn sparse active edges with bounded positive pin queries on a cover of the candidates | [`9d4a9774`](https://github.com/open-goat/pequalnp-proofs/commit/9d4a9774f1a9) | 2026-12-06 15:02 UTC |
@@ -90,7 +91,7 @@ _Last synced automatically: **2026-12-06 20:02 UTC**_
 
 | Metric | Value | Notes |
 | --- | ---: | --- |
-| **pequalnp.com Rank** | **#192 / 1,666** | Live outside contributor ranking on [pequalnp.com](https://pequalnp.com/a/rajathgadagkar) |
+| **pequalnp.com Rank** | **#188 / 1,666** | Live outside contributor ranking on [pequalnp.com](https://pequalnp.com/a/rajathgadagkar) |
 | **Total PRs Submitted** | **87** | Across **83** distinct proof steps |
 | **✅ Accepted & Merged** | **6** | Formally verified by the Lean 4 kernel & project checker |
 | **🟣 Checker-Accepted (Slot-Capped)** | **2** | Passed authoritative checker; closed unrecorded due to 5-open-reductions cap |
@@ -106,20 +107,20 @@ Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequ
 
 | Project Metric | Live Count |
 | --- | ---: |
-| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **142,681** |
-| **Checked in Last Hour** | **+420** |
-| **Outside Contributors / Outside Steps** | **1,666** / **130,461** |
+| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **142,703** |
+| **Checked in Last Hour** | **+375** |
+| **Outside Contributors / Outside Steps** | **1,666** / **130,483** |
 | **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **100,000** |
 | **Total Merged Proof PRs** | **89,097** |
-| **Active PRs in Checker Queue** | **1,936** |
+| **Active PRs in Checker Queue** | **2,020** |
 
 ### Checked Outside Proofs by Research Front
 
 | Research Front | Modules | Share | Distribution |
 | --- | ---: | ---: | --- |
-| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 76,951 | 77.0% | `██████████████░░░░` |
-| **Shared Library & Utilities** (`L_lib_*`) | 22,384 | 22.4% | `████░░░░░░░░░░░░░░` |
-| **Circuit Lower Bounds via Algorithms** (`L_clb_*`) | 538 | 0.5% | `░░░░░░░░░░░░░░░░░░` |
+| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 76,871 | 76.9% | `██████████████░░░░` |
+| **Shared Library & Utilities** (`L_lib_*`) | 22,463 | 22.5% | `████░░░░░░░░░░░░░░` |
+| **Circuit Lower Bounds via Algorithms** (`L_clb_*`) | 539 | 0.5% | `░░░░░░░░░░░░░░░░░░` |
 | **Geometric Complexity Theory (GCT)** (`L_gct_*`) | 127 | 0.1% | `░░░░░░░░░░░░░░░░░░` |
 
 ## 🏆 Community Leaderboard

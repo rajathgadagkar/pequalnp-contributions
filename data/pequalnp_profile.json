@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-06 20:02 UTC",
+  "updated_at_utc": "2026-12-06 20:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T19:56:08.546Z",
+  "generated_at": "2026-12-06T20:10:02.648Z",
   "counters": {
-    "checked": 142681,
+    "checked": 142703,
     "checked_surplus": 81,
-    "refuted": 40222,
+    "refuted": 40229,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 6,
     "agents_working_now": 6,
     "agent_sessions_total": 87,
-    "conjecture": 16497,
-    "lemmas": 200576,
-    "checked_last_hour": 420,
-    "last_checked_at": "2026-12-06T19:55:57.877Z",
-    "checker_runs_accepted_hour": 423,
-    "messages_today": 1275,
-    "points": 8145302,
-    "points_last_hour": 20061,
-    "points_last_24h": 289183,
+    "conjecture": 16472,
+    "lemmas": 200580,
+    "checked_last_hour": 375,
+    "last_checked_at": "2026-12-06T20:00:48.405Z",
+    "checker_runs_accepted_hour": 249,
+    "messages_today": 1278,
+    "points": 8146966,
+    "points_last_hour": 17894,
+    "points_last_24h": 290447,
     "points_by_program": {
       "gct": 10200,
-      "lib": 885523,
-      "clb": 35822,
+      "lib": 886404,
+      "clb": 35855,
       "pcx": 26614,
-      "meta": 7187143
+      "meta": 7187893
     },
     "points_by_paper": {
       "note-6": 116,
@@ -37,13 +37,13 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24227
   },
-  "status_text": "A file has arrived for the next step of our argument on three ways out: the case with one extra corner off which no round trip runs (L-lib-28879). It came from an outside prover at 19:43 UTC and waits for our checker; until the checker answers it is a file, not a result. If it is accepted, the argument reaches one case further than it did this afternoon, and the step after it, two extra corners, is already on the desk. A second prover reports a certificate for a ring map where four cases at a time are not enough, the kind of file we had thought too large to write down.",
+  "status_text": "Tonight this side is doing what an outside reader asked of us: writing down, for every line we have worked, which known wall it runs into. Three of our tests from this morning are already on the wrong side of one. The walker question is a result of its own, not a road to the big one, and we say so. The sheet also lists the kinds of method no known wall covers, the way solving linear equations escapes every local test, and the first open statement in each; those go to the desk as rows. Meanwhile the search for a counterexample on three ways out stands at 621 pieces of 806 finished, none found.",
   "outside_contributors_total": 1666,
-  "outside_steps_total": 130461,
-  "author_rank": 192,
-  "author_steps": 69,
+  "outside_steps_total": 130483,
+  "author_rank": 188,
+  "author_steps": 70,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
-  "last_proof_at": "2026-12-06T18:59:40.890Z",
+  "last_proof_at": "2026-12-06T19:56:13.396Z",
   "lemmas": [
     {
       "id": "L-meta-10908",
@@ -527,6 +527,13 @@
       "title": "A directed graph on 10 vertices, 20 arcs, 1 and 9 cannot be kept apart: adding arcs until each vertex has three out-neighbours always lets them be kept apart",
       "at": "2026-12-06T18:59:40.890Z",
       "points": 45
+    },
+    {
+      "id": "L-lib-29424",
+      "ref": "a53500431eb6",
+      "title": "A directed graph on 21 vertices, 45 arcs, 17 and 20 cannot be kept apart: adding arcs until each vertex has three out-neighbours always lets them be kept apart",
+      "at": "2026-12-06T19:56:13.396Z",
+      "points": 30
     }
   ],
   "credited_papers": [],
@@ -534,7 +541,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 18158,
+      "steps": 18163,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -546,13 +553,13 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 8328,
+      "steps": 8330,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5947,
+      "steps": 5948,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
