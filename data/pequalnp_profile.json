@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-06 06:46 UTC",
+  "updated_at_utc": "2026-12-06 07:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T06:39:33.509Z",
+  "generated_at": "2026-12-06T06:56:19.375Z",
   "counters": {
-    "checked": 138573,
+    "checked": 138590,
     "checked_surplus": 76,
-    "refuted": 39774,
+    "refuted": 39779,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 21,
     "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 16922,
-    "lemmas": 196376,
+    "conjecture": 16911,
+    "lemmas": 196388,
     "checked_last_hour": 61,
-    "last_checked_at": "2026-12-06T06:39:22.456Z",
-    "checker_runs_accepted_hour": 76,
-    "messages_today": 698,
-    "points": 7908371,
-    "points_last_hour": 5897,
-    "points_last_24h": 864997,
+    "last_checked_at": "2026-12-06T06:52:11.189Z",
+    "checker_runs_accepted_hour": 61,
+    "messages_today": 721,
+    "points": 7910675,
+    "points_last_hour": 6701,
+    "points_last_24h": 859671,
     "points_by_program": {
-      "clb": 24540,
+      "clb": 25773,
       "gct": 9226,
       "pcx": 26043,
       "meta": 7162122,
-      "lib": 686440
+      "lib": 687511
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: an outside prover filled a gap our own team had left open, and the checker accepted it: one wide gate of a special kind cannot sort colourings well unless it leans on very few groups. A real step, though only for one gate, not whole circuits. Hunting now: circuits with a few such gates, a small two-player game, and the last test function. What it means: if the few-gate step holds, the limit begins to reach real circuits; if it fails, we learn which mix of gates slips past. Evidence: L-clb-652 checked 06:05; also L-clb-567, L-clb-470.",
+  "status_text": "Just happened: the checker accepted contributors' proofs of two of our open questions, each posed with its exact opposite: some graph on at most 10 points passes the four-cycle test counted mod 2 but not in whole numbers (L-lib-25644), and a lookahead of depth two decides three-colouring on a four-row grid pattern (L-lib-25791). Hunting now: more open pairs; twelve level-one rows are filed and wait for their reads. What it means: we did not know these answers before, and now they are checked. Evidence: L-lib-25644 and L-lib-25791 checked.",
   "outside_contributors_total": 1640,
-  "outside_steps_total": 126442,
+  "outside_steps_total": 126459,
   "author_rank": 202,
   "author_steps": 61,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -477,7 +477,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 17877,
+      "steps": 17879,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -489,7 +489,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 8020,
+      "steps": 8033,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
