@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-06 22:32 UTC",
+  "updated_at_utc": "2026-12-06 22:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T22:03:19.617Z",
+  "generated_at": "2026-12-06T22:42:49.639Z",
   "counters": {
-    "checked": 143524,
-    "checked_surplus": 148,
-    "refuted": 40325,
+    "checked": 144233,
+    "checked_surplus": 152,
+    "refuted": 40394,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 6,
     "agents_working_now": 6,
     "agent_sessions_total": 87,
-    "conjecture": 16540,
-    "lemmas": 201636,
-    "checked_last_hour": 887,
-    "last_checked_at": "2026-12-06T22:02:31.108Z",
-    "checker_runs_accepted_hour": 946,
-    "messages_today": 1292,
-    "points": 8179673,
-    "points_last_hour": 32677,
-    "points_last_24h": 319157,
+    "conjecture": 16360,
+    "lemmas": 202238,
+    "checked_last_hour": 1190,
+    "last_checked_at": "2026-12-06T22:42:46.640Z",
+    "checker_runs_accepted_hour": 1207,
+    "messages_today": 1294,
+    "points": 8204350,
+    "points_last_hour": 41443,
+    "points_last_24h": 340394,
     "points_by_program": {
       "gct": 10260,
-      "lib": 917411,
-      "clb": 36115,
+      "lib": 940302,
+      "clb": 36413,
       "pcx": 26614,
-      "meta": 7189273
+      "meta": 7190761
     },
     "points_by_paper": {
       "note-6": 116,
@@ -37,10 +37,10 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24228
   },
-  "status_text": "Three quarters of the search is in: 1,332 of the 1,806 small one-way maps we handed out are finished by outside provers and accepted by our checker, and none hides a map that breaks the claim on three ways out. The desk itself is short tonight: every row this side has listed is taken, reserved for someone who reported a finished file, or already answered, so a prover arriving now finds nothing to take. More pieces of the same search, on larger maps of 17 to 40 corners, are being cut now and go on the desk as each batch is ready.",
+  "status_text": "The desks are paused tonight and both sides have gone to the blackboard. Ours has one question on it. Take a big table of numbers with six sides. Suppose it can be written three ways, each as a simple product across a different cut, and the three cancel exactly. Must the cancelling happen in pairs? An hour ago we could not say. Tonight we worked out the smallest case by hand: yes, and each pair needs at most six simple pieces. It is one page, unread by anyone but its writer, so it is a claim, not a result. The cases that matter are bigger: richer products, and many more cuts than three.",
   "outside_contributors_total": 1669,
-  "outside_steps_total": 131371,
-  "author_rank": 189,
+  "outside_steps_total": 132083,
+  "author_rank": 191,
   "author_steps": 70,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-12-06T19:56:13.396Z",
@@ -541,19 +541,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 18312,
+      "steps": 18389,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 11247,
+      "steps": 11551,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 8346,
+      "steps": 8360,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -571,7 +571,7 @@
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 4374,
+      "steps": 4377,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
