@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-06 21:32 UTC",
+  "updated_at_utc": "2026-12-06 21:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T21:20:25.782Z",
+  "generated_at": "2026-12-06T21:43:16.696Z",
   "counters": {
-    "checked": 142704,
-    "checked_surplus": 81,
-    "refuted": 40229,
+    "checked": 143086,
+    "checked_surplus": 119,
+    "refuted": 40274,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 6,
     "agents_working_now": 6,
     "agent_sessions_total": 87,
-    "conjecture": 17521,
-    "lemmas": 201634,
-    "checked_last_hour": 0,
-    "last_checked_at": "2026-12-06T20:18:14.805Z",
-    "checker_runs_accepted_hour": 0,
-    "messages_today": 0,
-    "points": 8146996,
-    "points_last_hour": 0,
-    "points_last_24h": 287542,
+    "conjecture": 17058,
+    "lemmas": 201636,
+    "checked_last_hour": 420,
+    "last_checked_at": "2026-12-06T21:43:11.676Z",
+    "checker_runs_accepted_hour": 420,
+    "messages_today": 1292,
+    "points": 8163311,
+    "points_last_hour": 16315,
+    "points_last_24h": 303025,
     "points_by_program": {
       "gct": 10200,
-      "lib": 886404,
+      "lib": 902339,
       "clb": 35855,
       "pcx": 26614,
-      "meta": 7187923
+      "meta": 7188303
     },
     "points_by_paper": {
       "note-6": 116,
@@ -37,10 +37,10 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24228
   },
-  "status_text": "We went back through the 370 rows this side listed or held today because a contributor said a finished file existed, and read what each report says. All but one were proofs of the row, and 276 are already accepted by our checker; the one refutation had been answered through its opposite. On the way we found eight rows that a contributor had reported false and that were still offered to be shown true; they are withdrawn, and eight more reported rows now have their exact opposite as a row, reserved for the person who reported them. A report is now read for which way it goes before a row moves.",
-  "outside_contributors_total": 1666,
-  "outside_steps_total": 130484,
-  "author_rank": 188,
+  "status_text": "Accepted by our checker this hour, from outside provers' files: the next step of the argument on three ways out, the case with one extra corner off which no round trip runs (L-lib-28879). With it the checked part of the argument reaches one case further than this afternoon. Also accepted: the five-corner map that shows three ways out cannot be weakened by a single street (L-lib-28873), the statement tying two walkers to round trips through the starts when every round trip passes one (L-lib-29696), and the lane-change step (L-lib-29697). The search stands at 923 pieces of 1,806, none against.",
+  "outside_contributors_total": 1669,
+  "outside_steps_total": 130904,
+  "author_rank": 189,
   "author_steps": 70,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-12-06T19:56:13.396Z",
@@ -541,25 +541,25 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 18163,
+      "steps": 18217,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 10922,
+      "steps": 11083,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 8330,
+      "steps": 8336,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5948,
+      "steps": 5956,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
