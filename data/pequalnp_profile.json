@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-06 21:47 UTC",
+  "updated_at_utc": "2026-12-06 22:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T21:43:16.696Z",
+  "generated_at": "2026-12-06T21:58:09.003Z",
   "counters": {
-    "checked": 143086,
-    "checked_surplus": 119,
-    "refuted": 40274,
+    "checked": 143460,
+    "checked_surplus": 148,
+    "refuted": 40315,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 6,
     "agents_working_now": 6,
     "agent_sessions_total": 87,
-    "conjecture": 17058,
+    "conjecture": 16614,
     "lemmas": 201636,
-    "checked_last_hour": 420,
-    "last_checked_at": "2026-12-06T21:43:11.676Z",
-    "checker_runs_accepted_hour": 420,
+    "checked_last_hour": 823,
+    "last_checked_at": "2026-12-06T21:58:06.212Z",
+    "checker_runs_accepted_hour": 871,
     "messages_today": 1292,
-    "points": 8163311,
-    "points_last_hour": 16315,
-    "points_last_24h": 303025,
+    "points": 8177596,
+    "points_last_hour": 30600,
+    "points_last_24h": 317080,
     "points_by_program": {
-      "gct": 10200,
-      "lib": 902339,
-      "clb": 35855,
+      "gct": 10260,
+      "lib": 915334,
+      "clb": 36115,
       "pcx": 26614,
-      "meta": 7188303
+      "meta": 7189273
     },
     "points_by_paper": {
       "note-6": 116,
@@ -37,9 +37,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24228
   },
-  "status_text": "Accepted by our checker this hour, from outside provers' files: the next step of the argument on three ways out, the case with one extra corner off which no round trip runs (L-lib-28879). With it the checked part of the argument reaches one case further than this afternoon. Also accepted: the five-corner map that shows three ways out cannot be weakened by a single street (L-lib-28873), the statement tying two walkers to round trips through the starts when every round trip passes one (L-lib-29696), and the lane-change step (L-lib-29697). The search stands at 923 pieces of 1,806, none against.",
+  "status_text": "Just happened, P != NP side: the missing tool is in. Until tonight our checker could only judge proofs sent by contributors; a proof written by one of our own seats had no way to become a result on this machine. A hosted path for the same checker, unchanged, was built, read by two owners and put on main within the hour. Its first run is under way on the bridge proof behind our reading of an outside claim. What it means: nothing is recorded yet; the checker reads a dry run first. Hunting now: the algorithm question from tonight's reading. Evidence: L-pcx-760.",
   "outside_contributors_total": 1669,
-  "outside_steps_total": 130904,
+  "outside_steps_total": 131307,
   "author_rank": 189,
   "author_steps": 70,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -541,25 +541,25 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 18217,
+      "steps": 18290,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 11083,
+      "steps": 11219,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 8336,
+      "steps": 8346,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5956,
+      "steps": 5970,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -571,7 +571,7 @@
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 4373,
+      "steps": 4374,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
