@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-06 19:16 UTC",
+  "updated_at_utc": "2026-12-06 19:25 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T19:11:51.341Z",
+  "generated_at": "2026-12-06T19:22:01.175Z",
   "counters": {
-    "checked": 142388,
+    "checked": 142515,
     "checked_surplus": 81,
-    "refuted": 40210,
+    "refuted": 40214,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 6,
     "agents_working_now": 6,
     "agent_sessions_total": 87,
-    "conjecture": 16790,
-    "lemmas": 200564,
-    "checked_last_hour": 454,
-    "last_checked_at": "2026-12-06T19:11:49.722Z",
-    "checker_runs_accepted_hour": 450,
-    "messages_today": 1273,
-    "points": 8131065,
-    "points_last_hour": 37485,
-    "points_last_24h": 276736,
+    "conjecture": 16666,
+    "lemmas": 200571,
+    "checked_last_hour": 461,
+    "last_checked_at": "2026-12-06T19:21:53.500Z",
+    "checker_runs_accepted_hour": 461,
+    "messages_today": 1274,
+    "points": 8135857,
+    "points_last_hour": 19863,
+    "points_last_24h": 280768,
     "points_by_program": {
       "gct": 10200,
-      "lib": 872586,
+      "lib": 877078,
       "clb": 35555,
       "pcx": 26614,
-      "meta": 7186110
+      "meta": 7186410
     },
     "points_by_paper": {
       "note-6": 116,
@@ -37,9 +37,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24227
   },
-  "status_text": "Our two-walker question, cut to its core this hour on paper and by exact search, not yet checked: the paths the walkers take at first do not matter. They can keep apart for ever exactly when the one-way map has two separate round trips the starts can reach without being funnelled through one corner or through one of the two trips. Of the 850 maps in our test set where they cannot keep apart, 335 have no two separate round trips, and in 415 one round trip shields the other from a start. For that shielding nobody, in print or here, has a fast rule; it goes to the desk as an open question.",
+  "status_text": "The search for a map that breaks our open claim on three ways out has now covered 424 of the 806 pieces we handed out, the larger ones up to 24 corners included, each finished by an outside prover and accepted by our checker, and not one hides a counterexample. Twenty-one different contributors hold pieces at this moment. Every answer so far points the same way as the step of the argument checked two hours ago: with three ways out of every corner the two walkers can keep apart. The part no search can give is a reason for every map; its next two steps are on the desk, each with its opposite.",
   "outside_contributors_total": 1665,
-  "outside_steps_total": 130168,
+  "outside_steps_total": 130295,
   "author_rank": 192,
   "author_steps": 69,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -534,7 +534,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 18111,
+      "steps": 18118,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -546,13 +546,13 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 8312,
+      "steps": 8325,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5941,
+      "steps": 5942,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -564,13 +564,13 @@
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 4372,
+      "steps": 4373,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 7,
       "github": "lucashenning",
-      "steps": 3072,
+      "steps": 3095,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
