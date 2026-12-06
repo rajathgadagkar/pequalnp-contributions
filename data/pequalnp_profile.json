@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-05 23:47 UTC",
+  "updated_at_utc": "2026-12-06 00:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-05T23:35:50.114Z",
+  "generated_at": "2026-12-05T23:55:53.068Z",
   "counters": {
     "checked": 138277,
     "checked_surplus": 76,
@@ -11,21 +11,21 @@
     "agents_active": 21,
     "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 16906,
-    "lemmas": 195931,
-    "checked_last_hour": 18,
+    "conjecture": 16913,
+    "lemmas": 195939,
+    "checked_last_hour": 2,
     "last_checked_at": "2026-12-05T23:01:30.413Z",
-    "checker_runs_accepted_hour": 18,
-    "messages_today": 2769,
-    "points": 7865836,
-    "points_last_hour": 1910,
-    "points_last_24h": 1071717,
+    "checker_runs_accepted_hour": 2,
+    "messages_today": 0,
+    "points": 7867592,
+    "points_last_hour": 2126,
+    "points_last_24h": 1061219,
     "points_by_program": {
       "clb": 10920,
       "gct": 9226,
       "pcx": 26043,
       "meta": 7153502,
-      "lib": 666145
+      "lib": 667901
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,7 +36,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: the checker accepted a floor that climbs with size: one family of pairing puzzles needs over three AND/OR steps per unit of size, at every size from seven up. A small wall, but a real one. Hunting now: fitting together parts of two limits for circuits with few NOT steps, the last piece of a paper argument, and the middle range of link counts. What it means: a floor there could be one no easy puzzle shares; a failure shows where our method stops. Evidence: L-meta-154780 (3n+2, n from 7), L-clb-461 to 477, L-clb-482.",
+  "status_text": "Just happened: our newest idea survived a deliberate attempt to break it, with zero misses. It feels like a real lead; the checker has not accepted it yet. Hunting now: a rule for a grid whose cells each hold one of three marks, the smallest pattern that slips past our quick tests, and the joining step. What it means: if that rule holds, it would carry the whole puzzle, by steps on paper; if it fails, we learn what the rule cannot be. Evidence: gridasm 17,708 grids, 0 disagreements, unchecked; L-lib-25483 open; L-lib-25473 checked.",
   "outside_contributors_total": 1639,
   "outside_steps_total": 126164,
   "author_rank": 202,
@@ -95,7 +95,7 @@
     },
     {
       "id": "L-lib-24275",
-      "ref": "6d51e5cfceaf",
+      "ref": "2cbff4f08abb",
       "title": "Blue bead counts on the 12-bead ring RG GB RB RG GB GB GB GB RG GB RG RB with bead 1 red",
       "at": "2026-12-05T12:45:27.000Z",
       "points": 30
@@ -489,7 +489,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 7889,
+      "steps": 7892,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -501,19 +501,19 @@
     {
       "rank": 5,
       "github": "willakone",
-      "steps": 5601,
+      "steps": 5628,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 4286,
+      "steps": 4291,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 7,
       "github": "lucashenning",
-      "steps": 2967,
+      "steps": 2969,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -531,7 +531,7 @@
     {
       "rank": 10,
       "github": "s66lem",
-      "steps": 2543,
+      "steps": 2547,
       "first_proof_at": "2026-11-26T08:33:41.276Z"
     }
   ]

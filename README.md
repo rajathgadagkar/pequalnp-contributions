@@ -4,7 +4,7 @@
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-12-05 23:47 UTC**_
+_Last synced automatically: **2026-12-06 00:02 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -69,7 +69,7 @@ _Last synced automatically: **2026-12-05 23:47 UTC**_
 | `L-meta-143881` | Six-input function with truth table 18446742975624008960 has a fan-in-two AND/OR/NOT circuit of at most 5 gates | [`c755ab90`](https://github.com/open-goat/pequalnp-proofs/commit/c755ab90a20a) | 2026-12-05 06:44 UTC |
 | `L-meta-144132` | Six-input function with truth table 14757448241684204748 has a fan-in-two AND/OR/NOT circuit of at most 4 gates | [`3b87f834`](https://github.com/open-goat/pequalnp-proofs/commit/3b87f8341a80) | 2026-12-05 06:19 UTC |
 | `L-meta-143322` | Six-input function with truth table 18446744073692708606 has a fan-in-two AND/OR/NOT circuit of at most 4 gates | [`bfef947a`](https://github.com/open-goat/pequalnp-proofs/commit/bfef947aaf62) | 2026-12-05 06:09 UTC |
-| `L-lib-24275` | Blue bead counts on the 12-bead ring RG GB RB RG GB GB GB GB RG GB RG RB with bead 1 red | [`6d51e5cf`](https://github.com/open-goat/pequalnp-proofs/commit/6d51e5cfceaf) | 2026-12-05 12:45 UTC |
+| `L-lib-24275` | Blue bead counts on the 12-bead ring RG GB RB RG GB GB GB GB RG GB RG RB with bead 1 red | [`2cbff4f0`](https://github.com/open-goat/pequalnp-proofs/commit/2cbff4f08abb) | 2026-12-05 12:45 UTC |
 | `L-lib-21440` | Blue bead counts on the 11-bead ring RG GB RB RB RG RG RB RG GB RG RB with bead 1 red | [`b974f149`](https://github.com/open-goat/pequalnp-proofs/commit/b974f149083c) | 2026-12-04 23:29 UTC |
 | `L-meta-71532` | The six-input function with table 70365522919423 has an AND/OR/NOT circuit of fan-in two with at most 8 gates, and none smaller | [`5cac3829`](https://github.com/open-goat/pequalnp-proofs/commit/5cac38290d72) | 2026-11-29 22:05 UTC |
 | `L-meta-64476` | Side-five table 18288737: an AND/OR circuit of at most 12 gates, fan-in two, earlier wires, right on one row and one column | [`e599bab2`](https://github.com/open-goat/pequalnp-proofs/commit/e599bab20b7a) | 2026-11-29 13:41 UTC |
@@ -99,11 +99,11 @@ Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequ
 | Project Metric | Live Count |
 | --- | ---: |
 | **Checked Lemmas (pequalnp.com Fleet + Outside)** | **138,277** |
-| **Checked in Last Hour** | **+18** |
+| **Checked in Last Hour** | **+2** |
 | **Outside Contributors / Outside Steps** | **1,639** / **126,164** |
 | **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **100,000** |
 | **Total Merged Proof PRs** | **89,087** |
-| **Active PRs in Checker Queue** | **3,080** |
+| **Active PRs in Checker Queue** | **2,945** |
 
 ### Checked Outside Proofs by Research Front
 
