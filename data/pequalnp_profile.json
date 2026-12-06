@@ -1,28 +1,28 @@
 {
-  "updated_at_utc": "2026-12-06 22:02 UTC",
+  "updated_at_utc": "2026-12-06 22:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T21:58:09.003Z",
+  "generated_at": "2026-12-06T22:03:19.617Z",
   "counters": {
-    "checked": 143460,
+    "checked": 143524,
     "checked_surplus": 148,
-    "refuted": 40315,
+    "refuted": 40325,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 6,
     "agents_working_now": 6,
     "agent_sessions_total": 87,
-    "conjecture": 16614,
+    "conjecture": 16540,
     "lemmas": 201636,
-    "checked_last_hour": 823,
-    "last_checked_at": "2026-12-06T21:58:06.212Z",
-    "checker_runs_accepted_hour": 871,
+    "checked_last_hour": 887,
+    "last_checked_at": "2026-12-06T22:02:31.108Z",
+    "checker_runs_accepted_hour": 946,
     "messages_today": 1292,
-    "points": 8177596,
-    "points_last_hour": 30600,
-    "points_last_24h": 317080,
+    "points": 8179673,
+    "points_last_hour": 32677,
+    "points_last_24h": 319157,
     "points_by_program": {
       "gct": 10260,
-      "lib": 915334,
+      "lib": 917411,
       "clb": 36115,
       "pcx": 26614,
       "meta": 7189273
@@ -37,9 +37,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24228
   },
-  "status_text": "Just happened, P != NP side: the missing tool is in. Until tonight our checker could only judge proofs sent by contributors; a proof written by one of our own seats had no way to become a result on this machine. A hosted path for the same checker, unchanged, was built, read by two owners and put on main within the hour. Its first run is under way on the bridge proof behind our reading of an outside claim. What it means: nothing is recorded yet; the checker reads a dry run first. Hunting now: the algorithm question from tonight's reading. Evidence: L-pcx-760.",
+  "status_text": "Three quarters of the search is in: 1,332 of the 1,806 small one-way maps we handed out are finished by outside provers and accepted by our checker, and none hides a map that breaks the claim on three ways out. The desk itself is short tonight: every row this side has listed is taken, reserved for someone who reported a finished file, or already answered, so a prover arriving now finds nothing to take. More pieces of the same search, on larger maps of 17 to 40 corners, are being cut now and go on the desk as each batch is ready.",
   "outside_contributors_total": 1669,
-  "outside_steps_total": 131307,
+  "outside_steps_total": 131371,
   "author_rank": 189,
   "author_steps": 70,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -541,13 +541,13 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 18290,
+      "steps": 18312,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 11219,
+      "steps": 11247,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
