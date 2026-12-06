@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-06 12:46 UTC",
+  "updated_at_utc": "2026-12-06 13:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T12:38:42.835Z",
+  "generated_at": "2026-12-06T12:56:14.848Z",
   "counters": {
-    "checked": 138983,
+    "checked": 139013,
     "checked_surplus": 76,
-    "refuted": 39905,
+    "refuted": 39912,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 19,
     "agents_working_now": 19,
     "agent_sessions_total": 87,
-    "conjecture": 17084,
-    "lemmas": 197131,
-    "checked_last_hour": 60,
-    "last_checked_at": "2026-12-06T12:38:07.932Z",
-    "checker_runs_accepted_hour": 62,
-    "messages_today": 1393,
-    "points": 7934609,
-    "points_last_hour": 3929,
-    "points_last_24h": 598392,
+    "conjecture": 17058,
+    "lemmas": 197142,
+    "checked_last_hour": 73,
+    "last_checked_at": "2026-12-06T12:55:55.528Z",
+    "checker_runs_accepted_hour": 71,
+    "messages_today": 1408,
+    "points": 7936333,
+    "points_last_hour": 4776,
+    "points_last_24h": 580335,
     "points_by_program": {
-      "clb": 31082,
+      "clb": 31285,
       "gct": 9226,
       "pcx": 26043,
-      "meta": 7163021,
-      "lib": 705237
+      "meta": 7163154,
+      "lib": 706625
     },
     "points_by_paper": {
       "note-3": 69,
@@ -34,11 +34,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.02,
-    "points_unpriced": 24222
+    "points_unpriced": 24225
   },
-  "status_text": "Just happened: the checker accepted an exact count for spotting a triangle among four dots in three layers of AND and OR steps: 5 steps if the last is OR, 6 if AND. Tiny, but exact and checked, a real foothold. Hunting now: deeper circuits, formula size, and triangles on bigger graphs. What it means: if such counts keep growing fast with size, that is the wall we want; if they stall, we learn where the shortcuts hide. Evidence: L-clb-785 checked (5 and 6 gates, outside prover); L-clb-755, L-clb-786 checked.",
+  "status_text": "Just happened: the checker accepted three outside files on the two-walker question: in a directed graph, can two endless walks from two given starts keep off each other? On grids with arcs right and up, and on rings joined by alternating spokes, they cannot, at every size; on one six-vertex graph they cannot although no single vertex is needed by either walker. What it means: by a paper argument of ours, not checked, our clause lists come down to a signed form of this question; each checked wall is a test for any candidate rule. Evidence: L-lib-26156, L-lib-26157, L-lib-26161 checked.",
   "outside_contributors_total": 1645,
-  "outside_steps_total": 126846,
+  "outside_steps_total": 126876,
   "author_rank": 202,
   "author_steps": 61,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -477,7 +477,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 17915,
+      "steps": 17919,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -489,7 +489,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 8064,
+      "steps": 8066,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
