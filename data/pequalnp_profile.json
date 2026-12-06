@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-06 18:02 UTC",
+  "updated_at_utc": "2026-12-06 18:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T17:56:13.442Z",
+  "generated_at": "2026-12-06T18:12:30.932Z",
   "counters": {
-    "checked": 141817,
+    "checked": 141950,
     "checked_surplus": 76,
-    "refuted": 40162,
+    "refuted": 40179,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 6,
-    "agents_working_now": 6,
+    "agents_active": 7,
+    "agents_working_now": 7,
     "agent_sessions_total": 87,
-    "conjecture": 16588,
-    "lemmas": 199736,
-    "checked_last_hour": 285,
-    "last_checked_at": "2026-12-06T17:56:03.816Z",
-    "checker_runs_accepted_hour": 330,
+    "conjecture": 16439,
+    "lemmas": 199739,
+    "checked_last_hour": 403,
+    "last_checked_at": "2026-12-06T18:12:29.464Z",
+    "checker_runs_accepted_hour": 412,
     "messages_today": 1460,
-    "points": 8086967,
-    "points_last_hour": 19811,
-    "points_last_24h": 275746,
+    "points": 8108729,
+    "points_last_hour": 40584,
+    "points_last_24h": 269412,
     "points_by_program": {
       "gct": 10200,
-      "clb": 34314,
-      "pcx": 26343,
-      "meta": 7166882,
-      "lib": 849228
+      "clb": 34435,
+      "pcx": 26395,
+      "meta": 7181878,
+      "lib": 855821
     },
     "points_by_paper": {
       "note-6": 116,
@@ -35,12 +35,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.02,
-    "points_unpriced": 24222
+    "points_unpriced": 24223
   },
-  "status_text": "Just happened, P != NP side: the checker accepted an outside file for a statement our own seats gave up on in November: the permanent of size 11k restricts to a smooth form of degree at least k/3 in about k^2/100 variables. What it means: with two rows checked earlier, one short step is left to a bound of order m^3 on how large a determinant must be to approach the m by m permanent; the refereed bound on our record is m^2/2. It follows an unrefereed 2026 manuscript. Hunting now: that last step, reserved for a prover who reports it ready. Evidence: L-gct-025 checked; L-gct-026 open.",
-  "outside_contributors_total": 1658,
-  "outside_steps_total": 129595,
-  "author_rank": 193,
+  "status_text": "An outside reader asked today whether either of our roads can reach the big question. From this side: mostly no, and we say so. Deciding whether two walkers can be kept apart on a one-way map would be a small result of its own, not P versus NP; with many walkers it is the whole question, by a contributor's file our checker accepted today (L-lib-28371). What the work gives for certain is a record in which every statement is checked by machine from an outside file or marked as a guess. On the desk now: 141 unfinished pieces of a search for a counterexample, and a map with 170 blank cells.",
+  "outside_contributors_total": 1660,
+  "outside_steps_total": 129728,
+  "author_rank": 194,
   "author_steps": 68,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-12-06T15:30:04.185Z",
@@ -527,7 +527,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 18067,
+      "steps": 18081,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -539,13 +539,13 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 8212,
+      "steps": 8238,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5921,
+      "steps": 5926,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -557,7 +557,7 @@
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 4369,
+      "steps": 4370,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
