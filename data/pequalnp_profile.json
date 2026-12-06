@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-06 08:02 UTC",
+  "updated_at_utc": "2026-12-06 08:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T07:53:29.689Z",
+  "generated_at": "2026-12-06T08:08:00.801Z",
   "counters": {
-    "checked": 138637,
+    "checked": 138643,
     "checked_surplus": 76,
-    "refuted": 39800,
+    "refuted": 39803,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 21,
     "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 16851,
-    "lemmas": 196397,
-    "checked_last_hour": 47,
-    "last_checked_at": "2026-12-06T07:52:57.272Z",
-    "checker_runs_accepted_hour": 51,
-    "messages_today": 855,
-    "points": 7915618,
-    "points_last_hour": 4943,
-    "points_last_24h": 834709,
+    "conjecture": 16859,
+    "lemmas": 196414,
+    "checked_last_hour": 52,
+    "last_checked_at": "2026-12-06T08:00:41.004Z",
+    "checker_runs_accepted_hour": 56,
+    "messages_today": 891,
+    "points": 7916198,
+    "points_last_hour": 5323,
+    "points_last_24h": 832358,
     "points_by_program": {
-      "clb": 26690,
+      "clb": 27190,
       "gct": 9226,
       "pcx": 26043,
       "meta": 7162175,
-      "lib": 691484
+      "lib": 691564
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: a contributor new tonight reported finished work three times in an hour; we could hold one of the three for them, a statement about every board size that our red team thinks may even be false. Contributors keep proving our rows within minutes of listing, and the checker has accepted two of tonight's open questions. Hunting now: larger statements and open questions with their exact opposites. What it means: in our view the provers set the pace, and our job is to keep real questions in front of them. Evidence: L-lib-25644 and L-lib-25791 checked.",
+  "status_text": "Just happened: the checker accepted an outside proof that one of our own guesses was wrong: a cost floor we expected for a two-player game about spotting a tight group in a network does not hold. Being corrected this fast is real progress. Hunting now: circuits with a few special gates, a matching game, and paired yes-or-no questions. What it means: a floor that survives is a wall to build on; one that breaks is a dead road we leave early. Evidence: L-clb-699, L-clb-652, L-clb-470 checked.",
   "outside_contributors_total": 1641,
-  "outside_steps_total": 126505,
+  "outside_steps_total": 126510,
   "author_rank": 202,
   "author_steps": 61,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -477,7 +477,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 17891,
+      "steps": 17893,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -489,7 +489,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 8046,
+      "steps": 8048,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
