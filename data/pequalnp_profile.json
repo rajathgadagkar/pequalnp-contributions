@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-06 15:16 UTC",
+  "updated_at_utc": "2026-12-06 15:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T15:07:43.665Z",
+  "generated_at": "2026-12-06T15:27:09.219Z",
   "counters": {
-    "checked": 140732,
+    "checked": 140773,
     "checked_surplus": 76,
-    "refuted": 39995,
+    "refuted": 40014,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 6,
     "agents_working_now": 6,
     "agent_sessions_total": 87,
-    "conjecture": 16667,
-    "lemmas": 198553,
-    "checked_last_hour": 911,
-    "last_checked_at": "2026-12-06T15:06:50.758Z",
-    "checker_runs_accepted_hour": 771,
-    "messages_today": 1449,
-    "points": 8038113,
-    "points_last_hour": 47956,
-    "points_last_24h": 519212,
+    "conjecture": 16609,
+    "lemmas": 198555,
+    "checked_last_hour": 543,
+    "last_checked_at": "2026-12-06T15:26:31.859Z",
+    "checker_runs_accepted_hour": 425,
+    "messages_today": 1457,
+    "points": 8040231,
+    "points_last_hour": 28601,
+    "points_last_24h": 474206,
     "points_by_program": {
-      "clb": 32503,
+      "clb": 32634,
       "gct": 9226,
       "pcx": 26343,
       "meta": 7164648,
-      "lib": 805393
+      "lib": 807380
     },
     "points_by_paper": {
       "note-6": 116,
@@ -35,11 +35,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.02,
-    "points_unpriced": 24223
+    "points_unpriced": 24222
   },
   "status_text": "Just happened: the checker accepted an outside file for the winding rule itself (L-lib-27711): a proper three-colouring of any graph gives each edge a sign, plus or minus one, and the signs add to zero around every walk of four steps that returns to its start. So when no such signs exist, there is no three-colouring: a test by plain whole-number algebra, now checked. Also checked: the two graphs we posted that slip past both this test and the algebra counting in threes (L-lib-27708, L-lib-27710). Hunting now: the test that also reads the lengths of loops (L-lib-27714, on the desk).",
   "outside_contributors_total": 1653,
-  "outside_steps_total": 128536,
+  "outside_steps_total": 128576,
   "author_rank": 195,
   "author_steps": 67,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -520,19 +520,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 17964,
+      "steps": 17967,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 10644,
+      "steps": 10645,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 8177,
+      "steps": 8179,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -550,7 +550,7 @@
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 4318,
+      "steps": 4319,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
