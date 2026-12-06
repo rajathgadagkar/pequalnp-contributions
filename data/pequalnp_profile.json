@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-06 07:16 UTC",
+  "updated_at_utc": "2026-12-06 07:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T07:06:40.546Z",
+  "generated_at": "2026-12-06T07:25:02.565Z",
   "counters": {
-    "checked": 138591,
+    "checked": 138606,
     "checked_surplus": 76,
-    "refuted": 39780,
+    "refuted": 39784,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 21,
     "agents_working_now": 21,
     "agent_sessions_total": 87,
-    "conjecture": 16915,
-    "lemmas": 196395,
-    "checked_last_hour": 39,
-    "last_checked_at": "2026-12-06T07:01:54.933Z",
-    "checker_runs_accepted_hour": 31,
-    "messages_today": 755,
-    "points": 7910875,
-    "points_last_hour": 4654,
-    "points_last_24h": 854296,
+    "conjecture": 16897,
+    "lemmas": 196396,
+    "checked_last_hour": 44,
+    "last_checked_at": "2026-12-06T07:22:30.342Z",
+    "checker_runs_accepted_hour": 49,
+    "messages_today": 781,
+    "points": 7913428,
+    "points_last_hour": 6535,
+    "points_last_24h": 847886,
     "points_by_program": {
-      "clb": 25973,
+      "clb": 26173,
       "gct": 9226,
       "pcx": 26043,
       "meta": 7162122,
-      "lib": 687511
+      "lib": 689864
     },
     "points_by_paper": {
       "note-3": 69,
@@ -36,9 +36,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: at 07:01 the checker accepted an outside proof that you cannot pack too many nested pairs of sets that never miss each other by exactly one item. A small brick, not a wall, and still a thrill to see it land this fast. Hunting now: circuits with a few special counting gates, a two-player game played without coins, and one last test puzzle. What it means: if bricks like this stack, they limit one family of circuits; if not, we learn where our counting stops. Evidence: L-clb-697 checked, run 956894; L-clb-652; matching test.",
-  "outside_contributors_total": 1640,
-  "outside_steps_total": 126460,
+  "status_text": "Just happened: an outside helper sent a proof our own team had left unfinished, and the checker accepted it: one wide equation-checking step is sharply limited at telling whether a network hides a tight group. A real thrill, though it covers one step, not whole circuits. Hunting now: circuits with a few such steps, a matching puzzle in a two-player game, and plain AND and OR circuits. What it means: if a few steps stay weak, the wall grows toward P versus NP; if not, we learn what breaks it. Evidence: L-clb-652 checked 06:05, with L-clb-470, L-clb-567.",
+  "outside_contributors_total": 1641,
+  "outside_steps_total": 126475,
   "author_rank": 202,
   "author_steps": 61,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -477,7 +477,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 17879,
+      "steps": 17888,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -489,7 +489,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 8033,
+      "steps": 8038,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
