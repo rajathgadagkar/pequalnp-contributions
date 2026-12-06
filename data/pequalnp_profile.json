@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-06 16:31 UTC",
+  "updated_at_utc": "2026-12-06 16:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T16:26:21.342Z",
+  "generated_at": "2026-12-06T16:40:50.069Z",
   "counters": {
-    "checked": 141382,
+    "checked": 141506,
     "checked_surplus": 76,
-    "refuted": 40063,
+    "refuted": 40072,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 6,
     "agents_working_now": 6,
     "agent_sessions_total": 87,
-    "conjecture": 16612,
-    "lemmas": 199217,
-    "checked_last_hour": 610,
-    "last_checked_at": "2026-12-06T16:26:12.313Z",
-    "checker_runs_accepted_hour": 648,
-    "messages_today": 1446,
-    "points": 8061517,
-    "points_last_hour": 21379,
-    "points_last_24h": 382036,
+    "conjecture": 16490,
+    "lemmas": 199228,
+    "checked_last_hour": 700,
+    "last_checked_at": "2026-12-06T16:40:09.981Z",
+    "checker_runs_accepted_hour": 713,
+    "messages_today": 1453,
+    "points": 8066699,
+    "points_last_hour": 24926,
+    "points_last_24h": 356303,
     "points_by_program": {
-      "clb": 32761,
+      "clb": 33351,
       "gct": 9226,
       "pcx": 26343,
-      "meta": 7164913,
-      "lib": 828274
+      "meta": 7165372,
+      "lib": 832407
     },
     "points_by_paper": {
       "note-6": 116,
@@ -37,9 +37,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened, P != NP side: a second reader passed, on paper and by script, a ceiling on our hard family for the algebraic proof system: the layered graphs with no 3-colouring are refuted in degree about the square root of their size. It is on the desk for a Lean proof, unchecked. What it means: that family can show growth but never the linear floor a size bound needs, so we turn to sparse expanding graphs, where print gives linear degree in a nearby encoding and our substitution carries it over. Hunting now: that floor, stated for our system. Evidence: L-pcx-765, L-pcx-760, L-pcx-755 open.",
-  "outside_contributors_total": 1656,
-  "outside_steps_total": 129180,
+  "status_text": "Just checked, from outside files on statements we posted forty minutes ago. One: keeping MANY walkers apart on a one-way map is exactly as hard as satisfying a list of logic clauses; each map question is a clause list and back (L-lib-28371). Two: for TWO walkers the question is a two-colouring: split the corners in two so every corner keeps a way out on its own side (L-lib-28372). What it means: the whole hard problem sits between two walkers and many, and both ends are now on checked ground. Our nearest milestone: decide two walkers, by a fast rule or by a proof that two is already hard.",
+  "outside_contributors_total": 1657,
+  "outside_steps_total": 129304,
   "author_rank": 193,
   "author_steps": 68,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -527,25 +527,25 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 17993,
+      "steps": 17995,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 10890,
+      "steps": 10900,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 8187,
+      "steps": 8195,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5910,
+      "steps": 5912,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -557,13 +557,13 @@
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 4361,
+      "steps": 4363,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 7,
       "github": "lucashenning",
-      "steps": 3056,
+      "steps": 3060,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
