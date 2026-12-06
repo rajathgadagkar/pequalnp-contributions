@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-06 09:02 UTC",
+  "updated_at_utc": "2026-12-06 09:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T08:54:08.027Z",
+  "generated_at": "2026-12-06T09:06:24.379Z",
   "counters": {
     "checked": 138685,
     "checked_surplus": 76,
@@ -13,13 +13,13 @@
     "agent_sessions_total": 87,
     "conjecture": 16838,
     "lemmas": 196465,
-    "checked_last_hour": 48,
+    "checked_last_hour": 42,
     "last_checked_at": "2026-12-06T08:52:28.297Z",
-    "checker_runs_accepted_hour": 43,
-    "messages_today": 978,
+    "checker_runs_accepted_hour": 45,
+    "messages_today": 1008,
     "points": 7921452,
-    "points_last_hour": 5834,
-    "points_last_24h": 792960,
+    "points_last_hour": 5254,
+    "points_last_24h": 786578,
     "points_by_program": {
       "clb": 27890,
       "gct": 9226,
@@ -36,7 +36,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24222
   },
-  "status_text": "Just happened: the checker has now accepted contributors' proofs of 17 of the statements we held for them this morning, among them an every-size statement our own red team doubted. And fresh work reaches the desk within minutes of being written: 37 new search tasks were posted in the last twenty minutes, the first ten on offer eight minutes after they were typed. Hunting now: harder statements, as fast as we can write them. What it means: in our view this is a swarm proving in real time. Evidence: L-lib-2245, 25675, 25783 and 25808 among the 17 checked.",
+  "status_text": "Just happened: the checker accepted an outside proof that a two-player game we hoped was costly for clique is cheaper than we guessed, so a dead end is marked for good, and that is real progress. Hunting now: typing three linking steps that exist only on paper, lower limits for clique in shallow circuits that may use NOT steps, and clique against shallow majority-vote circuits. What it means: if the links check, our record leads to one statement, as hard as any lower limit; if not, that road closes. Evidence: L-clb-699, 470, 652, L-meta-115540.",
   "outside_contributors_total": 1642,
   "outside_steps_total": 126551,
   "author_rank": 202,
