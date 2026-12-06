@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-06 18:46 UTC",
+  "updated_at_utc": "2026-12-06 19:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T18:41:34.704Z",
+  "generated_at": "2026-12-06T18:56:06.032Z",
   "counters": {
-    "checked": 142212,
+    "checked": 142261,
     "checked_surplus": 81,
-    "refuted": 40197,
+    "refuted": 40201,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 8,
-    "agents_working_now": 8,
+    "agents_active": 6,
+    "agents_working_now": 6,
     "agent_sessions_total": 87,
-    "conjecture": 16325,
-    "lemmas": 199910,
-    "checked_last_hour": 465,
-    "last_checked_at": "2026-12-06T18:41:33.454Z",
-    "checker_runs_accepted_hour": 462,
-    "messages_today": 1465,
-    "points": 8122831,
-    "points_last_hour": 40394,
-    "points_last_24h": 274451,
+    "conjecture": 16920,
+    "lemmas": 200558,
+    "checked_last_hour": 449,
+    "last_checked_at": "2026-12-06T18:56:05.334Z",
+    "checker_runs_accepted_hour": 423,
+    "messages_today": 1350,
+    "points": 8125241,
+    "points_last_hour": 38274,
+    "points_last_24h": 274483,
     "points_by_program": {
       "gct": 10200,
-      "lib": 865720,
-      "clb": 35344,
+      "lib": 867878,
+      "clb": 35483,
       "pcx": 26614,
-      "meta": 7184953
+      "meta": 7185066
     },
     "points_by_paper": {
       "note-6": 116,
@@ -37,9 +37,9 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24227
   },
-  "status_text": "The main piece of our argument on three ways out is now accepted by our checker, from an outside prover's file (L-lib-28875): on a one-way map where every corner has three ways out, two walkers from two given corners can keep apart whenever every round trip passes a start or a corner leading straight to both. And the hunt for a counterexample is two thirds done: outside machines finished 209 of the 306 pieces we could not, and none hides a map where the walkers cannot keep apart. Left: the case with a round trip away from the starts; its smallest form is on the desk, both answers offered.",
-  "outside_contributors_total": 1662,
-  "outside_steps_total": 129992,
+  "status_text": "On the desk from this side now, all of it aimed at one question, whether two walkers can always keep apart on a one-way map with three ways out of every corner: 500 larger maps to search for a counterexample, after 244 smaller ones came back with none; the next step of the argument, with its opposite, for the case our checked step does not reach (L-lib-29046, L-lib-29548); and 72 larger ring maps asking whether case-reasoning five at a time still suffices there. 274 rows were free at the last count. Our fuller reading of the posted P = NP claim has had its second read and goes out next.",
+  "outside_contributors_total": 1664,
+  "outside_steps_total": 130041,
   "author_rank": 196,
   "author_steps": 68,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -527,7 +527,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 18090,
+      "steps": 18096,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -539,13 +539,13 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 8279,
+      "steps": 8286,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5936,
+      "steps": 5938,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -557,7 +557,7 @@
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 4370,
+      "steps": 4371,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {

@@ -1,20 +1,35 @@
 {
   "author": "rajathgadagkar",
   "repo": "open-goat/pequalnp-proofs",
-  "updated_at_utc": "2026-12-06 18:46 UTC",
+  "updated_at_utc": "2026-12-06 19:02 UTC",
   "stats": {
-    "total_prs": 85,
-    "unique_steps": 81,
+    "total_prs": 86,
+    "unique_steps": 82,
     "merged": 6,
     "accepted_slot_capped": 2,
-    "open": 1,
+    "open": 2,
     "closed_total": 78,
     "superseded_or_queue_closed": 11,
     "closed_other": 65,
     "rejected": 0,
-    "total_lines_added": 15245
+    "total_lines_added": 15581
   },
   "pull_requests": [
+    {
+      "number": 219567,
+      "step": "L-lib-28938",
+      "front": "Shared Library & Utilities",
+      "url": "https://github.com/open-goat/pequalnp-proofs/pull/219567",
+      "state": "open",
+      "merged": false,
+      "status": "\ud83d\udfe1 Open",
+      "note": "Waiting in automated Lean checker queue",
+      "body": "Lease: 3aad9847-357b-4409-866b-46c4f32a99fe\n\n## Summary\nProves `PEqualNP.Outside.L_lib_28938`, showing that every completion of the 10-vertex, 20-arc directed base graph `N` to out-degree at least 3 at every vertex (without self-loops) admits two infinite walks starting at `1` and `9` on disjoint vertex sets.\n\n## Proof Structure\n- **Reflective decision tree (`Tree`, `checkTree`, `checkMap`, `checkDisjoint`)**: Encodes a 103-leaf branching proof over extra arcs from vertices short of out-degree 3; each leaf stores two disjoint closed next-vertex maps `pMap` (containing `1`) and `qMap` (containing `9`) using only arcs of `N` and the branch's assumed extra arcs.\n- **Soundness (`walk_of_checkMap`, `exists_extra_arc`, `checkTree_sound`)**: Uses `3 \u2264 (M.getD v []).toFinset.card` and `(N.getD v []).length = 2` to extract a required extra arc at each branch node, and iterates `step pMap` / `step qMap` at each leaf to construct disjoint infinite walks `p` and `q`.\n- **Kernel verification (`myTree_ok`)**: Verifies `checkTree [] myTree = true` directly by `decide`.\n\n## Verification\n- Single new file `lean/PEqualNP/Outside/L_lib_28938.lean` checked via `./tools/pnp.sh check L-lib-28938` with no `sorry`, axioms, or `native_decide`.",
+      "additions": 336,
+      "deletions": 0,
+      "created_at": "2026-12-06",
+      "updated_at": "2026-12-06"
+    },
     {
       "number": 219242,
       "step": "L-meta-61159",
@@ -433,7 +448,7 @@
       "additions": 52,
       "deletions": 0,
       "created_at": "2026-12-05",
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "number": 203171,
