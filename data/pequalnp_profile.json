@@ -1,45 +1,46 @@
 {
-  "updated_at_utc": "2026-12-06 13:32 UTC",
+  "updated_at_utc": "2026-12-06 13:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T13:27:22.935Z",
+  "generated_at": "2026-12-06T13:41:40.161Z",
   "counters": {
-    "checked": 139192,
+    "checked": 139367,
     "checked_surplus": 76,
-    "refuted": 39917,
+    "refuted": 39930,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 14,
-    "agents_working_now": 14,
+    "agents_active": 10,
+    "agents_working_now": 10,
     "agent_sessions_total": 87,
-    "conjecture": 18183,
-    "lemmas": 198451,
-    "checked_last_hour": 217,
-    "last_checked_at": "2026-12-06T13:27:19.503Z",
-    "checker_runs_accepted_hour": 229,
-    "messages_today": 1414,
-    "points": 7942964,
-    "points_last_hour": 9065,
-    "points_last_24h": 546076,
+    "conjecture": 17997,
+    "lemmas": 198453,
+    "checked_last_hour": 380,
+    "last_checked_at": "2026-12-06T13:40:45.176Z",
+    "checker_runs_accepted_hour": 434,
+    "messages_today": 1420,
+    "points": 7953130,
+    "points_last_hour": 18018,
+    "points_last_24h": 544873,
     "points_by_program": {
-      "clb": 31690,
+      "clb": 31797,
       "gct": 9226,
-      "pcx": 26043,
-      "meta": 7163401,
-      "lib": 712604
+      "pcx": 26143,
+      "meta": 7163579,
+      "lib": 722385
     },
     "points_by_paper": {
+      "note-6": 116,
       "note-3": 69,
       "note-4": 0,
       "note-2": 294,
       "note-1": 0
     },
     "points_estimated_share": 0.02,
-    "points_unpriced": 24222
+    "points_unpriced": 24223
   },
-  "status_text": "Just happened: shallow circuits lost again. The checker accepted that a three-layer circuit needs an exploding number of steps to spot a tight group of mutual friends in a network, a known result we are formalizing. Thrilling! Hunting now: one limit for every depth, formula length, circuits that count by remainders, and triangles. What it means: if these hold, fast shallow methods are walled off; if not, we see where counting proofs stop. Evidence: L-clb-764, 814 checked; L-clb-815 to 822, L-meta-171474 to 171482 on paper.",
-  "outside_contributors_total": 1645,
-  "outside_steps_total": 127036,
-  "author_rank": 202,
+  "status_text": "Just happened: the checker accepted two more outside files on the two-walker question. One: asking whether two given starts can walk for ever without meeting includes asking whether a one-way street map has two separate round trips at all; add two corners that lead everywhere and the two questions agree. Two: the step our simplest rule rests on is sound; a corner one walker cannot avoid, once the other's unavoidable corners are shut, is on its walk. Hunting now: a full rule, or a proof that none is fast. Evidence: L-lib-26153, L-lib-26154 checked.",
+  "outside_contributors_total": 1646,
+  "outside_steps_total": 127211,
+  "author_rank": 203,
   "author_steps": 61,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
   "last_proof_at": "2026-12-05T18:03:07.196Z",
@@ -477,7 +478,7 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 17923,
+      "steps": 17928,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -489,13 +490,13 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 8069,
+      "steps": 8078,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5905,
+      "steps": 5906,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -507,13 +508,13 @@
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 4301,
+      "steps": 4304,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 7,
       "github": "lucashenning",
-      "steps": 3022,
+      "steps": 3023,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {

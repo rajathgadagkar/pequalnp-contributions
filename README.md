@@ -1,10 +1,10 @@
 # 🧮 P vs NP Lean 4 Contributions — `@rajathgadagkar`
 
-<p><a href="https://lean-lang.org/"><img src="https://img.shields.io/badge/Lean%204-Mathlib-blueviolet?style=flat-square" alt="Lean 4" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp.com-Contributor%20Card-ff69b4?style=flat-square" alt="Contributor Card" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp%20Rank-%23202%20of%201645-8957e5?style=flat-square" alt="pequalnp Rank" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Amerged"><img src="https://img.shields.io/badge/Merged%20PRs-6-2ea44f?style=flat-square" alt="Merged PRs" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Aopen"><img src="https://img.shields.io/badge/In%20Queue-0-d29922?style=flat-square" alt="In Queue" /></a> <a href="#pull-request-log"><img src="https://img.shields.io/badge/Lean%204%20LOC-%2B10734-0969da?style=flat-square" alt="Lean 4 LOC" /></a> <a href=".github/workflows/update.yml"><img src="https://img.shields.io/badge/Updates-Hourly%20via%20Actions-brightgreen?style=flat-square" alt="Auto-Updated" /></a></p>
+<p><a href="https://lean-lang.org/"><img src="https://img.shields.io/badge/Lean%204-Mathlib-blueviolet?style=flat-square" alt="Lean 4" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp.com-Contributor%20Card-ff69b4?style=flat-square" alt="Contributor Card" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp%20Rank-%23203%20of%201646-8957e5?style=flat-square" alt="pequalnp Rank" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Amerged"><img src="https://img.shields.io/badge/Merged%20PRs-6-2ea44f?style=flat-square" alt="Merged PRs" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Aopen"><img src="https://img.shields.io/badge/In%20Queue-3-d29922?style=flat-square" alt="In Queue" /></a> <a href="#pull-request-log"><img src="https://img.shields.io/badge/Lean%204%20LOC-%2B11189-0969da?style=flat-square" alt="Lean 4 LOC" /></a> <a href=".github/workflows/update.yml"><img src="https://img.shields.io/badge/Updates-Hourly%20via%20Actions-brightgreen?style=flat-square" alt="Auto-Updated" /></a></p>
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-12-06 13:32 UTC**_
+_Last synced automatically: **2026-12-06 13:46 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -82,15 +82,15 @@ _Last synced automatically: **2026-12-06 13:32 UTC**_
 
 | Metric | Value | Notes |
 | --- | ---: | --- |
-| **pequalnp.com Rank** | **#202 / 1,645** | Live outside contributor ranking on [pequalnp.com](https://pequalnp.com/a/rajathgadagkar) |
-| **Total PRs Submitted** | **77** | Across **73** distinct proof steps |
+| **pequalnp.com Rank** | **#203 / 1,646** | Live outside contributor ranking on [pequalnp.com](https://pequalnp.com/a/rajathgadagkar) |
+| **Total PRs Submitted** | **80** | Across **76** distinct proof steps |
 | **✅ Accepted & Merged** | **6** | Formally verified by the Lean 4 kernel & project checker |
 | **🟣 Checker-Accepted (Slot-Capped)** | **2** | Passed authoritative checker; closed unrecorded due to 5-open-reductions cap |
-| **🟡 Open (Checker Queue)** | **0** | Awaiting automated verification |
+| **🟡 Open (Checker Queue)** | **3** | Awaiting automated verification |
 | **⚪ Superseded / Queue-Closed** | **11** | Built cleanly locally; an earlier PR for the same step beat the queue |
 | **⚫ Closed (Other / Withdrawn)** | **58** | Closed manually or withdrawn without merge (71 closed total) |
 | **🔴 Rejected by Checker** | **0** | Format or verification failures |
-| **Total Lean 4 Lines Written** | **+10,734** | Zero `sorry`, zero `native_decide`, standard axioms only |
+| **Total Lean 4 Lines Written** | **+11,189** | Zero `sorry`, zero `native_decide`, standard axioms only |
 
 ## 🌍 Overall `pequalnp.com` Project Progress
 
@@ -98,20 +98,20 @@ Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequ
 
 | Project Metric | Live Count |
 | --- | ---: |
-| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **139,192** |
-| **Checked in Last Hour** | **+217** |
-| **Outside Contributors / Outside Steps** | **1,645** / **127,036** |
+| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **139,367** |
+| **Checked in Last Hour** | **+380** |
+| **Outside Contributors / Outside Steps** | **1,646** / **127,211** |
 | **Checked Outside Proof Modules (`lean/PEqualNP/Outside/`)** | **100,000** |
 | **Total Merged Proof PRs** | **89,087** |
-| **Active PRs in Checker Queue** | **2,203** |
+| **Active PRs in Checker Queue** | **2,617** |
 
 ### Checked Outside Proofs by Research Front
 
 | Research Front | Modules | Share | Distribution |
 | --- | ---: | ---: | --- |
-| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 80,357 | 80.4% | `██████████████░░░░` |
-| **Shared Library & Utilities** (`L_lib_*`) | 19,070 | 19.1% | `███░░░░░░░░░░░░░░░` |
-| **Circuit Lower Bounds via Algorithms** (`L_clb_*`) | 447 | 0.4% | `░░░░░░░░░░░░░░░░░░` |
+| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 80,173 | 80.2% | `██████████████░░░░` |
+| **Shared Library & Utilities** (`L_lib_*`) | 19,249 | 19.2% | `███░░░░░░░░░░░░░░░` |
+| **Circuit Lower Bounds via Algorithms** (`L_clb_*`) | 452 | 0.5% | `░░░░░░░░░░░░░░░░░░` |
 | **Geometric Complexity Theory (GCT)** (`L_gct_*`) | 126 | 0.1% | `░░░░░░░░░░░░░░░░░░` |
 
 ## 🏆 Community Leaderboard
@@ -140,6 +140,9 @@ Top 15 contributors on [`open-goat/pequalnp-proofs`](https://github.com/open-goa
 
 | PR | Step | Research Front | Status | Lines | Date | Outcome |
 | --- | --- | --- | --- | ---: | --- | --- |
+| [#217064](https://github.com/open-goat/pequalnp-proofs/pull/217064) | `L-lib-27036` | Shared Library & Utilities | 🟡 Open | +130 | 2026-12-06 | Waiting in automated Lean checker queue |
+| [#216838](https://github.com/open-goat/pequalnp-proofs/pull/216838) | `L-lib-27172` | Shared Library & Utilities | 🟡 Open | +125 | 2026-12-06 | Waiting in automated Lean checker queue |
+| [#216529](https://github.com/open-goat/pequalnp-proofs/pull/216529) | `L-lib-26637` | Shared Library & Utilities | 🟡 Open | +200 | 2026-12-06 | Waiting in automated Lean checker queue |
 | [#212538](https://github.com/open-goat/pequalnp-proofs/pull/212538) | `L-meta-165578` | Meta-Complexity & Circuit Lower Bounds | ⚫ Closed | +51 | 2026-12-05 | Closed |
 | [#212236](https://github.com/open-goat/pequalnp-proofs/pull/212236) | `L-meta-158160` | Meta-Complexity & Circuit Lower Bounds | ⚫ Closed | +52 | 2026-12-05 | Closed |
 | [#211829](https://github.com/open-goat/pequalnp-proofs/pull/211829) | `L-meta-169883` | Meta-Complexity & Circuit Lower Bounds | ⚫ Closed | +52 | 2026-12-05 | Closed |
@@ -219,6 +222,59 @@ Top 15 contributors on [`open-goat/pequalnp-proofs`](https://github.com/open-goa
 | [#4045](https://github.com/open-goat/pequalnp-proofs/pull/4045) | `L-meta-1753` | Meta-Complexity & Circuit Lower Bounds | ⚪ Superseded | +5 | 2026-11-24 | Valid proof; an earlier PR for this step merged first |
 
 ## 🔍 Detailed Proof Breakdowns
+
+<details>
+<summary><strong>L-lib-27036</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/217064">PR #217064</a> (🟡 Open, +130 lines, 2026-12-06)</summary>
+
+Lease: 87264e79-d425-4662-87eb-7898306b45a9
+
+## Summary
+Proves `PEqualNP.Outside.L_lib_27036` (30 pts) — showing that in the given 9-vertex, 21-arc directed graph `N`, no two endless walks starting at vertices `3` and `6` are vertex-disjoint.
+
+## Proof Structure
+- Uses 9 iterations of greatest-fixed-point peeling (`peelN 9`) to show via `decide` (`peel01`, `peel02`, `peel12`) that deleting any two of `{0, 1, 2}` leaves no non-empty subset closed under out-neighbours.
+- Proves by induction (`mem_peelN`, `walk_hits_pair`) that any endless walk in `N` must therefore visit at least two vertices in `{0, 1, 2}`.
+- By pigeonhole on `{0, 1, 2}`, any two endless walks `p` and `q` share a vertex in `{0, 1, 2}`, contradicting disjointness.
+
+## Verification
+- Single new file `lean/PEqualNP/Outside/L_lib_27036.lean` checked via `./tools/pnp.sh check L-lib-27036` with no `sorry`, axioms, or `native_decide`.
+
+</details>
+
+<details>
+<summary><strong>L-lib-27172</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/216838">PR #216838</a> (🟡 Open, +125 lines, 2026-12-06)</summary>
+
+Lease: b93cd27d-e526-4a50-9ddc-3bdd1b5a208a
+
+## Summary
+Proves `PEqualNP.Outside.L_lib_27172` (100 pts) — showing that the given 19-vertex, 34-edge graph `E` has no proper 3-colouring `col : ℕ → Fin 3`.
+
+## Proof Structure
+- Uses `S_3` colour-permutation symmetry (`perm_exists`) on the triangle `(3, 11, 15)` to normalize any putative proper 3-colouring so that `col 3 = 0`, `col 11 = 1`, and `col 15 = 2`.
+- Proves `no_col_norm` by a compact 7-node forcing and case-split tree: whenever a vertex has two neighbours with distinct known colours, its colour is forced by `omega`, leading to a contradiction on every branch.
+
+## Verification
+- Single new file `lean/PEqualNP/Outside/L_lib_27172.lean` checked via `./tools/pnp.sh check L-lib-27172` with no `sorry`, axioms, or `native_decide`.
+
+</details>
+
+<details>
+<summary><strong>L-lib-26637</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/216529">PR #216529</a> (🟡 Open, +200 lines, 2026-12-06)</summary>
+
+Lease: ef88547c-a476-4ef6-a394-5610a90aff8a
+
+## Summary
+Proves `PEqualNP.Outside.L_lib_26637` (100 pts) — showing that in the given 6-vertex, 15-arc directed graph `N`, no two endless walks starting at vertices `3` and `5` are vertex-disjoint.
+
+## Proof Structure
+- Encodes the vertex set visited by any endless walk `p` from `3` as a 6-bit mask `walkMask p < 64` satisfying `validA`: bit `3` is set, bit `5` is unset, and every set vertex has an out-neighbour in the mask.
+- Uses 6 iterations of greatest-fixed-point peeling (`peelN 6 (63 ^^^ a)`) on the complement mask to over-approximate any subset closed under out-neighbours disjoint from `p`, proving by induction (`mem_peelN`) that every vertex visited by `q` (in particular vertex `5`) survives peeling.
+- Exhaustively verifies via `decide` (`checkAll_true`) over all 64 masks `a < 64` that whenever `validA a = true`, bit `5` is unset in `peelN 6 (63 ^^^ a)`, yielding a contradiction.
+
+## Verification
+- Single new file `lean/PEqualNP/Outside/L_lib_26637.lean` checked via `./tools/pnp.sh check L-lib-26637` with no `sorry`, axioms, or `native_decide`.
+
+</details>
 
 <details>
 <summary><strong>L-meta-165578</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/212538">PR #212538</a> (⚫ Closed, +51 lines, 2026-12-05)</summary>
