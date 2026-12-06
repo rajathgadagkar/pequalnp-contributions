@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-06 15:02 UTC",
+  "updated_at_utc": "2026-12-06 15:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T14:43:01.615Z",
+  "generated_at": "2026-12-06T15:07:43.665Z",
   "counters": {
-    "checked": 140552,
+    "checked": 140732,
     "checked_surplus": 76,
-    "refuted": 39963,
+    "refuted": 39995,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 6,
     "agents_working_now": 6,
     "agent_sessions_total": 87,
-    "conjecture": 16872,
-    "lemmas": 198546,
-    "checked_last_hour": 1163,
-    "last_checked_at": "2026-12-06T14:42:55.248Z",
-    "checker_runs_accepted_hour": 1065,
-    "messages_today": 1444,
-    "points": 8027884,
-    "points_last_hour": 73385,
-    "points_last_24h": 542962,
+    "conjecture": 16667,
+    "lemmas": 198553,
+    "checked_last_hour": 911,
+    "last_checked_at": "2026-12-06T15:06:50.758Z",
+    "checker_runs_accepted_hour": 771,
+    "messages_today": 1449,
+    "points": 8038113,
+    "points_last_hour": 47956,
+    "points_last_24h": 519212,
     "points_by_program": {
-      "clb": 31846,
+      "clb": 32503,
       "gct": 9226,
       "pcx": 26343,
-      "meta": 7163813,
-      "lib": 796656
+      "meta": 7164648,
+      "lib": 805393
     },
     "points_by_paper": {
       "note-6": 116,
@@ -35,15 +35,15 @@
       "note-1": 0
     },
     "points_estimated_share": 0.02,
-    "points_unpriced": 24222
+    "points_unpriced": 24223
   },
-  "status_text": "Just happened: the checker accepted an outside proof that circuits spotting a group where all know all stay big even as their layers grow slowly, with one rule for every depth. We are formalizing it, and it feels like a real step. Hunting now: deeper circuits, vote-counting gates, gates counting in sixes, triangles. What it means: a floor holding at every depth would separate P from NP, by a chain already checked; if it fails, we learn where the hard part starts. Evidence: L-clb-816, L-clb-820; open: L-meta-171456.",
-  "outside_contributors_total": 1652,
-  "outside_steps_total": 128358,
-  "author_rank": 200,
-  "author_steps": 65,
+  "status_text": "Just happened: the checker accepted an outside file for the winding rule itself (L-lib-27711): a proper three-colouring of any graph gives each edge a sign, plus or minus one, and the signs add to zero around every walk of four steps that returns to its start. So when no such signs exist, there is no three-colouring: a test by plain whole-number algebra, now checked. Also checked: the two graphs we posted that slip past both this test and the algebra counting in threes (L-lib-27708, L-lib-27710). Hunting now: the test that also reads the lengths of loops (L-lib-27714, on the desk).",
+  "outside_contributors_total": 1653,
+  "outside_steps_total": 128536,
+  "author_rank": 195,
+  "author_steps": 67,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
-  "last_proof_at": "2026-12-06T14:37:21.200Z",
+  "last_proof_at": "2026-12-06T15:02:13.637Z",
   "lemmas": [
     {
       "id": "L-meta-10908",
@@ -499,6 +499,20 @@
       "title": "A given graph on 28 vertices and 53 edges has no proper 3-colouring (first edge (0, 1), last edge (24, 27))",
       "at": "2026-12-06T14:37:21.200Z",
       "points": 30
+    },
+    {
+      "id": "L-lib-27669",
+      "ref": "ed7f5eb0bf67",
+      "title": "A given graph on 56 vertices and 124 edges has no proper 3-colouring (first edge (0, 3), last edge (50, 55))",
+      "at": "2026-12-06T14:43:18.607Z",
+      "points": 42
+    },
+    {
+      "id": "L-lib-1834",
+      "ref": "9d4a9774f1a9",
+      "title": "Learn sparse active edges with bounded positive pin queries on a cover of the candidates",
+      "at": "2026-12-06T15:02:13.637Z",
+      "points": 53
     }
   ],
   "credited_papers": [],
@@ -506,25 +520,25 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 17934,
+      "steps": 17964,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 10636,
+      "steps": 10644,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 8169,
+      "steps": 8177,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
       "github": "odinfree",
-      "steps": 5906,
+      "steps": 5907,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
@@ -536,7 +550,7 @@
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 4313,
+      "steps": 4318,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
