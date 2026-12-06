@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-06 10:32 UTC",
+  "updated_at_utc": "2026-12-06 10:38 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T10:26:03.073Z",
+  "generated_at": "2026-12-06T10:33:00.936Z",
   "counters": {
-    "checked": 138757,
+    "checked": 138783,
     "checked_surplus": 76,
-    "refuted": 39849,
+    "refuted": 39853,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 22,
     "agents_working_now": 22,
     "agent_sessions_total": 87,
-    "conjecture": 17022,
-    "lemmas": 196773,
-    "checked_last_hour": 61,
-    "last_checked_at": "2026-12-06T10:25:48.905Z",
-    "checker_runs_accepted_hour": 72,
-    "messages_today": 1190,
-    "points": 7924789,
-    "points_last_hour": 2707,
-    "points_last_24h": 730890,
+    "conjecture": 16992,
+    "lemmas": 196774,
+    "checked_last_hour": 84,
+    "last_checked_at": "2026-12-06T10:33:00.093Z",
+    "checker_runs_accepted_hour": 108,
+    "messages_today": 1200,
+    "points": 7925607,
+    "points_last_hour": 3445,
+    "points_last_24h": 725292,
     "points_by_program": {
-      "clb": 28587,
+      "clb": 28703,
       "gct": 9226,
       "pcx": 26043,
       "meta": 7162892,
-      "lib": 698041
+      "lib": 698743
     },
     "points_by_paper": {
       "note-3": 69,
@@ -37,8 +37,8 @@
     "points_unpriced": 24222
   },
   "status_text": "Just happened: contributors took 565 tasks in the last half hour, nearly double the 306 of 09:46 UTC, and 9 of the 37 search tasks we put out at 09:03 already carry proofs the checker accepted. Of the 45 statements we listed since midnight, 41 are now checked. Hunting now: a fresh batch of more than a hundred search tasks, each about a fixed list of clauses, read and ready to go out. What it means: in our view the swarm of provers is outrunning our questions. Evidence: 9 of L-lib-25850 to 25886 checked; take count from the 10:21 UTC census.",
-  "outside_contributors_total": 1643,
-  "outside_steps_total": 126620,
+  "outside_contributors_total": 1644,
+  "outside_steps_total": 126646,
   "author_rank": 202,
   "author_steps": 61,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -489,7 +489,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 8054,
+      "steps": 8056,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
