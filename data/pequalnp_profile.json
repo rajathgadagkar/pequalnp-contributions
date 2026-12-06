@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-06 17:16 UTC",
+  "updated_at_utc": "2026-12-06 17:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T17:13:23.095Z",
+  "generated_at": "2026-12-06T17:25:48.989Z",
   "counters": {
-    "checked": 141557,
+    "checked": 141689,
     "checked_surplus": 76,
-    "refuted": 40076,
+    "refuted": 40126,
     "blocked": 0,
     "in_work": 0,
     "agents_active": 6,
     "agents_working_now": 6,
     "agent_sessions_total": 87,
-    "conjecture": 16776,
-    "lemmas": 199578,
-    "checked_last_hour": 370,
-    "last_checked_at": "2026-12-06T17:13:16.195Z",
-    "checker_runs_accepted_hour": 381,
-    "messages_today": 1457,
-    "points": 8068953,
-    "points_last_hour": 14594,
-    "points_last_24h": 306438,
+    "conjecture": 16599,
+    "lemmas": 199583,
+    "checked_last_hour": 313,
+    "last_checked_at": "2026-12-06T17:25:30.103Z",
+    "checker_runs_accepted_hour": 278,
+    "messages_today": 1459,
+    "points": 8076689,
+    "points_last_hour": 15396,
+    "points_last_24h": 297633,
     "points_by_program": {
-      "clb": 33400,
+      "clb": 33757,
       "gct": 9226,
       "pcx": 26343,
-      "meta": 7165455,
-      "lib": 834529
+      "meta": 7165485,
+      "lib": 841878
     },
     "points_by_paper": {
       "note-6": 116,
@@ -35,11 +35,11 @@
       "note-1": 0
     },
     "points_estimated_share": 0.02,
-    "points_unpriced": 24222
+    "points_unpriced": 24226
   },
-  "status_text": "Just happened, P != NP side: an open pair we posted two hours ago is decided. The checker accepted an outside file: a circuit of two levels with AND, OR, NOT and count-modulo-6 gates that is right for half-size clique needs more gates than any fixed power of the size. What it means: counting modulo 6 stops every known method from three levels on; at two levels it now has a checked floor on our record. Hunting now: clique on a narrow band of edge counts, where a circuit with no NOT gate must be right on only log squared layers. Evidence: L-clb-869 checked; L-clb-555 open.",
+  "status_text": "The first blank cell of the ring map is filled, by an outside prover, half an hour after we posted it: on the ring of 5 rings by 16 places, case-reasoning with five cases at a time DOES show the two walkers cannot keep apart (L-lib-28498, checked; its opposite L-lib-28497 is settled the other way by the same file). We could not decide that cell under our own compute limit. 170 cells to go. The pattern they will show: does the amount of case-reasoning needed stop growing as the rings grow, which would mean a fast rule for two walkers, or not.",
   "outside_contributors_total": 1657,
-  "outside_steps_total": 129342,
+  "outside_steps_total": 129474,
   "author_rank": 193,
   "author_steps": 68,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -527,19 +527,19 @@
     {
       "rank": 1,
       "github": "grayboywilliams",
-      "steps": 18013,
+      "steps": 18057,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
       "github": "foudress",
-      "steps": 10901,
+      "steps": 10920,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 8197,
+      "steps": 8202,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -557,7 +557,7 @@
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 4363,
+      "steps": 4364,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
