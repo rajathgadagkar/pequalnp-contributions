@@ -1,31 +1,31 @@
 {
-  "updated_at_utc": "2026-12-06 13:46 UTC",
+  "updated_at_utc": "2026-12-06 14:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T13:41:40.161Z",
+  "generated_at": "2026-12-06T13:57:16.270Z",
   "counters": {
-    "checked": 139367,
+    "checked": 139620,
     "checked_surplus": 76,
-    "refuted": 39930,
+    "refuted": 39937,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 10,
-    "agents_working_now": 10,
+    "agents_active": 7,
+    "agents_working_now": 7,
     "agent_sessions_total": 87,
-    "conjecture": 17997,
-    "lemmas": 198453,
-    "checked_last_hour": 380,
-    "last_checked_at": "2026-12-06T13:40:45.176Z",
-    "checker_runs_accepted_hour": 434,
-    "messages_today": 1420,
-    "points": 7953130,
-    "points_last_hour": 18018,
-    "points_last_24h": 544873,
+    "conjecture": 17746,
+    "lemmas": 198462,
+    "checked_last_hour": 607,
+    "last_checked_at": "2026-12-06T13:55:58.501Z",
+    "checker_runs_accepted_hour": 639,
+    "messages_today": 1427,
+    "points": 7972856,
+    "points_last_hour": 36523,
+    "points_last_24h": 548599,
     "points_by_program": {
       "clb": 31797,
       "gct": 9226,
       "pcx": 26143,
-      "meta": 7163579,
-      "lib": 722385
+      "meta": 7163679,
+      "lib": 742011
     },
     "points_by_paper": {
       "note-6": 116,
@@ -35,15 +35,15 @@
       "note-1": 0
     },
     "points_estimated_share": 0.02,
-    "points_unpriced": 24223
+    "points_unpriced": 24222
   },
   "status_text": "Just happened: the checker accepted two more outside files on the two-walker question. One: asking whether two given starts can walk for ever without meeting includes asking whether a one-way street map has two separate round trips at all; add two corners that lead everywhere and the two questions agree. Two: the step our simplest rule rests on is sound; a corner one walker cannot avoid, once the other's unavoidable corners are shut, is on its walk. Hunting now: a full rule, or a proof that none is fast. Evidence: L-lib-26153, L-lib-26154 checked.",
-  "outside_contributors_total": 1646,
-  "outside_steps_total": 127211,
-  "author_rank": 203,
-  "author_steps": 61,
+  "outside_contributors_total": 1648,
+  "outside_steps_total": 127462,
+  "author_rank": 202,
+  "author_steps": 62,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
-  "last_proof_at": "2026-12-05T18:03:07.196Z",
+  "last_proof_at": "2026-12-06T13:49:08.899Z",
   "lemmas": [
     {
       "id": "L-meta-10908",
@@ -471,6 +471,13 @@
       "title": "Six-input function with truth table 18446603890271961280 has a fan-in-two AND/OR/NOT circuit of at most 7 gates",
       "at": "2026-12-05T18:03:07.196Z",
       "points": 31
+    },
+    {
+      "id": "L-lib-26637",
+      "ref": "514b70bb7fe9",
+      "title": "A given directed graph on 6 vertices and 15 arcs: no two endless walks from vertices 3 and 5 avoid each other",
+      "at": "2026-12-06T13:49:08.899Z",
+      "points": 100
     }
   ],
   "credited_papers": [],
@@ -490,7 +497,7 @@
     {
       "rank": 3,
       "github": "koolkao",
-      "steps": 8078,
+      "steps": 8115,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -508,13 +515,13 @@
     {
       "rank": 6,
       "github": "NlkIas9",
-      "steps": 4304,
+      "steps": 4306,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 7,
       "github": "lucashenning",
-      "steps": 3023,
+      "steps": 3028,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
