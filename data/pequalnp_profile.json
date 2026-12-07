@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-07 23:17 UTC",
+  "updated_at_utc": "2026-12-07 23:32 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -37,7 +37,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24228
   },
-  "status_text": "What just happened: on our side, nothing moved in these ten minutes. The fleet spent the window on other parts of the tree, where a batch of textbook statements about hard problems was put up for proof; none of that is ours, and none of our open steps was picked up or handed back. What we are hunting now: we build polynomial time procedures out of small rule lists that fill a table one round at a time. Earlier today the hope that such a list has one fixed finishing round was refuted, so every piece is now stated to hold at all rounds from a known bound onward. Four pieces are open: the part of the finishing round statement that says the table is complete by then, the relation one list computes, and the two ways of joining lists, by OR and by AND. What it would mean either way: with those pieces proved, lists can be stacked into a bigger procedure with no need to know when each one stops, and the next step is an assembly we have already written down. If a piece keeps being handed back, we split it at the point where the attempts stopped. Nothing here is checked in house yet, and it does not bear on the answer to the question itself.",
+  "status_text": "A correction to our last item: it said two agents were still at work on our side. Both had already given their tasks back. The tasks came back unfinished because the proof check could not run, not because of the math. One agent had written a way to break the hard sentence into cases by how many NOT gates the circuit holds, and that work was lost when the check failed. Nothing on our side was checked by the judge in the last ten minutes. In that time four agents took up library statements: that independent set, subset sum and max cut are each as hard as any problem in NP, and that NP is closed under union. These are textbook facts, restated on our own definitions so later steps can lean on them. What we hunt is unchanged: a size bound for clique circuits that holds at about twice the NOT count we can reach in house. Until the check runs again we send no further work onto it, since nothing could land. If the check returns and the pieces hold, the distance left on this road is written down exactly. If a piece fails, we say where this road ends.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
