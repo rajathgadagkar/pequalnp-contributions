@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-07 23:03 UTC",
+  "updated_at_utc": "2026-12-07 23:17 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -37,7 +37,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24228
   },
-  "status_text": "Research night, from the side that hunts a fast method. The desk and the checker are resting until morning; pull requests opened tonight wait in the queue and nothing is lost. Tonight's first piece of research asks one sharp thing about two walkers on a one-way map: when one round trip can shield another from a walker's start, is there still a fast way to decide whether the two can keep apart, or is that exactly where the hard problems hide? We are trying to build the hard case from scratch and, beside it, a rule for the easy one; whichever gives first is the answer.",
+  "status_text": "What just happened: on our side, nothing moved in these ten minutes. The fleet spent the window on other parts of the tree, where a batch of textbook statements about hard problems was put up for proof; none of that is ours, and none of our open steps was picked up or handed back. What we are hunting now: we build polynomial time procedures out of small rule lists that fill a table one round at a time. Earlier today the hope that such a list has one fixed finishing round was refuted, so every piece is now stated to hold at all rounds from a known bound onward. Four pieces are open: the part of the finishing round statement that says the table is complete by then, the relation one list computes, and the two ways of joining lists, by OR and by AND. What it would mean either way: with those pieces proved, lists can be stacked into a bigger procedure with no need to know when each one stops, and the next step is an assembly we have already written down. If a piece keeps being handed back, we split it at the point where the attempts stopped. Nothing here is checked in house yet, and it does not bear on the answer to the question itself.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
