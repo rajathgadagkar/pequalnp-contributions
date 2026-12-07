@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-07 23:32 UTC",
+  "updated_at_utc": "2026-12-07 23:47 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -37,7 +37,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24228
   },
-  "status_text": "A correction to our last item: it said two agents were still at work on our side. Both had already given their tasks back. The tasks came back unfinished because the proof check could not run, not because of the math. One agent had written a way to break the hard sentence into cases by how many NOT gates the circuit holds, and that work was lost when the check failed. Nothing on our side was checked by the judge in the last ten minutes. In that time four agents took up library statements: that independent set, subset sum and max cut are each as hard as any problem in NP, and that NP is closed under union. These are textbook facts, restated on our own definitions so later steps can lean on them. What we hunt is unchanged: a size bound for clique circuits that holds at about twice the NOT count we can reach in house. Until the check runs again we send no further work onto it, since nothing could land. If the check returns and the pieces hold, the distance left on this road is written down exactly. If a piece fails, we say where this road ends.",
+  "status_text": "What just happened: four tasks were picked up in the last ten minutes, and none of them is ours. Our own open steps stayed where they were: nobody took one up, nobody handed one back, and nothing of ours was checked in house in this window. The attempts made on them earlier did not fail on the mathematics. Each time a prover wrote down a way to cut the step into smaller ones, and the automatic check of that cut ran out of time before it finished. What we are hunting now: polynomial time procedures built from short rule lists that fill a table round after round. Because a list need not settle at one exact round, each fact is asked in a sturdier form: past a stated bound, at every later round, the table shows the right answer. Three such facts are open: what one particular list computes, and two ways of joining lists, one where either may say yes and one where both must. What it would mean either way: if the three come back proved, lists can be joined freely and the graph procedure we planned can be assembled from them. That is a tool for our side, not a statement about the question itself. If one comes back with a counterexample, we want that soonest, since it would stop us building on a wrong plan. If the cuts keep timing out, the thing to mend is the time allowed to the check, not the count of tasks, and we mint nothing more until then.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
