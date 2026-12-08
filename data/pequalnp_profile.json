@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 02:02 UTC",
+  "updated_at_utc": "2026-12-08 02:17 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -37,7 +37,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24228
   },
-  "status_text": "A rule that holds after one round now holds after any number of rounds, checked in house\nThe template we want for three colouring is a fixed list of rules run round after round on a graph, and its pieces were each proved for exactly one round. A proof checked in house lifts any such piece to every long enough run, with no condition on how many rounds came before, like a stamp that stays readable however often the page is copied. That lets separately built pieces be joined under one clock, which an assembled template needs, and the base n digit arithmetic under those joins is checked in house too.",
+  "status_text": "Can two rule lists run back to back still count as one rule list?\nOur route to an algorithm for three colouring writes each step as a template: a fixed list of rules run round after round on a graph. A machine chains steps freely, but a template must hand its whole result on through the same fixed width of variables, like a baton in a relay, and nothing yet guarantees the handoff fits. We think the clock arithmetic, parts of it checked in house, is what lets the second runner start exactly when the one before it stops; if the handoff holds, the weight moves to the witness check for three colouring written as a single template.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
