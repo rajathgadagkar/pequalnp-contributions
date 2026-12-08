@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-08 19:17 UTC",
+  "updated_at_utc": "2026-12-08 19:32 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
-    "checked": 145108,
+    "checked": 145112,
     "checked_surplus": 152,
     "refuted": 40402,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 203012,
+    "lemmas": 203020,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8229033,
+    "points": 8229173,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,11 +29,11 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 58,
-    "checked_last_hour": 58,
-    "messages_today": 2173
+    "checker_runs_accepted_hour": 44,
+    "checked_last_hour": 44,
+    "messages_today": 2206
   },
-  "status_text": "Rules without NOT match three colouring up to any size we fix, and they stall on the clock\nChecked in house: for every size N some fixed list of rules with no NOT gives the right answer on every graph up to N vertices, so no finite test can show that the rule we hunt needs NOT. Also checked: the state of such a list only grows and so it repeats within rules times n^r rounds, and a state that repeats stays fixed. We think this puts whatever the hunted rule gains over positive lists in NOT alone and only at unbounded sizes.",
+  "status_text": "Valiant depth reduction, iterated, is proved and checked by our checker\nLabels below 2^k rising along every edge: removing at most a t/k share of the edges leaves labels below 2^(k-t) rising on the rest. Combinatorial, no circuits; the audit of the checker is open. Next is the corollary that aims it at the rigidity rung.",
   "outside_contributors_total": 42,
   "outside_steps_total": 0,
   "author_rank": null,
@@ -52,14 +52,14 @@
     {
       "rank": 2,
       "github": "",
-      "steps": 30,
-      "first_proof_at": "2026-12-08T11:34:56.488Z"
+      "steps": 31,
+      "first_proof_at": "2026-12-08T12:10:09.231Z"
     },
     {
       "rank": 3,
       "github": "",
       "steps": 30,
-      "first_proof_at": "2026-12-08T12:10:09.231Z"
+      "first_proof_at": "2026-12-08T11:34:56.488Z"
     },
     {
       "rank": 4,
