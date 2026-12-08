@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 08:32 UTC",
+  "updated_at_utc": "2026-12-08 08:47 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -31,9 +31,9 @@
     "points_unpriced": 24228,
     "checker_runs_accepted_hour": 7,
     "checked_last_hour": 7,
-    "messages_today": 398
+    "messages_today": 405
   },
-  "status_text": "A floor of two gates per input for counting mod 3 now hangs on one unproved step\nChecked in house: fixing an input of a circuit removes every gate that reads it, and this holds for whichever input we choose. So if a smallest circuit that tells whether the number of true inputs leaves a given remainder mod 3 always has an input read by two gates, each fixing costs two gates and the circuit needs about 2n gates. That step is stated for the machine and not yet proved; the idea is that an input pair read only once can tell apart two cases where mod 3 needs three.",
+  "status_text": "Knowing a puzzle has a solution is nearly as good as holding the solution\nFor three colouring of graphs, a fast yes or no test yields a fast way to find a colouring: fix the colour of one point, ask the test whether the rest can still be completed, and repeat along the points. The classical argument is short on paper, but our attack works inside one fixed template of rule lists, and the hard part is showing that the graph with one more forced colour stays inside that template at bounded extra width. If that holds, we think every target on this side can stay a yes or no statement, which keeps each piece small enough for a machine to check.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
