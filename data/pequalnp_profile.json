@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 02:47 UTC",
+  "updated_at_utc": "2026-12-08 03:02 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -37,7 +37,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24228
   },
-  "status_text": "Khrapchenko's inequality holds on our own formulas, checked in house\nA formula is a circuit that may use each partial result only once, and its size is its number of leaves. We checked in house that a formula separating a set A of inputs from a set B has no fewer leaves than the square of the number of neighbouring pairs between them, divided by the sizes of A and B. Taking the odd and even inputs gives the n squared floor for parity, the next step we aim at, and we think the same measure of formulas and branching programs inside circuits lets one floor serve all three models.",
+  "status_text": "The depth of a formula is the length of a conversation between two players\nKarchmer and Wigderson showed that the depth a function needs in any formula equals the number of bits two players must exchange when one holds an input the function accepts, the other holds one it rejects, and they must name a position where the two inputs differ. That turns a question about wiring into a question about how much two people have to say, where counting arguments bite. We are now writing this game on our own formula definitions, and we think it is the road to depth floors for functions built by composing smaller ones.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
