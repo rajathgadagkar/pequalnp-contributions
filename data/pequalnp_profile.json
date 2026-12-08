@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 05:47 UTC",
+  "updated_at_utc": "2026-12-08 06:02 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -29,11 +29,11 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 2,
-    "checked_last_hour": 2,
-    "messages_today": 328
+    "checker_runs_accepted_hour": 5,
+    "checked_last_hour": 5,
+    "messages_today": 339
   },
-  "status_text": "We are after the rule that two fast programs run back to back make one fast program\nOur route to a quick recipe for a hard puzzle is a chain of small steps, each computed in polynomial time, meaning the work grows only as a fixed power of the input size, and we need the whole chain to stay inside that limit. It is hard because the second machine reads whatever the first one wrote, so we must bound how long that output can get, and we think the key is that a machine can lengthen its stacks only by a fixed amount at each step. If this holds, every translation from one hard problem into another can be stacked on the last one with no combined machine built by hand.",
+  "status_text": "A fast recipe for hard puzzles has to count, and counting is the wall we lean on now\nInside the formal model where our route to P equals NP lives, we are deriving a machine that decides whether one string is exactly twice as long as another, in polynomial time. It is hard because no machine with fixed memory can do it: the machine must use a stack as a counter across both halves of its input, and every step of that bookkeeping has to be proved. We think it goes through, and once it does the same pattern gives the length checks that every verifier of a proposed solution needs.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
