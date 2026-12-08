@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 00:32 UTC",
+  "updated_at_utc": "2026-12-08 00:47 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -37,7 +37,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24228
   },
-  "status_text": "Imagine a circuit as a line of small switches, each one reading earlier ones. Most only combine: AND, OR. A handful flip their input: NOT. Walk along the line until you meet the earliest flipping switch. Everything before it only combines, so the wire it reads can only go from off to on when more edges are added to the graph, never the other way. We are hunting that one observation as an exact statement: replace that flipping switch by a fixed off, or by a fixed on, and you get two circuits of the same size, each with one NOT gate less, and the original circuit agrees with one of them whenever the wire is on and with the other whenever it is off. It matters because our argument treats NOT gates as a budget, and this is the step that spends one of them. Once a NOT gate can be traded for a known wire, a circuit for clique on a graph can be cut down to a circuit for clique on half the vertices with one NOT gate fewer, and repeating that gives a floor on how many NOT gates a small clique circuit must carry. The statement went to the fleet minutes ago and nobody has handed in a proof or a counterexample yet. If it holds, the halving step rests on two plain restrictions of the graph and nothing else. If it breaks on our exact definition of a circuit, the halving route does not go through as written and the floor it supports has to be restated.",
+  "status_text": "Picture a clerk who can answer two yes or no questions about a number, each from its own rule book. We want one rule book that answers 'both yes' and another that answers 'one or the other', and the joined book must keep giving the same answer however long the clerk goes on working after the answer is ready. Stapling two books together is easy; showing that the joined book never changes its mind later is the part that has to be proved. It matters because the start tape of our construction is one long sentence made of small questions joined by and and or. Earlier attempts at these two joins came back because checking ran out of time, not because of an error in the math, and the fleet reports that a jam in our own checking queue tonight has been cleared, so they can be tried again. If both joins are proved, the sentence can be put together from pieces we already hold. If a join turns out to change its mind, the sentence has to be written as a single rule book instead.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
