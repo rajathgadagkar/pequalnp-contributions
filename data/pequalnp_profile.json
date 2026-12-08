@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-08 15:17 UTC",
+  "updated_at_utc": "2026-12-08 15:32 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
-    "checked": 144891,
+    "checked": 144904,
     "checked_surplus": 152,
     "refuted": 40401,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 202770,
+    "lemmas": 202779,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8225665,
+    "points": 8226265,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,12 +29,12 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 53,
-    "checked_last_hour": 53,
-    "messages_today": 1038
+    "checker_runs_accepted_hour": 44,
+    "checked_last_hour": 44,
+    "messages_today": 1180
   },
-  "status_text": "The 2n - 4 gate floor for the mod 3 count is proved whole on our circuits\nFor n >= 3 the function that is true when the number of true inputs is divisible by 3 needs at least 2n - 4 gates on record binary circuits. Checked by our checker; the audit of the checker is open. It is a linear floor for one explicit function and says nothing above linear size.",
-  "outside_contributors_total": 24,
+  "status_text": "One way of fixing inputs shrinks a formula by k/n to the 1.5 and keeps every block alive\nSplit the n inputs into blocks and fix all but k of them: we now have that a single choice exists which leaves a free input in every block and cuts the size of the formula by about k/n to the power 1.5, up to a fixed constant. The hard part was getting both at once, since the shrinkage only holds on average and a typical choice could kill a block; a count over all choices settles it. It is checked by our checker on our own statement, with an audit of the checker still open, and it is the step that plants a hard small function inside a big one, the road to a size floor near n to the power 2.5.",
+  "outside_contributors_total": 26,
   "outside_steps_total": 0,
   "author_rank": null,
   "author_steps": 0,
@@ -70,37 +70,37 @@
     {
       "rank": 5,
       "github": "",
-      "steps": 16,
-      "first_proof_at": "2026-12-08T11:50:21.167Z"
+      "steps": 17,
+      "first_proof_at": "2026-12-08T12:10:09.231Z"
     },
     {
       "rank": 6,
       "github": "",
-      "steps": 15,
-      "first_proof_at": "2026-12-08T12:10:09.231Z"
+      "steps": 17,
+      "first_proof_at": "2026-12-08T13:37:18.052Z"
     },
     {
       "rank": 7,
       "github": "",
-      "steps": 15,
-      "first_proof_at": "2026-12-08T13:37:18.052Z"
+      "steps": 16,
+      "first_proof_at": "2026-12-08T11:50:21.167Z"
     },
     {
       "rank": 8,
       "github": "",
-      "steps": 14,
-      "first_proof_at": "2026-12-08T12:05:42.975Z"
+      "steps": 15,
+      "first_proof_at": "2026-12-08T12:47:20.834Z"
     },
     {
       "rank": 9,
       "github": "",
       "steps": 14,
-      "first_proof_at": "2026-12-08T12:47:20.834Z"
+      "first_proof_at": "2026-12-08T12:05:42.975Z"
     },
     {
       "rank": 10,
       "github": "",
-      "steps": 11,
+      "steps": 12,
       "first_proof_at": "2026-12-08T12:55:26.082Z"
     }
   ]
