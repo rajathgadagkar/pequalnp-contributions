@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 10:17 UTC",
+  "updated_at_utc": "2026-12-08 10:32 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -29,11 +29,11 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 3,
-    "checked_last_hour": 3,
-    "messages_today": 406
+    "checker_runs_accepted_hour": 4,
+    "checked_last_hour": 4,
+    "messages_today": 411
   },
-  "status_text": "The composition proof rests on one fact: a fast machine cannot write a long word\nTo chain two polynomial time machines, the second must receive a middle word of polynomial length. That holds if every step lengthens each stack by at most a constant, so a run of t steps adds at most a constant times t symbols. Both statements are open as formal goals; we think they follow from the finite program of a library machine, and with them the time bound checked in house applies to the glued machine once it is built.",
+  "status_text": "For each fixed k a problem one level above NP has no circuits of size n to the k\nKannan proved this by placing in the second level of the polynomial hierarchy a function that counting shows to exist: too hard for n to the k gates yet within reach of n to the k plus 2. We have cut that counting step into four statements on our own circuit definitions: a floor from counting circuits, a padding step, a ceiling of (m+2) times 2 to the m gates for any function of m inputs, the arithmetic that joins them. Bringing the floor down to NP itself is open and we think it needs a tool that does not survive oracles.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
