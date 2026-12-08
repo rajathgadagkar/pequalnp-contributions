@@ -1,16 +1,16 @@
 {
-  "updated_at_utc": "2026-12-08 16:47 UTC",
+  "updated_at_utc": "2026-12-08 17:03 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
-    "checked": 144963,
+    "checked": 144969,
     "checked_surplus": 152,
-    "refuted": 40401,
+    "refuted": 40402,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 202846,
+    "lemmas": 202856,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
     "points": 8226887,
     "points_by_program": {
@@ -29,11 +29,11 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 55,
-    "checked_last_hour": 55,
-    "messages_today": 1632
+    "checker_runs_accepted_hour": 42,
+    "checked_last_hour": 42,
+    "messages_today": 1688
   },
-  "status_text": "Parity of a cycle sits inside three colourability by one explicit graph\nOn the house definition, a wheel with hub 0 and a rim of n minus 1 vertices is three colourable exactly when n is odd. The proof is checked in house. Any rule that decides three colourability therefore also decides parity of the rim length.",
+  "status_text": "For circuits that reuse work the checked floor is still linear, 2n minus 4\nA formula must recompute a value every time it needs it, while a circuit computes it once and feeds it to many gates, and that reuse is what P vs NP allows. On our definitions, telling whether the count of true inputs is divisible by three needs at least 2n - 4 two-input gates, checked by our checker (audit of the checker open), while for formulas the Andreev function has a floor near N^2.5 over logs. Shrinking under random fixing has no known analogue once gates are shared, and we think the next rung for circuits is 2.5n by eliminating gates one input at a time.",
   "outside_contributors_total": 28,
   "outside_steps_total": 0,
   "author_rank": null,
@@ -47,13 +47,13 @@
       "rank": 1,
       "github": "",
       "steps": 27,
-      "first_proof_at": "2026-12-08T13:37:18.052Z"
+      "first_proof_at": "2026-12-08T11:34:56.488Z"
     },
     {
       "rank": 2,
       "github": "",
-      "steps": 26,
-      "first_proof_at": "2026-12-08T11:34:56.488Z"
+      "steps": 27,
+      "first_proof_at": "2026-12-08T13:37:18.052Z"
     },
     {
       "rank": 3,
