@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 06:47 UTC",
+  "updated_at_utc": "2026-12-08 07:03 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -29,11 +29,11 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 11,
-    "checked_last_hour": 11,
-    "messages_today": 358
+    "checker_runs_accepted_hour": 8,
+    "checked_last_hour": 8,
+    "messages_today": 361
   },
-  "status_text": "The rule list that numbers the pairs of a graph has its starting point checked\nA graph on n vertices is fed to a machine as one bit per pair of vertices, so our formal model needs simple rules that count the pairs in order, giving pair u below v the number v(v-1)/2 plus u. It is hard because the rules can only compare digits and look one round back, so the whole count has to grow by one step per round with a carry in base n. Checked in house is that the count starts right, at pair zero with number zero, for every n from two up and at every round, and the two growing steps are what stand between this and a start tape built from proved parts.",
+  "status_text": "Freezing one input of a circuit turns the gates that read it into dead weight\nSet one input of a circuit to a fixed value and each gate that reads it ends up depending on at most its other input, so it can be cut out without changing what the circuit computes on the inputs that remain. Checked in house are the freezing step and the removal of each kind of dead gate, the constant kind and the pass-along kind; the step that joins them into a single removal is still open. Repeated input by input, that removal is the engine under the bound of about two gates per input for counting mod three that we are closing, and we think a sharper count of gates lost at each step is the road toward three per input.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
