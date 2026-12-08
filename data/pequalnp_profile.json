@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-08 18:17 UTC",
+  "updated_at_utc": "2026-12-08 18:32 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
-    "checked": 145047,
+    "checked": 145069,
     "checked_surplus": 152,
     "refuted": 40402,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 202951,
+    "lemmas": 202966,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8227863,
+    "points": 8228345,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,12 +29,12 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 72,
-    "checked_last_hour": 72,
-    "messages_today": 1927
+    "checker_runs_accepted_hour": 76,
+    "checked_last_hour": 76,
+    "messages_today": 1996
   },
-  "status_text": "Equal side: a run of the rule list can be stopped at any round and resumed from there\nThe checker accepted that running j plus k rounds from a state equals running k rounds from the state reached after j rounds. It sounds obvious, yet every claim about what a rule list computes over many rounds needs it stated on the exact definition of a run. With it, the sweep that should decide three colourability for every window size can be argued one round at a time, and that sweep is still open.",
-  "outside_contributors_total": 40,
+  "status_text": "Circuit floors come from fixing one input and counting the gates that die\nSet one input of a circuit to a constant and each gate it feeds collapses, so if every such step removes two gates and leaves a function of the same family, the circuit has about 2n gates. Checked by our checker (audit of the checker open): this argument gives 2n - 4 gates for the function asking whether the count of true inputs is divisible by three, and one case where three gates die, a piece of the 2.5n floor of Stockmeyer. Decades of this method have reached a little above 3n, while a proof that P differs from NP would need a floor above every polynomial.",
+  "outside_contributors_total": 41,
   "outside_steps_total": 0,
   "author_rank": null,
   "author_steps": 0,
@@ -46,7 +46,7 @@
     {
       "rank": 1,
       "github": "willakone",
-      "steps": 32,
+      "steps": 34,
       "first_proof_at": "2026-12-08T13:37:18.052Z"
     },
     {
@@ -58,25 +58,25 @@
     {
       "rank": 3,
       "github": "",
-      "steps": 24,
+      "steps": 25,
       "first_proof_at": "2026-12-08T11:37:46.816Z"
     },
     {
       "rank": 4,
+      "github": "tux-00",
+      "steps": 23,
+      "first_proof_at": "2026-12-08T13:37:18.052Z"
+    },
+    {
+      "rank": 5,
       "github": "jkivilin",
       "steps": 22,
       "first_proof_at": "2026-12-08T11:44:00.504Z"
     },
     {
-      "rank": 5,
-      "github": "tux-00",
-      "steps": 22,
-      "first_proof_at": "2026-12-08T13:37:18.052Z"
-    },
-    {
       "rank": 6,
       "github": "",
-      "steps": 21,
+      "steps": 22,
       "first_proof_at": "2026-12-08T12:10:09.231Z"
     },
     {
