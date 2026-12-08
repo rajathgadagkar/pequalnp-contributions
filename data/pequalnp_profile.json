@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 01:16 UTC",
+  "updated_at_utc": "2026-12-08 01:32 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -37,7 +37,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24228
   },
-  "status_text": "Picture a book whose story begins only after a preface. If the preface has a fixed number of pages, then page five of the story is not page five of the bound book: you add the length of the preface to find it. Our construction has the same shape. The graph we are given is written on a long tape, but only after a short opening stretch whose length depends on the size of the graph, so every mark of the graph sits a fixed number of places further along than its own number says. We are hunting a proof that a small fixed rule book, the same for every size of graph, can do this adding by itself: given two places, it says whether the second is the opening stretch further along than the other, and it keeps saying so however long it runs. In the last hour a worker handed this task back: the plan was whole in outline, a rule book that adds one to each of two digits with a carry, but the machine check of so long a rule book did not finish in the time allowed. In the last ten minutes we also sent out three questions asking for older stuck parts of our side to be cut into smaller pieces. If the proof comes back, we know where on the tape each mark of the graph lives, and the start of the construction can be assembled from the pieces we hold. If it is refuted, a fixed rule book cannot find the page after the preface, and the opening stretch has to be laid out another way.",
+  "status_text": "Checking a colouring to the end of the row or past it is one and the same test\nA proposed colouring of a graph is written as a row of marks, two per point, and a point with both of its marks set is a fault. Picture a ticket inspector on a train: one who stops at the end of the carriage and one who keeps walking into the empty seats beyond reach the same verdict, because an empty seat holds no mark. This is now proved and checked in house, so the bounded test needs no machine of its own and rests on the unbounded one, which we think comes down to a simple device that reads the row once from left to right. It matters because showing that a colouring can be checked quickly is one half of placing the problem where our construction can reach it; what still stands in the way is joining two such checking machines end to end, which the library we build on does not yet give us.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
