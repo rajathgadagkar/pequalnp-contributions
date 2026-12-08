@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 04:16 UTC",
+  "updated_at_utc": "2026-12-08 04:32 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -37,7 +37,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24228
   },
-  "status_text": "A problem with many subfunctions forces every formula for it to be large\nNechiporuk showed in 1966 that if you split the inputs into blocks and count how many different functions appear on each block as the other inputs are fixed, the logarithms of those counts add up to a floor on formula size, whatever two-input gates are allowed. For deciding whether the numbers written in n bits are all distinct this gives about n^2 / log n, and the method is known to stop there. A formula is a circuit that may not reuse a result, and reuse is the wall on the road to circuits; the counting rung is the piece we lean on next, and it is not checked in house yet.",
+  "status_text": "A clique floor that survives about log n NOT gates would separate P from NP\nRazborov showed in 1985 that circuits built only from AND and OR gates need more than polynomially many gates to decide whether a network holds a large clique, a group of dots all joined to each other. Fischer showed that any small circuit can be rebuilt, at polynomial cost, to use only about log n NOT gates on n inputs, so the same floor for circuits with that many NOT gates would put clique outside polynomial time. The known floors stop well short of that count, and our chain of lemmas works on the stretch in between: how many NOT gates a clique circuit can be allowed before the monotone argument breaks.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
