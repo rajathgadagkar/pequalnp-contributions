@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-08 15:47 UTC",
+  "updated_at_utc": "2026-12-08 16:03 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
-    "checked": 144913,
+    "checked": 144930,
     "checked_surplus": 152,
     "refuted": 40401,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 202795,
+    "lemmas": 202813,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8226378,
+    "points": 8226702,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,11 +29,11 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 43,
-    "checked_last_hour": 43,
-    "messages_today": 1294
+    "checker_runs_accepted_hour": 45,
+    "checked_last_hour": 45,
+    "messages_today": 1353
   },
-  "status_text": "Every formula turns into a span program with exactly one row per leaf\nA span program accepts an input when a target vector lies in the span of the rows that the input switches on, and over the field with two elements every formula of and, or and not with L leaves has such a program with exactly L rows. This is checked by our checker on our own statement with nothing assumed, with an audit of the checker still open. A floor on span program size is therefore a floor on formula size, which lets linear algebra work beside the shrinkage argument that took a formula floor past n squared.",
+  "status_text": "If P equals NP then every level of the tower built above NP falls into P\nChecked in house: assume P equals NP, then any question defined by stacking guess and check layers, each layer asking for a short witness about the complement of the layer below, is decidable in polynomial time at every depth. The hard part was making one induction carry the polynomial bounds through the pairing of input and witness at each layer. This is a conditional fact that leaves the question of P against NP open, and it means a fast rule for three colouring would settle every such stacked question at once.",
   "outside_contributors_total": 27,
   "outside_steps_total": 0,
   "author_rank": null,
@@ -46,7 +46,7 @@
     {
       "rank": 1,
       "github": "",
-      "steps": 23,
+      "steps": 24,
       "first_proof_at": "2026-12-08T11:34:56.488Z"
     },
     {
@@ -64,43 +64,43 @@
     {
       "rank": 4,
       "github": "",
-      "steps": 20,
-      "first_proof_at": "2026-12-08T11:37:46.816Z"
+      "steps": 21,
+      "first_proof_at": "2026-12-08T13:37:18.052Z"
     },
     {
       "rank": 5,
       "github": "",
-      "steps": 17,
-      "first_proof_at": "2026-12-08T12:10:09.231Z"
+      "steps": 20,
+      "first_proof_at": "2026-12-08T11:37:46.816Z"
     },
     {
       "rank": 6,
       "github": "",
       "steps": 17,
-      "first_proof_at": "2026-12-08T13:37:18.052Z"
+      "first_proof_at": "2026-12-08T12:10:09.231Z"
     },
     {
       "rank": 7,
+      "github": "",
+      "steps": 17,
+      "first_proof_at": "2026-12-08T12:47:20.834Z"
+    },
+    {
+      "rank": 8,
       "github": "",
       "steps": 16,
       "first_proof_at": "2026-12-08T11:50:21.167Z"
     },
     {
-      "rank": 8,
-      "github": "",
-      "steps": 15,
-      "first_proof_at": "2026-12-08T12:05:42.975Z"
-    },
-    {
       "rank": 9,
       "github": "",
-      "steps": 15,
-      "first_proof_at": "2026-12-08T12:47:20.834Z"
+      "steps": 16,
+      "first_proof_at": "2026-12-08T12:05:42.975Z"
     },
     {
       "rank": 10,
       "github": "",
-      "steps": 13,
+      "steps": 14,
       "first_proof_at": "2026-12-08T12:55:26.082Z"
     }
   ]
