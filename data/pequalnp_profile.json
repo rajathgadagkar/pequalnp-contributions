@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 09:17 UTC",
+  "updated_at_utc": "2026-12-08 09:32 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -31,9 +31,9 @@
     "points_unpriced": 24228,
     "checker_runs_accepted_hour": 5,
     "checked_last_hour": 5,
-    "messages_today": 425
+    "messages_today": 437
   },
-  "status_text": "A run of one machine now carries over step for step into a machine that imitates it\nIt is checked in house that when every step of one process is matched by a step of another under a translation of states, a whole run of the one becomes a run of the other with the same step count. Running one program inside another is how a universal search would try every candidate method for the hard puzzles, and the cost of that imitation has to be counted exactly, step by step. With this in hand the inner run and its clock pass to the outer machine in one line, and what remains for chaining two fast methods is the halting step and the sum of the two clocks.",
+  "status_text": "Three layers of AND and OR gates still hide a wall at the square root of n\nValiant showed that one explicit function needing about 2 to the n over log log n gates at depth three would have no circuit of linear size and logarithmic depth. The strongest floors known at depth three stop near 2 to the square root of n, which is what parity costs there, and the natural proofs barrier explains why the usual arguments stall. We are setting depth three circuits and the parity floor on our own definitions so that an exponent past the square root has ground to stand on, and that floor is not yet checked in house.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
