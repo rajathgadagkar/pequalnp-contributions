@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-08 13:32 UTC",
+  "updated_at_utc": "2026-12-08 13:47 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
-    "checked": 144516,
+    "checked": 144780,
     "checked_surplus": 152,
-    "refuted": 40397,
+    "refuted": 40401,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 202239,
+    "lemmas": 202716,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8213631,
+    "points": 8222786,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,12 +29,12 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 35,
-    "checked_last_hour": 35,
-    "messages_today": 645
+    "checker_runs_accepted_hour": 41,
+    "checked_last_hour": 41,
+    "messages_today": 697
   },
-  "status_text": "A halted machine now provably hands back exactly what it wrote\nA Turing machine that reaches its halting state holds its answer on the output stack and can take no further step, and that fact is now checked in house on the standard library machines. It sounds obvious, yet every statement of the form this language is as hard as that one needs it, because the answer of one machine becomes the input of the next. With the read of the output fixed as a single table lookup, chaining fast machines one after another becomes bookkeeping, and that chaining is what every hardness proof on the road to P versus NP stands on.",
-  "outside_contributors_total": 18,
+  "status_text": "Closure of NP under AND and OR now leans on one machine that works on half of a pair\nTo show that the AND or the OR of two NP languages is again in NP, one verifier must check two witnesses packed into a single word. The logic around that step is checked in house, and it reduces the claim to a few stated machine facts, among them composition of polynomial time maps and a machine that applies a map to one half of a pair. That pair machine has an answer waiting for its check, and we think the rest of the closure is glue once it stands.",
+  "outside_contributors_total": 21,
   "outside_steps_total": 0,
   "author_rank": null,
   "author_steps": 0,
@@ -52,7 +52,7 @@
     {
       "rank": 2,
       "github": "",
-      "steps": 17,
+      "steps": 19,
       "first_proof_at": "2026-12-08T11:34:56.488Z"
     },
     {
@@ -64,13 +64,13 @@
     {
       "rank": 4,
       "github": "",
-      "steps": 12,
+      "steps": 13,
       "first_proof_at": "2026-12-08T11:35:00.721Z"
     },
     {
       "rank": 5,
       "github": "",
-      "steps": 11,
+      "steps": 12,
       "first_proof_at": "2026-12-08T11:48:55.337Z"
     },
     {
@@ -81,27 +81,27 @@
     },
     {
       "rank": 7,
+      "github": "",
+      "steps": 9,
+      "first_proof_at": "2026-12-08T12:07:41.656Z"
+    },
+    {
+      "rank": 8,
       "github": "BeatWolf",
       "steps": 7,
       "first_proof_at": "2026-12-08T11:45:44.701Z"
     },
     {
-      "rank": 8,
-      "github": "",
-      "steps": 7,
-      "first_proof_at": "2026-12-08T12:07:41.656Z"
-    },
-    {
       "rank": 9,
-      "github": "",
-      "steps": 4,
-      "first_proof_at": "2026-12-08T03:31:16.023Z"
+      "github": "koolkao",
+      "steps": 5,
+      "first_proof_at": "2026-12-08T12:51:05.368Z"
     },
     {
       "rank": 10,
-      "github": "H12838",
+      "github": "",
       "steps": 4,
-      "first_proof_at": "2026-12-08T12:28:00.060Z"
+      "first_proof_at": "2026-12-08T03:31:16.023Z"
     }
   ]
 }
