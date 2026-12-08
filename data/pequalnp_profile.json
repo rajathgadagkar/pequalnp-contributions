@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 12:17 UTC",
+  "updated_at_utc": "2026-12-08 12:32 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -29,11 +29,11 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 64,
-    "checked_last_hour": 64,
-    "messages_today": 478
+    "checker_runs_accepted_hour": 80,
+    "checked_last_hour": 80,
+    "messages_today": 520
   },
-  "status_text": "Reading a table through a mask returns exactly the entries inside the range\nChecked in house: looking up position t in a masked table gives the entry at t when t is in range and nothing otherwise, and the low digits of a number survive when its high digits are cut off. This was hard to pin down because our rules may only see a few digits at a time, so every lookup has to be rebuilt from digit arithmetic. We think these two facts let a rule list written for short addresses keep its meaning on longer ones, which is what joining rule lists of different widths into one start tape layout needs.",
+  "status_text": "Players who each miss one input cannot predict the generalized inner product\nWe have checked in house the discrepancy bound of Babai, Nisan and Szegedy on our own definitions: k players each see every input but their own, and on any set of inputs they can jointly single out, the parity of the columns where all hold a one is balanced up to a factor (1 - 2^(1-k))^(n/2^(k-1)). The hard part was the k-fold Cauchy-Schwarz step that peels off one player at a time and squares the loss each time. The bound stops decaying at about log n players, and a floor against circuits with counting gates by this road has to cross that mark.",
   "outside_contributors_total": 3,
   "outside_steps_total": 0,
   "author_rank": null,
@@ -46,19 +46,19 @@
     {
       "rank": 1,
       "github": "jkivilin",
-      "steps": 8,
+      "steps": 9,
       "first_proof_at": "2026-12-08T11:41:26.211Z"
     },
     {
       "rank": 2,
       "github": "BeatWolf",
-      "steps": 4,
+      "steps": 5,
       "first_proof_at": "2026-12-08T11:45:44.701Z"
     },
     {
       "rank": 3,
       "github": "hansontang",
-      "steps": 4,
+      "steps": 5,
       "first_proof_at": "2026-12-08T12:02:33.151Z"
     }
   ]
