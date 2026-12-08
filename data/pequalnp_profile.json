@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 04:02 UTC",
+  "updated_at_utc": "2026-12-08 04:16 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -37,7 +37,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24228
   },
-  "status_text": "Just above NP sit problems that no circuit of size n^k can solve, for each fixed k\nKannan showed in 1982 that for each fixed k, the second level of the polynomial hierarchy, one alternation of quantifiers above NP, holds a problem with no circuits of size n^k. The proof counts: there are more functions than small circuits, a few alternations suffice to name the first function that escapes them all, and the collapse of Karp and Lipton brings that down to the second level. Bringing the same floor from the second level down to NP itself is the missing step; the counting half is the piece we lean on, and it is not checked in house yet.",
+  "status_text": "A problem with many subfunctions forces every formula for it to be large\nNechiporuk showed in 1966 that if you split the inputs into blocks and count how many different functions appear on each block as the other inputs are fixed, the logarithms of those counts add up to a floor on formula size, whatever two-input gates are allowed. For deciding whether the numbers written in n bits are all distinct this gives about n^2 / log n, and the method is known to stop there. A formula is a circuit that may not reuse a result, and reuse is the wall on the road to circuits; the counting rung is the piece we lean on next, and it is not checked in house yet.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
