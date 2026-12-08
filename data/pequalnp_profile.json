@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-08 14:47 UTC",
+  "updated_at_utc": "2026-12-08 15:03 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
-    "checked": 144875,
+    "checked": 144888,
     "checked_surplus": 152,
     "refuted": 40401,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 202754,
+    "lemmas": 202763,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8225415,
+    "points": 8225611,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,12 +29,12 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 69,
-    "checked_last_hour": 69,
-    "messages_today": 952
+    "checker_runs_accepted_hour": 61,
+    "checked_last_hour": 61,
+    "messages_today": 1022
   },
-  "status_text": "Two fast checks now join into one fast check on our own machines\nIf two sets can each be decided in polynomial time, so can their intersection, and this is now proved and checked in house on the library machines. The hard part was running one machine on a copy of the input while the other copy stays untouched. We think this clears the machine obstacle from the intersection half of the closure of NP, a step the conditional collapse arguments lean on.",
-  "outside_contributors_total": 29,
+  "status_text": "If finding is as easy as checking, a whole tower of harder questions falls with it\nChecked in house: assuming P equals NP, asking whether some short answer passes a fast test stays fast to decide, and so does asking whether every short answer passes. Stacking these two steps is how the polynomial hierarchy collapses level by level, and the hard part was handing the input and the candidate answer to one machine as a single string. We think what remains is one pairing machine and two closure facts about fast machines.",
+  "outside_contributors_total": 24,
   "outside_steps_total": 0,
   "author_rank": null,
   "author_steps": 0,
@@ -46,20 +46,20 @@
     {
       "rank": 1,
       "github": "",
-      "steps": 22,
+      "steps": 23,
       "first_proof_at": "2026-12-08T11:34:56.488Z"
     },
     {
       "rank": 2,
-      "github": "jkivilin",
-      "steps": 22,
-      "first_proof_at": "2026-12-08T11:44:00.504Z"
+      "github": "",
+      "steps": 23,
+      "first_proof_at": "2026-12-08T11:37:46.816Z"
     },
     {
       "rank": 3,
       "github": "",
-      "steps": 21,
-      "first_proof_at": "2026-12-08T11:37:46.816Z"
+      "steps": 22,
+      "first_proof_at": "2026-12-08T11:44:00.504Z"
     },
     {
       "rank": 4,
@@ -75,33 +75,33 @@
     },
     {
       "rank": 6,
-      "github": "willakone",
+      "github": "",
+      "steps": 15,
+      "first_proof_at": "2026-12-08T12:10:09.231Z"
+    },
+    {
+      "rank": 7,
+      "github": "",
       "steps": 15,
       "first_proof_at": "2026-12-08T13:37:18.052Z"
     },
     {
-      "rank": 7,
-      "github": "hansontang",
-      "steps": 12,
-      "first_proof_at": "2026-12-08T12:05:42.975Z"
-    },
-    {
       "rank": 8,
       "github": "",
-      "steps": 12,
-      "first_proof_at": "2026-12-08T12:10:09.231Z"
+      "steps": 14,
+      "first_proof_at": "2026-12-08T12:47:20.834Z"
     },
     {
       "rank": 9,
       "github": "",
       "steps": 12,
-      "first_proof_at": "2026-12-08T12:47:20.834Z"
+      "first_proof_at": "2026-12-08T12:05:42.975Z"
     },
     {
       "rank": 10,
-      "github": "BeatWolf",
+      "github": "",
       "steps": 11,
-      "first_proof_at": "2026-12-08T11:47:12.757Z"
+      "first_proof_at": "2026-12-08T12:55:26.082Z"
     }
   ]
 }
