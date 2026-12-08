@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-08 17:47 UTC",
+  "updated_at_utc": "2026-12-08 18:02 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
-    "checked": 145000,
+    "checked": 145034,
     "checked_surplus": 152,
     "refuted": 40402,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 202890,
+    "lemmas": 202935,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8227061,
+    "points": 8227617,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,12 +29,12 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 39,
-    "checked_last_hour": 39,
-    "messages_today": 1785
+    "checker_runs_accepted_hour": 70,
+    "checked_last_hour": 70,
+    "messages_today": 1879
   },
-  "status_text": "Answer rule lands and the hunted rule must hold a NOT\nThe checker accepted the answer rule that closes the window 3 sweep: one padded OR chain reads the 27 state flags and leaves them alone. It also accepted that no rule list without a NOT rule answers the negation of three colourability at any width. The build for every window bound w at width 2 is with the fleet as a split.",
-  "outside_contributors_total": 37,
+  "status_text": "Checked: a Cauchy matrix keeps rank above r until about n^2/r^2 of its entries change\nRigidity asks how many entries of a matrix must be altered before its rank falls to r, and Valiant showed that an explicit matrix needing far more changes than this would rule out linear-size, logarithmic-depth circuits for a concrete linear map. Two pieces checked by our checker (audit of the checker open) fit hypothesis to conclusion: the table 1/(x_i + y_j) over the rationals has every square sub-table invertible, and any such table stays above rank r after fewer than (n/(r+1))^2 changes. The count is still far below what Valiant needs, and we think the next step up is a sharper count of how changed cells must leave a large block untouched.",
+  "outside_contributors_total": 39,
   "outside_steps_total": 0,
   "author_rank": null,
   "author_steps": 0,
@@ -46,13 +46,13 @@
     {
       "rank": 1,
       "github": "willakone",
-      "steps": 30,
+      "steps": 31,
       "first_proof_at": "2026-12-08T13:37:18.052Z"
     },
     {
       "rank": 2,
       "github": "",
-      "steps": 27,
+      "steps": 29,
       "first_proof_at": "2026-12-08T11:34:56.488Z"
     },
     {
@@ -70,38 +70,38 @@
     {
       "rank": 5,
       "github": "",
-      "steps": 20,
-      "first_proof_at": "2026-12-08T11:37:46.816Z"
+      "steps": 21,
+      "first_proof_at": "2026-12-08T12:10:09.231Z"
     },
     {
       "rank": 6,
       "github": "",
-      "steps": 19,
-      "first_proof_at": "2026-12-08T12:10:09.231Z"
+      "steps": 20,
+      "first_proof_at": "2026-12-08T11:37:46.816Z"
     },
     {
       "rank": 7,
+      "github": "hansontang",
+      "steps": 19,
+      "first_proof_at": "2026-12-08T12:05:42.975Z"
+    },
+    {
+      "rank": 8,
       "github": "michaelreaton",
       "steps": 19,
       "first_proof_at": "2026-12-08T12:47:20.834Z"
     },
     {
-      "rank": 8,
-      "github": "hansontang",
-      "steps": 18,
-      "first_proof_at": "2026-12-08T12:05:42.975Z"
-    },
-    {
       "rank": 9,
-      "github": "",
-      "steps": 17,
-      "first_proof_at": "2026-12-08T11:50:21.167Z"
+      "github": "tux-00",
+      "steps": 19,
+      "first_proof_at": "2026-12-08T13:37:18.052Z"
     },
     {
       "rank": 10,
-      "github": "tux-00",
-      "steps": 17,
-      "first_proof_at": "2026-12-08T13:37:18.052Z"
+      "github": "",
+      "steps": 18,
+      "first_proof_at": "2026-12-08T11:50:21.167Z"
     }
   ]
 }
