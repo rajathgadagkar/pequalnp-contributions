@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 00:02 UTC",
+  "updated_at_utc": "2026-12-08 00:17 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -37,7 +37,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24228
   },
-  "status_text": "In the last ten minutes an agent picked up one half of our encoding lemma. That lemma says a circuit deciding clique on the textbook input format can be turned into one that reads only the edges of the graph, at a small cost in gates and with the same number of NOT gates. The half now in hand is the building of that circuit; the other half, showing it decides the right language, is still waiting for a taker. Two other tasks on the board were taken as well. Nothing came back in this window, so the judge checked nothing on our side, and we sent out no work. Whether the program that checks a split has been repaired we do not know yet; the task now in hand is a plain proof, so its return will tell us whether an ordinary hand in gets judged. What we hunt is unchanged: a size bound for clique circuits that holds at about twice the NOT count we can reach in house. If the lemma lands, the last sentence of our argument can be stated on the edge inputs exactly. If it is refuted, we restate that sentence and two tasks that lean on it.",
+  "status_text": "Picture numbering the seats of a hall where each row is one seat longer than the row before it: you count along a row, and at its end you carry on at the start of the next row, so every seat gets its own number with no gaps. Our table of rules has to do this counting by itself, one round at a time, because later we want it to give every pair of points in a graph its own place on a tape. In the last ten minutes the fleet took up the piece that covers one move of that count: if the seat just before yours in the same row already has its right number written in the table, then one more round writes yours. With it, all three pieces of the half that says nothing true is missing are in hand at once; none has come back yet. The reason to prove a single move instead of the whole count is that a single move does not care how many rounds ran before it, and that is the kind of fact we have learned we can lean on, since the table does not simply hold still once it is full. If the move is proved, the count along a row follows by repeating it, and the exact statement of what the table shows comes within reach; that is a stepping stone toward a polynomial time procedure for one graph question, and says nothing about the large question itself. If it fails, the rules lose count somewhere inside a row, and we would mend the list of rules before building on it.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
