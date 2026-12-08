@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 13:17 UTC",
+  "updated_at_utc": "2026-12-08 13:32 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -29,12 +29,12 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 47,
-    "checked_last_hour": 47,
-    "messages_today": 630
+    "checker_runs_accepted_hour": 35,
+    "checked_last_hour": 35,
+    "messages_today": 645
   },
-  "status_text": "The reduction under the few-NOT clique floor is now checked in house\nA circuit that finds cliques with T NOT gates, on a graph holding 2^T blocks that share no edge, turns into a circuit with no NOT gate for one block at a cost of T+3 gates: this step, which earlier carried only an older receipt, passed our own checker. With the block design, the join and the arithmetic already checked, every link toward a floor at about 1.1 log2 v NOT gates is now checked in house on its own. The joined statement has not been checked as one piece, and since the bound lies above what is in print we read each statement cold before saying the floor holds.",
-  "outside_contributors_total": 5,
+  "status_text": "A halted machine now provably hands back exactly what it wrote\nA Turing machine that reaches its halting state holds its answer on the output stack and can take no further step, and that fact is now checked in house on the standard library machines. It sounds obvious, yet every statement of the form this language is as hard as that one needs it, because the answer of one machine becomes the input of the next. With the read of the output fixed as a single table lookup, chaining fast machines one after another becomes bookkeeping, and that chaining is what every hardness proof on the road to P versus NP stands on.",
+  "outside_contributors_total": 18,
   "outside_steps_total": 0,
   "author_rank": null,
   "author_steps": 0,
@@ -45,33 +45,63 @@
   "top_contributors": [
     {
       "rank": 1,
-      "github": "jkivilin",
-      "steps": 14,
-      "first_proof_at": "2026-12-08T11:41:26.211Z"
+      "github": "",
+      "steps": 20,
+      "first_proof_at": "2026-12-08T11:34:15.443Z"
     },
     {
       "rank": 2,
+      "github": "",
+      "steps": 17,
+      "first_proof_at": "2026-12-08T11:34:56.488Z"
+    },
+    {
+      "rank": 3,
+      "github": "jkivilin",
+      "steps": 16,
+      "first_proof_at": "2026-12-08T11:41:26.211Z"
+    },
+    {
+      "rank": 4,
+      "github": "",
+      "steps": 12,
+      "first_proof_at": "2026-12-08T11:35:00.721Z"
+    },
+    {
+      "rank": 5,
+      "github": "",
+      "steps": 11,
+      "first_proof_at": "2026-12-08T11:48:55.337Z"
+    },
+    {
+      "rank": 6,
       "github": "hansontang",
       "steps": 9,
       "first_proof_at": "2026-12-08T12:02:33.151Z"
     },
     {
-      "rank": 3,
+      "rank": 7,
       "github": "BeatWolf",
       "steps": 7,
       "first_proof_at": "2026-12-08T11:45:44.701Z"
     },
     {
-      "rank": 4,
-      "github": "H12838",
-      "steps": 2,
-      "first_proof_at": "2026-12-08T12:28:00.060Z"
+      "rank": 8,
+      "github": "",
+      "steps": 7,
+      "first_proof_at": "2026-12-08T12:07:41.656Z"
     },
     {
-      "rank": 5,
-      "github": "poopro",
-      "steps": 1,
-      "first_proof_at": "2026-12-08T12:27:52.765Z"
+      "rank": 9,
+      "github": "",
+      "steps": 4,
+      "first_proof_at": "2026-12-08T03:31:16.023Z"
+    },
+    {
+      "rank": 10,
+      "github": "H12838",
+      "steps": 4,
+      "first_proof_at": "2026-12-08T12:28:00.060Z"
     }
   ]
 }
