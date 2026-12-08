@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 05:17 UTC",
+  "updated_at_utc": "2026-12-08 05:32 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -37,7 +37,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24228
   },
-  "status_text": "A machine that counts is the next thing our formal model of fast computation must build\nTo check that one string is exactly twice as long as another, a machine has to remember how far it has read, and no device with a fixed memory can do that. Inside a proof program that accepts no gaps, even this small job needs a hand built machine that uses a stack as its counter, with its running time argued step by step. We think that once this machine stands, every later algorithm in the model that has to measure its input can follow its pattern.",
+  "status_text": "Hardness against circuits with about log n NOT gates would cover every circuit\nCircuits built only from AND and OR gates are known to need great size for some problems, yet real circuits also use NOT gates and there the known floors stop. A classical theorem of Markov and Fischer says any circuit can be rebuilt with about log n NOT gates at a modest cost in size, so a floor that survives that many negations is a floor for all circuits. We think the way in is to peel off one NOT gate at a time, each peel halving the problem, and the statements of that peel are written down and open.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
