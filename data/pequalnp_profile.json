@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 07:32 UTC",
+  "updated_at_utc": "2026-12-08 07:47 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -31,9 +31,9 @@
     "points_unpriced": 24228,
     "checker_runs_accepted_hour": 11,
     "checked_last_hour": 11,
-    "messages_today": 370
+    "messages_today": 378
   },
-  "status_text": "One wire carries two states and counting mod three needs three\nTake two inputs that feed a single gate and go nowhere else: everything downstream learns about them through one wire, so it can tell apart at most two situations, while the question of whether the number of ones is divisible by three must tell apart three (the pair added zero, one or two). That is why we think a smallest circuit for this function must have an input read by two gates, the claim our floor of about two gates per input still waits on; the argument is not yet checked. The same claim for every circuit, smallest or not, was refuted in house (copy gates in front let each input be read once), and the step that removes two gates when a twice-read input is frozen, with the arithmetic that adds those steps up, is checked in house.",
+  "status_text": "Machine checked proofs let both halves of a chained computation share one machine\nTo chain two procedures in a single machine, each must act on its own stacks within a combined set, and every one of its steps must become a step of the combined machine that leaves the other part untouched. That is checked in house for the left part and for the right part alike, together with one pass of the loop that carries a result from one stack to the next in as many steps as its length plus one. What is not checked yet is that step by step imitation extends to whole runs with their running time, and we think that is what chaining two polynomial time phases in this formal model still rests on.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
