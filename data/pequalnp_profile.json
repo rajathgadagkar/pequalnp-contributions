@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 08:02 UTC",
+  "updated_at_utc": "2026-12-08 08:17 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -31,9 +31,9 @@
     "points_unpriced": 24228,
     "checker_runs_accepted_hour": 11,
     "checked_last_hour": 11,
-    "messages_today": 384
+    "messages_today": 393
   },
-  "status_text": "The clique floor for circuits without NOT gates is being carried to circuits with a few\nCircuits built from AND and OR alone are known to need more than any polynomial number of gates to decide whether a graph holds a large clique, and a result of Fischer says any circuit can be rebuilt at polynomial cost with only about log of its input count in NOT gates, so such a floor surviving that many NOT gates would be a floor for all circuits. The route we are on trades each NOT gate for a halving: take a family of small vertex blocks that share no pair, fix the value of the earliest NOT gate on half of them, and after one round per NOT gate a single block is left carrying a circuit with no NOT gates that is only a few gates larger. We think this holds up to about 1.1 times log of the vertex count in NOT gates, roughly half of what Fischer allows; the block family, the reduction and the final count are each stated for the machine and none of the three is checked yet.",
+  "status_text": "A machine tape starts with a shift, and we are writing that shift as rules\nThe template side wants one fixed list of logical rules that, run round by round on an input of any size, decides three colourability, and such a list would put an NP complete problem in P. To lay out the starting tape of a machine the rules must say that one position is another moved along by a fixed offset, which in base n means adding one to each of two digits with a carry. We think rounds alone reach this shift without the ordering trick that stronger rule lists use, and the digit and carry arithmetic is the part not yet written for the checker, while two of the closures that assemble the tape around it are checked in house.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
