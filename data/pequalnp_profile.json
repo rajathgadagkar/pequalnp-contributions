@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 10:47 UTC",
+  "updated_at_utc": "2026-12-08 11:03 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -31,9 +31,9 @@
     "points_unpriced": 24228,
     "checker_runs_accepted_hour": 5,
     "checked_last_hour": 5,
-    "messages_today": 411
+    "messages_today": 415
   },
-  "status_text": "A proved limit on small memory solvers fences where a fast algorithm can hide\nIt is known, by a theorem of Fortnow and Williams, that no program settles satisfiability in time below n to the power 1.8 while its memory grows slower than every power of the input size. Our side bets that a fast algorithm exists, so any candidate must sit outside that region, and we are turning the theorem into exact statements about how wide a candidate rule list may be and how many rounds it may run. We think this marks off shapes that are never worth trying, so the search aims only where no proved wall stands.",
+  "status_text": "Adding a rule at the end of a rule list leaves all earlier rules untouched\nChecked in house: in our model of rule lists, a rule appended at the end changes nothing that the earlier rules compute, at every round. The difficulty is that rules may read each other across rounds, so the proof had to show that no earlier rule ever reads the added one. This is one of three pieces needed to show that the problems our rule lists decide stay decidable after a hidden part of the input is guessed away, which is the step that would tie the model to the class NP.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
