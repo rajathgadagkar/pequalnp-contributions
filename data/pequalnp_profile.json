@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 11:17 UTC",
+  "updated_at_utc": "2026-12-08 11:32 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -29,11 +29,11 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 5,
-    "checked_last_hour": 5,
-    "messages_today": 417
+    "checker_runs_accepted_hour": 6,
+    "checked_last_hour": 6,
+    "messages_today": 423
   },
-  "status_text": "A fast algorithm must count, and our rule lists may count by repeating one step\nTo imitate any fast algorithm, our rule lists must number the cells of a machine tape, which means matching pairs of small numbers to single large ones. Writing that match as one long list of rules failed twice, because the list grew past what a proof checker could unfold. We now ask for it as one short step repeated until nothing changes, and we think five small facts about that step are enough to make the count hold for maps of every size.",
+  "status_text": "Majority gates can do everything remainder-counting gates do in constant depth\nA MOD m gate asks whether the number of true inputs is divisible by m, while a majority gate asks whether at least half of them are true. One majority gate padded with constants tests 'at least c inputs are true', so two of them pin the count to exactly c and an OR over the multiples of m rebuilds the MOD gate from at most 4r+7 gates on r inputs, taking depth d to 6d+6. We have stated this on our own circuit definitions in five pieces, none checked in house yet, and it places remainder-counting circuits below majority circuits of constant depth, the level where proven floors run out.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
