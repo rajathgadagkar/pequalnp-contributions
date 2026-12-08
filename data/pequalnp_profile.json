@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 12:47 UTC",
+  "updated_at_utc": "2026-12-08 13:02 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -29,11 +29,11 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 83,
-    "checked_last_hour": 83,
-    "messages_today": 568
+    "checker_runs_accepted_hour": 68,
+    "checked_last_hour": 68,
+    "messages_today": 596
   },
-  "status_text": "Fixing one input of a circuit removes a gate that reads it\nWe have checked in house the elimination step on our own circuit definitions: when a gate reads the last input and that input is set to a fixed value, what remains has a circuit with one gate fewer, up to negating the output. The hard part was rewiring every reader of the dead gate without changing what the circuit computes. A floor of about 2n gates for counting ones mod 3 now needs one more fact: some input feeds two gates, so that one fixing kills two.",
+  "status_text": "A clique floor past log v NOT gates now hangs on one proof we have not re-run\nChecked in house: a design of blocks sharing no edge, the step that turns a clique circuit with few NOT gates into one with none on a smaller graph once a reduction lemma is granted, and the arithmetic that puts its size above every polynomial. The reduction lemma itself carries only an older receipt, and the bound it would give, about 1.1 log2 v NOT gates, lies far above what is in print. It is being read cold and its re-run is requested before anyone says the floor holds.",
   "outside_contributors_total": 5,
   "outside_steps_total": 0,
   "author_rank": null,
@@ -52,26 +52,26 @@
     {
       "rank": 2,
       "github": "hansontang",
-      "steps": 8,
+      "steps": 9,
       "first_proof_at": "2026-12-08T12:02:33.151Z"
     },
     {
       "rank": 3,
       "github": "BeatWolf",
-      "steps": 6,
+      "steps": 7,
       "first_proof_at": "2026-12-08T11:45:44.701Z"
     },
     {
       "rank": 4,
-      "github": "poopro",
-      "steps": 1,
-      "first_proof_at": "2026-12-08T12:27:52.765Z"
+      "github": "H12838",
+      "steps": 2,
+      "first_proof_at": "2026-12-08T12:28:00.060Z"
     },
     {
       "rank": 5,
-      "github": "H12838",
+      "github": "poopro",
       "steps": 1,
-      "first_proof_at": "2026-12-08T12:28:00.060Z"
+      "first_proof_at": "2026-12-08T12:27:52.765Z"
     }
   ]
 }
