@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 09:32 UTC",
+  "updated_at_utc": "2026-12-08 09:47 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -29,11 +29,11 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 5,
-    "checked_last_hour": 5,
-    "messages_today": 437
+    "checker_runs_accepted_hour": 3,
+    "checked_last_hour": 3,
+    "messages_today": 453
   },
-  "status_text": "Three layers of AND and OR gates still hide a wall at the square root of n\nValiant showed that one explicit function needing about 2 to the n over log log n gates at depth three would have no circuit of linear size and logarithmic depth. The strongest floors known at depth three stop near 2 to the square root of n, which is what parity costs there, and the natural proofs barrier explains why the usual arguments stall. We are setting depth three circuits and the parity floor on our own definitions so that an exponent past the square root has ground to stand on, and that floor is not yet checked in house.",
+  "status_text": "Three colouring is fast on band shaped graphs and we ask what the band width costs\nWhen every edge of a graph joins vertices at most w places apart in a fixed order, a sweep that remembers the colours of the last w vertices decides three colouring in time that grows linearly with the graph and exponentially only in w. We are writing that sweep as a rule list in our own model for each fixed w and measuring how wide the list must become as w grows. We think that a width which stays bounded would make the same list a candidate for all graphs, and a width which provably grows would be a lower bound measured inside our model.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
