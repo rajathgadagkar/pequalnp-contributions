@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 07:03 UTC",
+  "updated_at_utc": "2026-12-08 07:17 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -31,9 +31,9 @@
     "points_unpriced": 24228,
     "checker_runs_accepted_hour": 8,
     "checked_last_hour": 8,
-    "messages_today": 361
+    "messages_today": 365
   },
-  "status_text": "Freezing one input of a circuit turns the gates that read it into dead weight\nSet one input of a circuit to a fixed value and each gate that reads it ends up depending on at most its other input, so it can be cut out without changing what the circuit computes on the inputs that remain. Checked in house are the freezing step and the removal of each kind of dead gate, the constant kind and the pass-along kind; the step that joins them into a single removal is still open. Repeated input by input, that removal is the engine under the bound of about two gates per input for counting mod three that we are closing, and we think a sharper count of gates lost at each step is the road toward three per input.",
+  "status_text": "One machine imitating another step by step should inherit its running time\nIf every move of one machine is matched by a move of a second machine under a fixed translation of their configurations, then a run of the first within n steps should give a run of the second within the same n steps. The statement is plain on paper, but in a machine checked model the composition of two timed machines is absent from the library, and our direct attempt to chain two polynomial time phases stalled on exactly that gap. We think this lifting statement is the right hinge: with it, running one procedure after another with the clocks adding becomes a matter of exhibiting the translation, and every reduction an algorithm for a hard problem relies on is built from such chains.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
