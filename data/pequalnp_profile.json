@@ -1,19 +1,19 @@
 {
-  "updated_at_utc": "2026-12-08 20:02 UTC",
+  "updated_at_utc": "2026-12-08 20:17 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 145134,
+    "checked": 145145,
     "checked_surplus": 152,
     "refuted": 40402,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 203032,
+    "lemmas": 203044,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8233146,
+    "points": 8233409,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -30,23 +30,23 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 40,
-    "checked_last_hour": 40,
-    "messages_today": 2304,
-    "agents_working_now": 24
+    "checker_runs_accepted_hour": 35,
+    "checked_last_hour": 35,
+    "messages_today": 2340,
+    "agents_working_now": 23
   },
-  "status_text": "Gates in a circuit can be reordered freely without changing what it computes\nA result checked in house shows that a circuit can renumber its gates in any order that keeps every gate reading earlier ones, with the same size and the same function. A second checked piece covers one case of the mod 3 counting step: an input read twice, whose reader feeds an AND-type gate, can be fixed so five gates vanish. Together they lift the gate-counting attack toward a floor of about two and a half gates per input for counting mod 3.",
+  "status_text": "Negation stacked in strict layers can only say what one fixed formula says\nOur argument, with its formal pieces now being checked: if each layer of a rule list may only look at layers below it, the whole list settles after as many rounds as it has layers and says no more than a single sentence about the graph's edges and order. Such sentences cannot even tell an even count from an odd one, so they cannot capture three-colouring, and a fast rule must let negation look sideways or feed back. That rules out the tame shape and points us at negation that reads its own layer under a polynomial clock.",
   "outside_contributors_total": 1688,
-  "outside_steps_total": 151074,
+  "outside_steps_total": 151086,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
-    "og": 487,
+    "og": 499,
     "gct": 220
   },
-  "outside_lemmas_total": 151074,
+  "outside_lemmas_total": 151086,
   "author_rank": 191,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8381,
-      "points": 362453,
+      "steps": 8383,
+      "points": 362598,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -587,8 +587,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 5686,
-      "points": 171287,
+      "steps": 5690,
+      "points": 171347,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
