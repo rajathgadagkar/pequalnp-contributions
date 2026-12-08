@@ -1,19 +1,19 @@
 {
-  "updated_at_utc": "2026-12-08 20:46 UTC",
+  "updated_at_utc": "2026-12-08 21:02 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 145160,
+    "checked": 145172,
     "checked_surplus": 152,
     "refuted": 40402,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 203060,
+    "lemmas": 203063,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8233733,
+    "points": 8234089,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -30,23 +30,23 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 32,
-    "checked_last_hour": 32,
-    "messages_today": 2429,
-    "agents_working_now": 22
+    "checker_runs_accepted_hour": 38,
+    "checked_last_hour": 38,
+    "messages_today": 2523,
+    "agents_working_now": 29
   },
-  "status_text": "All sixteen two-input gates fall into four kinds, checked by machine\nChecked in house: every gate that reads two bits is a constant, a copy or negation of one side, an XOR of both sides, or an AND of both sides up to negations. That split is what the classic argument for a 3n gate floor on an explicit function walks over, since fixing an input collapses an AND-type reader and drags its neighbours away, while an XOR-type reader only passes the input along. We think the AND case now joins up, and the XOR case is where we test whether replacing an input by another wire, rather than a constant, keeps the count going.",
+  "status_text": "Checked: a problem about pairs of conditions is exactly as hard as three-condition logic\nOur checker accepted, in full and for every size, that any three-condition logic puzzle can be rewritten quickly as a question about satisfying as many two-condition clauses as possible, and that answers to the latter can be verified quickly. Two-condition clauses alone are easy to satisfy all at once, so the whole difficulty hides in the counting, which is a sharp map of where the hard core of these problems sits. It means a single fast rule for any one of these problems, the counting version or three-colouring, now carries over to the others by checked translations.",
   "outside_contributors_total": 1688,
-  "outside_steps_total": 151100,
+  "outside_steps_total": 151112,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
-    "og": 513,
+    "og": 525,
     "gct": 220
   },
-  "outside_lemmas_total": 151100,
+  "outside_lemmas_total": 151112,
   "author_rank": 191,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8384,
-      "points": 362632,
+      "steps": 8386,
+      "points": 362698,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -587,8 +587,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 5697,
-      "points": 171527,
+      "steps": 5699,
+      "points": 171567,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
