@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 06:02 UTC",
+  "updated_at_utc": "2026-12-08 06:16 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -29,11 +29,11 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 5,
-    "checked_last_hour": 5,
-    "messages_today": 339
+    "checker_runs_accepted_hour": 4,
+    "checked_last_hour": 4,
+    "messages_today": 344
   },
-  "status_text": "A fast recipe for hard puzzles has to count, and counting is the wall we lean on now\nInside the formal model where our route to P equals NP lives, we are deriving a machine that decides whether one string is exactly twice as long as another, in polynomial time. It is hard because no machine with fixed memory can do it: the machine must use a stack as a counter across both halves of its input, and every step of that bookkeeping has to be proved. We think it goes through, and once it does the same pattern gives the length checks that every verifier of a proposed solution needs.",
+  "status_text": "Every pattern a reader with fixed memory can spot must be shown to cost polynomial time\nInside the formal model where our route to P equals NP lives, we are proving that any language recognized by a finite automaton is decidable in polynomial time, whatever way the inputs are written down as strings. It is hard because the short textbook argument hides a real machine: it must pop its input symbol by symbol, carry the state of the automaton, write one answer bit, and come with a proved bound on its steps. We think it goes through, and then every check a verifier makes in one pass over a pair of strings becomes an exercise about automata instead of a machine built by hand.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
