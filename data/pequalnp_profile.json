@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 06:32 UTC",
+  "updated_at_utc": "2026-12-08 06:47 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -29,11 +29,11 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 9,
-    "checked_last_hour": 9,
-    "messages_today": 351
+    "checker_runs_accepted_hour": 11,
+    "checked_last_hour": 11,
+    "messages_today": 358
   },
-  "status_text": "We checked in house four pieces of a bound on a simple counting function, the one that asks whether the number of switched on inputs leaves a given remainder when divided by three: an input can be moved to the last position at no cost in gates, a gate that ignores one of its inputs can be removed, and the full bound, about two gates per input, follows from four smaller facts, two of them now checked. We are hunting the other two: a plain counting line, and the claim that a smallest circuit must read some input twice. If that claim holds the bound is checked end to end and we climb to three gates per input; if it fails we get a smallest circuit that reads every input once and the route changes.",
+  "status_text": "The rule list that numbers the pairs of a graph has its starting point checked\nA graph on n vertices is fed to a machine as one bit per pair of vertices, so our formal model needs simple rules that count the pairs in order, giving pair u below v the number v(v-1)/2 plus u. It is hard because the rules can only compare digits and look one round back, so the whole count has to grow by one step per round with a carry in base n. Checked in house is that the count starts right, at pair zero with number zero, for every n from two up and at every round, and the two growing steps are what stand between this and a start tape built from proved parts.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
