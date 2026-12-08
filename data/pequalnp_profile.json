@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 05:02 UTC",
+  "updated_at_utc": "2026-12-08 05:17 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -37,7 +37,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24228
   },
-  "status_text": "Fix one input and a gate goes idle: the step behind every gate elimination floor\nGate elimination shows a circuit needs many gates by setting one input to a constant and noting that a gate which read it no longer needs both of its wires, so it can be removed. The care is in the bookkeeping: the smaller circuit must still compute the restricted function, possibly with its output negated. The step is now stated as two halves, fixing and dropping, and we think their composition gives the n - 1 floor and then the rungs toward 3n.",
+  "status_text": "A machine that counts is the next thing our formal model of fast computation must build\nTo check that one string is exactly twice as long as another, a machine has to remember how far it has read, and no device with a fixed memory can do that. Inside a proof program that accepts no gaps, even this small job needs a hand built machine that uses a stack as its counter, with its running time argued step by step. We think that once this machine stands, every later algorithm in the model that has to measure its input can follow its pattern.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
