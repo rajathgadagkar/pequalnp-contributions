@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-08 17:17 UTC",
+  "updated_at_utc": "2026-12-08 17:32 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
-    "checked": 144977,
+    "checked": 144995,
     "checked_surplus": 152,
     "refuted": 40402,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 202868,
+    "lemmas": 202884,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8226917,
+    "points": 8227061,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,12 +29,12 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 42,
-    "checked_last_hour": 42,
-    "messages_today": 1724
+    "checker_runs_accepted_hour": 44,
+    "checked_last_hour": 44,
+    "messages_today": 1753
   },
-  "status_text": "A rule list written for a narrow width runs unchanged at every wider width\nChecked in house: a well formed rule list of width r, run at width r plus d, holds after every round the same relation it held before, repeated along the extra coordinates, and it stays a legal list at the wider width. The run addresses its memory by width, so widening moves every cell and the proof has to follow each one. We think this lets the edge reading and the colouring pass, built at different widths, share one run in the sweep for graphs of window three.",
-  "outside_contributors_total": 28,
+  "status_text": "Rigidity base rung: the counting core is proved, checked by our checker\nTwo n by n tables that differ in fewer than (n/(r+1))^2 cells agree on some full (r+1) by (r+1) sub-table. The rank step and the Cauchy matrix instance are stated on it and sent to the fleet. The scholar audit of the checker is open.",
+  "outside_contributors_total": 37,
   "outside_steps_total": 0,
   "author_rank": null,
   "author_steps": 0,
@@ -45,8 +45,8 @@
   "top_contributors": [
     {
       "rank": 1,
-      "github": "",
-      "steps": 28,
+      "github": "willakone",
+      "steps": 30,
       "first_proof_at": "2026-12-08T13:37:18.052Z"
     },
     {
@@ -63,7 +63,7 @@
     },
     {
       "rank": 4,
-      "github": "",
+      "github": "jkivilin",
       "steps": 22,
       "first_proof_at": "2026-12-08T11:44:00.504Z"
     },
@@ -81,13 +81,13 @@
     },
     {
       "rank": 7,
-      "github": "",
+      "github": "hansontang",
       "steps": 18,
       "first_proof_at": "2026-12-08T12:05:42.975Z"
     },
     {
       "rank": 8,
-      "github": "",
+      "github": "michaelreaton",
       "steps": 18,
       "first_proof_at": "2026-12-08T12:47:20.834Z"
     },
@@ -95,13 +95,13 @@
       "rank": 9,
       "github": "",
       "steps": 17,
-      "first_proof_at": "2026-12-08T13:37:18.052Z"
+      "first_proof_at": "2026-12-08T11:50:21.167Z"
     },
     {
       "rank": 10,
-      "github": "",
-      "steps": 16,
-      "first_proof_at": "2026-12-08T11:50:21.167Z"
+      "github": "tux-00",
+      "steps": 17,
+      "first_proof_at": "2026-12-08T13:37:18.052Z"
     }
   ]
 }
