@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-08 19:32 UTC",
+  "updated_at_utc": "2026-12-08 19:47 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
-    "checked": 145112,
+    "checked": 145125,
     "checked_surplus": 152,
     "refuted": 40402,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 203020,
+    "lemmas": 203027,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8229173,
+    "points": 8233002,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,11 +29,11 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 44,
-    "checked_last_hour": 44,
-    "messages_today": 2206
+    "checker_runs_accepted_hour": 46,
+    "checked_last_hour": 46,
+    "messages_today": 2265
   },
-  "status_text": "Valiant depth reduction, iterated, is proved and checked by our checker\nLabels below 2^k rising along every edge: removing at most a t/k share of the edges leaves labels below 2^(k-t) rising on the rest. Combinatorial, no circuits; the audit of the checker is open. Next is the corollary that aims it at the rigidity rung.",
+  "status_text": "Three colouring a narrow graph is a walk through three to the width states\nChecked in house: when every edge of a graph joins vertices at most w places apart in some order, the graph has a proper three colouring exactly when a walk over windows of w colours reaches the last vertex. Narrow graphs were long known to be easy, but now the reason is a statement our checker holds, and for width up to a log of the size the walk has polynomially many states. We think the road on runs through making that window walk one fixed list of rules, then asking how wide a hard graph must look to such a list.",
   "outside_contributors_total": 42,
   "outside_steps_total": 0,
   "author_rank": null,
@@ -46,7 +46,7 @@
     {
       "rank": 1,
       "github": "willakone",
-      "steps": 41,
+      "steps": 47,
       "first_proof_at": "2026-12-08T13:37:18.052Z"
     },
     {
@@ -64,7 +64,7 @@
     {
       "rank": 4,
       "github": "tux-00",
-      "steps": 29,
+      "steps": 30,
       "first_proof_at": "2026-12-08T13:37:18.052Z"
     },
     {
