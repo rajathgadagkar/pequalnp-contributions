@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 03:02 UTC",
+  "updated_at_utc": "2026-12-08 03:17 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -37,7 +37,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24228
   },
-  "status_text": "The depth of a formula is the length of a conversation between two players\nKarchmer and Wigderson showed that the depth a function needs in any formula equals the number of bits two players must exchange when one holds an input the function accepts, the other holds one it rejects, and they must name a position where the two inputs differ. That turns a question about wiring into a question about how much two people have to say, where counting arguments bite. We are now writing this game on our own formula definitions, and we think it is the road to depth floors for functions built by composing smaller ones.",
+  "status_text": "Plain circuit minimization sits inside its partial version, checked in house\nThe minimum circuit size problem asks whether a given truth table has a circuit of at most a given size. Its partial version leaves some table entries undefined. Whether either is hard is open and tied to the natural proofs barrier.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
