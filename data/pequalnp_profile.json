@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-08 18:47 UTC",
+  "updated_at_utc": "2026-12-08 19:03 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
-    "checked": 145079,
+    "checked": 145095,
     "checked_surplus": 152,
     "refuted": 40402,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 202980,
+    "lemmas": 202999,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8228670,
+    "points": 8228940,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,12 +29,12 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 69,
-    "checked_last_hour": 69,
-    "messages_today": 2063
+    "checker_runs_accepted_hour": 58,
+    "checked_last_hour": 58,
+    "messages_today": 2132
   },
-  "status_text": "A circuit floor that survives about log n NOT gates would separate P from NP\nWith AND and OR gates only, clique needs circuits of more than polynomial size (Razborov 1985), and by a theorem of Fischer any circuit can be rebuilt with about log n NOT gates at polynomial cost. So the proved floor and the wanted one differ by that handful of gates, and matching shows why they are stubborn: it is easy with NOT gates and proved hard without them. Checked by our checker (audit of the checker open): for formulas without NOT gates, depth equals the number of rounds of a two-player game, the tool behind the depth floors we aim at next.",
-  "outside_contributors_total": 41,
+  "status_text": "A rule that is right on stretched graphs must already decide every small graph\nChecked in house: adding isolated vertices to a graph never changes whether it can be three coloured on our record encoding. So a fixed rule list that is right whenever edges join vertices at most log squared of n apart would settle every graph on that many vertices, and we think that forces it to run far faster than trying all colourings. Also checked: forbidding one colour pair costs two extra vertices, the brick that carries rules for other constraint puzzles into colouring.",
+  "outside_contributors_total": 42,
   "outside_steps_total": 0,
   "author_rank": null,
   "author_steps": 0,
@@ -46,32 +46,32 @@
     {
       "rank": 1,
       "github": "willakone",
-      "steps": 34,
+      "steps": 40,
       "first_proof_at": "2026-12-08T13:37:18.052Z"
     },
     {
       "rank": 2,
       "github": "",
-      "steps": 29,
+      "steps": 30,
       "first_proof_at": "2026-12-08T11:34:56.488Z"
     },
     {
       "rank": 3,
-      "github": "tux-00",
-      "steps": 26,
-      "first_proof_at": "2026-12-08T13:37:18.052Z"
+      "github": "",
+      "steps": 27,
+      "first_proof_at": "2026-12-08T12:10:09.231Z"
     },
     {
       "rank": 4,
-      "github": "",
-      "steps": 25,
-      "first_proof_at": "2026-12-08T11:37:46.816Z"
+      "github": "tux-00",
+      "steps": 27,
+      "first_proof_at": "2026-12-08T13:37:18.052Z"
     },
     {
       "rank": 5,
       "github": "",
       "steps": 25,
-      "first_proof_at": "2026-12-08T12:10:09.231Z"
+      "first_proof_at": "2026-12-08T11:37:46.816Z"
     },
     {
       "rank": 6,
