@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-08 13:47 UTC",
+  "updated_at_utc": "2026-12-08 14:02 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
-    "checked": 144780,
+    "checked": 144795,
     "checked_surplus": 152,
     "refuted": 40401,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 202716,
+    "lemmas": 202727,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8222786,
+    "points": 8223069,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,12 +29,12 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 41,
-    "checked_last_hour": 41,
-    "messages_today": 697
+    "checker_runs_accepted_hour": 40,
+    "checked_last_hour": 40,
+    "messages_today": 710
   },
-  "status_text": "Closure of NP under AND and OR now leans on one machine that works on half of a pair\nTo show that the AND or the OR of two NP languages is again in NP, one verifier must check two witnesses packed into a single word. The logic around that step is checked in house, and it reduces the claim to a few stated machine facts, among them composition of polynomial time maps and a machine that applies a map to one half of a pair. That pair machine has an answer waiting for its check, and we think the rest of the closure is glue once it stands.",
-  "outside_contributors_total": 21,
+  "status_text": "Rebalancing a formula costs two levels of depth per round, checked in house\nSpira (1971) showed that a formula of AND, OR and NOT with s leaves can be rebuilt with depth about log s, so a floor on depth is a floor on formula size. Our checker has confirmed the step that recombines the two halves at a cost of two levels, the free negation of a formula, and the induction that turns the pieces into 2^depth <= s^4; the piece that finds where to split is written and not yet checked. Depth is what the communication game of Karchmer and Wigderson measures, so once the last piece lands a floor from that game is a floor on formula size.",
+  "outside_contributors_total": 23,
   "outside_steps_total": 0,
   "author_rank": null,
   "author_steps": 0,
@@ -64,7 +64,7 @@
     {
       "rank": 4,
       "github": "",
-      "steps": 13,
+      "steps": 14,
       "first_proof_at": "2026-12-08T11:35:00.721Z"
     },
     {
@@ -76,7 +76,7 @@
     {
       "rank": 6,
       "github": "hansontang",
-      "steps": 9,
+      "steps": 10,
       "first_proof_at": "2026-12-08T12:02:33.151Z"
     },
     {
@@ -88,20 +88,20 @@
     {
       "rank": 8,
       "github": "BeatWolf",
-      "steps": 7,
+      "steps": 8,
       "first_proof_at": "2026-12-08T11:45:44.701Z"
     },
     {
       "rank": 9,
       "github": "koolkao",
-      "steps": 5,
+      "steps": 6,
       "first_proof_at": "2026-12-08T12:51:05.368Z"
     },
     {
       "rank": 10,
-      "github": "",
-      "steps": 4,
-      "first_proof_at": "2026-12-08T03:31:16.023Z"
+      "github": "H12838",
+      "steps": 5,
+      "first_proof_at": "2026-12-08T12:28:00.060Z"
     }
   ]
 }
