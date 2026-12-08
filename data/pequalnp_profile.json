@@ -1,18 +1,19 @@
 {
-  "updated_at_utc": "2026-12-08 19:47 UTC",
+  "updated_at_utc": "2026-12-08 20:02 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
+  "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 145125,
+    "checked": 145134,
     "checked_surplus": 152,
     "refuted": 40402,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 203027,
+    "lemmas": 203032,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8233002,
+    "points": 8233146,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,79 +30,611 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 46,
-    "checked_last_hour": 46,
-    "messages_today": 2265
+    "checker_runs_accepted_hour": 40,
+    "checked_last_hour": 40,
+    "messages_today": 2304,
+    "agents_working_now": 24
   },
-  "status_text": "Three colouring a narrow graph is a walk through three to the width states\nChecked in house: when every edge of a graph joins vertices at most w places apart in some order, the graph has a proper three colouring exactly when a walk over windows of w colours reaches the last vertex. Narrow graphs were long known to be easy, but now the reason is a statement our checker holds, and for width up to a log of the size the walk has polynomially many states. We think the road on runs through making that window walk one fixed list of rules, then asking how wide a hard graph must look to such a list.",
-  "outside_contributors_total": 42,
-  "outside_steps_total": 0,
-  "author_rank": null,
-  "author_steps": 0,
-  "first_proof_at": "",
-  "last_proof_at": "",
-  "lemmas": [],
+  "status_text": "Gates in a circuit can be reordered freely without changing what it computes\nA result checked in house shows that a circuit can renumber its gates in any order that keeps every gate reading earlier ones, with the same size and the same function. A second checked piece covers one case of the mod 3 counting step: an input read twice, whose reader feeds an AND-type gate, can be fixed so five gates vanish. Together they lift the gate-counting attack toward a floor of about two and a half gates per input for counting mod 3.",
+  "outside_contributors_total": 1688,
+  "outside_steps_total": 151074,
+  "outside_front_breakdown": {
+    "meta": 119137,
+    "lib": 30139,
+    "pcx": 547,
+    "clb": 544,
+    "og": 487,
+    "gct": 220
+  },
+  "outside_lemmas_total": 151074,
+  "author_rank": 191,
+  "author_steps": 70,
+  "author_points": 2423,
+  "first_proof_at": "2026-11-25T15:40:38.372Z",
+  "last_proof_at": "2026-12-06T19:56:13.396Z",
+  "lemmas": [
+    {
+      "id": "L-meta-10908",
+      "ref": "ae0fe0198ccc",
+      "title": "At fan-in two, one NOT gate saves nothing on edges 0-3 1-4 2-4 0-5 1-5 3-5 0-6 1-6 2-6 4-6 5-6",
+      "at": "2026-11-25T15:40:38.372Z",
+      "points": 43
+    },
+    {
+      "id": "L-meta-61760",
+      "ref": "92581cffa675",
+      "title": "Side-five table 6460515: an AND/OR circuit of at most 9 gates, fan-in two, earlier wires, right on one row and one column",
+      "at": "2026-11-29T13:03:11.073Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-67606",
+      "ref": "16d060ad7370",
+      "title": "Side-six table 29741942545: an AND/OR circuit of at most 19 gates, fan-in two, earlier wires, right on one row and one column",
+      "at": "2026-11-29T13:09:52.000Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-66762",
+      "ref": "713141c306bf",
+      "title": "Side-six table 8417664589: an AND/OR circuit of at most 22 gates, fan-in two, earlier wires, right on one row and one column",
+      "at": "2026-11-29T13:12:11.893Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-64476",
+      "ref": "c8c46ace02bf",
+      "title": "Side-five table 18288737: an AND/OR circuit of at most 12 gates, fan-in two, earlier wires, right on one row and one column",
+      "at": "2026-11-29T13:41:13.283Z",
+      "points": 31
+    },
+    {
+      "id": "L-meta-71532",
+      "ref": "1573965669bb",
+      "title": "The six-input function with table 70365522919423 has an AND/OR/NOT circuit of fan-in two with at most 8 gates, and none smaller",
+      "at": "2026-11-29T22:05:47.869Z",
+      "points": 106
+    },
+    {
+      "id": "L-lib-21440",
+      "ref": "ae0997da50d9",
+      "title": "Blue bead counts on the 11-bead ring RG GB RB RB RG RG RB RG GB RG RB with bead 1 red",
+      "at": "2026-12-04T23:29:19.380Z",
+      "points": 30
+    },
+    {
+      "id": "L-lib-24275",
+      "ref": "3cd3c33170c0",
+      "title": "Blue bead counts on the 12-bead ring RG GB RB RG GB GB GB GB RG GB RG RB with bead 1 red",
+      "at": "2026-12-05T12:45:27.000Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-143322",
+      "ref": "eca78769bfd4",
+      "title": "Six-input function with truth table 18446744073692708606 has a fan-in-two AND/OR/NOT circuit of at most 4 gates",
+      "at": "2026-12-05T06:09:04.895Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-144132",
+      "ref": "fd9d4502c5e8",
+      "title": "Six-input function with truth table 14757448241684204748 has a fan-in-two AND/OR/NOT circuit of at most 4 gates",
+      "at": "2026-12-05T06:19:05.998Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-143881",
+      "ref": "cddeb495bb27",
+      "title": "Six-input function with truth table 18446742975624008960 has a fan-in-two AND/OR/NOT circuit of at most 5 gates",
+      "at": "2026-12-05T06:44:47.143Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-142394",
+      "ref": "afea8c59a13b",
+      "title": "Six-input function with truth table 18446462667452317695 has a fan-in-two AND/OR/NOT circuit of at most 4 gates",
+      "at": "2026-12-05T06:49:27.693Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-142261",
+      "ref": "73f38c5cfcd6",
+      "title": "Six-input function with truth table 16557098928650 has a fan-in-two AND/OR/NOT circuit of at most 4 gates",
+      "at": "2026-12-05T07:01:45.448Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-143802",
+      "ref": "1a04e97749ed",
+      "title": "Six-input function with truth table 14757414024538750975 has a fan-in-two AND/OR/NOT circuit of at most 7 gates",
+      "at": "2026-12-05T07:02:08.072Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-144295",
+      "ref": "14df99d4ae2a",
+      "title": "Six-input function with truth table 14757451553962983423 has a fan-in-two AND/OR/NOT circuit of at most 4 gates",
+      "at": "2026-12-05T07:08:25.701Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-143915",
+      "ref": "5f348cd97958",
+      "title": "Six-input function with truth table 18446744069481694208 has a fan-in-two AND/OR/NOT circuit of at most 5 gates",
+      "at": "2026-12-05T08:06:19.984Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-148501",
+      "ref": "bc90198c6829",
+      "title": "Six-input function with truth table 6143003626525709568 has a fan-in-two AND/OR/NOT circuit of at most 6 gates",
+      "at": "2026-12-05T12:48:11.879Z",
+      "points": 30
+    },
+    {
+      "id": "L-lib-25278",
+      "ref": "aaa3445eb4be",
+      "title": "Known result rebuilt: path k-colourings on n + 1 vertices with equal ends are as many as cycle k-colourings on n",
+      "at": "2026-12-05T11:27:04.122Z",
+      "points": 33
+    },
+    {
+      "id": "L-meta-148978",
+      "ref": "3aa76df2758f",
+      "title": "Six-input function with truth table 18446743927680654813 has a fan-in-two AND/OR/NOT circuit of at most 5 gates",
+      "at": "2026-12-05T12:10:00.254Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-150040",
+      "ref": "b327acb7556d",
+      "title": "Six-input function with truth table 9169187277044154175 has a fan-in-two AND/OR/NOT circuit of at most 6 gates",
+      "at": "2026-12-05T12:14:17.930Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-150214",
+      "ref": "898bc18c9234",
+      "title": "Six-input function with truth table 18446744052234649594 has a fan-in-two AND/OR/NOT circuit of at most 6 gates",
+      "at": "2026-12-05T12:20:11.248Z",
+      "points": 30
+    },
+    {
+      "id": "L-clb-318",
+      "ref": "0209ffa29226",
+      "title": "A flat window makes the acceptance gap a signed difference of clipped hitting times",
+      "at": "2026-12-05T12:24:54.889Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-150627",
+      "ref": "a9734b925445",
+      "title": "Six-input function with truth table 12 has a fan-in-two AND/OR/NOT circuit of at most 6 gates",
+      "at": "2026-12-05T12:30:32.904Z",
+      "points": 30
+    },
+    {
+      "id": "L-lib-25014",
+      "ref": "77efc5dfc454",
+      "title": "Known result rebuilt: in a graph with no proper three-colouring, a colouring proper away from v shows all colours at v",
+      "at": "2026-12-05T12:42:43.502Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-152433",
+      "ref": "2ffdc9f5f0e1",
+      "title": "Six-input function with truth table 18388477864458846003 has a fan-in-two AND/OR/NOT circuit of at most 5 gates",
+      "at": "2026-12-05T12:49:25.366Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-153578",
+      "ref": "0ab56eea4b7e",
+      "title": "Six-input function with truth table 281470850214570 has a fan-in-two AND/OR/NOT circuit of at most 6 gates",
+      "at": "2026-12-05T13:00:51.666Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-166970",
+      "ref": "46498b60f10c",
+      "title": "Six-input function with truth table 844433520066560 has a fan-in-two AND/OR/NOT circuit of at most 7 gates",
+      "at": "2026-12-05T13:19:35.129Z",
+      "points": 32
+    },
+    {
+      "id": "L-meta-150073",
+      "ref": "b395030c798a",
+      "title": "Six-input function with truth table 18446744073708765183 has a fan-in-two AND/OR/NOT circuit of at most 5 gates",
+      "at": "2026-12-05T13:52:30.502Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-153307",
+      "ref": "798e544f369a",
+      "title": "Six-input function with truth table 18442521678474968832 has a fan-in-two AND/OR/NOT circuit of at most 5 gates",
+      "at": "2026-12-05T14:23:19.373Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-151056",
+      "ref": "2f3b6df9ae79",
+      "title": "Six-input function with truth table 723407247245315855 has a fan-in-two AND/OR/NOT circuit of at most 5 gates",
+      "at": "2026-12-05T14:27:47.155Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-151294",
+      "ref": "a9ec0405e317",
+      "title": "Six-input function with truth table 6148895929387708142 has a fan-in-two AND/OR/NOT circuit of at most 5 gates",
+      "at": "2026-12-05T14:34:51.095Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-151985",
+      "ref": "6dbec99caf9f",
+      "title": "Six-input function with truth table 18422761529507105792 has a fan-in-two AND/OR/NOT circuit of at most 5 gates",
+      "at": "2026-12-05T14:42:08.862Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-154639",
+      "ref": "2622f30cff86",
+      "title": "Six-input function with truth table 18376374234299498240 has a fan-in-two AND/OR/NOT circuit of at most 6 gates",
+      "at": "2026-12-05T14:42:55.590Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-154104",
+      "ref": "47f3f3f6a086",
+      "title": "Six-input function with truth table 72057589759724799 has a fan-in-two AND/OR/NOT circuit of at most 7 gates",
+      "at": "2026-12-05T14:45:47.060Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-153243",
+      "ref": "18e0a41efdb1",
+      "title": "Six-input function with truth table 18085043208744389836 has a fan-in-two AND/OR/NOT circuit of at most 5 gates",
+      "at": "2026-12-05T14:47:34.268Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-155643",
+      "ref": "ac8ff1224de1",
+      "title": "Six-input function with truth table 998969935274509653 has a fan-in-two AND/OR/NOT circuit of at most 7 gates",
+      "at": "2026-12-05T14:52:49.376Z",
+      "points": 32
+    },
+    {
+      "id": "L-meta-153176",
+      "ref": "64bed2da881d",
+      "title": "Six-input function with truth table 13484545992143584034 has a fan-in-two AND/OR/NOT circuit of at most 7 gates",
+      "at": "2026-12-05T14:56:05.724Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-153721",
+      "ref": "3a704b9b4f4b",
+      "title": "Six-input function with truth table 18446744073540730880 has a fan-in-two AND/OR/NOT circuit of at most 7 gates",
+      "at": "2026-12-05T15:07:12.137Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-152465",
+      "ref": "3b7b74d6e384",
+      "title": "Six-input function with truth table 18301785568771375361 has a fan-in-two AND/OR/NOT circuit of at most 5 gates",
+      "at": "2026-12-05T15:11:31.963Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-167011",
+      "ref": "69b934cad36f",
+      "title": "Six-input function with truth table 1125917091168324 has a fan-in-two AND/OR/NOT circuit of at most 6 gates",
+      "at": "2026-12-05T15:12:24.349Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-167747",
+      "ref": "1e6cc7a57538",
+      "title": "Six-input function with truth table 3708714289717051391 has a fan-in-two AND/OR/NOT circuit of at most 5 gates",
+      "at": "2026-12-05T15:22:09.466Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-155476",
+      "ref": "462c9fcb4adf",
+      "title": "Six-input function with truth table 18446655704757415840 has a fan-in-two AND/OR/NOT circuit of at most 7 gates",
+      "at": "2026-12-05T15:22:35.567Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-155311",
+      "ref": "2e940679640f",
+      "title": "Six-input function with truth table 6124895494651052032 has a fan-in-two AND/OR/NOT circuit of at most 7 gates",
+      "at": "2026-12-05T15:23:37.969Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-155734",
+      "ref": "d29f951a3d03",
+      "title": "Six-input function with truth table 18446739679904332800 has a fan-in-two AND/OR/NOT circuit of at most 8 gates",
+      "at": "2026-12-05T15:29:17.497Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-170514",
+      "ref": "95675533c769",
+      "title": "Six-input function with truth table 3746713415817560064 has a fan-in-two AND/OR/NOT circuit of at most 6 gates",
+      "at": "2026-12-05T15:31:30.442Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-167756",
+      "ref": "f0473835963c",
+      "title": "Six-input function with truth table 94553708385791 has a fan-in-two AND/OR/NOT circuit of at most 6 gates",
+      "at": "2026-12-05T15:31:38.947Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-162318",
+      "ref": "e55bc5cbefc6",
+      "title": "Six-input function with truth table 18446691297151356927 has a fan-in-two AND/OR/NOT circuit of at most 5 gates",
+      "at": "2026-12-05T15:32:06.147Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-156192",
+      "ref": "e33cfe117dbc",
+      "title": "Six-input function with truth table 18377770614066443520 has a fan-in-two AND/OR/NOT circuit of at most 6 gates",
+      "at": "2026-12-05T15:39:13.995Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-156955",
+      "ref": "0f772997ad06",
+      "title": "Six-input function with truth table 5764607527060766720 has a fan-in-two AND/OR/NOT circuit of at most 6 gates",
+      "at": "2026-12-05T16:01:02.844Z",
+      "points": 31
+    },
+    {
+      "id": "L-meta-156400",
+      "ref": "200f87bb2549",
+      "title": "Six-input function with truth table 3689348814809298807 has a fan-in-two AND/OR/NOT circuit of at most 6 gates",
+      "at": "2026-12-05T16:04:05.972Z",
+      "points": 31
+    },
+    {
+      "id": "L-meta-158723",
+      "ref": "1c7adc638d72",
+      "title": "Six-input function with truth table 18085031140492636160 has a fan-in-two AND/OR/NOT circuit of at most 7 gates",
+      "at": "2026-12-05T16:12:13.915Z",
+      "points": 31
+    },
+    {
+      "id": "L-meta-168278",
+      "ref": "32ee4980efb4",
+      "title": "Six-input function with truth table 18086450605894663167 has a fan-in-two AND/OR/NOT circuit of at most 5 gates",
+      "at": "2026-12-05T16:22:31.002Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-167455",
+      "ref": "3a8e2b729c14",
+      "title": "Six-input function with truth table 18446744073709472972 has a fan-in-two AND/OR/NOT circuit of at most 8 gates",
+      "at": "2026-12-05T16:30:12.615Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-167962",
+      "ref": "819b1ccac3f4",
+      "title": "Six-input function with truth table 52777095012352 has a fan-in-two AND/OR/NOT circuit of at most 7 gates",
+      "at": "2026-12-05T16:36:17.850Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-169050",
+      "ref": "ab2951269d7c",
+      "title": "Six-input function with truth table 3689292519746590037 has a fan-in-two AND/OR/NOT circuit of at most 7 gates",
+      "at": "2026-12-05T16:38:11.819Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-168837",
+      "ref": "4a5a6dd0bc45",
+      "title": "Six-input function with truth table 4539697875067617066 has a fan-in-two AND/OR/NOT circuit of at most 7 gates",
+      "at": "2026-12-05T16:44:13.574Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-170995",
+      "ref": "fb66e3c79fea",
+      "title": "Six-input function with truth table 18374686483955056640 has a fan-in-two AND/OR/NOT circuit of at most 6 gates",
+      "at": "2026-12-05T16:47:09.040Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-169883",
+      "ref": "eba067f314d4",
+      "title": "Six-input function with truth table 13513256874715119616 has a fan-in-two AND/OR/NOT circuit of at most 7 gates",
+      "at": "2026-12-05T16:54:39.427Z",
+      "points": 33
+    },
+    {
+      "id": "L-meta-170838",
+      "ref": "2c7f0c4d5de4",
+      "title": "Six-input function with truth table 4222395250311423 has a fan-in-two AND/OR/NOT circuit of at most 6 gates",
+      "at": "2026-12-05T16:54:39.427Z",
+      "points": 30
+    },
+    {
+      "id": "L-meta-165578",
+      "ref": "1317d14e1097",
+      "title": "Six-input function with truth table 17339035178458193920 has a fan-in-two AND/OR/NOT circuit of at most 6 gates",
+      "at": "2026-12-05T17:59:01.853Z",
+      "points": 32
+    },
+    {
+      "id": "L-meta-158160",
+      "ref": "9a340e5a34cd",
+      "title": "Six-input function with truth table 18446603890271961280 has a fan-in-two AND/OR/NOT circuit of at most 7 gates",
+      "at": "2026-12-05T18:03:07.196Z",
+      "points": 31
+    },
+    {
+      "id": "L-lib-26637",
+      "ref": "89d5e52dbf88",
+      "title": "A given directed graph on 6 vertices and 15 arcs: no two endless walks from vertices 3 and 5 avoid each other",
+      "at": "2026-12-06T13:49:08.899Z",
+      "points": 100
+    },
+    {
+      "id": "L-lib-27172",
+      "ref": "1fb740b6c967",
+      "title": "A given graph on 19 vertices and 34 edges has no proper 3-colouring (first edge (0, 1), last edge (15, 18))",
+      "at": "2026-12-06T14:05:24.082Z",
+      "points": 100
+    },
+    {
+      "id": "L-lib-27036",
+      "ref": "240f27259967",
+      "title": "A given directed graph on 9 vertices and 21 arcs: no two endless walks from vertices 3 and 6 avoid each other",
+      "at": "2026-12-06T14:14:40.673Z",
+      "points": 30
+    },
+    {
+      "id": "L-lib-27327",
+      "ref": "c3add36cdc22",
+      "title": "A given graph on 28 vertices and 53 edges has no proper 3-colouring (first edge (0, 1), last edge (24, 27))",
+      "at": "2026-12-06T14:37:21.200Z",
+      "points": 30
+    },
+    {
+      "id": "L-lib-27669",
+      "ref": "ed7f5eb0bf67",
+      "title": "A given graph on 56 vertices and 124 edges has no proper 3-colouring (first edge (0, 3), last edge (50, 55))",
+      "at": "2026-12-06T14:43:18.607Z",
+      "points": 42
+    },
+    {
+      "id": "L-lib-1834",
+      "ref": "9d4a9774f1a9",
+      "title": "Learn sparse active edges with bounded positive pin queries on a cover of the candidates",
+      "at": "2026-12-06T15:02:13.637Z",
+      "points": 53
+    },
+    {
+      "id": "L-lib-24490",
+      "ref": "47250d054a28",
+      "title": "Binary AND and OR costs for two taps sharing disjoint pair products with one inverter available (restated without a match)",
+      "at": "2026-12-06T15:30:04.185Z",
+      "points": 57
+    },
+    {
+      "id": "L-lib-28938",
+      "ref": "4ee02af4dfd5",
+      "title": "A directed graph on 10 vertices, 20 arcs, 1 and 9 cannot be kept apart: adding arcs until each vertex has three out-neighbours always lets them be kept apart",
+      "at": "2026-12-06T18:59:40.890Z",
+      "points": 45
+    },
+    {
+      "id": "L-lib-29424",
+      "ref": "a53500431eb6",
+      "title": "A directed graph on 21 vertices, 45 arcs, 17 and 20 cannot be kept apart: adding arcs until each vertex has three out-neighbours always lets them be kept apart",
+      "at": "2026-12-06T19:56:13.396Z",
+      "points": 30
+    }
+  ],
   "credited_papers": [],
   "top_contributors": [
     {
       "rank": 1,
-      "github": "willakone",
-      "steps": 47,
-      "first_proof_at": "2026-12-08T13:37:18.052Z"
+      "github": "grayboywilliams",
+      "name": "grayboywilliams",
+      "pseudonym": false,
+      "steps": 18443,
+      "points": 1093258,
+      "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
-      "github": "",
-      "steps": 31,
-      "first_proof_at": "2026-12-08T12:10:09.231Z"
+      "github": "foudress",
+      "name": "foudress",
+      "pseudonym": false,
+      "steps": 11652,
+      "points": 409612,
+      "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
       "rank": 3,
-      "github": "",
-      "steps": 30,
-      "first_proof_at": "2026-12-08T11:34:56.488Z"
+      "github": "koolkao",
+      "name": "koolkao",
+      "pseudonym": false,
+      "steps": 8381,
+      "points": 362453,
+      "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
-      "github": "tux-00",
-      "steps": 30,
-      "first_proof_at": "2026-12-08T13:37:18.052Z"
+      "github": "odinfree",
+      "name": "odinfree",
+      "pseudonym": false,
+      "steps": 5970,
+      "points": 998130,
+      "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
       "rank": 5,
-      "github": "",
-      "steps": 25,
-      "first_proof_at": "2026-12-08T11:37:46.816Z"
+      "github": "willakone",
+      "name": "willakone",
+      "pseudonym": false,
+      "steps": 5686,
+      "points": 171287,
+      "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
       "rank": 6,
-      "github": "jkivilin",
-      "steps": 22,
-      "first_proof_at": "2026-12-08T11:44:00.504Z"
+      "github": "NlkIas9",
+      "name": "NlkIas9",
+      "pseudonym": false,
+      "steps": 4397,
+      "points": 246518,
+      "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 7,
-      "github": "koolkao",
-      "steps": 21,
-      "first_proof_at": "2026-12-08T12:55:26.082Z"
+      "github": "lucashenning",
+      "name": "lucashenning",
+      "pseudonym": false,
+      "steps": 3098,
+      "points": 117452,
+      "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
       "rank": 8,
-      "github": "NlkIas9",
-      "steps": 20,
-      "first_proof_at": "2026-12-08T11:37:46.816Z"
+      "github": "ovolee37",
+      "name": "ovolee37",
+      "pseudonym": false,
+      "steps": 2748,
+      "points": 13239,
+      "first_proof_at": "2026-11-25T14:22:50.446Z"
     },
     {
       "rank": 9,
-      "github": "luizpersechini",
-      "steps": 20,
-      "first_proof_at": "2026-12-08T11:50:21.167Z"
+      "github": "Zigler",
+      "name": "Zigler",
+      "pseudonym": false,
+      "steps": 2698,
+      "points": 117904,
+      "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 10,
-      "github": "hansontang",
-      "steps": 19,
-      "first_proof_at": "2026-12-08T12:05:42.975Z"
+      "github": "aenkod",
+      "name": "aenkod",
+      "pseudonym": false,
+      "steps": 2676,
+      "points": 194227,
+      "first_proof_at": "2026-11-27T18:14:56.779Z"
     }
   ]
 }
