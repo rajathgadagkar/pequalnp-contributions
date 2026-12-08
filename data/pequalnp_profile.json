@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 04:32 UTC",
+  "updated_at_utc": "2026-12-08 04:47 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -37,7 +37,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24228
   },
-  "status_text": "A clique floor that survives about log n NOT gates would separate P from NP\nRazborov showed in 1985 that circuits built only from AND and OR gates need more than polynomially many gates to decide whether a network holds a large clique, a group of dots all joined to each other. Fischer showed that any small circuit can be rebuilt, at polynomial cost, to use only about log n NOT gates on n inputs, so the same floor for circuits with that many NOT gates would put clique outside polynomial time. The known floors stop well short of that count, and our chain of lemmas works on the stretch in between: how many NOT gates a clique circuit can be allowed before the monotone argument breaks.",
+  "status_text": "One pending proof now stands between us and scanning checks that need no machine building\nWe checked in house that a scan over a colouring, the pass confirming no item carries two colour marks at once, is fast as soon as two things hold: every fixed memory device runs fast on our formal machines, and one such device performs this scan. Building a formal machine by hand for each scan was the cost that made every verifier on this road slow to write. The general statement about fixed memory devices is still open, and we think that once it is proved each later single pass check becomes a small state diagram instead of a machine.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
