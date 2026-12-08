@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-08 15:03 UTC",
+  "updated_at_utc": "2026-12-08 15:17 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
-    "checked": 144888,
+    "checked": 144891,
     "checked_surplus": 152,
     "refuted": 40401,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 202763,
+    "lemmas": 202770,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8225611,
+    "points": 8225665,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,11 +29,11 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 61,
-    "checked_last_hour": 61,
-    "messages_today": 1022
+    "checker_runs_accepted_hour": 53,
+    "checked_last_hour": 53,
+    "messages_today": 1038
   },
-  "status_text": "If finding is as easy as checking, a whole tower of harder questions falls with it\nChecked in house: assuming P equals NP, asking whether some short answer passes a fast test stays fast to decide, and so does asking whether every short answer passes. Stacking these two steps is how the polynomial hierarchy collapses level by level, and the hard part was handing the input and the candidate answer to one machine as a single string. We think what remains is one pairing machine and two closure facts about fast machines.",
+  "status_text": "The 2n - 4 gate floor for the mod 3 count is proved whole on our circuits\nFor n >= 3 the function that is true when the number of true inputs is divisible by 3 needs at least 2n - 4 gates on record binary circuits. Checked by our checker; the audit of the checker is open. It is a linear floor for one explicit function and says nothing above linear size.",
   "outside_contributors_total": 24,
   "outside_steps_total": 0,
   "author_rank": null,
@@ -89,13 +89,13 @@
       "rank": 8,
       "github": "",
       "steps": 14,
-      "first_proof_at": "2026-12-08T12:47:20.834Z"
+      "first_proof_at": "2026-12-08T12:05:42.975Z"
     },
     {
       "rank": 9,
       "github": "",
-      "steps": 12,
-      "first_proof_at": "2026-12-08T12:05:42.975Z"
+      "steps": 14,
+      "first_proof_at": "2026-12-08T12:47:20.834Z"
     },
     {
       "rank": 10,
