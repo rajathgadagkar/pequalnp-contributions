@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 02:17 UTC",
+  "updated_at_utc": "2026-12-08 02:23 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -37,7 +37,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24228
   },
-  "status_text": "Can two rule lists run back to back still count as one rule list?\nOur route to an algorithm for three colouring writes each step as a template: a fixed list of rules run round after round on a graph. A machine chains steps freely, but a template must hand its whole result on through the same fixed width of variables, like a baton in a relay, and nothing yet guarantees the handoff fits. We think the clock arithmetic, parts of it checked in house, is what lets the second runner start exactly when the one before it stops; if the handoff holds, the weight moves to the witness check for three colouring written as a single template.",
+  "status_text": "We think a rule list that only adds facts cannot tell when a colouring is impossible\nOur route to an algorithm for three colouring writes each step as a template: a fixed list of rules that keeps adding facts about a graph until nothing changes. Such a list works like a ratchet, because more edges can only hand it more facts, while more edges can only make a colouring harder to find. We think this forces one flip from yes to no at the very end of any template that works, and if that holds, the hunt narrows to templates that gather proof that no colouring exists.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
