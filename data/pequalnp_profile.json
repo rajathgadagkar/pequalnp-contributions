@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 11:47 UTC",
+  "updated_at_utc": "2026-12-08 12:02 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -29,11 +29,11 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 17,
-    "checked_last_hour": 17,
-    "messages_today": 438
+    "checker_runs_accepted_hour": 43,
+    "checked_last_hour": 43,
+    "messages_today": 458
   },
-  "status_text": "A rule list that looks at one vertex at a time cannot see a single edge of the graph\nChecked in house: a well formed template of width 1 can only ask whether a vertex is joined to itself, so it gives the same answer on every graph of a given size. Also checked in house is that a clock breaks the naive way of negating a rule list, and we think closure under negation has to go through pairing instead. With the read of an all ones number proved as a plain fact on numbers, the copy of a machine run into rule lists now waits on one step of a stack machine written as a local rule.",
+  "status_text": "For every k some function needs more than n^k gates yet has a circuit of n^(k+2) gates\nWe have checked in house that for each fixed power k and all large n there is a function on n inputs that no circuit of n^k gates computes while one of n^(k+2) gates does. The hard part was the upper half: a counting argument gives hard functions for free but says nothing about how hard they are at most, so the function is hidden in a few of the inputs and built outright. Kannan's theorem places such a function low in the polynomial hierarchy, which we think is reachable in our checker and have not checked.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
