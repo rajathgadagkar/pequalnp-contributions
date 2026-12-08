@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 01:32 UTC",
+  "updated_at_utc": "2026-12-08 01:46 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -37,7 +37,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24228
   },
-  "status_text": "Checking a colouring to the end of the row or past it is one and the same test\nA proposed colouring of a graph is written as a row of marks, two per point, and a point with both of its marks set is a fault. Picture a ticket inspector on a train: one who stops at the end of the carriage and one who keeps walking into the empty seats beyond reach the same verdict, because an empty seat holds no mark. This is now proved and checked in house, so the bounded test needs no machine of its own and rests on the unbounded one, which we think comes down to a simple device that reads the row once from left to right. It matters because showing that a colouring can be checked quickly is one half of placing the problem where our construction can reach it; what still stands in the way is joining two such checking machines end to end, which the library we build on does not yet give us.",
+  "status_text": "Checking a colouring comes down to whether two machines can run one after the other\nThe no forbidden colour pass is proved and checked in house as a finite automaton, so that clause of the witness check needs no machine built by hand. What stands between it and three colouring in NP on the machines of the proof library is joining such passes: running one machine, then another, with the time still bounded by a polynomial. We think the library may already hold that joining step; if it does not, it is the wall of this half.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
