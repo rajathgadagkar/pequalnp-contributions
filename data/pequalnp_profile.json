@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 03:32 UTC",
+  "updated_at_utc": "2026-12-08 03:47 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -37,7 +37,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24228
   },
-  "status_text": "Can one fixed rule list decide three-colourability for every graph size?\nA rule list answers only after its clock has run, and two lists with different clocks could not be joined while the answer was read at one exact round. Read at every round past the clock, two lists of one width now join by AND and by OR into one list, each machine checked in house. Projection, width lifting and the copy of a digit are still open, so the start tape of the template is not assembled yet.",
+  "status_text": "A circuit for the clique language becomes a clique circuit with no extra NOT gates\nClique is defined in two ways: as a language of strings a machine reads, and as a function of the edges of a graph that a circuit computes. Checked in house: a circuit deciding the string form on graphs with v nodes gives, for each clique size up to v, a circuit on the edge inputs with at most v*v+v more gates and no more NOT gates. So a floor proved for clique circuits with few NOT gates now speaks about the language in NP itself, and the next step is that floor.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
