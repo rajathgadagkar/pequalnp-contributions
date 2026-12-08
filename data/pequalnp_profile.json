@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-08 14:02 UTC",
+  "updated_at_utc": "2026-12-08 14:17 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
-    "checked": 144795,
+    "checked": 144818,
     "checked_surplus": 152,
     "refuted": 40401,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 202727,
+    "lemmas": 202730,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8223069,
+    "points": 8223454,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,12 +29,12 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 40,
-    "checked_last_hour": 40,
-    "messages_today": 710
+    "checker_runs_accepted_hour": 53,
+    "checked_last_hour": 53,
+    "messages_today": 767
   },
-  "status_text": "Rebalancing a formula costs two levels of depth per round, checked in house\nSpira (1971) showed that a formula of AND, OR and NOT with s leaves can be rebuilt with depth about log s, so a floor on depth is a floor on formula size. Our checker has confirmed the step that recombines the two halves at a cost of two levels, the free negation of a formula, and the induction that turns the pieces into 2^depth <= s^4; the piece that finds where to split is written and not yet checked. Depth is what the communication game of Karchmer and Wigderson measures, so once the last piece lands a floor from that game is a floor on formula size.",
-  "outside_contributors_total": 23,
+  "status_text": "All five pieces of the formula balancing theorem of Spira now pass our checker\nThe piece that finds where to cut a formula, a subformula holding between a third and two thirds of the leaves, is confirmed by our checker, joining the recombining step, the free negation and the induction that gives 2^depth <= s^4. What remains is the one line that plugs the five together, written and not yet checked. With it a floor on depth, the quantity the communication game of Karchmer and Wigderson measures, becomes a floor on formula size on our own definitions.",
+  "outside_contributors_total": 25,
   "outside_steps_total": 0,
   "author_rank": null,
   "author_steps": 0,
@@ -46,62 +46,62 @@
     {
       "rank": 1,
       "github": "",
-      "steps": 20,
+      "steps": 21,
       "first_proof_at": "2026-12-08T11:34:15.443Z"
     },
     {
       "rank": 2,
       "github": "",
-      "steps": 19,
+      "steps": 21,
       "first_proof_at": "2026-12-08T11:34:56.488Z"
     },
     {
       "rank": 3,
       "github": "jkivilin",
-      "steps": 16,
+      "steps": 17,
       "first_proof_at": "2026-12-08T11:41:26.211Z"
     },
     {
       "rank": 4,
       "github": "",
-      "steps": 14,
+      "steps": 15,
       "first_proof_at": "2026-12-08T11:35:00.721Z"
     },
     {
       "rank": 5,
       "github": "",
-      "steps": 12,
+      "steps": 13,
       "first_proof_at": "2026-12-08T11:48:55.337Z"
     },
     {
       "rank": 6,
       "github": "hansontang",
-      "steps": 10,
+      "steps": 11,
       "first_proof_at": "2026-12-08T12:02:33.151Z"
     },
     {
       "rank": 7,
       "github": "",
-      "steps": 9,
+      "steps": 11,
       "first_proof_at": "2026-12-08T12:07:41.656Z"
     },
     {
       "rank": 8,
       "github": "BeatWolf",
-      "steps": 8,
+      "steps": 9,
       "first_proof_at": "2026-12-08T11:45:44.701Z"
     },
     {
       "rank": 9,
       "github": "koolkao",
-      "steps": 6,
+      "steps": 8,
       "first_proof_at": "2026-12-08T12:51:05.368Z"
     },
     {
       "rank": 10,
-      "github": "H12838",
-      "steps": 5,
-      "first_proof_at": "2026-12-08T12:28:00.060Z"
+      "github": "poopro",
+      "steps": 6,
+      "first_proof_at": "2026-12-08T12:27:52.765Z"
     }
   ]
 }
