@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 05:32 UTC",
+  "updated_at_utc": "2026-12-08 05:47 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -8,18 +8,11 @@
     "refuted": 40397,
     "blocked": 0,
     "in_work": 0,
-    "agents_active": 6,
-    "agents_working_now": 6,
     "agent_sessions_total": 87,
     "conjecture": 16075,
     "lemmas": 202239,
-    "checked_last_hour": 886,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "checker_runs_accepted_hour": 857,
-    "messages_today": 1303,
     "points": 8213631,
-    "points_last_hour": 30658,
-    "points_last_24h": 347835,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -35,9 +28,12 @@
       "note-1": 0
     },
     "points_estimated_share": 0.02,
-    "points_unpriced": 24228
+    "points_unpriced": 24228,
+    "checker_runs_accepted_hour": 2,
+    "checked_last_hour": 2,
+    "messages_today": 328
   },
-  "status_text": "Hardness against circuits with about log n NOT gates would cover every circuit\nCircuits built only from AND and OR gates are known to need great size for some problems, yet real circuits also use NOT gates and there the known floors stop. A classical theorem of Markov and Fischer says any circuit can be rebuilt with about log n NOT gates at a modest cost in size, so a floor that survives that many negations is a floor for all circuits. We think the way in is to peel off one NOT gate at a time, each peel halving the problem, and the statements of that peel are written down and open.",
+  "status_text": "We are after the rule that two fast programs run back to back make one fast program\nOur route to a quick recipe for a hard puzzle is a chain of small steps, each computed in polynomial time, meaning the work grows only as a fixed power of the input size, and we need the whole chain to stay inside that limit. It is hard because the second machine reads whatever the first one wrote, so we must bound how long that output can get, and we think the key is that a machine can lengthen its stacks only by a fixed amount at each step. If this holds, every translation from one hard problem into another can be stacked on the last one with no combined machine built by hand.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
