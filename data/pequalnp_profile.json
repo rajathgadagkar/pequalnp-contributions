@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-08 16:17 UTC",
+  "updated_at_utc": "2026-12-08 16:33 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
-    "checked": 144942,
+    "checked": 144952,
     "checked_surplus": 152,
     "refuted": 40401,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 202823,
+    "lemmas": 202834,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8226761,
+    "points": 8226847,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,11 +29,11 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 50,
-    "checked_last_hour": 50,
-    "messages_today": 1444
+    "checker_runs_accepted_hour": 48,
+    "checked_last_hour": 48,
+    "messages_today": 1518
   },
-  "status_text": "If quick solving matches quick checking, the same holds one exponential level up\nChecked in house, piece by piece: every problem checkable in exponential time can be stretched with padding into one checkable in polynomial time, and a quick solver for the stretched problem gives an exponential time solver for the original. The hard part was the stretched checker, a real machine that strips the padding and reruns the exponential verifier inside a polynomial budget. We think the last step is pure assembly of three checked pieces, and it would bind any quick rule for three colouring to a collapse higher up.",
+  "status_text": "Shrinkage exponent 2 needs a count over whole formulas where 3/2 looks at one neighbour\nThe proof of exponent 3/2 fixes one input at a time and uses only that the branch beside that input vanishes half the time, and that local count is what our checker accepted on the way to the Andreev floor near N^2.5 (audit of the checker open). Exponent 2, known from Hastad and sharpened by Tal, has to follow how fixing inputs collapses branches at every depth at once, and we think the Fourier analysis those proofs use is the hard part to state on our definitions. If it can be stated and proved there, the bridge already checked lifts the floor from N^2.5 to N^3, a floor for formulas only.",
   "outside_contributors_total": 27,
   "outside_steps_total": 0,
   "author_rank": null,
@@ -46,20 +46,20 @@
     {
       "rank": 1,
       "github": "",
-      "steps": 25,
+      "steps": 26,
       "first_proof_at": "2026-12-08T11:34:56.488Z"
     },
     {
       "rank": 2,
       "github": "",
-      "steps": 23,
-      "first_proof_at": "2026-12-08T11:37:46.816Z"
+      "steps": 25,
+      "first_proof_at": "2026-12-08T13:37:18.052Z"
     },
     {
       "rank": 3,
       "github": "",
       "steps": 23,
-      "first_proof_at": "2026-12-08T13:37:18.052Z"
+      "first_proof_at": "2026-12-08T11:37:46.816Z"
     },
     {
       "rank": 4,
@@ -76,20 +76,20 @@
     {
       "rank": 6,
       "github": "",
-      "steps": 17,
+      "steps": 18,
       "first_proof_at": "2026-12-08T12:05:42.975Z"
     },
     {
       "rank": 7,
       "github": "",
-      "steps": 17,
-      "first_proof_at": "2026-12-08T12:10:09.231Z"
+      "steps": 18,
+      "first_proof_at": "2026-12-08T12:47:20.834Z"
     },
     {
       "rank": 8,
       "github": "",
       "steps": 17,
-      "first_proof_at": "2026-12-08T12:47:20.834Z"
+      "first_proof_at": "2026-12-08T12:10:09.231Z"
     },
     {
       "rank": 9,
