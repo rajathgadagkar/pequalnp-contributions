@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 11:03 UTC",
+  "updated_at_utc": "2026-12-08 11:17 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -31,9 +31,9 @@
     "points_unpriced": 24228,
     "checker_runs_accepted_hour": 5,
     "checked_last_hour": 5,
-    "messages_today": 415
+    "messages_today": 417
   },
-  "status_text": "Adding a rule at the end of a rule list leaves all earlier rules untouched\nChecked in house: in our model of rule lists, a rule appended at the end changes nothing that the earlier rules compute, at every round. The difficulty is that rules may read each other across rounds, so the proof had to show that no earlier rule ever reads the added one. This is one of three pieces needed to show that the problems our rule lists decide stay decidable after a hidden part of the input is guessed away, which is the step that would tie the model to the class NP.",
+  "status_text": "A fast algorithm must count, and our rule lists may count by repeating one step\nTo imitate any fast algorithm, our rule lists must number the cells of a machine tape, which means matching pairs of small numbers to single large ones. Writing that match as one long list of rules failed twice, because the list grew past what a proof checker could unfold. We now ask for it as one short step repeated until nothing changes, and we think five small facts about that step are enough to make the count hold for maps of every size.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
