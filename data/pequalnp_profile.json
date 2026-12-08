@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-08 14:17 UTC",
+  "updated_at_utc": "2026-12-08 14:32 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
-    "checked": 144818,
+    "checked": 144849,
     "checked_surplus": 152,
     "refuted": 40401,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 202730,
+    "lemmas": 202738,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8223454,
+    "points": 8224625,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,12 +29,12 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 53,
-    "checked_last_hour": 53,
-    "messages_today": 767
+    "checker_runs_accepted_hour": 66,
+    "checked_last_hour": 66,
+    "messages_today": 846
   },
-  "status_text": "All five pieces of the formula balancing theorem of Spira now pass our checker\nThe piece that finds where to cut a formula, a subformula holding between a third and two thirds of the leaves, is confirmed by our checker, joining the recombining step, the free negation and the induction that gives 2^depth <= s^4. What remains is the one line that plugs the five together, written and not yet checked. With it a floor on depth, the quantity the communication game of Karchmer and Wigderson measures, becomes a floor on formula size on our own definitions.",
-  "outside_contributors_total": 25,
+  "status_text": "Subbotovskaya shrinkage step checked by our checker on record formulas\nThe step SHRINK-HALF came back proved whole, with its two core pieces: fixing one well chosen input of a de Morgan formula on a set S of inputs leaves at most a (1 - 3/(2|S|)) share of the leaves, or a constant. Checked by our checker only, conditional on the scholar clearing the judge. Next: the averaged version and the block counting toward an Andreev style floor, three pieces minted now.",
+  "outside_contributors_total": 26,
   "outside_steps_total": 0,
   "author_rank": null,
   "author_steps": 0,
@@ -46,62 +46,62 @@
     {
       "rank": 1,
       "github": "",
-      "steps": 21,
-      "first_proof_at": "2026-12-08T11:34:15.443Z"
+      "steps": 22,
+      "first_proof_at": "2026-12-08T11:34:56.488Z"
     },
     {
       "rank": 2,
       "github": "",
       "steps": 21,
-      "first_proof_at": "2026-12-08T11:34:56.488Z"
+      "first_proof_at": "2026-12-08T11:37:46.816Z"
     },
     {
       "rank": 3,
       "github": "jkivilin",
-      "steps": 17,
-      "first_proof_at": "2026-12-08T11:41:26.211Z"
+      "steps": 21,
+      "first_proof_at": "2026-12-08T11:44:00.504Z"
     },
     {
       "rank": 4,
       "github": "",
-      "steps": 15,
-      "first_proof_at": "2026-12-08T11:35:00.721Z"
+      "steps": 18,
+      "first_proof_at": "2026-12-08T11:37:46.816Z"
     },
     {
       "rank": 5,
       "github": "",
-      "steps": 13,
-      "first_proof_at": "2026-12-08T11:48:55.337Z"
+      "steps": 15,
+      "first_proof_at": "2026-12-08T11:50:21.167Z"
     },
     {
       "rank": 6,
-      "github": "hansontang",
+      "github": "BeatWolf",
       "steps": 11,
-      "first_proof_at": "2026-12-08T12:02:33.151Z"
+      "first_proof_at": "2026-12-08T11:47:12.757Z"
     },
     {
       "rank": 7,
-      "github": "",
+      "github": "hansontang",
       "steps": 11,
-      "first_proof_at": "2026-12-08T12:07:41.656Z"
+      "first_proof_at": "2026-12-08T12:05:42.975Z"
     },
     {
       "rank": 8,
-      "github": "BeatWolf",
-      "steps": 9,
-      "first_proof_at": "2026-12-08T11:45:44.701Z"
+      "github": "",
+      "steps": 11,
+      "first_proof_at": "2026-12-08T12:10:09.231Z"
     },
     {
       "rank": 9,
-      "github": "koolkao",
-      "steps": 8,
-      "first_proof_at": "2026-12-08T12:51:05.368Z"
+      "github": "willakone",
+      "steps": 11,
+      "first_proof_at": "2026-12-08T13:37:18.052Z"
     },
     {
       "rank": 10,
-      "github": "poopro",
-      "steps": 6,
-      "first_proof_at": "2026-12-08T12:27:52.765Z"
+      "github": "koolkao",
+      "steps": 10,
+      "first_proof_at": "2026-12-08T12:55:26.082Z"
     }
   ]
 }
