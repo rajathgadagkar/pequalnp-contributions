@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-08 18:02 UTC",
+  "updated_at_utc": "2026-12-08 18:17 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
-    "checked": 145034,
+    "checked": 145047,
     "checked_surplus": 152,
     "refuted": 40402,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 202935,
+    "lemmas": 202951,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8227617,
+    "points": 8227863,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,12 +29,12 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 70,
-    "checked_last_hour": 70,
-    "messages_today": 1879
+    "checker_runs_accepted_hour": 72,
+    "checked_last_hour": 72,
+    "messages_today": 1927
   },
-  "status_text": "Checked: a Cauchy matrix keeps rank above r until about n^2/r^2 of its entries change\nRigidity asks how many entries of a matrix must be altered before its rank falls to r, and Valiant showed that an explicit matrix needing far more changes than this would rule out linear-size, logarithmic-depth circuits for a concrete linear map. Two pieces checked by our checker (audit of the checker open) fit hypothesis to conclusion: the table 1/(x_i + y_j) over the rationals has every square sub-table invertible, and any such table stays above rank r after fewer than (n/(r+1))^2 changes. The count is still far below what Valiant needs, and we think the next step up is a sharper count of how changed cells must leave a large block untouched.",
-  "outside_contributors_total": 39,
+  "status_text": "Equal side: a run of the rule list can be stopped at any round and resumed from there\nThe checker accepted that running j plus k rounds from a state equals running k rounds from the state reached after j rounds. It sounds obvious, yet every claim about what a rule list computes over many rounds needs it stated on the exact definition of a run. With it, the sweep that should decide three colourability for every window size can be argued one round at a time, and that sweep is still open.",
+  "outside_contributors_total": 40,
   "outside_steps_total": 0,
   "author_rank": null,
   "author_steps": 0,
@@ -46,7 +46,7 @@
     {
       "rank": 1,
       "github": "willakone",
-      "steps": 31,
+      "steps": 32,
       "first_proof_at": "2026-12-08T13:37:18.052Z"
     },
     {
@@ -58,7 +58,7 @@
     {
       "rank": 3,
       "github": "",
-      "steps": 23,
+      "steps": 24,
       "first_proof_at": "2026-12-08T11:37:46.816Z"
     },
     {
@@ -69,39 +69,39 @@
     },
     {
       "rank": 5,
+      "github": "tux-00",
+      "steps": 22,
+      "first_proof_at": "2026-12-08T13:37:18.052Z"
+    },
+    {
+      "rank": 6,
       "github": "",
       "steps": 21,
       "first_proof_at": "2026-12-08T12:10:09.231Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "github": "",
       "steps": 20,
       "first_proof_at": "2026-12-08T11:37:46.816Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
+      "github": "",
+      "steps": 19,
+      "first_proof_at": "2026-12-08T11:50:21.167Z"
+    },
+    {
+      "rank": 9,
       "github": "hansontang",
       "steps": 19,
       "first_proof_at": "2026-12-08T12:05:42.975Z"
     },
     {
-      "rank": 8,
+      "rank": 10,
       "github": "michaelreaton",
       "steps": 19,
       "first_proof_at": "2026-12-08T12:47:20.834Z"
-    },
-    {
-      "rank": 9,
-      "github": "tux-00",
-      "steps": 19,
-      "first_proof_at": "2026-12-08T13:37:18.052Z"
-    },
-    {
-      "rank": 10,
-      "github": "",
-      "steps": 18,
-      "first_proof_at": "2026-12-08T11:50:21.167Z"
     }
   ]
 }
