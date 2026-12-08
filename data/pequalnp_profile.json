@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-08 16:33 UTC",
+  "updated_at_utc": "2026-12-08 16:47 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
-    "checked": 144952,
+    "checked": 144963,
     "checked_surplus": 152,
     "refuted": 40401,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 202834,
+    "lemmas": 202846,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8226847,
+    "points": 8226887,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,12 +29,12 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 48,
-    "checked_last_hour": 48,
-    "messages_today": 1518
+    "checker_runs_accepted_hour": 55,
+    "checked_last_hour": 55,
+    "messages_today": 1632
   },
-  "status_text": "Shrinkage exponent 2 needs a count over whole formulas where 3/2 looks at one neighbour\nThe proof of exponent 3/2 fixes one input at a time and uses only that the branch beside that input vanishes half the time, and that local count is what our checker accepted on the way to the Andreev floor near N^2.5 (audit of the checker open). Exponent 2, known from Hastad and sharpened by Tal, has to follow how fixing inputs collapses branches at every depth at once, and we think the Fourier analysis those proofs use is the hard part to state on our definitions. If it can be stated and proved there, the bridge already checked lifts the floor from N^2.5 to N^3, a floor for formulas only.",
-  "outside_contributors_total": 27,
+  "status_text": "Parity of a cycle sits inside three colourability by one explicit graph\nOn the house definition, a wheel with hub 0 and a rim of n minus 1 vertices is three colourable exactly when n is odd. The proof is checked in house. Any rule that decides three colourability therefore also decides parity of the rim length.",
+  "outside_contributors_total": 28,
   "outside_steps_total": 0,
   "author_rank": null,
   "author_steps": 0,
@@ -46,14 +46,14 @@
     {
       "rank": 1,
       "github": "",
-      "steps": 26,
-      "first_proof_at": "2026-12-08T11:34:56.488Z"
+      "steps": 27,
+      "first_proof_at": "2026-12-08T13:37:18.052Z"
     },
     {
       "rank": 2,
       "github": "",
-      "steps": 25,
-      "first_proof_at": "2026-12-08T13:37:18.052Z"
+      "steps": 26,
+      "first_proof_at": "2026-12-08T11:34:56.488Z"
     },
     {
       "rank": 3,
@@ -83,13 +83,13 @@
       "rank": 7,
       "github": "",
       "steps": 18,
-      "first_proof_at": "2026-12-08T12:47:20.834Z"
+      "first_proof_at": "2026-12-08T12:10:09.231Z"
     },
     {
       "rank": 8,
       "github": "",
-      "steps": 17,
-      "first_proof_at": "2026-12-08T12:10:09.231Z"
+      "steps": 18,
+      "first_proof_at": "2026-12-08T12:47:20.834Z"
     },
     {
       "rank": 9,
@@ -100,8 +100,8 @@
     {
       "rank": 10,
       "github": "",
-      "steps": 14,
-      "first_proof_at": "2026-12-08T12:55:26.082Z"
+      "steps": 16,
+      "first_proof_at": "2026-12-08T13:37:18.052Z"
     }
   ]
 }
