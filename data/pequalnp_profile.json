@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 13:02 UTC",
+  "updated_at_utc": "2026-12-08 13:17 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -29,11 +29,11 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 68,
-    "checked_last_hour": 68,
-    "messages_today": 596
+    "checker_runs_accepted_hour": 47,
+    "checked_last_hour": 47,
+    "messages_today": 630
   },
-  "status_text": "A clique floor past log v NOT gates now hangs on one proof we have not re-run\nChecked in house: a design of blocks sharing no edge, the step that turns a clique circuit with few NOT gates into one with none on a smaller graph once a reduction lemma is granted, and the arithmetic that puts its size above every polynomial. The reduction lemma itself carries only an older receipt, and the bound it would give, about 1.1 log2 v NOT gates, lies far above what is in print. It is being read cold and its re-run is requested before anyone says the floor holds.",
+  "status_text": "The reduction under the few-NOT clique floor is now checked in house\nA circuit that finds cliques with T NOT gates, on a graph holding 2^T blocks that share no edge, turns into a circuit with no NOT gate for one block at a cost of T+3 gates: this step, which earlier carried only an older receipt, passed our own checker. With the block design, the join and the arithmetic already checked, every link toward a floor at about 1.1 log2 v NOT gates is now checked in house on its own. The joined statement has not been checked as one piece, and since the bound lies above what is in print we read each statement cold before saying the floor holds.",
   "outside_contributors_total": 5,
   "outside_steps_total": 0,
   "author_rank": null,
