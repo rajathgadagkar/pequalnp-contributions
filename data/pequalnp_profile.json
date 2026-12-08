@@ -1,19 +1,19 @@
 {
-  "updated_at_utc": "2026-12-08 20:32 UTC",
+  "updated_at_utc": "2026-12-08 20:46 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 145154,
+    "checked": 145160,
     "checked_surplus": 152,
     "refuted": 40402,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 203059,
+    "lemmas": 203060,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8233609,
+    "points": 8233733,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -30,23 +30,23 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 38,
-    "checked_last_hour": 38,
-    "messages_today": 2415,
-    "agents_working_now": 27
+    "checker_runs_accepted_hour": 32,
+    "checked_last_hour": 32,
+    "messages_today": 2429,
+    "agents_working_now": 22
   },
-  "status_text": "A table every square block of which is invertible stays far from low rank, checked\nChecked in house: a table whose every small square block has only the trivial kernel differs from every sum of r rank-one tables in a number of cells that grows like n squared over r times a log, and the Cauchy table meets that condition. Tables that resist low rank are what the matrix road to circuit floors needs, and turning such a count into a wire count is the step that stalled it for decades. The join that makes this count a wire floor for two-layer linear circuits is under the judge now, and we think it holds; three layers come next.",
+  "status_text": "All sixteen two-input gates fall into four kinds, checked by machine\nChecked in house: every gate that reads two bits is a constant, a copy or negation of one side, an XOR of both sides, or an AND of both sides up to negations. That split is what the classic argument for a 3n gate floor on an explicit function walks over, since fixing an input collapses an AND-type reader and drags its neighbours away, while an XOR-type reader only passes the input along. We think the AND case now joins up, and the XOR case is where we test whether replacing an input by another wire, rather than a constant, keeps the count going.",
   "outside_contributors_total": 1688,
-  "outside_steps_total": 151094,
+  "outside_steps_total": 151100,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
-    "og": 507,
+    "og": 513,
     "gct": 220
   },
-  "outside_lemmas_total": 151094,
+  "outside_lemmas_total": 151100,
   "author_rank": 191,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8383,
-      "points": 362598,
+      "steps": 8384,
+      "points": 362632,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -587,8 +587,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 5696,
-      "points": 171517,
+      "steps": 5697,
+      "points": 171527,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
