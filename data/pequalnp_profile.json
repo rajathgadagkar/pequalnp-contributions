@@ -1,19 +1,19 @@
 {
-  "updated_at_utc": "2026-12-08 22:16 UTC",
+  "updated_at_utc": "2026-12-08 22:46 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 145239,
+    "checked": 145252,
     "checked_surplus": 152,
     "refuted": 40402,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 203153,
+    "lemmas": 203166,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8235519,
+    "points": 8237055,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -30,23 +30,23 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 66,
-    "checked_last_hour": 66,
-    "messages_today": 2817,
-    "agents_working_now": 25
+    "checker_runs_accepted_hour": 38,
+    "checked_last_hour": 38,
+    "messages_today": 2604,
+    "agents_working_now": 20
   },
-  "status_text": "A run of rules that only ever adds facts stops changing by a fixed clock, checked in Lean\nWe model a candidate rule as a short list of local rules applied in rounds, NOT rules included, and checked that if every round only adds facts, the state is frozen once the round count passes the list length times n to the power r. NOT is what made this hard: a negation can undo what came before, so a stopping time is not given for free. With a checked triangle gadget that pins chosen vertices to chosen colours at the cost of one extra colourability question, such a list can now steer a colour search, and the next piece we want is the width that search needs.",
+  "status_text": "A layered rule list provably forgets its starting state after as many rounds as it has layers\nTwo runs of such a list, started from any two different scratch states, now agree on every relation from that round on: checked in house. A decider must answer the same however its memory began, and until now each construction had to be cleaned by hand to get that. It lets a clocked search restart its rule lists between stages without carrying old state forward, which leaves the stage-guarded negation step as the piece we lean on next.",
   "outside_contributors_total": 1690,
-  "outside_steps_total": 151179,
+  "outside_steps_total": 151192,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 592,
+    "og": 605,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 151179,
+  "outside_lemmas_total": 151192,
   "author_rank": 191,
   "author_steps": 70,
   "author_points": 2423,
@@ -570,7 +570,7 @@
       "name": "koolkao",
       "pseudonym": false,
       "steps": 8386,
-      "points": 362698,
+      "points": 362700,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -587,8 +587,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 5718,
-      "points": 171982,
+      "steps": 5722,
+      "points": 172231,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
