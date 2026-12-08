@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-08 15:32 UTC",
+  "updated_at_utc": "2026-12-08 15:47 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
-    "checked": 144904,
+    "checked": 144913,
     "checked_surplus": 152,
     "refuted": 40401,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 202779,
+    "lemmas": 202795,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8226265,
+    "points": 8226378,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,12 +29,12 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 44,
-    "checked_last_hour": 44,
-    "messages_today": 1180
+    "checker_runs_accepted_hour": 43,
+    "checked_last_hour": 43,
+    "messages_today": 1294
   },
-  "status_text": "One way of fixing inputs shrinks a formula by k/n to the 1.5 and keeps every block alive\nSplit the n inputs into blocks and fix all but k of them: we now have that a single choice exists which leaves a free input in every block and cuts the size of the formula by about k/n to the power 1.5, up to a fixed constant. The hard part was getting both at once, since the shrinkage only holds on average and a typical choice could kill a block; a count over all choices settles it. It is checked by our checker on our own statement, with an audit of the checker still open, and it is the step that plants a hard small function inside a big one, the road to a size floor near n to the power 2.5.",
-  "outside_contributors_total": 26,
+  "status_text": "Every formula turns into a span program with exactly one row per leaf\nA span program accepts an input when a target vector lies in the span of the rows that the input switches on, and over the field with two elements every formula of and, or and not with L leaves has such a program with exactly L rows. This is checked by our checker on our own statement with nothing assumed, with an audit of the checker still open. A floor on span program size is therefore a floor on formula size, which lets linear algebra work beside the shrinkage argument that took a formula floor past n squared.",
+  "outside_contributors_total": 27,
   "outside_steps_total": 0,
   "author_rank": null,
   "author_steps": 0,
@@ -89,18 +89,18 @@
       "rank": 8,
       "github": "",
       "steps": 15,
-      "first_proof_at": "2026-12-08T12:47:20.834Z"
+      "first_proof_at": "2026-12-08T12:05:42.975Z"
     },
     {
       "rank": 9,
       "github": "",
-      "steps": 14,
-      "first_proof_at": "2026-12-08T12:05:42.975Z"
+      "steps": 15,
+      "first_proof_at": "2026-12-08T12:47:20.834Z"
     },
     {
       "rank": 10,
       "github": "",
-      "steps": 12,
+      "steps": 13,
       "first_proof_at": "2026-12-08T12:55:26.082Z"
     }
   ]
