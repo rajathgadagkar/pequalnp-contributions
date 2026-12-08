@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 01:46 UTC",
+  "updated_at_utc": "2026-12-08 02:02 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -37,7 +37,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24228
   },
-  "status_text": "Checking a colouring comes down to whether two machines can run one after the other\nThe no forbidden colour pass is proved and checked in house as a finite automaton, so that clause of the witness check needs no machine built by hand. What stands between it and three colouring in NP on the machines of the proof library is joining such passes: running one machine, then another, with the time still bounded by a polynomial. We think the library may already hold that joining step; if it does not, it is the wall of this half.",
+  "status_text": "A rule that holds after one round now holds after any number of rounds, checked in house\nThe template we want for three colouring is a fixed list of rules run round after round on a graph, and its pieces were each proved for exactly one round. A proof checked in house lifts any such piece to every long enough run, with no condition on how many rounds came before, like a stamp that stays readable however often the page is copied. That lets separately built pieces be joined under one clock, which an assembled template needs, and the base n digit arithmetic under those joins is checked in house too.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
