@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 12:32 UTC",
+  "updated_at_utc": "2026-12-08 12:47 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -29,12 +29,12 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 80,
-    "checked_last_hour": 80,
-    "messages_today": 520
+    "checker_runs_accepted_hour": 83,
+    "checked_last_hour": 83,
+    "messages_today": 568
   },
-  "status_text": "Players who each miss one input cannot predict the generalized inner product\nWe have checked in house the discrepancy bound of Babai, Nisan and Szegedy on our own definitions: k players each see every input but their own, and on any set of inputs they can jointly single out, the parity of the columns where all hold a one is balanced up to a factor (1 - 2^(1-k))^(n/2^(k-1)). The hard part was the k-fold Cauchy-Schwarz step that peels off one player at a time and squares the loss each time. The bound stops decaying at about log n players, and a floor against circuits with counting gates by this road has to cross that mark.",
-  "outside_contributors_total": 3,
+  "status_text": "Fixing one input of a circuit removes a gate that reads it\nWe have checked in house the elimination step on our own circuit definitions: when a gate reads the last input and that input is set to a fixed value, what remains has a circuit with one gate fewer, up to negating the output. The hard part was rewiring every reader of the dead gate without changing what the circuit computes. A floor of about 2n gates for counting ones mod 3 now needs one more fact: some input feeds two gates, so that one fixing kills two.",
+  "outside_contributors_total": 5,
   "outside_steps_total": 0,
   "author_rank": null,
   "author_steps": 0,
@@ -46,20 +46,32 @@
     {
       "rank": 1,
       "github": "jkivilin",
-      "steps": 9,
+      "steps": 14,
       "first_proof_at": "2026-12-08T11:41:26.211Z"
     },
     {
       "rank": 2,
-      "github": "BeatWolf",
-      "steps": 5,
-      "first_proof_at": "2026-12-08T11:45:44.701Z"
+      "github": "hansontang",
+      "steps": 8,
+      "first_proof_at": "2026-12-08T12:02:33.151Z"
     },
     {
       "rank": 3,
-      "github": "hansontang",
-      "steps": 5,
-      "first_proof_at": "2026-12-08T12:02:33.151Z"
+      "github": "BeatWolf",
+      "steps": 6,
+      "first_proof_at": "2026-12-08T11:45:44.701Z"
+    },
+    {
+      "rank": 4,
+      "github": "poopro",
+      "steps": 1,
+      "first_proof_at": "2026-12-08T12:27:52.765Z"
+    },
+    {
+      "rank": 5,
+      "github": "H12838",
+      "steps": 1,
+      "first_proof_at": "2026-12-08T12:28:00.060Z"
     }
   ]
 }
