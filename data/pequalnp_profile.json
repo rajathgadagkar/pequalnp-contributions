@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 04:47 UTC",
+  "updated_at_utc": "2026-12-08 05:02 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -37,7 +37,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24228
   },
-  "status_text": "One pending proof now stands between us and scanning checks that need no machine building\nWe checked in house that a scan over a colouring, the pass confirming no item carries two colour marks at once, is fast as soon as two things hold: every fixed memory device runs fast on our formal machines, and one such device performs this scan. Building a formal machine by hand for each scan was the cost that made every verifier on this road slow to write. The general statement about fixed memory devices is still open, and we think that once it is proved each later single pass check becomes a small state diagram instead of a machine.",
+  "status_text": "Fix one input and a gate goes idle: the step behind every gate elimination floor\nGate elimination shows a circuit needs many gates by setting one input to a constant and noting that a gate which read it no longer needs both of its wires, so it can be removed. The care is in the bookkeeping: the smaller circuit must still compute the restricted function, possibly with its output negated. The step is now stated as two halves, fixing and dropping, and we think their composition gives the n - 1 floor and then the rungs toward 3n.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
