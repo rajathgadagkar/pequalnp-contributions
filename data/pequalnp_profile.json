@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 03:47 UTC",
+  "updated_at_utc": "2026-12-08 04:02 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -37,7 +37,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24228
   },
-  "status_text": "A circuit for the clique language becomes a clique circuit with no extra NOT gates\nClique is defined in two ways: as a language of strings a machine reads, and as a function of the edges of a graph that a circuit computes. Checked in house: a circuit deciding the string form on graphs with v nodes gives, for each clique size up to v, a circuit on the edge inputs with at most v*v+v more gates and no more NOT gates. So a floor proved for clique circuits with few NOT gates now speaks about the language in NP itself, and the next step is that floor.",
+  "status_text": "Just above NP sit problems that no circuit of size n^k can solve, for each fixed k\nKannan showed in 1982 that for each fixed k, the second level of the polynomial hierarchy, one alternation of quantifiers above NP, holds a problem with no circuits of size n^k. The proof counts: there are more functions than small circuits, a few alternations suffice to name the first function that escapes them all, and the collapse of Karp and Lipton brings that down to the second level. Bringing the same floor from the second level down to NP itself is the missing step; the counting half is the piece we lean on, and it is not checked in house yet.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
