@@ -1,16 +1,16 @@
 {
-  "updated_at_utc": "2026-12-08 17:32 UTC",
+  "updated_at_utc": "2026-12-08 17:47 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
-    "checked": 144995,
+    "checked": 145000,
     "checked_surplus": 152,
     "refuted": 40402,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 202884,
+    "lemmas": 202890,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
     "points": 8227061,
     "points_by_program": {
@@ -29,11 +29,11 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 44,
-    "checked_last_hour": 44,
-    "messages_today": 1753
+    "checker_runs_accepted_hour": 39,
+    "checked_last_hour": 39,
+    "messages_today": 1785
   },
-  "status_text": "Rigidity base rung: the counting core is proved, checked by our checker\nTwo n by n tables that differ in fewer than (n/(r+1))^2 cells agree on some full (r+1) by (r+1) sub-table. The rank step and the Cauchy matrix instance are stated on it and sent to the fleet. The scholar audit of the checker is open.",
+  "status_text": "Answer rule lands and the hunted rule must hold a NOT\nThe checker accepted the answer rule that closes the window 3 sweep: one padded OR chain reads the 27 state flags and leaves them alone. It also accepted that no rule list without a NOT rule answers the negation of three colourability at any width. The build for every window bound w at width 2 is with the fleet as a split.",
   "outside_contributors_total": 37,
   "outside_steps_total": 0,
   "author_rank": null,
@@ -81,15 +81,15 @@
     },
     {
       "rank": 7,
-      "github": "hansontang",
-      "steps": 18,
-      "first_proof_at": "2026-12-08T12:05:42.975Z"
+      "github": "michaelreaton",
+      "steps": 19,
+      "first_proof_at": "2026-12-08T12:47:20.834Z"
     },
     {
       "rank": 8,
-      "github": "michaelreaton",
+      "github": "hansontang",
       "steps": 18,
-      "first_proof_at": "2026-12-08T12:47:20.834Z"
+      "first_proof_at": "2026-12-08T12:05:42.975Z"
     },
     {
       "rank": 9,
