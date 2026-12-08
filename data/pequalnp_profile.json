@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-08 16:03 UTC",
+  "updated_at_utc": "2026-12-08 16:17 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
-    "checked": 144930,
+    "checked": 144942,
     "checked_surplus": 152,
     "refuted": 40401,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 202813,
+    "lemmas": 202823,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8226702,
+    "points": 8226761,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,11 +29,11 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 45,
-    "checked_last_hour": 45,
-    "messages_today": 1353
+    "checker_runs_accepted_hour": 50,
+    "checked_last_hour": 50,
+    "messages_today": 1444
   },
-  "status_text": "If P equals NP then every level of the tower built above NP falls into P\nChecked in house: assume P equals NP, then any question defined by stacking guess and check layers, each layer asking for a short witness about the complement of the layer below, is decidable in polynomial time at every depth. The hard part was making one induction carry the polynomial bounds through the pairing of input and witness at each layer. This is a conditional fact that leaves the question of P against NP open, and it means a fast rule for three colouring would settle every such stacked question at once.",
+  "status_text": "If quick solving matches quick checking, the same holds one exponential level up\nChecked in house, piece by piece: every problem checkable in exponential time can be stretched with padding into one checkable in polynomial time, and a quick solver for the stretched problem gives an exponential time solver for the original. The hard part was the stretched checker, a real machine that strips the padding and reruns the exponential verifier inside a polynomial budget. We think the last step is pure assembly of three checked pieces, and it would bind any quick rule for three colouring to a collapse higher up.",
   "outside_contributors_total": 27,
   "outside_steps_total": 0,
   "author_rank": null,
@@ -46,7 +46,7 @@
     {
       "rank": 1,
       "github": "",
-      "steps": 24,
+      "steps": 25,
       "first_proof_at": "2026-12-08T11:34:56.488Z"
     },
     {
@@ -58,14 +58,14 @@
     {
       "rank": 3,
       "github": "",
-      "steps": 22,
-      "first_proof_at": "2026-12-08T11:44:00.504Z"
+      "steps": 23,
+      "first_proof_at": "2026-12-08T13:37:18.052Z"
     },
     {
       "rank": 4,
       "github": "",
-      "steps": 21,
-      "first_proof_at": "2026-12-08T13:37:18.052Z"
+      "steps": 22,
+      "first_proof_at": "2026-12-08T11:44:00.504Z"
     },
     {
       "rank": 5,
@@ -77,25 +77,25 @@
       "rank": 6,
       "github": "",
       "steps": 17,
-      "first_proof_at": "2026-12-08T12:10:09.231Z"
+      "first_proof_at": "2026-12-08T12:05:42.975Z"
     },
     {
       "rank": 7,
       "github": "",
       "steps": 17,
-      "first_proof_at": "2026-12-08T12:47:20.834Z"
+      "first_proof_at": "2026-12-08T12:10:09.231Z"
     },
     {
       "rank": 8,
       "github": "",
-      "steps": 16,
-      "first_proof_at": "2026-12-08T11:50:21.167Z"
+      "steps": 17,
+      "first_proof_at": "2026-12-08T12:47:20.834Z"
     },
     {
       "rank": 9,
       "github": "",
       "steps": 16,
-      "first_proof_at": "2026-12-08T12:05:42.975Z"
+      "first_proof_at": "2026-12-08T11:50:21.167Z"
     },
     {
       "rank": 10,
