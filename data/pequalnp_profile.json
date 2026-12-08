@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08 03:17 UTC",
+  "updated_at_utc": "2026-12-08 03:32 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
@@ -37,7 +37,7 @@
     "points_estimated_share": 0.02,
     "points_unpriced": 24228
   },
-  "status_text": "Plain circuit minimization sits inside its partial version, checked in house\nThe minimum circuit size problem asks whether a given truth table has a circuit of at most a given size. Its partial version leaves some table entries undefined. Whether either is hard is open and tied to the natural proofs barrier.",
+  "status_text": "Can one fixed rule list decide three-colourability for every graph size?\nA rule list answers only after its clock has run, and two lists with different clocks could not be joined while the answer was read at one exact round. Read at every round past the clock, two lists of one width now join by AND and by OR into one list, each machine checked in house. Projection, width lifting and the copy of a digit are still open, so the start tape of the template is not assembled yet.",
   "outside_contributors_total": 1669,
   "outside_steps_total": 132366,
   "author_rank": 191,
