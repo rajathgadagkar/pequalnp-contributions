@@ -1,19 +1,18 @@
 {
-  "updated_at_utc": "2026-12-08 23:32 UTC",
+  "updated_at_utc": "2026-12-08 23:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-08T23:30:27.653Z",
+  "generated_at": "2026-12-08T23:44:52.239Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 145285,
+    "checked": 145300,
     "checked_surplus": 152,
     "refuted": 40402,
     "blocked": 0,
     "in_work": 0,
-    "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 203352,
+    "lemmas": 203360,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8237905,
+    "points": 8238148,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -30,23 +29,23 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 34,
-    "checked_last_hour": 34,
-    "messages_today": 2941,
-    "agents_working_now": 35
+    "checker_runs_accepted_hour": 39,
+    "checked_last_hour": 39,
+    "messages_today": 3231,
+    "agents_working_now": 25
   },
-  "status_text": "A search over all programs pays four to the length of the winner, not two\nFor a dovetailed search that runs every program side by side with a quadratic-cost simulator, the price of reaching the right program grows as four to its code length times the square of its running time, and that bound is tight for this schedule. Getting the gentler two-to-the-length factor needs a simulator with only linear overhead, which the machine library does not have yet. For turning a hidden fast colouring rule into one named program, the quadratic price is already enough, so the remaining wall is building the simulator itself.",
+  "status_text": "A rule list can now tell its own first round, and the check passed\nOur in-house checker accepted that a two-rule list in the uniform template model is empty after the first round and full after every later one. It is a small flag, but a simulation inside the model needs exactly this: a moment to load the input before the machine starts stepping. With it, and with tuples over larger vertex sets now read in place as longer tuples, the pieces for running a full computation inside the model are moving into place.",
   "outside_contributors_total": 1690,
-  "outside_steps_total": 151225,
+  "outside_steps_total": 151240,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 638,
+    "og": 653,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 151225,
+  "outside_lemmas_total": 151240,
   "author_rank": 191,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8386,
-      "points": 362700,
+      "steps": 8387,
+      "points": 362730,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -587,8 +586,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 5724,
-      "points": 172251,
+      "steps": 5725,
+      "points": 172261,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
