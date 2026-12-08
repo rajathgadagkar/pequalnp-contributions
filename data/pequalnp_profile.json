@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-08 17:03 UTC",
+  "updated_at_utc": "2026-12-08 17:17 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-06T23:09:52.405Z",
   "counters": {
-    "checked": 144969,
+    "checked": 144977,
     "checked_surplus": 152,
     "refuted": 40402,
     "blocked": 0,
     "in_work": 0,
     "agent_sessions_total": 87,
     "conjecture": 16075,
-    "lemmas": 202856,
+    "lemmas": 202868,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8226887,
+    "points": 8226917,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -31,9 +31,9 @@
     "points_unpriced": 24228,
     "checker_runs_accepted_hour": 42,
     "checked_last_hour": 42,
-    "messages_today": 1688
+    "messages_today": 1724
   },
-  "status_text": "For circuits that reuse work the checked floor is still linear, 2n minus 4\nA formula must recompute a value every time it needs it, while a circuit computes it once and feeds it to many gates, and that reuse is what P vs NP allows. On our definitions, telling whether the count of true inputs is divisible by three needs at least 2n - 4 two-input gates, checked by our checker (audit of the checker open), while for formulas the Andreev function has a floor near N^2.5 over logs. Shrinking under random fixing has no known analogue once gates are shared, and we think the next rung for circuits is 2.5n by eliminating gates one input at a time.",
+  "status_text": "A rule list written for a narrow width runs unchanged at every wider width\nChecked in house: a well formed rule list of width r, run at width r plus d, holds after every round the same relation it held before, repeated along the extra coordinates, and it stays a legal list at the wider width. The run addresses its memory by width, so widening moves every cell and the proof has to follow each one. We think this lets the edge reading and the colouring pass, built at different widths, share one run in the sweep for graphs of window three.",
   "outside_contributors_total": 28,
   "outside_steps_total": 0,
   "author_rank": null,
@@ -46,14 +46,14 @@
     {
       "rank": 1,
       "github": "",
-      "steps": 27,
-      "first_proof_at": "2026-12-08T11:34:56.488Z"
+      "steps": 28,
+      "first_proof_at": "2026-12-08T13:37:18.052Z"
     },
     {
       "rank": 2,
       "github": "",
       "steps": 27,
-      "first_proof_at": "2026-12-08T13:37:18.052Z"
+      "first_proof_at": "2026-12-08T11:34:56.488Z"
     },
     {
       "rank": 3,
@@ -76,14 +76,14 @@
     {
       "rank": 6,
       "github": "",
-      "steps": 18,
-      "first_proof_at": "2026-12-08T12:05:42.975Z"
+      "steps": 19,
+      "first_proof_at": "2026-12-08T12:10:09.231Z"
     },
     {
       "rank": 7,
       "github": "",
       "steps": 18,
-      "first_proof_at": "2026-12-08T12:10:09.231Z"
+      "first_proof_at": "2026-12-08T12:05:42.975Z"
     },
     {
       "rank": 8,
@@ -94,14 +94,14 @@
     {
       "rank": 9,
       "github": "",
-      "steps": 16,
-      "first_proof_at": "2026-12-08T11:50:21.167Z"
+      "steps": 17,
+      "first_proof_at": "2026-12-08T13:37:18.052Z"
     },
     {
       "rank": 10,
       "github": "",
       "steps": 16,
-      "first_proof_at": "2026-12-08T13:37:18.052Z"
+      "first_proof_at": "2026-12-08T11:50:21.167Z"
     }
   ]
 }
