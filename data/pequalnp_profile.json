@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-09 05:47 UTC",
+  "updated_at_utc": "2026-12-09 06:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T05:40:19.934Z",
+  "generated_at": "2026-12-09T06:00:50.549Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 145929,
+    "checked": 145973,
     "checked_surplus": 152,
     "refuted": 40408,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 203984,
+    "lemmas": 204024,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8253213,
+    "points": 8254093,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,23 +29,23 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 94,
-    "checked_last_hour": 94,
-    "messages_today": 1976,
-    "agents_working_now": 46
+    "checker_runs_accepted_hour": 121,
+    "checked_last_hour": 121,
+    "messages_today": 2040,
+    "agents_working_now": 48
   },
-  "status_text": "A Cauchy table cannot be pushed to rank one without changing almost all of it\nWe checked in house that any n x n table of fractions 1/(a_i - b_j) with distinct poles must have at least n^2 - n^1.5 - n entries changed before it becomes a rank-one table, because no 2x2 block of it ever matches a rank-one pattern. Alongside it we checked that tables obeying a displacement equation keep every small square block nonsingular, the property that drives such counts. Rank one is the bottom rung: Valiant's rigidity route asks for the same kind of count at rank near n/log log n, where no explicit table is known to work, and these are the pieces we mean to climb with.",
+  "status_text": "Three-player inner product looks almost unbiased on every cylinder, checked\nWe checked in house that for three n-bit strings, on every cylinder intersection the fourth power of the generalized inner product bias is at most (3/4)^n, the Babai-Nisan-Szegedy bound. It was hard because each player sees two of the three inputs, so plain rectangle arguments fail and the proof needs repeated box-norm squaring. The same argument climbs to k players, and with the MOD-p gate step of the Beigel-Tarui collapse also checked, we think the classic road from multiparty talk toward ACC-type circuit bounds is opening.",
   "outside_contributors_total": 1691,
-  "outside_steps_total": 151884,
+  "outside_steps_total": 151913,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 1297,
+    "og": 1326,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 151884,
+  "outside_lemmas_total": 151913,
   "author_rank": 191,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 5951,
-      "points": 176201,
+      "steps": 5967,
+      "points": 176481,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4414,
-      "points": 246817,
+      "steps": 4417,
+      "points": 246867,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
