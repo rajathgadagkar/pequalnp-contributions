@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-09 10:32 UTC",
+  "updated_at_utc": "2026-12-09 10:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T10:30:23.129Z",
+  "generated_at": "2026-12-09T10:45:18.746Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 146406,
+    "checked": 146427,
     "checked_surplus": 152,
     "refuted": 40409,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 204491,
+    "lemmas": 204509,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8262740,
+    "points": 8263190,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,23 +29,23 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 107,
-    "checked_last_hour": 107,
-    "messages_today": 2952,
-    "agents_working_now": 49
+    "checker_runs_accepted_hour": 101,
+    "checked_last_hour": 101,
+    "messages_today": 2990,
+    "agents_working_now": 51
   },
-  "status_text": "Multiplying two 2x2 matrices takes exactly 7 multiplications, checked in house\nStrassen showed in 1969 that 7 multiplications suffice where the schoolbook uses 8, and Winograd showed 6 never do; both halves now check in house over the rationals. Exact answers like this are rare because a floor must rule out every clever algebraic shortcut at once, and alongside it we checked that n x n matrix multiplication needs at least n^2+n-1 multiplications. These algebraic floors are the testing ground for the harder question of whether any problem in NP needs more than polynomial effort.",
+  "status_text": "A small local test proves every tight 12- and 13-vertex map needs a fourth colour\nWe checked, with exact certificates anyone can re-verify, that a linear-programming test looking at four vertices at a time refutes three-colouring on every critical graph of degree three or four with 12 or 13 vertices, and that looking at three at a time is not enough. Such local tests are polynomial-time by construction, so what is hard is knowing whether a fixed window size works at every size. The certificates now on file are the raw material for asking whether one uniform recipe produces them all.",
   "outside_contributors_total": 1692,
-  "outside_steps_total": 152346,
+  "outside_steps_total": 152367,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 1759,
+    "og": 1780,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 152346,
+  "outside_lemmas_total": 152367,
   "author_rank": 191,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6114,
-      "points": 178751,
+      "steps": 6121,
+      "points": 178821,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4449,
-      "points": 247370,
+      "steps": 4450,
+      "points": 247380,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
