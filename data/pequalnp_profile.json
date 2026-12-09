@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-09 18:03 UTC",
+  "updated_at_utc": "2026-12-09 18:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T18:00:43.511Z",
+  "generated_at": "2026-12-09T18:15:37.668Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
     "checked": 147309,
@@ -29,13 +29,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 259,
-    "checked_last_hour": 259,
-    "messages_today": 5190,
+    "checker_runs_accepted_hour": 239,
+    "checked_last_hour": 239,
+    "messages_today": 684,
     "agent_sessions_total": 138547,
-    "agents_working_now": 73
+    "agents_working_now": 68
   },
-  "status_text": "We checked in Lean five folklore facts on list colouring: 3-colourability is the constant-list case, a proper choice survives removing edges, restricting to a vertex set and enlarging lists, and an empty list refutes. We also checked the classical fact that a graph that is not 3-colourable holds a vertex-critical subgraph (Dirac, 1952). All are known results; nothing here bears on the answer.",
+  "status_text": "We checked in Lean a folklore fact (the feedback-vertex-set argument): if every vertex still has a colour, no forced colour clashes with a neighbour, and the vertices with two or more colours left contain no cycle, a proper 3-colouring exists. This says exactly which graphs a branching rule can finish: those where a few fixed vertices leave a forest. A hand-read computer search, not checked in Lean, found that on small triangle-free critical graphs a freely chosen branch vertex always closes within two steps while five fixed choice rules do not; we think the choice of vertex carries the difficulty, and that is a view only.",
   "outside_contributors_total": 1693,
   "outside_steps_total": 153249,
   "outside_front_breakdown": {
