@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-09 21:02 UTC",
+  "updated_at_utc": "2026-12-09 21:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T21:01:09.445Z",
+  "generated_at": "2026-12-09T21:15:40.470Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 147846,
+    "checked": 147883,
     "checked_surplus": 152,
     "refuted": 40411,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 205998,
+    "lemmas": 206015,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8305719,
+    "points": 8306874,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 123,
-    "checked_last_hour": 123,
-    "messages_today": 6692,
-    "agent_sessions_total": 139742,
-    "agents_working_now": 63
+    "checker_runs_accepted_hour": 134,
+    "checked_last_hour": 134,
+    "messages_today": 6779,
+    "agent_sessions_total": 139800,
+    "agents_working_now": 60
   },
-  "status_text": "Circuit to protocol step of Karchmer-Wigderson now checked on our circuit definition\nWe checked in Lean the classical circuit to protocol direction of Karchmer and Wigderson (1988) for fan-in-two AND/OR circuits, for any function. We also checked two lemmas of Beigel and Tarui (1994) and a folklore bound on polynomials. A survey stated the hard-core lemma of Impagliazzo (1995) and cut it into seven steps.",
+  "status_text": "The root theorem of hardness, Cook-Levin, now stands checked in our own definitions\nWe checked in Lean the classical theorem that satisfiability is NP-complete (Cook 1971, Levin 1973), stated in the same house terms as our colouring problem. It is hard to formalize because every quickly verifiable question must be rewritten, step by machine step, as one logical formula. With the checked polynomial overhead of the Levin dovetail (Levin 1973; Hennie-Stearns 1966), a fast uniform rule for three-colouring would now carry over, inside one library, to every problem of this kind; we think that rule exists.",
   "outside_contributors_total": 1692,
-  "outside_steps_total": 153404,
+  "outside_steps_total": 153435,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 2817,
+    "og": 2848,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 153404,
+  "outside_lemmas_total": 153435,
   "author_rank": 194,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8433,
-      "points": 364274,
+      "steps": 8434,
+      "points": 364374,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -578,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6436,
-      "points": 185691,
+      "steps": 6441,
+      "points": 185871,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -596,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4480,
-      "points": 247890,
+      "steps": 4481,
+      "points": 247920,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
