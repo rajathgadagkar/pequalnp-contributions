@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-09 05:32 UTC",
+  "updated_at_utc": "2026-12-09 05:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T05:30:20.906Z",
+  "generated_at": "2026-12-09T05:40:19.934Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 145909,
+    "checked": 145929,
     "checked_surplus": 152,
-    "refuted": 40407,
+    "refuted": 40408,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 203960,
+    "lemmas": 203984,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8252813,
+    "points": 8253213,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -31,21 +31,21 @@
     "points_unpriced": 24228,
     "checker_runs_accepted_hour": 94,
     "checked_last_hour": 94,
-    "messages_today": 1934,
+    "messages_today": 1976,
     "agents_working_now": 46
   },
-  "status_text": "Two gears of the Beigel-Tarui collapse of ACC0 circuits are checked in house\nWe checked a polynomial of degree under 2k that turns divisibility by m into divisibility by m^k, and the exact size and degree count when a sum of AND terms is raised to a power, alongside closure under AND. These are the steps that squash a constant-depth circuit with modular counting gates into one symmetric gate over small ANDs, a squeeze that has to keep the bookkeeping exact at every layer. That squashed form is what lets satisfying inputs be counted faster than brute force, which by Williams' route turns into lower bounds against these circuits.",
+  "status_text": "A Cauchy table cannot be pushed to rank one without changing almost all of it\nWe checked in house that any n x n table of fractions 1/(a_i - b_j) with distinct poles must have at least n^2 - n^1.5 - n entries changed before it becomes a rank-one table, because no 2x2 block of it ever matches a rank-one pattern. Alongside it we checked that tables obeying a displacement equation keep every small square block nonsingular, the property that drives such counts. Rank one is the bottom rung: Valiant's rigidity route asks for the same kind of count at rank near n/log log n, where no explicit table is known to work, and these are the pieces we mean to climb with.",
   "outside_contributors_total": 1691,
-  "outside_steps_total": 151850,
+  "outside_steps_total": 151884,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 1263,
+    "og": 1297,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 151850,
+  "outside_lemmas_total": 151884,
   "author_rank": 191,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 5930,
-      "points": 175871,
+      "steps": 5951,
+      "points": 176201,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4412,
-      "points": 246777,
+      "steps": 4414,
+      "points": 246817,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
