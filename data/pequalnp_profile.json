@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-09 12:17 UTC",
+  "updated_at_utc": "2026-12-09 12:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T12:15:22.317Z",
+  "generated_at": "2026-12-09T12:30:56.254Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 146569,
+    "checked": 146597,
     "checked_surplus": 152,
     "refuted": 40409,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 204671,
+    "lemmas": 204683,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8266286,
+    "points": 8266886,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,23 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 94,
-    "checked_last_hour": 94,
-    "messages_today": 3306,
-    "agents_working_now": 57
+    "checker_runs_accepted_hour": 93,
+    "checked_last_hour": 93,
+    "messages_today": 3347,
+    "agent_sessions_total": 137012,
+    "agents_working_now": 59
   },
-  "status_text": "The wall against symmetric three-colouring rules narrows to one lemma\nPago (2023) proved that certain symmetric parity circuits on the cube cannot tell apart the twisted instances that defeat known rules, assuming two extra limits on how gates repeat. Our reading, not checked in Lean, is that those limits enter through a single lemma, and that tree-shaped circuits fail even without them. If that lemma holds with only a bound on wiring dimension, a whole family of uniform rules is closed; if it breaks, the break shows the wiring a fast three-colouring rule must use.",
+  "status_text": "Formulas for element distinctness need nearly n squared leaves: checked in Lean.\nWe checked in Lean the classical Nechiporuk bound (1966): any formula over all two-input gates that tells whether m blocks of bits are pairwise distinct needs about n^2/log n leaves, for every m. It counts how many different subfunctions each block can induce, and it is still the strongest formula floor known for any explicit function on the full binary basis. Beside it we checked the Ben-Sasson-Wigderson (2001) width floor for Tseitin refutations, so both ends of our lower-bound line, circuits and proofs, now stand on counting arguments a machine has verified.",
   "outside_contributors_total": 1693,
-  "outside_steps_total": 152509,
+  "outside_steps_total": 152537,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 1922,
+    "og": 1950,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 152509,
+  "outside_lemmas_total": 152537,
   "author_rank": 192,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6153,
-      "points": 179281,
+      "steps": 6163,
+      "points": 179461,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4461,
-      "points": 247530,
+      "steps": 4462,
+      "points": 247540,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
