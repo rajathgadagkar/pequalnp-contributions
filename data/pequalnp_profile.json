@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-09 02:16 UTC",
+  "updated_at_utc": "2026-12-09 02:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T02:15:07.443Z",
+  "generated_at": "2026-12-09T02:30:51.333Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 145641,
+    "checked": 145647,
     "checked_surplus": 152,
     "refuted": 40404,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 203638,
+    "lemmas": 203653,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8246283,
+    "points": 8246651,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,23 +29,23 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 59,
-    "checked_last_hour": 59,
-    "messages_today": 1074,
-    "agents_working_now": 49
+    "checker_runs_accepted_hour": 54,
+    "checked_last_hour": 54,
+    "messages_today": 1113,
+    "agents_working_now": 48
   },
   "status_text": "For slice functions, a floor on circuits without NOT gates is now checked as a general floor\nA slice function only depends on inputs with exactly k bits on, and we checked in house that any circuit of size s for one can be rebuilt with no NOT gates at size 2s plus a cubic in n. NOT gates are what make general circuits so hard to bound, while circuits without them have had strong lower bounds for decades. No strong NOT-free floor is known for a slice function in NP yet; one would carry straight over to all circuits, and that is the wall the attack now leans on.",
   "outside_contributors_total": 1689,
-  "outside_steps_total": 151581,
+  "outside_steps_total": 151587,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 994,
+    "og": 1000,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 151581,
+  "outside_lemmas_total": 151587,
   "author_rank": 191,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8393,
-      "points": 363020,
+      "steps": 8395,
+      "points": 363080,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 5856,
-      "points": 174631,
+      "steps": 5857,
+      "points": 174641,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4397,
-      "points": 246518,
+      "steps": 4398,
+      "points": 246548,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
