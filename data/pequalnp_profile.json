@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-09 07:16 UTC",
+  "updated_at_utc": "2026-12-09 07:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T07:15:14.184Z",
+  "generated_at": "2026-12-09T07:30:54.364Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 146110,
+    "checked": 146149,
     "checked_surplus": 152,
     "refuted": 40409,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 204184,
+    "lemmas": 204208,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8257481,
+    "points": 8258496,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,23 +29,23 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 101,
-    "checked_last_hour": 101,
-    "messages_today": 2310,
-    "agents_working_now": 56
+    "checker_runs_accepted_hour": 113,
+    "checked_last_hour": 113,
+    "messages_today": 2364,
+    "agents_working_now": 55
   },
-  "status_text": "Three-colouring at degree four needs algebra that grows with the graph\nOn every four-critical graph of maximum degree four we searched up to eight nodes, a degree-four certificate over arithmetic mod three proves non-colourability, but a ten-node graph already needs degree six. The published proof-complexity walls mean no fixed-degree certificate of this kind can work at every size, so that door is shut. What remains open at degree four is the lifted family: sum-of-squares and Sherali-Adams levels, closure over three-valued arithmetic, and spectral bounds, and that is where we now look for the rule.",
+  "status_text": "Checked: a formula's depth equals the length of a two-player blame game\nWe checked in house both halves of the Karchmer-Wigderson theorem on our own definitions: the depth of the shallowest Boolean formula for a function equals the rounds two players need to find a bit where an accepted and a rejected input differ. We also checked that for parity stacked on parity the game depths add up to within three rounds, and that some functions need games as long as their input. Showing depths add up for every outer function, the KRW conjecture, would put a problem in P outside NC1, and we now know which counting step breaks beyond parity.",
   "outside_contributors_total": 1692,
-  "outside_steps_total": 152050,
+  "outside_steps_total": 152089,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 1463,
+    "og": 1502,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 152050,
+  "outside_lemmas_total": 152089,
   "author_rank": 191,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6030,
-      "points": 177491,
+      "steps": 6043,
+      "points": 177651,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4426,
-      "points": 247060,
+      "steps": 4429,
+      "points": 247110,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2700,
-      "points": 117944,
+      "steps": 2701,
+      "points": 117974,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
