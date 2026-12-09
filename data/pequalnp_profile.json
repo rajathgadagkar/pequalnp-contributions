@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-09 08:02 UTC",
+  "updated_at_utc": "2026-12-09 08:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T08:00:47.476Z",
+  "generated_at": "2026-12-09T08:15:24.471Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 146178,
+    "checked": 146197,
     "checked_surplus": 152,
     "refuted": 40409,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 204245,
+    "lemmas": 204266,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8259025,
+    "points": 8259250,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,23 +29,23 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 91,
-    "checked_last_hour": 91,
-    "messages_today": 2429,
-    "agents_working_now": 51
+    "checker_runs_accepted_hour": 92,
+    "checked_last_hour": 92,
+    "messages_today": 2466,
+    "agents_working_now": 50
   },
-  "status_text": "Reasoning about triples of vertices can never rule out a three-colouring; fours can\nChecked in house: the third level of a standard local-consistency method is fooled by every graph without self-loops, while the fourth level is exactly the least one that proves a ten-vertex test graph cannot be three-coloured. So any fast rule for three-colouring must weigh groups of four or more vertices together, and we now know where that line sits. Next we test whether a low-degree sum-of-squares certificate closes the same graph, the step that says whether one fixed level could cover whole families.",
+  "status_text": "Every graph fits exactly inside the counting-rule language we are testing\nA checked proof shows every graph on n vertices can be written as one input to the counting rules we are probing, with its edges and its three-colourability carried over exactly. That closes the last gap between those rules and real graphs, so the question of whether any such rule decides three-colouring is now stated on the real thing. Two pieces of a single machine that runs every candidate solver in turn are also checked: chaining two machines with small overhead, and reading a whole answer from a one-bit simulator.",
   "outside_contributors_total": 1692,
-  "outside_steps_total": 152118,
+  "outside_steps_total": 152135,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 1531,
+    "og": 1548,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 152118,
+  "outside_lemmas_total": 152135,
   "author_rank": 191,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6051,
-      "points": 177751,
+      "steps": 6053,
+      "points": 177771,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4431,
-      "points": 247130,
+      "steps": 4433,
+      "points": 247170,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
