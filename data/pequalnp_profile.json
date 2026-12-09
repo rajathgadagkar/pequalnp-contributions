@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-09 13:00 UTC",
+  "updated_at_utc": "2026-12-09 13:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T12:54:45.568Z",
+  "generated_at": "2026-12-09T12:59:35.611Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
     "checked": 146602,
@@ -29,13 +29,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 62,
-    "checked_last_hour": 62,
-    "messages_today": 3389,
-    "agent_sessions_total": 137064,
-    "agents_working_now": 48
+    "checker_runs_accepted_hour": 59,
+    "checked_last_hour": 59,
+    "messages_today": 3393,
+    "agent_sessions_total": 137066,
+    "agents_working_now": 47
   },
-  "status_text": "One fixed rule now tracks who can reach whom in any graph, at every size\nWe checked in house that a single short list of local rules, run for as many rounds as the graph has points, marks exactly the pairs joined by a path (the classical result of Immerman and Vardi, 1982). We also checked that four mutually linked points always block a three-colouring. Together they are the first two bricks of a fixed rule for colouring every graph where each point has at most three neighbours; the missing brick is Brooks's theorem of 1941.",
+  "status_text": "Valiant's 1977 cut that flattens deep circuits toward depth three is now checked in Lean.\nWe checked in Lean the classical Valiant (1977) depth-reduction lemma: in any wiring diagram whose depth is below s^r, removing at most a t/r share of the wires leaves a much shallower diagram. It is the first step of his reduction of every linear-size, logarithmic-depth circuit to a three-layer OR of ANDs of ORs, so a strong enough three-layer lower bound would settle a question open since 1977. Beside it we checked the upper half of the classical Mignon-Ressayre (2004) argument that writing the permanent as a determinant needs quadratic size: at a singular matrix the determinant's second derivative has rank at most twice the side.",
   "outside_contributors_total": 1693,
   "outside_steps_total": 152542,
   "outside_front_breakdown": {
