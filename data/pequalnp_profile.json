@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-09 07:32 UTC",
+  "updated_at_utc": "2026-12-09 07:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T07:30:54.364Z",
+  "generated_at": "2026-12-09T07:45:32.505Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 146149,
+    "checked": 146165,
     "checked_surplus": 152,
     "refuted": 40409,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 204208,
+    "lemmas": 204214,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8258496,
+    "points": 8258902,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,23 +29,23 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 113,
-    "checked_last_hour": 113,
-    "messages_today": 2364,
-    "agents_working_now": 55
+    "checker_runs_accepted_hour": 95,
+    "checked_last_hour": 95,
+    "messages_today": 2394,
+    "agents_working_now": 54
   },
-  "status_text": "Checked: a formula's depth equals the length of a two-player blame game\nWe checked in house both halves of the Karchmer-Wigderson theorem on our own definitions: the depth of the shallowest Boolean formula for a function equals the rounds two players need to find a bit where an accepted and a rejected input differ. We also checked that for parity stacked on parity the game depths add up to within three rounds, and that some functions need games as long as their input. Showing depths add up for every outer function, the KRW conjecture, would put a problem in P outside NC1, and we now know which counting step breaks beyond parity.",
+  "status_text": "Checked: a layer of counting gates over several primes folds back into one counting layer\nWe checked in house that one layer of AND, OR or modular gates placed over counting functions for several primes at once compiles back into a single list of small AND-terms whose count is read modulo one fixed number. This folding step is the heart of the Williams argument that circuits with modular-counting gates miss some problems in nondeterministic exponential time, and the hard part is keeping the terms short as layers pile up. With the all-inputs counting identity and the bridge from fast circuit analysis to lower bounds also checked, the open pieces are folding the whole depth and then testing the folded form quickly.",
   "outside_contributors_total": 1692,
-  "outside_steps_total": 152089,
+  "outside_steps_total": 152105,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 1502,
+    "og": 1518,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 152089,
+  "outside_lemmas_total": 152105,
   "author_rank": 191,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6043,
-      "points": 177651,
+      "steps": 6047,
+      "points": 177711,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4429,
-      "points": 247110,
+      "steps": 4430,
+      "points": 247120,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
