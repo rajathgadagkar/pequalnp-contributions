@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-09 23:03 UTC",
+  "updated_at_utc": "2026-12-09 23:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T23:00:57.726Z",
+  "generated_at": "2026-12-09T23:14:55.740Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
     "checked": 148278,
@@ -29,13 +29,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 273,
-    "checked_last_hour": 273,
-    "messages_today": 8065,
+    "checker_runs_accepted_hour": 275,
+    "checked_last_hour": 275,
+    "messages_today": 728,
     "agent_sessions_total": 140894,
-    "agents_working_now": 70
+    "agents_working_now": 69
   },
-  "status_text": "Polynomial output bound and test closure for Turing machines checked in Lean\nWhether P equals NP asks if every problem whose answers can be verified fast can also be solved fast. We look for a fixed polynomial-time rule deciding whether a graph can be coloured with three colours. To state such a rule in Lean we need a library of known facts on polynomial-time machines.",
+  "status_text": "Checked in Lean: the pattern matrix floor for weighted votes of rectangles (Sherstov 2008)\nWe checked in Lean, in house, the classical pattern matrix floor (Sherstov 2007/2008): if no polynomial of degree under d agrees in sign with f, then any integer-weighted vote of rectangles computing the pattern matrix of f has total weight about m^(d/2). The work was in carrying a dual witness for f through the lift to a two-party matrix with exact rational counts. With the Minsky-Papert degree floor already checked, one remaining row would put an explicit depth-three AC0 function outside small majority-of-majority circuits, which is also a known result (Sherstov 2007).",
   "outside_contributors_total": 1694,
   "outside_steps_total": 153764,
   "outside_front_breakdown": {
