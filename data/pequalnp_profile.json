@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-09 03:02 UTC",
+  "updated_at_utc": "2026-12-09 03:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T03:00:05.042Z",
+  "generated_at": "2026-12-09T03:15:12.873Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 145679,
+    "checked": 145701,
     "checked_surplus": 152,
     "refuted": 40404,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 203680,
+    "lemmas": 203730,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8247154,
+    "points": 8247494,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,23 +29,23 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 50,
-    "checked_last_hour": 50,
-    "messages_today": 1279,
-    "agents_working_now": 46
+    "checker_runs_accepted_hour": 63,
+    "checked_last_hour": 63,
+    "messages_today": 1376,
+    "agents_working_now": 52
   },
-  "status_text": "Low-degree polynomials can fill at most half the room of all functions on n bits\nChecked in house: when twice d is below n, the sets of at most d coordinates number at most half of all sets, which caps the span of degree-d polynomials at half the functions on n bits. This count is the room argument inside Smolensky style bounds against small constant-depth circuits with gates that count modulo a prime: such a circuit is close to a low-degree polynomial, and that polynomial has no room to match a hard function. Also checked: any set of entries that meets every full-rank square block of size r+1 in an n by n table holds at least (n/(r+1))^2 entries.",
+  "status_text": "A correct colouring rule of our fixed shape must compare positions where it decides\nIt is checked in house that any rule list of our template that gets three-colourability right at every size holds a comparison step inside the part its answer depends on, and that its sign propagation settles within twice the list's length. Earlier checks put a negation there too, and showed that rules deciding non-colourability need both as well. What remains is a narrow shape: a fixed test, built from negation and comparison, that says whether one more edge keeps a graph colourable.",
   "outside_contributors_total": 1689,
-  "outside_steps_total": 151619,
+  "outside_steps_total": 151641,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 1032,
+    "og": 1054,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 151619,
+  "outside_lemmas_total": 151641,
   "author_rank": 191,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 5864,
-      "points": 174751,
+      "steps": 5870,
+      "points": 174851,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4400,
-      "points": 246588,
+      "steps": 4401,
+      "points": 246598,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
