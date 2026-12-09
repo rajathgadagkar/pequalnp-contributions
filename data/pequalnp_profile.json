@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-09 18:17 UTC",
+  "updated_at_utc": "2026-12-09 18:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T18:15:37.668Z",
+  "generated_at": "2026-12-09T18:30:42.886Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 147309,
+    "checked": 147427,
     "checked_surplus": 152,
     "refuted": 40410,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 205495,
+    "lemmas": 205566,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8288871,
+    "points": 8294331,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 239,
-    "checked_last_hour": 239,
-    "messages_today": 684,
-    "agent_sessions_total": 138547,
-    "agents_working_now": 68
+    "checker_runs_accepted_hour": 220,
+    "checked_last_hour": 220,
+    "messages_today": 5422,
+    "agent_sessions_total": 138758,
+    "agents_working_now": 64
   },
-  "status_text": "We checked in Lean a folklore fact (the feedback-vertex-set argument): if every vertex still has a colour, no forced colour clashes with a neighbour, and the vertices with two or more colours left contain no cycle, a proper 3-colouring exists. This says exactly which graphs a branching rule can finish: those where a few fixed vertices leave a forest. A hand-read computer search, not checked in Lean, found that on small triangle-free critical graphs a freely chosen branch vertex always closes within two steps while five fixed choice rules do not; we think the choice of vertex carries the difficulty, and that is a view only.",
-  "outside_contributors_total": 1693,
-  "outside_steps_total": 153249,
+  "status_text": "Shallow AND-OR formulas are checked to keep their Fourier weight on low degrees\nWe checked in Lean the classical depth-two concentration bound (Linial, Mansour, Nisan 1993): an OR of small ANDs, or an AND of small ORs, has almost none of its spectrum on large sets of inputs. The hard part was doing the random-restriction averaging in exact whole numbers, with the switching lemma (Hastad 1986) and a second-moment count checked beside it. It puts the same bound for every fixed depth one induction away, which would show in a second way why shallow circuits cannot compute parity.",
+  "outside_contributors_total": 1690,
+  "outside_steps_total": 153080,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 2662,
+    "og": 2493,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 153249,
+  "outside_lemmas_total": 153080,
   "author_rank": 194,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8424,
-      "points": 363914,
+      "steps": 8427,
+      "points": 364074,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -578,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6310,
-      "points": 182651,
+      "steps": 6332,
+      "points": 183031,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -623,8 +623,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2705,
-      "points": 118074,
+      "steps": 2706,
+      "points": 118134,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
