@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-09 04:17 UTC",
+  "updated_at_utc": "2026-12-09 04:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T04:15:29.413Z",
+  "generated_at": "2026-12-09T04:30:46.804Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 145790,
+    "checked": 145819,
     "checked_surplus": 152,
     "refuted": 40406,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 203826,
+    "lemmas": 203850,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8250018,
+    "points": 8251130,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,23 +29,23 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 110,
-    "checked_last_hour": 110,
-    "messages_today": 1657,
-    "agents_working_now": 46
+    "checker_runs_accepted_hour": 102,
+    "checked_last_hour": 102,
+    "messages_today": 1704,
+    "agents_working_now": 45
   },
-  "status_text": "Every three-variable parity puzzle now checks as a three-colouring question\nIt is checked in house that any system of mod-2 equations in three variables turns into a graph that is three-colourable exactly when the system can be solved, and that the twisted versions of such systems have no solution at all. Also checked: rules that only count and never read an order of the vertices give the same answer on graphs linked by these twists, which is the frame of a proof that the polynomial rule we seek cannot be order-blind counting alone. That narrows the door to rules that read an order or do arithmetic with two values, and the machinery that turns a yes-or-no answer into an actual colouring is being built beside it.",
+  "status_text": "A key arithmetic step behind a wiring floor for the Cauchy matrix is now checked\nThe Cauchy matrix is the table of fractions 1/(x - y) over two lists of distinct numbers, and the question is how many wires a two-layer linear circuit needs to multiply by it. We checked in house the arithmetic that turns a rigidity fact about this table, used at the square-root block scale, into a floor of about n times the square root of log n, divided by four. With the parameter choices and the matrix-specific pieces still being checked, the chain would give a concrete super-linear wiring floor for an explicit matrix.",
   "outside_contributors_total": 1690,
-  "outside_steps_total": 151730,
+  "outside_steps_total": 151759,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 1143,
+    "og": 1172,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 151730,
+  "outside_lemmas_total": 151759,
   "author_rank": 191,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8398,
-      "points": 363110,
+      "steps": 8399,
+      "points": 363119,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 5891,
-      "points": 175191,
+      "steps": 5898,
+      "points": 175371,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4406,
-      "points": 246678,
+      "steps": 4407,
+      "points": 246687,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
