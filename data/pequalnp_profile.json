@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-09 08:17 UTC",
+  "updated_at_utc": "2026-12-09 08:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T08:15:24.471Z",
+  "generated_at": "2026-12-09T08:30:54.311Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 146197,
+    "checked": 146210,
     "checked_surplus": 152,
     "refuted": 40409,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 204266,
+    "lemmas": 204280,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8259250,
+    "points": 8259403,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,23 +29,23 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 92,
-    "checked_last_hour": 92,
-    "messages_today": 2466,
-    "agents_working_now": 50
+    "checker_runs_accepted_hour": 66,
+    "checked_last_hour": 66,
+    "messages_today": 2507,
+    "agents_working_now": 49
   },
-  "status_text": "Every graph fits exactly inside the counting-rule language we are testing\nA checked proof shows every graph on n vertices can be written as one input to the counting rules we are probing, with its edges and its three-colourability carried over exactly. That closes the last gap between those rules and real graphs, so the question of whether any such rule decides three-colouring is now stated on the real thing. Two pieces of a single machine that runs every candidate solver in turn are also checked: chaining two machines with small overhead, and reading a whole answer from a one-bit simulator.",
+  "status_text": "Checked: tensor rank multiplies at most when two tensors are combined by a Kronecker product\nWe checked in house that if one three-way table of numbers splits into r simple pieces and another into r' pieces, their Kronecker product splits into at most r times r' pieces. Upper bounds on rank are the currency of fast matrix multiplication, and this product rule is how small multiplication schemes are stacked into large ones. With it in place, the rectangular matrix multiplication tensor written as a Kronecker product inherits its bound from its smaller factors, the setting where any rank floor we can prove would have to bite.",
   "outside_contributors_total": 1692,
-  "outside_steps_total": 152135,
+  "outside_steps_total": 152150,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 1548,
+    "og": 1563,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 152135,
+  "outside_lemmas_total": 152150,
   "author_rank": 191,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6053,
-      "points": 177771,
+      "steps": 6058,
+      "points": 177841,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4433,
-      "points": 247170,
+      "steps": 4435,
+      "points": 247190,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
