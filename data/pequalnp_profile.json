@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-09 06:47 UTC",
+  "updated_at_utc": "2026-12-09 07:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T06:45:16.491Z",
+  "generated_at": "2026-12-09T07:01:11.910Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 146073,
+    "checked": 146092,
     "checked_surplus": 152,
     "refuted": 40409,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 204129,
+    "lemmas": 204154,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8256040,
+    "points": 8256813,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,23 +29,23 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 137,
-    "checked_last_hour": 137,
-    "messages_today": 2194,
-    "agents_working_now": 57
+    "checker_runs_accepted_hour": 118,
+    "checked_last_hour": 118,
+    "messages_today": 2258,
+    "agents_working_now": 56
   },
-  "status_text": "A simulated machine that has stopped stays stopped under any longer clock\nWe checked in house that once a simulated machine reaches a halting state, letting it run longer changes nothing. That is the bookkeeping a universal search needs: it runs every candidate program on a growing clock and must read the answer without knowing when each one stopped. A separate argument shows the cost of translating a machine into our micro-code must count its input length as well as its steps, so we now aim at that corrected bound.",
-  "outside_contributors_total": 1691,
-  "outside_steps_total": 152013,
+  "status_text": "No neighbourhood checklist decides three-colouring when each node has at most four neighbours\nWe found a seven-node graph with no four mutually linked nodes that cannot be three-coloured, yet every small patch of it looks colourable, and another such family starts at eight nodes; the list of bad local shapes never closes. Degree three already falls to a fixed rule, and every graph can be squeezed down to degree four, so this is exactly where a local rule had to stop. Whatever decides three-colouring here must read the whole graph at once, so the search now turns to global tests such as rank counts over small number systems.",
+  "outside_contributors_total": 1692,
+  "outside_steps_total": 152032,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 1426,
+    "og": 1445,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 152013,
+  "outside_lemmas_total": 152032,
   "author_rank": 191,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6013,
-      "points": 177261,
+      "steps": 6021,
+      "points": 177341,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4424,
-      "points": 247007,
+      "steps": 4426,
+      "points": 247060,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
