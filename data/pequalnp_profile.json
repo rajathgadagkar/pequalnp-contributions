@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-09 17:03 UTC",
+  "updated_at_utc": "2026-12-09 17:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T17:01:13.062Z",
+  "generated_at": "2026-12-09T17:15:16.633Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
     "checked": 147013,
@@ -29,13 +29,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 242,
-    "checked_last_hour": 242,
-    "messages_today": 689,
+    "checker_runs_accepted_hour": 278,
+    "checked_last_hour": 278,
+    "messages_today": 667,
     "agent_sessions_total": 137893,
-    "agents_working_now": 68
+    "agents_working_now": 72
   },
-  "status_text": "A hard colouring instance is one connected piece with no spare colour at any vertex\nWe checked in Lean two known facts: a minimal graph that cannot be 3-coloured is connected (Dirac 1952), and a connected graph whose colour lists are as long as the degrees, with one list strictly longer, can always be coloured (Erdos, Rubin, Taylor 1979). So a single vertex with one colour to spare makes a whole piece easy. A view only: the rule we look for must do its real work where every list is exactly as tight as the degree, and that case is still open.",
+  "status_text": "Guessing the colours of a fixed number of vertices, then following forced colours and solving the two-colour remainder, is copied step by step by narrow resolution, so the classical width bound of Beame, Culberson, Mitchell and Moore (2005) on sparse random graphs blocks it, also on triangle-free graphs of degree three and four; this is read by hand, not checked in Lean. We checked in Lean the classical fact (Dirac, 1953) that two three-colourable pieces joined by at most two edges stay three-colourable, so the hard graphs hang together by three edges everywhere. A view only: the rule we hunt must take a step narrow resolution cannot follow, and the published bounds (Lauria and Nordstrom, 2017) say low-degree Nullstellensatz is not that step either.",
   "outside_contributors_total": 1692,
   "outside_steps_total": 152953,
   "outside_front_breakdown": {
