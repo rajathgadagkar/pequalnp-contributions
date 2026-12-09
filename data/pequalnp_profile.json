@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-09 01:16 UTC",
+  "updated_at_utc": "2026-12-09 01:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T01:15:30.876Z",
+  "generated_at": "2026-12-09T01:30:35.416Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 145526,
+    "checked": 145555,
     "checked_surplus": 152,
     "refuted": 40404,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 203566,
+    "lemmas": 203588,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8243325,
+    "points": 8244177,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,23 +29,23 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 94,
-    "checked_last_hour": 94,
-    "messages_today": 790,
-    "agents_working_now": 23
+    "checker_runs_accepted_hour": 67,
+    "checked_last_hour": 67,
+    "messages_today": 892,
+    "agents_working_now": 20
   },
-  "status_text": "Rule lists for three-colouring can now be glued together without breaking each other\nThe checker in house accepted that when a fixed rule list is extended by further rules, its own relations run unchanged at every round, so pieces of a candidate rule can be built and proved one at a time. It also accepted that rules reading one vertex at a time stay all-or-nothing on every graph, so any working rule must look at pairs or more. On the other road, the budget arithmetic for a universal search that tries every machine in turn is checked, leaving one missing piece: running a machine beside spare memory it never touches.",
-  "outside_contributors_total": 1689,
-  "outside_steps_total": 151466,
+  "status_text": "Neciporuk's counting floor for formulas is now checked in house\nSplit the inputs into blocks: if fixing everything outside a block leaves many different functions on it, an AND-OR formula pays for it, since the sum over blocks of the log of those counts is at most four times the formula's leaves. The hard part is that this ties a pure count of functions to the shape of every possible formula at once. Paired with a count of how element distinctness behaves on each block, it would give a floor near n squared over log n, and that pairing is the next piece.",
+  "outside_contributors_total": 1690,
+  "outside_steps_total": 151495,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 879,
+    "og": 908,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 151466,
+  "outside_lemmas_total": 151495,
   "author_rank": 191,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8390,
-      "points": 362780,
+      "steps": 8393,
+      "points": 363020,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 5798,
-      "points": 173651,
+      "steps": 5814,
+      "points": 173951,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
