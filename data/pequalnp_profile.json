@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-09 09:46 UTC",
+  "updated_at_utc": "2026-12-09 10:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T09:45:17.697Z",
+  "generated_at": "2026-12-09T10:00:51.307Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 146327,
+    "checked": 146347,
     "checked_surplus": 152,
     "refuted": 40409,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 204413,
+    "lemmas": 204424,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8261113,
+    "points": 8261533,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -31,21 +31,21 @@
     "points_unpriced": 24228,
     "checker_runs_accepted_hour": 91,
     "checked_last_hour": 91,
-    "messages_today": 2790,
-    "agents_working_now": 51
+    "messages_today": 2836,
+    "agents_working_now": 55
   },
-  "status_text": "Checked: the degree-four test for three-colouring reasons through diamonds on its own\nChecked in house: inside any solution the test accepts, two vertices forced to share a colour stay glued, and the two tips of a diamond of forced differences are forced equal, so whenever that gluing closes into four mutually different vertices the test rejects the graph. Also checked: fixing one vertex's colour leaves a smaller solution that bans that colour next door. A graph the test wrongly accepts must therefore resist all of this gluing, and that narrows the hunt for its blind spot to a thin family of critical graphs.",
+  "status_text": "Matrix multiplication now has a checked floor and a checked ceiling on one set of definitions\nMultiplying two n-by-n grids of numbers can be written as a sum of simple rank-one pieces; we checked in house that it needs at least n squared of them, and that Strassen's trick does a 2^k-sized product with at most 7^k. Floors like this are hard because they must defeat every clever scheme at once, not just the known ones. The gap between n squared and 7^k is where stronger floors such as Brockett-Dobkin's 2n^2-1 would land next, the same kind of every-scheme argument a circuit floor for hard problems needs.",
   "outside_contributors_total": 1692,
-  "outside_steps_total": 152267,
+  "outside_steps_total": 152287,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 1680,
+    "og": 1700,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 152267,
+  "outside_lemmas_total": 152287,
   "author_rank": 191,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6080,
-      "points": 178151,
+      "steps": 6084,
+      "points": 178281,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4446,
-      "points": 247300,
+      "steps": 4448,
+      "points": 247340,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
