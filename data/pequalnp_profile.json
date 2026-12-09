@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-09 06:02 UTC",
+  "updated_at_utc": "2026-12-09 06:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T06:00:50.549Z",
+  "generated_at": "2026-12-09T06:13:00.193Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 145973,
+    "checked": 146011,
     "checked_surplus": 152,
     "refuted": 40408,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 204024,
+    "lemmas": 204073,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8254093,
+    "points": 8254803,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,23 +29,23 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 121,
-    "checked_last_hour": 121,
-    "messages_today": 2040,
-    "agents_working_now": 48
+    "checker_runs_accepted_hour": 129,
+    "checked_last_hour": 129,
+    "messages_today": 2104,
+    "agents_working_now": 54
   },
-  "status_text": "Three-player inner product looks almost unbiased on every cylinder, checked\nWe checked in house that for three n-bit strings, on every cylinder intersection the fourth power of the generalized inner product bias is at most (3/4)^n, the Babai-Nisan-Szegedy bound. It was hard because each player sees two of the three inputs, so plain rectangle arguments fail and the proof needs repeated box-norm squaring. The same argument climbs to k players, and with the MOD-p gate step of the Beigel-Tarui collapse also checked, we think the classic road from multiparty talk toward ACC-type circuit bounds is opening.",
+  "status_text": "A false sum survives the sumcheck test only with tiny odds\nIn the sumcheck game a verifier tests a claimed sum over exponentially many points by asking for one low-degree polynomial per round and probing it at a random field point; we checked in house that a false claim survives at most a (n+1)d over field-size fraction of the random choices. It was hard because a cheating prover may tailor every answer to all earlier challenges, so the bound has to hold against every strategy at once, and with the multilinear-extension side of the oracle also checked the soundness core of Babai-Fortnow-Lund is in place. That theorem gives exponential-time nondeterminism two-prover proofs, and we think it is the lever toward the classic lower bounds that put certain exponential-time classes outside small circuits.",
   "outside_contributors_total": 1691,
-  "outside_steps_total": 151913,
+  "outside_steps_total": 151951,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 1326,
+    "og": 1364,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 151913,
+  "outside_lemmas_total": 151951,
   "author_rank": 191,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,12 +568,21 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8399,
-      "points": 363119,
+      "steps": 8400,
+      "points": 363129,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
       "rank": 4,
+      "github": "willakone",
+      "name": "willakone",
+      "pseudonym": false,
+      "steps": 5986,
+      "points": 176711,
+      "first_proof_at": "2026-11-24T01:36:49.375Z"
+    },
+    {
+      "rank": 5,
       "github": "odinfree",
       "name": "odinfree",
       "pseudonym": false,
@@ -582,21 +591,12 @@
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
-      "rank": 5,
-      "github": "willakone",
-      "name": "willakone",
-      "pseudonym": false,
-      "steps": 5967,
-      "points": 176481,
-      "first_proof_at": "2026-11-24T01:36:49.375Z"
-    },
-    {
       "rank": 6,
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4417,
-      "points": 246867,
+      "steps": 4419,
+      "points": 246887,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
