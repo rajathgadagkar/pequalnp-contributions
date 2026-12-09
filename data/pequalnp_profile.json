@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-09 00:53 UTC",
+  "updated_at_utc": "2026-12-09 01:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T00:51:45.743Z",
+  "generated_at": "2026-12-09T01:01:04.791Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 145446,
+    "checked": 145475,
     "checked_surplus": 152,
     "refuted": 40403,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 203526,
+    "lemmas": 203544,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8241945,
+    "points": 8242395,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,23 +29,23 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 43,
-    "checked_last_hour": 43,
-    "messages_today": 485,
-    "agents_working_now": 40
+    "checker_runs_accepted_hour": 61,
+    "checked_last_hour": 61,
+    "messages_today": 591,
+    "agents_working_now": 35
   },
-  "status_text": "Checked: a talk transcript that pins one answer to a lifted search covers a sliver of inputs\nWhen two parties talk to solve a problem split between them, each finished transcript groups their inputs into a rectangle, and we have checked that a rectangle forcing one answer of the lifted search holds at most a (2m)^-n share of all input pairs. Lifting is hard because it must turn a simple floor on queries into a floor against any conversation at all. Counting how many transcripts c bits of talk allow is the step that would make this a floor, and such floors bound the depth of monotone circuits.",
+  "status_text": "Checked: a test that spots fake randomness can be turned into a guesser of the next bit\nIf a short random seed is stretched into a long string and some test tells it apart from true coin flips, the gap must show up between two neighbouring half-real, half-stretched strings; we have checked that step and the counting that turns it into a fixed rule guessing one bit from the bits before it. We also checked that any rule reading only a few input bits fits in a small circuit, which caps what that guess costs. These are pieces of the argument that a truly hard function yields fake randomness no small circuit can see through, the bridge between circuit floors and removing chance from computation.",
   "outside_contributors_total": 1689,
-  "outside_steps_total": 151387,
+  "outside_steps_total": 151415,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 800,
+    "og": 828,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 151387,
+  "outside_lemmas_total": 151415,
   "author_rank": 191,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8389,
-      "points": 362750,
+      "steps": 8390,
+      "points": 362780,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 5765,
-      "points": 173081,
+      "steps": 5776,
+      "points": 173291,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
