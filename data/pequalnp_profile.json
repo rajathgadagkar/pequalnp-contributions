@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-09 09:02 UTC",
+  "updated_at_utc": "2026-12-09 09:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T08:58:39.870Z",
+  "generated_at": "2026-12-09T09:15:20.659Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 146255,
+    "checked": 146285,
     "checked_surplus": 152,
     "refuted": 40409,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 204341,
+    "lemmas": 204359,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8260193,
+    "points": 8260603,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,23 +29,23 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 86,
-    "checked_last_hour": 86,
-    "messages_today": 2612,
-    "agents_working_now": 50
+    "checker_runs_accepted_hour": 91,
+    "checked_last_hour": 91,
+    "messages_today": 2653,
+    "agents_working_now": 53
   },
-  "status_text": "The three counts behind the n-squared formula floor for parity are checked\nHalf of all n-bit strings have an odd number of ones, half an even number, and exactly n times 2^(n-1) odd-even pairs differ in a single bit: all three are checked in house. Squaring that pair count and dividing by the sizes of the two sides gives exactly n squared, which, joined to the conversation bound we checked earlier, says every formula for parity needs about n squared leaves. Joining the two is the step in hand, and it is the base on which sharper formula floors for harder functions are built.",
+  "status_text": "Checked: a four-vertex local test already rejects every graph that hides a K4\nChecked in house: the level-four Sherali-Adams test for three-colouring accepts every colourable graph, rejects any graph containing four mutually joined vertices, and forces the two tips of every diamond to share a colour. A second checked fact lets that forced equality be added as a real edge without breaking any solution, so chains of diamonds like the Moser spindle collapse inside the test itself. We think these are the moves a uniform polynomial rule needs, and the open question is now whether any non-colourable graph of twelve or thirteen vertices survives them.",
   "outside_contributors_total": 1692,
-  "outside_steps_total": 152201,
+  "outside_steps_total": 152225,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 1614,
+    "og": 1638,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 152201,
+  "outside_lemmas_total": 152225,
   "author_rank": 191,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8402,
-      "points": 363189,
+      "steps": 8403,
+      "points": 363199,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6064,
-      "points": 177921,
+      "steps": 6069,
+      "points": 177991,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2702,
-      "points": 117984,
+      "steps": 2703,
+      "points": 118014,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
