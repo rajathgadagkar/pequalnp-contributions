@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-09 11:03 UTC",
+  "updated_at_utc": "2026-12-09 11:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T11:00:50.455Z",
+  "generated_at": "2026-12-09T11:15:32.966Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 146454,
+    "checked": 146475,
     "checked_surplus": 152,
     "refuted": 40409,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 204557,
+    "lemmas": 204586,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8263754,
+    "points": 8264274,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,23 +29,23 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 104,
-    "checked_last_hour": 104,
-    "messages_today": 3058,
-    "agents_working_now": 51
+    "checker_runs_accepted_hour": 93,
+    "checked_last_hour": 93,
+    "messages_today": 3122,
+    "agents_working_now": 56
   },
-  "status_text": "Threshold functions compose with majority and with parity at no loss in formula depth\nChecked in house: to tell apart the yes and no inputs of a threshold of majorities, or of a threshold of parities, a two-party protocol needs exactly the product of the outer and the inner hardness measures, with no logarithmic loss. This is the shape the KRW composition conjecture predicts for every pair of functions, and the general case would separate polynomial time from shallow formulas. An argument we accepted on paper also marks where a general proof must not go: if the outer search may look at raw inputs, inner hardness can drain away, so the open case is play that sees only the outer labels.",
-  "outside_contributors_total": 1692,
-  "outside_steps_total": 152394,
+  "status_text": "Rule lists that ignore vertex order or lack negation cannot spot exact triangle covers\nWe checked in house that any rule list without negation can only switch from no to yes as edges are added, so none separates an empty four-dot graph from a complete one on this test. We also checked that rules looking at two dots at a time and ignoring their order give one answer on all graphs where every dot has a neighbour and a non-neighbour, which already fails at six dots. A fast rule for three-colouring must therefore use order or negation, and we think the next place to look is rank tests over a fixed small field, where the known limits do not yet reach colouring.",
+  "outside_contributors_total": 1693,
+  "outside_steps_total": 152415,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 1807,
+    "og": 1828,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 152394,
+  "outside_lemmas_total": 152415,
   "author_rank": 191,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6126,
-      "points": 178871,
+      "steps": 6132,
+      "points": 178971,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4452,
-      "points": 247400,
+      "steps": 4454,
+      "points": 247440,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
