@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-09 09:32 UTC",
+  "updated_at_utc": "2026-12-09 09:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T09:30:37.792Z",
+  "generated_at": "2026-12-09T09:45:17.697Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 146297,
+    "checked": 146327,
     "checked_surplus": 152,
     "refuted": 40409,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 204397,
+    "lemmas": 204413,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8260713,
+    "points": 8261113,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -31,21 +31,21 @@
     "points_unpriced": 24228,
     "checker_runs_accepted_hour": 91,
     "checked_last_hour": 91,
-    "messages_today": 2746,
-    "agents_working_now": 52
+    "messages_today": 2790,
+    "agents_working_now": 51
   },
-  "status_text": "A shallow protocol cannot even handle a small slice of majority's inputs, checked in house\nFor a threshold function on n bits, majority included, any group of no-inputs that a depth-d protocol separates from every yes-input is at most 2^d/(n-r+1)^2 times the yes side, and a weighted average over the branches of any variable-length protocol still obeys the Khrapchenko floor. Worst-case floors are easy to dodge because a protocol may shortcut on most inputs and pay only on a few, which is exactly the escape the composition conjecture must close. These two averaged bounds are the pieces we will combine into a floor that survives such shortcuts when one majority is fed into another.",
+  "status_text": "Checked: the degree-four test for three-colouring reasons through diamonds on its own\nChecked in house: inside any solution the test accepts, two vertices forced to share a colour stay glued, and the two tips of a diamond of forced differences are forced equal, so whenever that gluing closes into four mutually different vertices the test rejects the graph. Also checked: fixing one vertex's colour leaves a smaller solution that bans that colour next door. A graph the test wrongly accepts must therefore resist all of this gluing, and that narrows the hunt for its blind spot to a thin family of critical graphs.",
   "outside_contributors_total": 1692,
-  "outside_steps_total": 152237,
+  "outside_steps_total": 152267,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 1650,
+    "og": 1680,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 152237,
+  "outside_lemmas_total": 152267,
   "author_rank": 191,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6072,
-      "points": 178011,
+      "steps": 6080,
+      "points": 178151,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4442,
-      "points": 247260,
+      "steps": 4446,
+      "points": 247300,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
