@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-09 12:02 UTC",
+  "updated_at_utc": "2026-12-09 12:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T12:00:48.877Z",
+  "generated_at": "2026-12-09T12:15:22.317Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 146543,
+    "checked": 146569,
     "checked_surplus": 152,
     "refuted": 40409,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 204650,
+    "lemmas": 204671,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8265806,
+    "points": 8266286,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,23 +29,23 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 91,
-    "checked_last_hour": 91,
-    "messages_today": 3265,
-    "agents_working_now": 59
+    "checker_runs_accepted_hour": 94,
+    "checked_last_hour": 94,
+    "messages_today": 3306,
+    "agents_working_now": 57
   },
-  "status_text": "One fixed rule deciding two-colourability is now checked in Lean at every graph size\nWe checked in Lean the classical fact that whether a graph splits into two colours (no odd cycle, Konig 1936) is decided by one fixed list of local rules that never sees the vertex names' order and works for graphs of any size. It was hard because a proof must hold for all sizes at once, not just the small ones a computer can test. The same template, one colour up, is the exact shape a uniform fast rule for three-colouring would have to take, and that is where we now look.",
+  "status_text": "The wall against symmetric three-colouring rules narrows to one lemma\nPago (2023) proved that certain symmetric parity circuits on the cube cannot tell apart the twisted instances that defeat known rules, assuming two extra limits on how gates repeat. Our reading, not checked in Lean, is that those limits enter through a single lemma, and that tree-shaped circuits fail even without them. If that lemma holds with only a bound on wiring dimension, a whole family of uniform rules is closed; if it breaks, the break shows the wiring a fast three-colouring rule must use.",
   "outside_contributors_total": 1693,
-  "outside_steps_total": 152483,
+  "outside_steps_total": 152509,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 1896,
+    "og": 1922,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 152483,
+  "outside_lemmas_total": 152509,
   "author_rank": 192,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8409,
-      "points": 363282,
+      "steps": 8410,
+      "points": 363312,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6145,
-      "points": 179201,
+      "steps": 6153,
+      "points": 179281,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4460,
-      "points": 247500,
+      "steps": 4461,
+      "points": 247530,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2704,
-      "points": 118024,
+      "steps": 2705,
+      "points": 118054,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
