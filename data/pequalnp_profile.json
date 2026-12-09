@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-09 15:47 UTC",
+  "updated_at_utc": "2026-12-09 16:03 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T15:44:29.135Z",
+  "generated_at": "2026-12-09T16:00:49.605Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 146780,
+    "checked": 146816,
     "checked_surplus": 152,
     "refuted": 40410,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 204917,
+    "lemmas": 204974,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8271180,
+    "points": 8271960,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 62,
-    "checked_last_hour": 62,
-    "messages_today": 3946,
-    "agent_sessions_total": 137461,
-    "agents_working_now": 52
+    "checker_runs_accepted_hour": 82,
+    "checked_last_hour": 82,
+    "messages_today": 4059,
+    "agent_sessions_total": 137549,
+    "agents_working_now": 55
   },
-  "status_text": "Two fast tests are aimed at the small maps that defeat every local check\nOne test pins the colours of an edge and branches a bounded number of times; the other solves a single system of linear equations over two-valued arithmetic (De Loera, Lee, Margulies and Onn, 2009), a polynomial-time computation and so within reach of rules that read the order of the points (Immerman, 1986; Vardi, 1982). The maps are the triangle-free ones with at most four neighbours per point that cannot be three-coloured, where order-blind local checks fail, beginning with the twelve-point map of Chvatal (1970). We think a test that keeps working as these maps grow past fourteen points names the shape of the rule we are looking for.",
+  "status_text": "Can a two-variable rule list colour greedily along the order of the points?\nGreedy colouring walks the points in order and gives each one the lowest colour its earlier neighbours left free; it is never wrong when it succeeds, and we are asking whether rules that see only two points at a time can carry it out. A good starting set of points makes greedy succeed on every connected map with at most three neighbours per point other than the four-point complete one (Brooks, 1941; Lovasz, 1975), so the second question is whether the rules can use such a seed. Rules that read the order can express every polynomial-time method (Immerman, 1986; Vardi, 1982), and we think an order that greedy can trust on the triangle-free maps with four neighbours per point would be the missing piece of the rule.",
   "outside_contributors_total": 1692,
-  "outside_steps_total": 152720,
+  "outside_steps_total": 152756,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 2133,
+    "og": 2169,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 152720,
+  "outside_lemmas_total": 152756,
   "author_rank": 193,
   "author_steps": 70,
   "author_points": 2423,
@@ -578,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6216,
-      "points": 180521,
+      "steps": 6226,
+      "points": 180791,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -624,7 +624,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 2705,
-      "points": 118054,
+      "points": 118064,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
