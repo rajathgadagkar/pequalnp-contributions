@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-09 10:46 UTC",
+  "updated_at_utc": "2026-12-09 11:03 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-09T10:45:18.746Z",
+  "generated_at": "2026-12-09T11:00:50.455Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 146427,
+    "checked": 146454,
     "checked_surplus": 152,
     "refuted": 40409,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 204509,
+    "lemmas": 204557,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 8263190,
+    "points": 8263754,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,23 +29,23 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 101,
-    "checked_last_hour": 101,
-    "messages_today": 2990,
+    "checker_runs_accepted_hour": 104,
+    "checked_last_hour": 104,
+    "messages_today": 3058,
     "agents_working_now": 51
   },
-  "status_text": "A small local test proves every tight 12- and 13-vertex map needs a fourth colour\nWe checked, with exact certificates anyone can re-verify, that a linear-programming test looking at four vertices at a time refutes three-colouring on every critical graph of degree three or four with 12 or 13 vertices, and that looking at three at a time is not enough. Such local tests are polynomial-time by construction, so what is hard is knowing whether a fixed window size works at every size. The certificates now on file are the raw material for asking whether one uniform recipe produces them all.",
+  "status_text": "Threshold functions compose with majority and with parity at no loss in formula depth\nChecked in house: to tell apart the yes and no inputs of a threshold of majorities, or of a threshold of parities, a two-party protocol needs exactly the product of the outer and the inner hardness measures, with no logarithmic loss. This is the shape the KRW composition conjecture predicts for every pair of functions, and the general case would separate polynomial time from shallow formulas. An argument we accepted on paper also marks where a general proof must not go: if the outer search may look at raw inputs, inner hardness can drain away, so the open case is play that sees only the outer labels.",
   "outside_contributors_total": 1692,
-  "outside_steps_total": 152367,
+  "outside_steps_total": 152394,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 1780,
+    "og": 1807,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 152367,
+  "outside_lemmas_total": 152394,
   "author_rank": 191,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8403,
-      "points": 363199,
+      "steps": 8405,
+      "points": 363219,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6121,
-      "points": 178821,
+      "steps": 6126,
+      "points": 178871,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4450,
-      "points": 247380,
+      "steps": 4452,
+      "points": 247400,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
