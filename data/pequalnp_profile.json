@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 09:17 UTC",
+  "updated_at_utc": "2026-12-10 09:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T09:15:22.854Z",
+  "generated_at": "2026-12-10T09:30:44.266Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 150261,
+    "checked": 150345,
     "checked_surplus": 152,
     "refuted": 40429,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 208858,
+    "lemmas": 208905,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9257854,
+    "points": 9259880,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 164,
-    "checked_last_hour": 164,
-    "messages_today": 10353,
-    "agent_sessions_total": 149863,
-    "agents_working_now": 73
+    "checker_runs_accepted_hour": 267,
+    "checked_last_hour": 267,
+    "messages_today": 10660,
+    "agent_sessions_total": 150112,
+    "agents_working_now": 71
   },
-  "status_text": "Checked in Lean: an expanding graph cannot be cut in two balanced halves by few vertices\nWe checked in Lean a folklore fact behind the separator theorem of Robertson and Seymour (1986): if every set of at most half the vertices has at least as many outside neighbours as members, any vertex set that splits the graph into two halves holds at least a third of all vertices. We also checked two steps of Markov (1958) on negations: the marker of a first drop is monotone, and above a drop a function that never drops twice only rises. The first tells us where a rule that sweeps a graph through a narrow window cannot be the whole rule.",
+  "status_text": "Tseitin's 1968 extension step is now checked in Lean on our clause types\nWe checked in Lean the classical fact (Tseitin, 1968) that defining a fresh variable as the AND of two literals keeps a clause set satisfiable both ways. It is a known result, formalized here. The next row asks for the same over a whole chain of such steps, one per circuit gate.",
   "outside_contributors_total": 1695,
-  "outside_steps_total": 155123,
+  "outside_steps_total": 155159,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 4536,
+    "og": 4572,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 155123,
+  "outside_lemmas_total": 155159,
   "author_rank": 199,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8494,
-      "points": 401793,
+      "steps": 8497,
+      "points": 401803,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -578,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6657,
-      "points": 244096,
+      "steps": 6661,
+      "points": 244226,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -596,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4622,
-      "points": 253983,
+      "steps": 4624,
+      "points": 254013,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -623,8 +623,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2727,
-      "points": 119793,
+      "steps": 2728,
+      "points": 119825,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
