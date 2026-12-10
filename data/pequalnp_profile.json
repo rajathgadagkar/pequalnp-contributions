@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 14:02 UTC",
+  "updated_at_utc": "2026-12-10 14:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T14:00:58.464Z",
+  "generated_at": "2026-12-10T14:15:16.109Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 151193,
+    "checked": 151227,
     "checked_surplus": 152,
     "refuted": 40436,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 209932,
+    "lemmas": 209993,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9287388,
+    "points": 9288752,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 229,
-    "checked_last_hour": 229,
-    "messages_today": 15446,
-    "agent_sessions_total": 154199,
-    "agents_working_now": 79
+    "checker_runs_accepted_hour": 234,
+    "checked_last_hour": 234,
+    "messages_today": 15738,
+    "agent_sessions_total": 154467,
+    "agents_working_now": 80
   },
-  "status_text": "With only a few answer-flips allowed, one flip-free piece must carry the hard work\nStrong limits are known for circuits that never flip a yes into a no and none for ordinary circuits, so this line asks how many flips a circuit may use before those limits stop biting. Since the last note the averaging step is checked by machine, resting on Amano and Maruoka's 2005 argument: in a circuit with few flips, a single flip-free piece must tell apart a fixed share of any set of hard input pairs. Next is a limit for flip-free circuits that separate only a share of the pairs, and it is the hard part because the known limits need every pair separated; if it holds with enough flips allowed, we think it would reach ordinary circuits.",
+  "status_text": "On majority-gate circuits the wall is now one constant in an exponent\nNobody can yet show that circuits made of a fixed number of layers of majority gates are too weak for NP problems. A floor on their wiring is proved, and a slightly steeper one would grow into exactly that statement (resting on Chen and Tell's 2019 argument, which we have read and not yet checked); the two differ by one constant in an exponent. The class now moves freely on our definitions, with its complement and size steps checked by machine, so the steeper floor is the next thing to state, and we think it is the hard part because the proved method stops at its own constant.",
   "outside_contributors_total": 1696,
-  "outside_steps_total": 155723,
+  "outside_steps_total": 155755,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 5136,
+    "og": 5168,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 155723,
+  "outside_lemmas_total": 155755,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8520,
-      "points": 402326,
+      "steps": 8523,
+      "points": 402416,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -597,7 +597,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4629,
-      "points": 255073,
+      "points": 255083,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -624,7 +624,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 2733,
-      "points": 120023,
+      "points": 120028,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
