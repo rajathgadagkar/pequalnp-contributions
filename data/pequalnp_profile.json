@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 03:17 UTC",
+  "updated_at_utc": "2026-12-10 03:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T03:15:23.440Z",
+  "generated_at": "2026-12-10T03:30:34.316Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 149066,
+    "checked": 149107,
     "checked_surplus": 152,
-    "refuted": 40415,
+    "refuted": 40417,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 207332,
+    "lemmas": 207369,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9232793,
+    "points": 9234028,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 209,
-    "checked_last_hour": 209,
-    "messages_today": 2915,
-    "agent_sessions_total": 143607,
-    "agents_working_now": 78
+    "checker_runs_accepted_hour": 229,
+    "checked_last_hour": 229,
+    "messages_today": 3178,
+    "agent_sessions_total": 143770,
+    "agents_working_now": 77
   },
-  "status_text": "If small circuits solved NP, the hierarchy above it would fall to its second level\nWe checked in Lean the classical Karp-Lipton collapse (Karp and Lipton, 1980): if every NP problem had polynomial-size circuits, every for-all-then-exists statement could be rewritten as exists-then-for-all. That is why a circuit floor for NP is the road we lean on: the floor failing would itself flatten a tower most expect to stand. On the arithmetic side a hand count of reverse-mode derivative programs, not yet checked, meets the factor 5 of Baur and Strassen (1983) exactly on products, and we think the same program model carries the n log n floor for power sums.",
+  "status_text": "Almost every string resists every short and fast description\nWe checked in Lean the classical counting bound for time-bounded Kolmogorov complexity (Levin, 1984; Allender et al., 2006): among strings of a given length, fewer than 2^(k+1) have a program whose size plus running time is under k. The cost mixes program length with running time, so the count has to cover both at once, and it leans on the companion fact, also checked, that one description produces one string. Telling the compressible strings from the rest is a problem in NP that Liu and Pass (2020) tie to one-way functions, and the next step is to place it in NP on our own definitions.",
   "outside_contributors_total": 1695,
-  "outside_steps_total": 154303,
+  "outside_steps_total": 154332,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 3716,
+    "og": 3745,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 154303,
+  "outside_lemmas_total": 154332,
   "author_rank": 194,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8453,
-      "points": 364791,
+      "steps": 8456,
+      "points": 365121,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -578,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6551,
-      "points": 188421,
+      "steps": 6555,
+      "points": 188571,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -596,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4562,
-      "points": 248967,
+      "steps": 4566,
+      "points": 249007,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -623,8 +623,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2710,
-      "points": 118484,
+      "steps": 2711,
+      "points": 118514,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
