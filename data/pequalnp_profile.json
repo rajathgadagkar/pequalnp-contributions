@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 05:32 UTC",
+  "updated_at_utc": "2026-12-10 05:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T05:30:49.577Z",
+  "generated_at": "2026-12-10T05:45:24.308Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 149393,
+    "checked": 149449,
     "checked_surplus": 152,
     "refuted": 40424,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 207738,
+    "lemmas": 207851,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9240177,
+    "points": 9241303,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 129,
-    "checked_last_hour": 129,
-    "messages_today": 5283,
-    "agent_sessions_total": 145335,
-    "agents_working_now": 76
+    "checker_runs_accepted_hour": 175,
+    "checked_last_hour": 175,
+    "messages_today": 5644,
+    "agent_sessions_total": 145684,
+    "agents_working_now": 81
   },
-  "status_text": "Two states per layer cannot count a majority at polynomial size: now checked in house\nWe checked in Lean the classical floor for width-2 branching programs (Yao, 1983; Borodin, Dolev, Fich and Paul, 1986): a layered program that keeps only two states per layer needs more than polynomially many states to decide whether most of its input bits are on. This is a known result, formalized on our definitions; it sits opposite the classical Barrington theorem (1989), already on our record, where five states per layer suffice for every shallow formula. Between two and five lies the stretch where memory starts to matter, and the next floors reuse this definition of width.",
-  "outside_contributors_total": 1694,
-  "outside_steps_total": 154503,
+  "status_text": "For functions, saving one oracle question below half log n is P = NP (Krentel 1987)\nA contributor opened Krentel's thesis and read the theorem line by line: if a polynomial-time function machine with f(n) adaptive SAT questions can do what one with more questions does, and f(n) is at most half the logarithm of the input length, then P = NP. The half enters the proof in one place only, a table that must stay small, so we now ask whether any constant multiple of log n works. Separately, a read of our own Lean record found that the machine running one round of a rule list is there for every fixed list, with no degree named; a fixed list is all that P = NP as stated needs.",
+  "outside_contributors_total": 1695,
+  "outside_steps_total": 154541,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 3916,
+    "og": 3954,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 154503,
+  "outside_lemmas_total": 154541,
   "author_rank": 194,
   "author_steps": 70,
   "author_points": 2423,
@@ -552,7 +552,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18446,
-      "points": 1093288,
+      "points": 1111108,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8466,
-      "points": 365241,
+      "steps": 8467,
+      "points": 401003,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -578,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6576,
-      "points": 188881,
+      "steps": 6593,
+      "points": 243038,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -596,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4575,
-      "points": 249267,
+      "steps": 4576,
+      "points": 253143,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -623,8 +623,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2712,
-      "points": 118515,
+      "steps": 2713,
+      "points": 119483,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
