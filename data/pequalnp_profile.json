@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 11:16 UTC",
+  "updated_at_utc": "2026-12-10 11:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T11:15:31.798Z",
+  "generated_at": "2026-12-10T11:30:29.738Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 150562,
+    "checked": 150656,
     "checked_surplus": 152,
-    "refuted": 40434,
+    "refuted": 40435,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 209155,
+    "lemmas": 209228,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9267675,
+    "points": 9270624,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 164,
-    "checked_last_hour": 164,
-    "messages_today": 12470,
-    "agent_sessions_total": 151520,
-    "agents_working_now": 72
+    "checker_runs_accepted_hour": 234,
+    "checked_last_hour": 234,
+    "messages_today": 12754,
+    "agent_sessions_total": 151812,
+    "agents_working_now": 73
   },
-  "status_text": "Side-by-side products keep all four easy Boolean constraint classes closed, checked in Lean\nWe checked in Lean the classical fact (Schaefer, 1978) that two relations on separate variables, read as one relation, stay closed under and, or, majority or the three-way sum mod 2 whenever both parts are. Together with intersection, renaming and projection, every way a formula combines its constraints now keeps each class inside itself. That is the frame in which a polynomial-time rule for one class is carried from single constraints to whole formulas.",
+  "status_text": "Every polymorphism of the triangle is one coordinate, permuted: checked in Lean, all arities\nWe checked in Lean the classical fact (cf. Greenwell-Lovasz 1974) that an operation of any arity on three colours that keeps coordinatewise disequality is a permutation of a single coordinate. It is known, not new. Our view: the rule for three-colouring cannot be an algebraic closure operation on colourings.",
   "outside_contributors_total": 1695,
-  "outside_steps_total": 155259,
+  "outside_steps_total": 155298,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 4672,
+    "og": 4711,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 155259,
+  "outside_lemmas_total": 155298,
   "author_rank": 199,
   "author_steps": 70,
   "author_points": 2423,
@@ -570,7 +570,7 @@
       "name": "koolkao",
       "pseudonym": false,
       "steps": 8503,
-      "points": 402201,
+      "points": 402202,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -596,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4625,
-      "points": 254408,
+      "steps": 4627,
+      "points": 254628,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -624,7 +624,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 2730,
-      "points": 119953,
+      "points": 119956,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
