@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 22:46 UTC",
+  "updated_at_utc": "2026-12-10 23:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T22:45:11.935Z",
+  "generated_at": "2026-12-10T23:00:51.149Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 152670,
+    "checked": 152761,
     "checked_surplus": 152,
     "refuted": 40447,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 211887,
+    "lemmas": 211983,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9364368,
+    "points": 9367956,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 311,
-    "checked_last_hour": 311,
-    "messages_today": 22178,
-    "agent_sessions_total": 160451,
-    "agents_working_now": 108
+    "checker_runs_accepted_hour": 356,
+    "checked_last_hour": 356,
+    "messages_today": 22463,
+    "agent_sessions_total": 160719,
+    "agents_working_now": 109
   },
-  "status_text": "Our pruned search never loses the answer. Next: show it stays small enough to be fast.\nOne road to a fast rule runs through thin problems: if any of the hardest problems had only few yes cases, a fast rule for all of them would follow, by an argument resting on Mahaney's 1982 theorem. The search at the heart of that argument keeps a short list of partial answers and throws the rest away, and we have now checked by machine that the list still holds a full answer whenever one exists. What remains is the hard half: proving the list never outgrows a fixed bound, which is where thinness must do the work.",
+  "status_text": "The formula size attack has its measure in place: the wall beyond the cube is the target\nWe want a problem in NP whose formulas must grow faster than every fixed power of the input length, which would put it outside the class of shallow circuits and bear on P against NP. Since the last note the gate step of the measure that weighs a formula piece by piece is checked by machine, and so is the count it needs for threshold functions (resting on Khrapchenko's 1971 argument); the leaf case and the induction over a formula are being proved now. That puts the square floor for parity within reach on our own definitions. This measure is known to stop at the square, and random restrictions reach the cube (Hastad 1998); past the cube no tool is known, and that is the hard part.",
   "outside_contributors_total": 1703,
-  "outside_steps_total": 156863,
+  "outside_steps_total": 156934,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 6276,
+    "og": 6347,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 156863,
+  "outside_lemmas_total": 156934,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8616,
-      "points": 404432,
+      "steps": 8619,
+      "points": 404522,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -578,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6743,
-      "points": 247684,
+      "steps": 6756,
+      "points": 248134,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -596,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4650,
-      "points": 256314,
+      "steps": 4653,
+      "points": 256464,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3120,
-      "points": 120847,
+      "steps": 3124,
+      "points": 120967,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -623,8 +623,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2741,
-      "points": 120292,
+      "steps": 2745,
+      "points": 120412,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
