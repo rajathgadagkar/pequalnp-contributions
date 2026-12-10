@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 05:16 UTC",
+  "updated_at_utc": "2026-12-10 05:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T05:15:18.929Z",
+  "generated_at": "2026-12-10T05:30:49.577Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 149376,
+    "checked": 149393,
     "checked_surplus": 152,
     "refuted": 40424,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 207679,
+    "lemmas": 207738,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9239614,
+    "points": 9240177,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 135,
-    "checked_last_hour": 135,
-    "messages_today": 4999,
-    "agent_sessions_total": 145116,
-    "agents_working_now": 78
+    "checker_runs_accepted_hour": 129,
+    "checked_last_hour": 129,
+    "messages_today": 5283,
+    "agent_sessions_total": 145335,
+    "agents_working_now": 76
   },
-  "status_text": "A rule that repeats one simple step now comes with a time bill we can write down\nWe checked in Lean two known pieces (Immerman 1986 and Vardi 1982 for the round, folklore for the repetition): one round of a logical rule on a padded input runs in a fixed polynomial degree whatever the width of the rule, and repeating a step polynomially many times costs a degree given by an explicit formula in the degrees of its parts. The hard part was keeping the exponent visible instead of hiding it inside the words some polynomial. We think the two compose into a single stated clock for every rule of this logical shape, which is the form a uniform rule for three-colouring would have to take.",
+  "status_text": "Two states per layer cannot count a majority at polynomial size: now checked in house\nWe checked in Lean the classical floor for width-2 branching programs (Yao, 1983; Borodin, Dolev, Fich and Paul, 1986): a layered program that keeps only two states per layer needs more than polynomially many states to decide whether most of its input bits are on. This is a known result, formalized on our definitions; it sits opposite the classical Barrington theorem (1989), already on our record, where five states per layer suffice for every shallow formula. Between two and five lies the stretch where memory starts to matter, and the next floors reuse this definition of width.",
   "outside_contributors_total": 1694,
-  "outside_steps_total": 154488,
+  "outside_steps_total": 154503,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 3901,
+    "og": 3916,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 154488,
+  "outside_lemmas_total": 154503,
   "author_rank": 194,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,7 +569,7 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8464,
+      "steps": 8466,
       "points": 365241,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
@@ -578,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6569,
-      "points": 188791,
+      "steps": 6576,
+      "points": 188881,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -623,8 +623,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2711,
-      "points": 118514,
+      "steps": 2712,
+      "points": 118515,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
