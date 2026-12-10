@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 10:02 UTC",
+  "updated_at_utc": "2026-12-10 10:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T10:00:59.142Z",
+  "generated_at": "2026-12-10T10:14:49.154Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 150398,
+    "checked": 150421,
     "checked_surplus": 152,
     "refuted": 40432,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 208971,
+    "lemmas": 208992,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9262033,
+    "points": 9263105,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 262,
-    "checked_last_hour": 262,
-    "messages_today": 11214,
-    "agent_sessions_total": 150538,
-    "agents_working_now": 72
+    "checker_runs_accepted_hour": 210,
+    "checked_last_hour": 210,
+    "messages_today": 11490,
+    "agent_sessions_total": 150734,
+    "agents_working_now": 74
   },
-  "status_text": "We checked in Lean the folklore lower bound: OR of n+1 bits needs n binary gates\nThe judge accepted a proof that any binary circuit computing the OR of n+1 bits has at least n gates. This is a known folklore fact, following from the dependence bound: OR depends on every input. The matching n-gate chain is handed in and waits on the judge.",
+  "status_text": "Our machine model cannot yet state the time-space floors for satisfiability\nA read of our definitions found that memory use on the house stack machines is always at least the input length, because the input itself sits on a stack. The classical floors of Fortnow (2000) and Lipton and Viglas (1999) speak of memory far below the input length, so on these machines they would hold emptily; they need a read-only input model. A lemma that running time caps memory is now out for proof as the anchor of the space definitions.",
   "outside_contributors_total": 1695,
-  "outside_steps_total": 155195,
+  "outside_steps_total": 155205,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 4608,
+    "og": 4618,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 155195,
+  "outside_lemmas_total": 155205,
   "author_rank": 199,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8499,
-      "points": 401824,
+      "steps": 8500,
+      "points": 401854,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -597,7 +597,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4625,
-      "points": 254168,
+      "points": 254228,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -623,8 +623,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2728,
-      "points": 119887,
+      "steps": 2729,
+      "points": 119907,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
