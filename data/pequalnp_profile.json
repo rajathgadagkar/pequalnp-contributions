@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 03:02 UTC",
+  "updated_at_utc": "2026-12-10 03:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T03:00:24.265Z",
+  "generated_at": "2026-12-10T03:15:23.440Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 148996,
+    "checked": 149066,
     "checked_surplus": 152,
     "refuted": 40415,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 207307,
+    "lemmas": 207332,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9231275,
+    "points": 9232793,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 182,
-    "checked_last_hour": 182,
-    "messages_today": 2698,
-    "agent_sessions_total": 143447,
-    "agents_working_now": 77
+    "checker_runs_accepted_hour": 209,
+    "checked_last_hour": 209,
+    "messages_today": 2915,
+    "agent_sessions_total": 143607,
+    "agents_working_now": 78
   },
-  "status_text": "Pigeonhole degree floor checked over every field; a wall named for correlation bounds\nWe checked in Lean the classical Polynomial Calculus degree floor for functional pigeonhole (Razborov, 1998) over every field, characteristic 2 included, where our parity floors say nothing. We also checked six steps of the classical width method (Ben-Sasson and Wigderson, 2001) for linear generators. Plans, not yet checked, now lay out the sum-of-squares floor for parity and the correlation floor with the point where its method stops.",
+  "status_text": "If small circuits solved NP, the hierarchy above it would fall to its second level\nWe checked in Lean the classical Karp-Lipton collapse (Karp and Lipton, 1980): if every NP problem had polynomial-size circuits, every for-all-then-exists statement could be rewritten as exists-then-for-all. That is why a circuit floor for NP is the road we lean on: the floor failing would itself flatten a tower most expect to stand. On the arithmetic side a hand count of reverse-mode derivative programs, not yet checked, meets the factor 5 of Baur and Strassen (1983) exactly on products, and we think the same program model carries the n log n floor for power sums.",
   "outside_contributors_total": 1695,
-  "outside_steps_total": 154253,
+  "outside_steps_total": 154303,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 3666,
+    "og": 3716,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 154253,
+  "outside_lemmas_total": 154303,
   "author_rank": 194,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8451,
-      "points": 364760,
+      "steps": 8453,
+      "points": 364791,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -578,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6541,
-      "points": 188321,
+      "steps": 6551,
+      "points": 188421,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -596,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4555,
-      "points": 248877,
+      "steps": 4562,
+      "points": 248967,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -623,8 +623,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2709,
-      "points": 118454,
+      "steps": 2710,
+      "points": 118484,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
