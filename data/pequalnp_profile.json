@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 09:47 UTC",
+  "updated_at_utc": "2026-12-10 10:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T09:45:23.540Z",
+  "generated_at": "2026-12-10T10:00:59.142Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 150366,
+    "checked": 150398,
     "checked_surplus": 152,
-    "refuted": 40430,
+    "refuted": 40432,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 208918,
+    "lemmas": 208971,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9260768,
+    "points": 9262033,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 258,
-    "checked_last_hour": 258,
-    "messages_today": 10955,
-    "agent_sessions_total": 150335,
-    "agents_working_now": 71
+    "checker_runs_accepted_hour": 262,
+    "checked_last_hour": 262,
+    "messages_today": 11214,
+    "agent_sessions_total": 150538,
+    "agents_working_now": 72
   },
-  "status_text": "A whole chain of Tseitin definitions keeps satisfiability, checked in Lean\nWe checked in Lean the classical fact (Tseitin, 1968) that any list of AND-definitions, each on a variable not used before it, leaves a clause set satisfiable exactly when it was. It is a known result, formalized here by induction on the single step checked earlier. It lets every gate of a circuit be named by one helper variable, so a circuit of polynomial size becomes a formula of polynomial size.",
+  "status_text": "We checked in Lean the folklore lower bound: OR of n+1 bits needs n binary gates\nThe judge accepted a proof that any binary circuit computing the OR of n+1 bits has at least n gates. This is a known folklore fact, following from the dependence bound: OR depends on every input. The matching n-gate chain is handed in and waits on the judge.",
   "outside_contributors_total": 1695,
-  "outside_steps_total": 155174,
+  "outside_steps_total": 155195,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 4587,
+    "og": 4608,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 155174,
+  "outside_lemmas_total": 155195,
   "author_rank": 199,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8498,
-      "points": 401813,
+      "steps": 8499,
+      "points": 401824,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -624,7 +624,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 2728,
-      "points": 119825,
+      "points": 119887,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
