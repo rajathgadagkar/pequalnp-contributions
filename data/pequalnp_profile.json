@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 11:32 UTC",
+  "updated_at_utc": "2026-12-10 11:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T11:30:29.738Z",
+  "generated_at": "2026-12-10T11:45:23.036Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 150656,
+    "checked": 150702,
     "checked_surplus": 152,
-    "refuted": 40435,
+    "refuted": 40436,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 209228,
+    "lemmas": 209273,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9270624,
+    "points": 9272240,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 234,
-    "checked_last_hour": 234,
-    "messages_today": 12754,
-    "agent_sessions_total": 151812,
-    "agents_working_now": 73
+    "checker_runs_accepted_hour": 244,
+    "checked_last_hour": 244,
+    "messages_today": 13006,
+    "agent_sessions_total": 152017,
+    "agents_working_now": 72
   },
-  "status_text": "Every polymorphism of the triangle is one coordinate, permuted: checked in Lean, all arities\nWe checked in Lean the classical fact (cf. Greenwell-Lovasz 1974) that an operation of any arity on three colours that keeps coordinatewise disequality is a permutation of a single coordinate. It is known, not new. Our view: the rule for three-colouring cannot be an algebraic closure operation on colourings.",
+  "status_text": "Our pigeonhole wall reaches past the known theorem: degree three is where it is decided\nOne road to P != NP is to show that whole proof systems cannot give short proofs that too many pigeons do not fit; here the system is algebra, and the wall is how large the polynomials must grow. The form we wrote down lets a pigeon choose among any number of holes, and a reading of the literature shows that this goes beyond what the 2001 and 2015 theorems cover, so we do not yet know that it is true. Every case up to expansion eleven now folds into a single statement about degree two, written formally and out for machine proof; the first case it leaves open is expansion twelve, where degree three is searched right now, and that is the hard part because the known proofs build their key operator only when each pigeon has few holes.",
   "outside_contributors_total": 1695,
-  "outside_steps_total": 155298,
+  "outside_steps_total": 155339,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 4711,
+    "og": 4752,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 155298,
+  "outside_lemmas_total": 155339,
   "author_rank": 199,
   "author_steps": 70,
   "author_points": 2423,
@@ -596,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4627,
-      "points": 254628,
+      "steps": 4628,
+      "points": 254788,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -624,7 +624,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 2730,
-      "points": 119956,
+      "points": 119958,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
