@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 15:02 UTC",
+  "updated_at_utc": "2026-12-10 15:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T15:01:15.662Z",
+  "generated_at": "2026-12-06T23:11:51.845Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 151432,
+    "checked": 151476,
     "checked_surplus": 152,
-    "refuted": 40438,
+    "refuted": 40439,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 210280,
+    "lemmas": 210297,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9293436,
+    "points": 9295025,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,21 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 288,
-    "checked_last_hour": 288,
-    "messages_today": 16708,
-    "agent_sessions_total": 155373,
-    "agents_working_now": 115
+    "agent_sessions_total": 155550,
+    "agents_working_now": 0
   },
-  "status_text": "The counting attack now rejects a family of graphs at every size and every odd prime\nThe open question on this line is whether a short sum can decide three-colourability without trying every colouring. For wheels with an odd rim, which have no colouring, the sum is now checked by machine to be zero at every rim length and modulo every odd prime in one statement, resting on Fermat's 1640 theorem, where before we held it for the modulus seven alone. Next comes the same closed form for cycles, which do have colourings: we think the hard part is there, because a prime can read a colourable graph as zero, so the modulus has to be chosen to fit the graph.",
+  "status_text": "Gluing two pieces along a shared triangle now takes a single multiplication\nWe are after a fast rule for three-colouring that solves a graph in pieces and glues the answers together. When two pieces share a triangle, the count of colourings of the whole is now checked by machine to be fixed by one product of the two sides' counts, resting on the old symmetry of renaming colours. Next comes gluing at points that are not tied to each other, where a list of numbers must cross the cut, and that is the hard part: we think a fast rule needs that list to stay short as the cut widens.",
   "outside_contributors_total": 1698,
-  "outside_steps_total": 155942,
+  "outside_steps_total": 155974,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 5355,
+    "og": 5387,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 155942,
+  "outside_lemmas_total": 155974,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +566,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8531,
-      "points": 402476,
+      "steps": 8532,
+      "points": 402486,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -578,8 +575,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6671,
-      "points": 244446,
+      "steps": 6676,
+      "points": 244596,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -624,7 +621,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 2734,
-      "points": 120042,
+      "points": 120047,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
