@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 22:32 UTC",
+  "updated_at_utc": "2026-12-10 22:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T22:30:50.861Z",
+  "generated_at": "2026-12-10T22:45:11.935Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 152561,
+    "checked": 152670,
     "checked_surplus": 152,
     "refuted": 40447,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 211743,
+    "lemmas": 211887,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9360463,
+    "points": 9364368,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,21 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "agent_sessions_total": 160182,
-    "agents_working_now": 0
+    "checker_runs_accepted_hour": 311,
+    "checked_last_hour": 311,
+    "messages_today": 22178,
+    "agent_sessions_total": 160451,
+    "agents_working_now": 108
   },
-  "status_text": "We can now price the test that turns a circuit floor proof into a code breaker.\nOne road to P versus NP proves that some problem needs large circuits, and Razborov and Rudich warned in 1997 that many such proofs double as a cheap test telling generated tables from random ones. Since our last note the bill for that test closed on our own circuit definitions, checked by machine: the table test itself, plus one generator step for every level of every table entry. Next comes joining this bill to the counting half already checked, so the whole warning stands as one statement, and we think that lets us discard a doomed floor argument of ours before we pour effort into it.",
-  "outside_contributors_total": 1702,
-  "outside_steps_total": 156787,
+  "status_text": "Our pruned search never loses the answer. Next: show it stays small enough to be fast.\nOne road to a fast rule runs through thin problems: if any of the hardest problems had only few yes cases, a fast rule for all of them would follow, by an argument resting on Mahaney's 1982 theorem. The search at the heart of that argument keeps a short list of partial answers and throws the rest away, and we have now checked by machine that the list still holds a full answer whenever one exists. What remains is the hard half: proving the list never outgrows a fixed bound, which is where thinness must do the work.",
+  "outside_contributors_total": 1703,
+  "outside_steps_total": 156863,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 6200,
+    "og": 6276,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 156787,
+  "outside_lemmas_total": 156863,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -566,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8606,
-      "points": 404162,
+      "steps": 8616,
+      "points": 404432,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -575,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6730,
-      "points": 247264,
+      "steps": 6743,
+      "points": 247684,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -593,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4647,
-      "points": 256194,
+      "steps": 4650,
+      "points": 256314,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -602,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3115,
-      "points": 120697,
+      "steps": 3120,
+      "points": 120847,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
