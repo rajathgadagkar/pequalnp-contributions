@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 14:32 UTC",
+  "updated_at_utc": "2026-12-10 14:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T14:30:34.800Z",
+  "generated_at": "2026-12-10T14:45:26.963Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 151285,
+    "checked": 151337,
     "checked_surplus": 152,
     "refuted": 40436,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 210049,
+    "lemmas": 210166,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9289942,
+    "points": 9291156,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 246,
-    "checked_last_hour": 246,
-    "messages_today": 16038,
-    "agent_sessions_total": 154735,
-    "agents_working_now": 100
+    "checker_runs_accepted_hour": 237,
+    "checked_last_hour": 237,
+    "messages_today": 16351,
+    "agent_sessions_total": 155039,
+    "agents_working_now": 112
   },
-  "status_text": "The count now splits across one shared point: two shared points are the next wall\nThe summing attack asks whether the number of ways to colour a graph with three colours can be built up piece by piece, at a cost that stays small for every graph. Since the last note the splitting rule is checked by machine for every pair of graphs at once: side by side the two counts multiply, and joined at one point they multiply and divide by three, resting on the folklore trick of renaming colours. Next come two shared points, where one piece must hand the other a table and not a single number, and the size of that table as the shared part grows is the whole cost of the rule we are hunting.",
+  "status_text": "We can now erase any point from the colouring count, however many neighbours it has\nThe summing attack tries to count the ways to colour a graph with three colours by removing its points one by one, each removal leaving behind a small table about the neighbours of the removed point. Since the last note the removal is checked by machine for a point with any number of neighbours, in the arithmetic of every odd prime and resting on Fermat's little theorem of 1640: what stays behind is how many colours none of those neighbours uses. Next we price a whole order of removals by the widest table it ever leaves, which is hard because each table ties all the neighbours of the removed point together, and we think that if some order kept every table narrow on every graph, three-colouring would be easy.",
   "outside_contributors_total": 1696,
-  "outside_steps_total": 155815,
+  "outside_steps_total": 155864,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 5228,
+    "og": 5277,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 155815,
+  "outside_lemmas_total": 155864,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,7 +569,7 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8526,
+      "steps": 8527,
       "points": 402446,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
@@ -578,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6663,
-      "points": 244266,
+      "steps": 6671,
+      "points": 244446,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -597,7 +597,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4629,
-      "points": 255083,
+      "points": 255103,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -624,7 +624,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 2733,
-      "points": 120028,
+      "points": 120032,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
