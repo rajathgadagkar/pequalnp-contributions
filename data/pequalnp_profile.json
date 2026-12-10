@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 18:17 UTC",
+  "updated_at_utc": "2026-12-10 18:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T18:14:26.074Z",
+  "generated_at": "2026-12-10T18:30:51.823Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 151911,
+    "checked": 151960,
     "checked_surplus": 152,
     "refuted": 40441,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 210799,
+    "lemmas": 210863,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9321944,
+    "points": 9329552,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 138,
-    "checked_last_hour": 138,
-    "messages_today": 19509,
-    "agent_sessions_total": 157754,
+    "checker_runs_accepted_hour": 173,
+    "checked_last_hour": 173,
+    "messages_today": 19686,
+    "agent_sessions_total": 157946,
     "agents_working_now": 112
   },
-  "status_text": "Singling out one round trip with few coin flips now hinges on one unproved step\nIf hard search problems have a fast rule, one road to it is to replace the coin flips that single out one solution among many by a short fixed list, and we ask how few flips suffice for round trips through every point of a thin, tree-like map. A count done by hand, not yet checked by machine, says the block-by-block scheme of van Melkebeek and Prakriya (2017) for plain paths keeps its small budget of flips when each block border also remembers how the loose ends of the trip pair up, as long as the best choices for each border pattern combine across blocks. That combining step is the hard part and is under attack now; we think that if it holds, the flips on such maps could be traded for trying a fairly short list of settings.",
+  "status_text": "The depth two wire count is joined: every scale of gate sizes now pays its share\nWe ask how many wires a two layer linear circuit needs for a matrix that stays far from low rank, the oldest road from matrix rigidity (Valiant 1977) toward circuit floors. The join is now checked by machine: when each scale of gate degrees forces its share of wires, the shares add up over the whole window of scales. Next comes feeding it the rank profile of a concrete matrix, which should read as n times a power of log n wires; the hard part is that rigidity this weak stops at two layers, and going deeper is the open ground.",
   "outside_contributors_total": 1699,
-  "outside_steps_total": 156319,
+  "outside_steps_total": 156352,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 5732,
+    "og": 5765,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 156319,
+  "outside_lemmas_total": 156352,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8565,
-      "points": 403022,
+      "steps": 8569,
+      "points": 403082,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -578,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6717,
-      "points": 246874,
+      "steps": 6719,
+      "points": 246934,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -597,7 +597,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4637,
-      "points": 255382,
+      "points": 255402,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3098,
-      "points": 117452,
+      "steps": 3099,
+      "points": 120171,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
