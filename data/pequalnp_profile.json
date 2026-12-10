@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 07:02 UTC",
+  "updated_at_utc": "2026-12-10 07:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T07:00:58.128Z",
+  "generated_at": "2026-12-10T07:15:30.118Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 149797,
+    "checked": 149899,
     "checked_surplus": 152,
-    "refuted": 40426,
+    "refuted": 40427,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 208419,
+    "lemmas": 208542,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9247339,
+    "points": 9248933,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,25 +29,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 317,
-    "checked_last_hour": 317,
-    "messages_today": 7588,
-    "agent_sessions_total": 147448,
-    "agents_working_now": 78
+    "checker_runs_accepted_hour": 358,
+    "checked_last_hour": 358,
+    "messages_today": 8024,
+    "agent_sessions_total": 147818,
+    "agents_working_now": 77
   },
-  "status_text": "Checked in Lean: degree-2 polynomials barely track a simple degree-3 function\nTake three blocks of n bits and add up, mod 2, the products of matching triples. We checked in Lean that every polynomial of degree at most 2 agrees with this function on at most (8^n + 6^n)/2 of the 8^n inputs, so its advantage over a coin flip shrinks like (3/4)^n, and the zero polynomial reaches that count exactly; the method is classical (Viola and Wigderson, 2007), though we did not find this exact count in print. Floors of this kind are what the known lower bounds for shallow circuits with parity gates rest on (Razborov, 1987; Smolensky, 1987), and every known method stops once the degree reaches about log n.",
+  "status_text": "All three steps of the bag table for 3-colouring are now checked in Lean\nWe checked in Lean the introduce and forget steps of the classical dynamic programme for 3-colouring over a tree decomposition (Arnborg and Proskurowski, 1989); the join step was checked earlier. We also checked that a chain of Hajos joins of K4 (Hajos, 1961) has a path of bags of at most 5 vertices. The tie of the table to a decomposition and its cost count are not yet checked.",
   "outside_contributors_total": 1695,
-  "outside_steps_total": 154830,
+  "outside_steps_total": 154926,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 4243,
+    "og": 4339,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 154830,
-  "author_rank": 195,
+  "outside_lemmas_total": 154926,
+  "author_rank": 196,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8478,
-      "points": 401113,
+      "steps": 8484,
+      "points": 401193,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -596,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4604,
-      "points": 253593,
+      "steps": 4612,
+      "points": 253673,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -623,8 +623,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2714,
-      "points": 119495,
+      "steps": 2719,
+      "points": 119547,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
