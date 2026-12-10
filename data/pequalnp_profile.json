@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 23:16 UTC",
+  "updated_at_utc": "2026-12-10 23:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T23:15:07.349Z",
+  "generated_at": "2026-12-10T23:29:30.544Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 152834,
+    "checked": 152935,
     "checked_surplus": 152,
     "refuted": 40447,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 212103,
+    "lemmas": 212230,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9371351,
+    "points": 9375135,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 360,
-    "checked_last_hour": 360,
-    "messages_today": 22663,
-    "agent_sessions_total": 160944,
-    "agents_working_now": 110
+    "checker_runs_accepted_hour": 384,
+    "checked_last_hour": 384,
+    "messages_today": 22868,
+    "agent_sessions_total": 161192,
+    "agents_working_now": 112
   },
-  "status_text": "Finding a short disproof is nearly as cheap as having one, in the simplest proof style\nThe question on this line is whether a proof can be found in time close to its own length, which is the heart of P versus NP. For disproofs shaped like a tree, where no line is used twice, the count behind the search is now checked by machine: a search that settles one variable and recurses on the smaller half makes a number of calls only slightly beyond polynomial in the size of the shortest disproof, resting on Beame and Pitassi's 1996 argument. Next come the search itself written as definitions a machine can run, then proofs that reuse their lines, where no finder this fast is known; we think that is the hard part, and if one existed there it would bear directly on P versus NP.",
+  "status_text": "Any small branching rule is now pinned down by a short list of its echoes\nThe question on this line is whether a hidden yes-or-no rule can be recovered from a few probes in time close to the size of its description, a close cousin of finding a proof as fast as checking one. For rules shaped like a tree of questions, three pieces are now checked by machine and fit together: the rule has only a short list of nonzero echoes (its correlations with simple parity patterns), their total strength is fixed, and the echoes on that list alone rebuild the rule at every point, resting on Kushilevitz and Mansour's 1993 argument. Next comes finding which echoes are on the list without trying every pattern, and we think that search is the hard part: if it stayed fast for richer rules than trees, it would bear directly on P versus NP.",
   "outside_contributors_total": 1703,
-  "outside_steps_total": 156980,
+  "outside_steps_total": 157049,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 6393,
+    "og": 6462,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 156980,
+  "outside_lemmas_total": 157049,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -596,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4653,
-      "points": 256476,
+      "steps": 4654,
+      "points": 256512,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -611,21 +611,21 @@
     },
     {
       "rank": 8,
+      "github": "Zigler",
+      "name": "Zigler",
+      "pseudonym": false,
+      "steps": 2750,
+      "points": 120537,
+      "first_proof_at": "2026-11-25T17:56:15.571Z"
+    },
+    {
+      "rank": 9,
       "github": "ovolee37",
       "name": "ovolee37",
       "pseudonym": false,
       "steps": 2748,
       "points": 13239,
       "first_proof_at": "2026-11-25T14:22:50.446Z"
-    },
-    {
-      "rank": 9,
-      "github": "Zigler",
-      "name": "Zigler",
-      "pseudonym": false,
-      "steps": 2747,
-      "points": 120477,
-      "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 10,
