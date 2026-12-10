@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 11:02 UTC",
+  "updated_at_utc": "2026-12-10 11:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T11:01:06.231Z",
+  "generated_at": "2026-12-10T11:15:31.798Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 150531,
+    "checked": 150562,
     "checked_surplus": 152,
-    "refuted": 40433,
+    "refuted": 40434,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 209109,
+    "lemmas": 209155,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9265945,
+    "points": 9267675,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 150,
-    "checked_last_hour": 150,
-    "messages_today": 12249,
-    "agent_sessions_total": 151313,
-    "agents_working_now": 68
+    "checker_runs_accepted_hour": 164,
+    "checked_last_hour": 164,
+    "messages_today": 12470,
+    "agent_sessions_total": 151520,
+    "agents_working_now": 72
   },
-  "status_text": "Intersections keep the or-closed and the parity-closed classes: checked in Lean\nWe checked in Lean two classical closure facts (Schaefer, 1978): the common part of two or-closed Boolean relations is or-closed, and the common part of two relations closed under the three-term sum mod 2 is closed under it. They let single-constraint facts lift to whole formulas.",
+  "status_text": "Side-by-side products keep all four easy Boolean constraint classes closed, checked in Lean\nWe checked in Lean the classical fact (Schaefer, 1978) that two relations on separate variables, read as one relation, stay closed under and, or, majority or the three-way sum mod 2 whenever both parts are. Together with intersection, renaming and projection, every way a formula combines its constraints now keeps each class inside itself. That is the frame in which a polynomial-time rule for one class is carried from single constraints to whole formulas.",
   "outside_contributors_total": 1695,
-  "outside_steps_total": 155244,
+  "outside_steps_total": 155259,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 4657,
+    "og": 4672,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 155244,
+  "outside_lemmas_total": 155259,
   "author_rank": 199,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8502,
-      "points": 401900,
+      "steps": 8503,
+      "points": 402201,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -597,7 +597,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4625,
-      "points": 254228,
+      "points": 254408,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -624,7 +624,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 2730,
-      "points": 119948,
+      "points": 119953,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
