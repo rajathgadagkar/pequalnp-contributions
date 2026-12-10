@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 18:47 UTC",
+  "updated_at_utc": "2026-12-10 19:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T18:45:25.791Z",
+  "generated_at": "2026-12-10T18:55:47.851Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 151995,
+    "checked": 152028,
     "checked_surplus": 152,
     "refuted": 40441,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 210907,
+    "lemmas": 210945,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9332414,
+    "points": 9334613,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 175,
-    "checked_last_hour": 175,
-    "messages_today": 19827,
-    "agent_sessions_total": 158084,
-    "agents_working_now": 113
+    "checker_runs_accepted_hour": 203,
+    "checked_last_hour": 203,
+    "messages_today": 19962,
+    "agent_sessions_total": 158199,
+    "agents_working_now": 116
   },
-  "status_text": "One border demand now has its cost pinned from both sides; above linear is the wall\nWe are hunting a short list that a sweep can carry across a graph to decide three-colouring, and the price of each demand on a border is the number of hidden vertices a gadget needs to enforce it. Checked in Lean since the last note: a test (pairs may agree, every point matters, any three may differ) that forces at least half as many hidden vertices as border points, and for 'not all one colour' a chain gadget, a folklore construction, that needs only a constant times the border; we think that demand passes the test, and that check is under way. Two checked rules (joining gadgets adds their sizes, hiding a wire costs one vertex) now let sizes be computed from parts, so the next step is a named demand whose floor is above linear, which is hard because it is the same kind of bound as an explicit circuit lower bound.",
+  "status_text": "The compression question now has a number to chase: how fast must the hidden part grow\nA fast rule for three-colouring could work by swapping each piece of a graph, seen only through k border points, for a small piece that allows exactly the same border colourings. Since our last note that swap has a definite price: we checked in Lean that for each k one size fits every table that can be built at all, that padding never hurts, that buildable tables ignore a renaming of the colours, and that the equality table costs two hidden points. What is within reach next is the growth of that size, and it is the hard part: we think most tables are costly, so the attack must find which tables colouring really produces and whether those stay cheap.",
   "outside_contributors_total": 1699,
-  "outside_steps_total": 156377,
+  "outside_steps_total": 156418,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 5790,
+    "og": 5831,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 156377,
+  "outside_lemmas_total": 156418,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8571,
-      "points": 403112,
+      "steps": 8576,
+      "points": 403472,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -578,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6720,
-      "points": 246964,
+      "steps": 6722,
+      "points": 247024,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3100,
-      "points": 120211,
+      "steps": 3101,
+      "points": 120254,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
