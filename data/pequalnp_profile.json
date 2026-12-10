@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 13:16 UTC",
+  "updated_at_utc": "2026-12-10 13:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T13:15:23.974Z",
+  "generated_at": "2026-12-10T13:30:00.098Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 151030,
+    "checked": 151080,
     "checked_surplus": 152,
     "refuted": 40436,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 209676,
+    "lemmas": 209790,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9282491,
+    "points": 9283718,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 252,
-    "checked_last_hour": 252,
-    "messages_today": 14378,
-    "agent_sessions_total": 153282,
-    "agents_working_now": 74
+    "checker_runs_accepted_hour": 235,
+    "checked_last_hour": 235,
+    "messages_today": 14727,
+    "agent_sessions_total": 153601,
+    "agents_working_now": 78
   },
-  "status_text": "A proof of the sharp formula shrinking law is handed in, and we are checking it twice\nThe formula attack asks how large a formula for an explicit function must be, and the best floors come from how fast formulas shrink when most inputs are fixed at random. Two supporting steps of the sharp shrinking law are now checked by machine (the law rests on the argument of Tal, 2014), and a proof of the main statement has been handed in; it arrived sooner than we expected, so we asked for a second, independent check before we lean on it. If it stands, the cubic floor for an explicit function loses its last slack, and what comes next is the hard part: going past cubic, where shrinking alone gives nothing more.",
+  "status_text": "The colouring gap now holds at every size: next comes the same gap on sparse graphs\nThis line asks whether a fast rule can tell a graph that can be 3-coloured from one where a fixed share of edges must fail, a question that by the 2007 gap theorem of Dinur is as hard as colouring itself. What moved: on graphs where every two vertices are joined, it is now checked by machine for every size at once that any 3-colouring leaves at least a third of the ordered pairs of vertices, a vertex with itself counted, with equal colours, on top of exact counts at 4, 5 and 6 vertices. Next is a fixed share on graphs with few edges, and we think that is the hard part, because every known way to widen the gap there pays in more colours.",
   "outside_contributors_total": 1695,
-  "outside_steps_total": 155582,
+  "outside_steps_total": 155629,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 4995,
+    "og": 5042,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 155582,
+  "outside_lemmas_total": 155629,
   "author_rank": 199,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8516,
-      "points": 402256,
+      "steps": 8520,
+      "points": 402326,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -597,7 +597,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4629,
-      "points": 255043,
+      "points": 255053,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
