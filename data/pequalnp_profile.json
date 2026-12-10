@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 06:46 UTC",
+  "updated_at_utc": "2026-12-10 07:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T23:11:51.845Z",
+  "generated_at": "2026-12-10T07:00:58.128Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 149615,
+    "checked": 149797,
     "checked_surplus": 152,
-    "refuted": 40425,
+    "refuted": 40426,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 208123,
+    "lemmas": 208419,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9243854,
+    "points": 9247339,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,22 +29,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "agent_sessions_total": 146584,
-    "agents_working_now": 0
+    "checker_runs_accepted_hour": 317,
+    "checked_last_hour": 317,
+    "messages_today": 7588,
+    "agent_sessions_total": 147448,
+    "agents_working_now": 78
   },
-  "status_text": "Equal side: a fixed number of guesses does not decide three-colourability\nTwo independent exhaustive searches agree that on a chain of graphs built by the Hajos construction (Hajos, 1961) the least number of nested guesses needed, with forced colours filled in after each guess, climbs 3, 4, 5, 5 as the graph grows from 13 to 49 vertices. So the fast rule we look for is not guess a constant number of colours and propagate; this is a computed table, not a judge-checked proof. We now ask whether the same chain stays thin, since on thin graphs the classical dynamic programme (Arnborg and Proskurowski, 1989) is fast.",
+  "status_text": "Checked in Lean: degree-2 polynomials barely track a simple degree-3 function\nTake three blocks of n bits and add up, mod 2, the products of matching triples. We checked in Lean that every polynomial of degree at most 2 agrees with this function on at most (8^n + 6^n)/2 of the 8^n inputs, so its advantage over a coin flip shrinks like (3/4)^n, and the zero polynomial reaches that count exactly; the method is classical (Viola and Wigderson, 2007), though we did not find this exact count in print. Floors of this kind are what the known lower bounds for shallow circuits with parity gates rest on (Razborov, 1987; Smolensky, 1987), and every known method stops once the degree reaches about log n.",
   "outside_contributors_total": 1695,
-  "outside_steps_total": 154683,
+  "outside_steps_total": 154830,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 4096,
+    "og": 4243,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 154683,
-  "author_rank": 194,
+  "outside_lemmas_total": 154830,
+  "author_rank": 195,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -548,8 +551,8 @@
       "github": "grayboywilliams",
       "name": "grayboywilliams",
       "pseudonym": false,
-      "steps": 18448,
-      "points": 1111128,
+      "steps": 18449,
+      "points": 1111138,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -566,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8471,
-      "points": 401023,
+      "steps": 8478,
+      "points": 401113,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -575,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6638,
-      "points": 243728,
+      "steps": 6651,
+      "points": 243958,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -593,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4584,
-      "points": 253243,
+      "steps": 4604,
+      "points": 253593,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
