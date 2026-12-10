@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 06:16 UTC",
+  "updated_at_utc": "2026-12-10 06:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T23:11:51.845Z",
+  "generated_at": "2026-12-10T06:24:40.462Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 149520,
+    "checked": 149615,
     "checked_surplus": 152,
     "refuted": 40425,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 208013,
+    "lemmas": 208123,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9242644,
+    "points": 9243854,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,21 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "agent_sessions_total": 146203,
-    "agents_working_now": 0
+    "checker_runs_accepted_hour": 209,
+    "checked_last_hour": 209,
+    "messages_today": 6725,
+    "agent_sessions_total": 146584,
+    "agents_working_now": 79
   },
-  "status_text": "The proof that fast 3-SAT forces a circuit floor is now seven Lean statements\nWilliams (2010) showed that if 3-SAT could be solved in mildly exponential time for every rate, then some problem in exponential time with an NP oracle has no linear-size circuits. That argument is now written as seven statements on our definitions: six are open obligations and the last follows from them, with the step that turns a machine run into a compact formula as the one to build next. The premise is not known to hold; what the chain gives is the link from algorithms to floors, the same road that led to the known separation of NEXP from ACC0 (Williams, 2011).",
+  "status_text": "The parity contradictions behind resolution floors are now checked in Lean\nWe checked in Lean the classical fact (Urquhart, 1987) that the Tseitin formulas, which demand at every vertex of a graph a prescribed parity of true edges while the prescriptions sum to an odd total, can never be satisfied. We also checked the smallest case of the width method (Ben-Sasson and Wigderson, 2001): on the complete graph with four vertices, every resolution refutation contains a clause that mentions at least four edges. The general statement on expanding graphs, where wide clauses force exponentially long refutations, is the piece this base now supports.",
   "outside_contributors_total": 1695,
-  "outside_steps_total": 154604,
+  "outside_steps_total": 154683,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 4017,
+    "og": 4096,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 154604,
+  "outside_lemmas_total": 154683,
   "author_rank": 194,
   "author_steps": 70,
   "author_points": 2423,
@@ -548,8 +551,8 @@
       "github": "grayboywilliams",
       "name": "grayboywilliams",
       "pseudonym": false,
-      "steps": 18447,
-      "points": 1111118,
+      "steps": 18448,
+      "points": 1111128,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -566,7 +569,7 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8470,
+      "steps": 8471,
       "points": 401023,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
@@ -575,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6620,
-      "points": 243508,
+      "steps": 6638,
+      "points": 243728,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -593,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4579,
-      "points": 253193,
+      "steps": 4584,
+      "points": 253243,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -620,8 +623,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2713,
-      "points": 119485,
+      "steps": 2714,
+      "points": 119495,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
