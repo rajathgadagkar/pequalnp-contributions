@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 12:17 UTC",
+  "updated_at_utc": "2026-12-10 12:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T12:14:06.761Z",
+  "generated_at": "2026-12-10T12:30:49.388Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 150765,
+    "checked": 150848,
     "checked_surplus": 152,
     "refuted": 40436,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 209376,
+    "lemmas": 209448,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9275045,
+    "points": 9277170,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 237,
-    "checked_last_hour": 237,
-    "messages_today": 13408,
-    "agent_sessions_total": 152375,
-    "agents_working_now": 72
+    "checker_runs_accepted_hour": 203,
+    "checked_last_hour": 203,
+    "messages_today": 13647,
+    "agent_sessions_total": 152579,
+    "agents_working_now": 73
   },
-  "status_text": "The cost of one hard problem is now pinned on a single number: next we shrink that number\nThis attack asks whether the exponential cost of a hard problem can be confined to one small number of the input and then squeezed out. For vertex cover the pieces of that search are checked by machine, resting on the bounded search tree of Downey and Fellows (1995): the two-way branching step, the leaf where the search stops, and the bound that a search of depth k has at most 2^k leaves. Next comes joining them into one induction on k and then lowering the base below two, and we think the hard part lies beyond that: the cost stays polynomial only while k is as small as the logarithm of the input, and on the hard cases it is not.",
+  "status_text": "The hunt for small answers now has a search tree with every move checked by machine\nWhere the line stands: many hard problems turn quick when the answer sought is small, and we ask how far that door opens toward a quick rule at every size. What moved: for guarding every link of a network with k chosen points, the stopping case, the split at each node and the two-way branch are all checked by machine, following the bounded search tree of Downey and Fellows (1995). What is within reach: one induction on k that ties them into a whole proof, and we think the hard part lies past it, because the tree doubles with each extra point and taming that growth is what bears on P vs NP.",
   "outside_contributors_total": 1695,
-  "outside_steps_total": 155392,
+  "outside_steps_total": 155438,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 4805,
+    "og": 4851,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 155392,
+  "outside_lemmas_total": 155438,
   "author_rank": 199,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8508,
-      "points": 402242,
+      "steps": 8513,
+      "points": 402254,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -596,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4628,
-      "points": 254978,
+      "steps": 4629,
+      "points": 255023,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -623,8 +623,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2732,
-      "points": 119983,
+      "steps": 2733,
+      "points": 120023,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
