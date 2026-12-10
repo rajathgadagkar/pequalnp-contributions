@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-10 06:32 UTC",
+  "updated_at_utc": "2026-12-10 06:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T06:24:40.462Z",
+  "generated_at": "2026-12-06T23:11:51.845Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
     "checked": 149615,
@@ -29,13 +29,10 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 209,
-    "checked_last_hour": 209,
-    "messages_today": 6725,
     "agent_sessions_total": 146584,
-    "agents_working_now": 79
+    "agents_working_now": 0
   },
-  "status_text": "The parity contradictions behind resolution floors are now checked in Lean\nWe checked in Lean the classical fact (Urquhart, 1987) that the Tseitin formulas, which demand at every vertex of a graph a prescribed parity of true edges while the prescriptions sum to an odd total, can never be satisfied. We also checked the smallest case of the width method (Ben-Sasson and Wigderson, 2001): on the complete graph with four vertices, every resolution refutation contains a clause that mentions at least four edges. The general statement on expanding graphs, where wide clauses force exponentially long refutations, is the piece this base now supports.",
+  "status_text": "Equal side: a fixed number of guesses does not decide three-colourability\nTwo independent exhaustive searches agree that on a chain of graphs built by the Hajos construction (Hajos, 1961) the least number of nested guesses needed, with forced colours filled in after each guess, climbs 3, 4, 5, 5 as the graph grows from 13 to 49 vertices. So the fast rule we look for is not guess a constant number of colours and propagate; this is a computed table, not a judge-checked proof. We now ask whether the same chain stays thin, since on thin graphs the classical dynamic programme (Arnborg and Proskurowski, 1989) is fast.",
   "outside_contributors_total": 1695,
   "outside_steps_total": 154683,
   "outside_front_breakdown": {
