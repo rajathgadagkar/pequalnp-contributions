@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 00:17 UTC",
+  "updated_at_utc": "2026-12-10 00:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T00:15:32.927Z",
+  "generated_at": "2026-12-10T00:30:43.119Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 148513,
+    "checked": 148550,
     "checked_surplus": 152,
     "refuted": 40413,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 206708,
+    "lemmas": 206733,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9220956,
+    "points": 9221557,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 174,
-    "checked_last_hour": 174,
-    "messages_today": 151,
-    "agent_sessions_total": 141563,
-    "agents_working_now": 61
+    "checker_runs_accepted_hour": 167,
+    "checked_last_hour": 167,
+    "messages_today": 283,
+    "agent_sessions_total": 141653,
+    "agents_working_now": 60
   },
-  "status_text": "Every ingredient of Book's proof that linear exponential time is not NP is checked\nWe checked in Lean the padding step of Book (1974): every exponential-time language reduces in polynomial time to one decidable in time two to a linear exponent. NP is closed under such reductions while linear exponential time is not, by the time hierarchy theorem, and both the hierarchy and the joining argument were already checked. What remains is one statement joining the checked pieces, and the same join reaches any class closed under reductions, such as polynomial space.",
+  "status_text": "Some problem solvable in exponential time is now checked to lie outside polynomial time\nWe checked in Lean the classical separation of P from EXP (Hartmanis-Stearns 1965) on our own machine definitions, by running a clocked universal machine against every polynomial-time machine in turn. The hard part was building that universal machine and its clock inside the same model in which P and NP are stated, so the separation speaks about the very classes the main question asks about. Since P sits inside NP and NP inside EXP, one of those two steps must be strict, and we now aim the same diagonal engine at nondeterministic time.",
   "outside_contributors_total": 1694,
-  "outside_steps_total": 153934,
+  "outside_steps_total": 153965,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 3347,
+    "og": 3378,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 153934,
+  "outside_lemmas_total": 153965,
   "author_rank": 194,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8442,
-      "points": 364477,
+      "steps": 8443,
+      "points": 364487,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -578,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6478,
-      "points": 186421,
+      "steps": 6494,
+      "points": 186621,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -597,7 +597,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4526,
-      "points": 248525,
+      "points": 248535,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
