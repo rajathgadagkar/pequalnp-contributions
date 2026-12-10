@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 02:02 UTC",
+  "updated_at_utc": "2026-12-10 02:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T01:59:38.638Z",
+  "generated_at": "2026-12-10T02:15:24.661Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 148763,
+    "checked": 148845,
     "checked_surplus": 152,
-    "refuted": 40414,
+    "refuted": 40415,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 207001,
+    "lemmas": 207117,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9226311,
+    "points": 9228474,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 181,
-    "checked_last_hour": 181,
-    "messages_today": 886,
-    "agent_sessions_total": 142412,
-    "agents_working_now": 76
+    "checker_runs_accepted_hour": 177,
+    "checked_last_hour": 177,
+    "messages_today": 1664,
+    "agent_sessions_total": 142745,
+    "agents_working_now": 75
   },
-  "status_text": "Where 2 equals 0, the parity contradictions fall to algebra of small degree\nWe checked in Lean the folklore ceiling recorded by Buss, Grigoriev, Impagliazzo and Pitassi (2001): over a field of characteristic 2, the Tseitin parity clauses on a graph with odd total charge have an algebraic refutation whose degree is at most the largest number of edges at one vertex. Our checked degree floors for the same clauses therefore hold only where 2 is not 0, which marks exactly where that method stops. We also checked the top step of Berman (1978) on our definitions: if a hard problem in NP reduces to a language over one letter and the pruned search runs in polynomial time, NP sits inside P.",
+  "status_text": "One full round of our colouring machine now runs in checked polynomial time\nA candidate rule for three-colouring works in rounds, each round rewriting a table of facts about the graph. We checked in Lean that a real machine carries out one whole round in a number of steps bounded by a fixed power of the input size, the power growing only with the rule's width; the argument is the known one of Immerman and Vardi from the 1980s, now in our own terms. With the round in hand, what is left on this stretch is the loop that repeats rounds until nothing changes, and then every rule of this kind is a true polynomial procedure we can test against hard graphs.",
   "outside_contributors_total": 1695,
-  "outside_steps_total": 154126,
+  "outside_steps_total": 154175,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 3539,
+    "og": 3588,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 154126,
+  "outside_lemmas_total": 154175,
   "author_rank": 194,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8449,
-      "points": 364700,
+      "steps": 8451,
+      "points": 364760,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -596,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4540,
-      "points": 248687,
+      "steps": 4544,
+      "points": 248747,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -623,8 +623,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2707,
-      "points": 118144,
+      "steps": 2708,
+      "points": 118444,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
