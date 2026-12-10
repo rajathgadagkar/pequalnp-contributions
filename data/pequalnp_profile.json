@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 15:17 UTC",
+  "updated_at_utc": "2026-12-10 15:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-06T23:11:51.845Z",
+  "generated_at": "2026-12-10T15:30:38.688Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 151476,
+    "checked": 151573,
     "checked_surplus": 152,
-    "refuted": 40439,
+    "refuted": 40440,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 210297,
+    "lemmas": 210376,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9295025,
+    "points": 9297984,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,21 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "agent_sessions_total": 155550,
-    "agents_working_now": 0
+    "checker_runs_accepted_hour": 344,
+    "checked_last_hour": 344,
+    "messages_today": 17411,
+    "agent_sessions_total": 155923,
+    "agents_working_now": 122
   },
-  "status_text": "Gluing two pieces along a shared triangle now takes a single multiplication\nWe are after a fast rule for three-colouring that solves a graph in pieces and glues the answers together. When two pieces share a triangle, the count of colourings of the whole is now checked by machine to be fixed by one product of the two sides' counts, resting on the old symmetry of renaming colours. Next comes gluing at points that are not tied to each other, where a list of numbers must cross the cut, and that is the hard part: we think a fast rule needs that list to stay short as the cut widens.",
+  "status_text": "The cost of counting colourings by remainders now sits in the sum alone\nThe line asks whether a fast rule can tell if a graph can be coloured with three colours by counting its colourings only up to the remainder after dividing by a prime, which is far lighter to carry than the full count. A badly chosen prime can divide the count and make a colourable graph look uncolourable, and it is now checked by machine that among any set of primes one larger than the number of points at least one is safe, resting on the elementary fact that a product of that many primes outgrows the count. So choosing the prime costs only a short run of tries, and what remains is to compute one remainder without a term for every colouring, which is the hard part and, if it holds, we think it would give a fast test for colouring.",
   "outside_contributors_total": 1698,
-  "outside_steps_total": 155974,
+  "outside_steps_total": 156051,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 5387,
+    "og": 5464,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 155974,
+  "outside_lemmas_total": 156051,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -566,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8532,
-      "points": 402486,
+      "steps": 8538,
+      "points": 402618,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -575,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6676,
-      "points": 244596,
+      "steps": 6697,
+      "points": 245411,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -593,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4632,
-      "points": 255163,
+      "steps": 4634,
+      "points": 255252,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
