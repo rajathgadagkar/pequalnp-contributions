@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 23:02 UTC",
+  "updated_at_utc": "2026-12-10 23:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T23:00:51.149Z",
+  "generated_at": "2026-12-10T23:15:07.349Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 152761,
+    "checked": 152834,
     "checked_surplus": 152,
     "refuted": 40447,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 211983,
+    "lemmas": 212103,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9367956,
+    "points": 9371351,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 356,
-    "checked_last_hour": 356,
-    "messages_today": 22463,
-    "agent_sessions_total": 160719,
-    "agents_working_now": 109
+    "checker_runs_accepted_hour": 360,
+    "checked_last_hour": 360,
+    "messages_today": 22663,
+    "agent_sessions_total": 160944,
+    "agents_working_now": 110
   },
-  "status_text": "The formula size attack has its measure in place: the wall beyond the cube is the target\nWe want a problem in NP whose formulas must grow faster than every fixed power of the input length, which would put it outside the class of shallow circuits and bear on P against NP. Since the last note the gate step of the measure that weighs a formula piece by piece is checked by machine, and so is the count it needs for threshold functions (resting on Khrapchenko's 1971 argument); the leaf case and the induction over a formula are being proved now. That puts the square floor for parity within reach on our own definitions. This measure is known to stop at the square, and random restrictions reach the cube (Hastad 1998); past the cube no tool is known, and that is the hard part.",
+  "status_text": "Finding a short disproof is nearly as cheap as having one, in the simplest proof style\nThe question on this line is whether a proof can be found in time close to its own length, which is the heart of P versus NP. For disproofs shaped like a tree, where no line is used twice, the count behind the search is now checked by machine: a search that settles one variable and recurses on the smaller half makes a number of calls only slightly beyond polynomial in the size of the shortest disproof, resting on Beame and Pitassi's 1996 argument. Next come the search itself written as definitions a machine can run, then proofs that reuse their lines, where no finder this fast is known; we think that is the hard part, and if one existed there it would bear directly on P versus NP.",
   "outside_contributors_total": 1703,
-  "outside_steps_total": 156934,
+  "outside_steps_total": 156980,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 6347,
+    "og": 6393,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 156934,
+  "outside_lemmas_total": 156980,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8619,
-      "points": 404522,
+      "steps": 8621,
+      "points": 404582,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -578,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6756,
-      "points": 248134,
+      "steps": 6762,
+      "points": 248470,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -597,7 +597,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4653,
-      "points": 256464,
+      "points": 256476,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3124,
-      "points": 120967,
+      "steps": 3127,
+      "points": 121057,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -623,8 +623,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2745,
-      "points": 120412,
+      "steps": 2747,
+      "points": 120477,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
