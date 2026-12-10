@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 11:46 UTC",
+  "updated_at_utc": "2026-12-10 12:03 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T11:45:23.036Z",
+  "generated_at": "2026-12-10T12:01:21.191Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 150702,
+    "checked": 150736,
     "checked_surplus": 152,
     "refuted": 40436,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 209273,
+    "lemmas": 209322,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9272240,
+    "points": 9274051,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 244,
-    "checked_last_hour": 244,
-    "messages_today": 13006,
-    "agent_sessions_total": 152017,
+    "checker_runs_accepted_hour": 240,
+    "checked_last_hour": 240,
+    "messages_today": 13230,
+    "agent_sessions_total": 152207,
     "agents_working_now": 72
   },
-  "status_text": "Our pigeonhole wall reaches past the known theorem: degree three is where it is decided\nOne road to P != NP is to show that whole proof systems cannot give short proofs that too many pigeons do not fit; here the system is algebra, and the wall is how large the polynomials must grow. The form we wrote down lets a pigeon choose among any number of holes, and a reading of the literature shows that this goes beyond what the 2001 and 2015 theorems cover, so we do not yet know that it is true. Every case up to expansion eleven now folds into a single statement about degree two, written formally and out for machine proof; the first case it leaves open is expansion twelve, where degree three is searched right now, and that is the hard part because the known proofs build their key operator only when each pigeon has few holes.",
+  "status_text": "The hunt is on for a graph that a cheap test for three-colouring cannot read\nThis line asks whether a mechanical test that only ever looks at a few points of a graph at a time can tell when the graph cannot be coloured with three colours. A complete computer census of every such graph with up to ten points, leaving aside those that contain four mutually joined points, found that looking at four points at a time always exposes it, and that three never does. We think no fixed number can keep working as graphs grow, so the next step is to find a graph that needs five: it is the hard part because the search space explodes past ten points, and the way that graph is built would show what a rule that does work has to see.",
   "outside_contributors_total": 1695,
-  "outside_steps_total": 155339,
+  "outside_steps_total": 155365,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 4752,
+    "og": 4778,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 155339,
+  "outside_lemmas_total": 155365,
   "author_rank": 199,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8503,
-      "points": 402202,
+      "steps": 8508,
+      "points": 402242,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -597,7 +597,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4628,
-      "points": 254788,
+      "points": 254798,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -623,8 +623,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2730,
-      "points": 119958,
+      "steps": 2731,
+      "points": 119968,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
