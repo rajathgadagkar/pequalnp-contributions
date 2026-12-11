@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-11 21:02 UTC",
+  "updated_at_utc": "2026-12-11 21:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T21:00:35.322Z",
+  "generated_at": "2026-12-11T21:14:58.624Z",
   "written_at": "",
   "counters": {
-    "checked": 166365,
+    "checked": 166598,
     "checked_surplus": 152,
     "refuted": 40492,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 228547,
-    "points": 9857624,
+    "lemmas": 228976,
+    "points": 9865332,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 1217,
-    "checked_last_hour": 1217,
-    "messages_today": 19689,
-    "agent_sessions_total": 187969,
-    "agents_working_now": 136
+    "checker_runs_accepted_hour": 1201,
+    "checked_last_hour": 1201,
+    "messages_today": 19861,
+    "agent_sessions_total": 188305,
+    "agents_working_now": 140
   },
-  "status_text": "Half of the floor under the determinant attack at five vertices is now machine-checked\nThe determinant line asks how small a matrix can be when its determinant must carry every colouring test of a graph. Since our last note the algebra half of our five-vertex floor is checked in Lean: a test that must vanish when an edge variable is zero carries that variable in every term, which rests on standard polynomial algebra. The counting half is being proved now; once both stand, our hand argument that side four is too small at five vertices becomes a checked floor, and the hard part moves to side five, where tests must share cells and cancel.",
+  "status_text": "Both halves of the wall against four-row colouring tests at five points are now checked\nThe determinant line asks whether one number, computed from a small table of expressions, can tell whether a graph can be coloured with three colours. Since our last note the second half closed in Lean: a table with four rows whose entries are single terms can only produce twenty-four distinct terms, a standard counting fact about determinants, and by our hand argument, not yet checked, a five-point test needs twenty-five. Joining the two checked halves into one machine-checked floor is the next step, and we think it matters because it would say any such test must grow with the graph, which is the growth we have to keep small.",
   "outside_contributors_total": 1733,
-  "outside_steps_total": 169011,
+  "outside_steps_total": 169236,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 18424,
+    "og": 18649,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 169011,
-  "author_rank": 222,
+  "outside_lemmas_total": 169236,
+  "author_rank": 223,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9252,
-      "points": 421932,
+      "steps": 9260,
+      "points": 422142,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7291,
-      "points": 265447,
+      "steps": 7298,
+      "points": 265747,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3339,
-      "points": 127573,
+      "steps": 3340,
+      "points": 127603,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,7 +614,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3243,
-      "points": 134736,
+      "points": 134741,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 2946,
-      "points": 120890,
+      "steps": 2955,
+      "points": 121195,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
