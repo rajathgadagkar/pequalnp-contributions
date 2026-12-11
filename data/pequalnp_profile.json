@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 01:17 UTC",
+  "updated_at_utc": "2026-12-11 01:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T01:15:22.029Z",
+  "generated_at": "2026-12-11T01:30:48.746Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 153550,
+    "checked": 153641,
     "checked_surplus": 152,
-    "refuted": 40450,
+    "refuted": 40451,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 212959,
+    "lemmas": 213088,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9398860,
+    "points": 9402288,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 369,
-    "checked_last_hour": 369,
-    "messages_today": 1109,
-    "agent_sessions_total": 162747,
-    "agents_working_now": 109
+    "checker_runs_accepted_hour": 388,
+    "checked_last_hour": 388,
+    "messages_today": 1278,
+    "agent_sessions_total": 162956,
+    "agents_working_now": 108
   },
-  "status_text": "Checking one colour at a time can never catch every network that cannot be coloured.\nThis side of the attack asks whether a short list of simple tests can prove that a network has no colouring with three colours, without trying every colouring. Since the last note a whole kind of test fell: a small network with no triangles (it rests on Mycielski's 1955 construction) is now checked to have no such colouring, yet every test that looks at a single colour passes it, and a seven-point network is checked to contain neither of the two patterns our sharper tests detect. What comes within reach is a test that ties the three colours together, which is the hard part because such tests multiply fast; we think a short family of them that catches every bad network would be the fast rule itself.",
+  "status_text": "A rule cannot skip a single bit when one input is fragile at every position.\nThis side of the attack hunts a fast rule for colouring a network with three colours, and a fast rule has to get by without looking at everything, so we are mapping where skipping is impossible. Since the last note the general law is checked: when a question has one input where flipping any single bit flips the answer, every rule that picks its next read from what it has seen so far must read all the bits (it rests on a folklore adversary argument, now checked line by line), and a selector question is checked to be answerable from two of its three bits, so the law leaves real room. Within reach next is the size of the smallest piece of an input that already fixes the answer, which is the hard part because a rule must also find that piece; we think that if colouring questions have small such pieces a rule can find, the fast rule lives there.",
   "outside_contributors_total": 1705,
-  "outside_steps_total": 157402,
+  "outside_steps_total": 157447,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 6815,
+    "og": 6860,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 157402,
+  "outside_lemmas_total": 157447,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8658,
-      "points": 405518,
+      "steps": 8663,
+      "points": 405608,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -578,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6793,
-      "points": 249526,
+      "steps": 6795,
+      "points": 249676,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -596,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4661,
-      "points": 256866,
+      "steps": 4663,
+      "points": 256956,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3157,
-      "points": 121963,
+      "steps": 3160,
+      "points": 122083,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2768,
-      "points": 120997,
+      "steps": 2773,
+      "points": 121087,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
