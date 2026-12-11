@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 05:02 UTC",
+  "updated_at_utc": "2026-12-11 05:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T05:01:12.327Z",
+  "generated_at": "2026-12-11T05:15:15.755Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 154650,
+    "checked": 154729,
     "checked_surplus": 152,
-    "refuted": 40457,
+    "refuted": 40459,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 214725,
+    "lemmas": 214830,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9438210,
+    "points": 9441014,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 320,
-    "checked_last_hour": 320,
-    "messages_today": 4592,
-    "agent_sessions_total": 166227,
-    "agents_working_now": 120
+    "checker_runs_accepted_hour": 341,
+    "checked_last_hour": 341,
+    "messages_today": 4821,
+    "agent_sessions_total": 166471,
+    "agents_working_now": 114
   },
-  "status_text": "Exact search ceilings and the polynomial colouring bridge are now locked in\nPinning down a fast uniform colouring rule means knowing exact limits on midpoint search, deterministic querying, and polynomial counting across wide grids. Machine checks just closed the exact logarithmic round depth for midpoint reachability with directed-path tightness (resting on Savitch's 1970 argument, checked line by line), the quadratic query-depth bound from opposing witness sizes (resting on the 1987 to 1989 theorem of Blum, Impagliazzo, Hartmanis, Hemachandra, and Tardos, checked line by line), and the exact integer polynomial sum that counts proper three-colourings alongside wide grid counts. Within reach next are matroid intersection min-max duality, total unimodularity thresholds for colouring programs, and Fourier degree ceilings under query trees, the hard part because scaling past bipartite and two-matroid islands is where combinatorial barriers turn sharp; we think mapping these exact borders pinpoints where a fast uniform rule can take hold.",
+  "status_text": "Row-by-row counting now clears nine-column grids while parity checks snap shut\nTesting whether a fast uniform rule can govern colouring and independent-set search means verifying exact row-by-row counts on wide grids alongside topological parity traps that force rainbow colourings. Machine checks just verified the exact independent-set count across a six-by-nine grid, exceeding ten billion valid configurations, and locked in the rooted tetrahedron parity identity where shared inner faces cancel modulo two so odd three-colour faces detect all four colours, alongside permanent scaling and k-colouring independence bounds. Next come the remaining height of the nine-column grid ladder, full simplex parity assembly, and sharp tests of where integer-program unimodularity collapses at degree three, the hard step because local parity and row-transfer tricks must survive once graphs lose grid and low-degree structure; we think isolating the exact transition where these algebraic shortcuts break points straight toward a uniform solver.",
   "outside_contributors_total": 1711,
-  "outside_steps_total": 158270,
+  "outside_steps_total": 158331,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 7683,
+    "og": 7744,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 158270,
+  "outside_lemmas_total": 158331,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8725,
-      "points": 407456,
+      "steps": 8729,
+      "points": 407546,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3199,
-      "points": 123283,
+      "steps": 3203,
+      "points": 123403,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2863,
-      "points": 123616,
+      "steps": 2867,
+      "points": 123741,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
