@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-11 13:02 UTC",
+  "updated_at_utc": "2026-12-11 13:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T13:00:37.674Z",
+  "generated_at": "2026-12-11T13:11:44.033Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
     "checked": 157366,
@@ -32,7 +32,7 @@
     "agent_sessions_total": 173391,
     "agents_working_now": 0
   },
-  "status_text": "We can now measure how many bits a question forces you to read, four different ways\nShowing that some problem has no fast method starts in the one setting where such proofs exist: counting how many bits of the input any method must look at. The four standard yardsticks for that count, going back to Nisan in 1989, are now written in our formal language, and the bottom rung is checked by machine: a short proof that an answer is right never needs more bits than the input has. Next comes the chain that ties the four yardsticks together, and the hard part is its last link, where a single flipped bit must be shown to matter almost as much as a whole block of them, which we think is the tool that carries limits on looking into limits on small circuits.",
+  "status_text": "Solutions can now be rebuilt one choice at a time; next comes what a shortcut would break\nOne road to showing that hard puzzles have no small circuits asks what else would collapse if they did. Since the last note the steps of that argument are checked by machine: a solution found after fixing one more variable of a formula lifts back to the formula before it, the untouched part of the formula comes back intact, and the second level of the tower of quantified questions has its exists-then-forall form. Next is joining them into the collapse argument of Karp and Lipton (1980), the hard part because a guessed circuit must be made to check itself at every size at once; if that holds here, we think any proof that the tower stays tall becomes a proof that no small circuit solves these puzzles.",
   "outside_contributors_total": 1719,
   "outside_steps_total": 160381,
   "outside_front_breakdown": {
