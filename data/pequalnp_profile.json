@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 17:03 UTC",
+  "updated_at_utc": "2026-12-11 17:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T17:00:54.212Z",
+  "generated_at": "2026-12-11T17:15:13.830Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 162380,
+    "checked": 162654,
     "checked_surplus": 152,
-    "refuted": 40481,
+    "refuted": 40483,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 223644,
+    "lemmas": 224197,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9717238,
+    "points": 9728801,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,25 +29,22 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 1041,
-    "checked_last_hour": 1041,
-    "messages_today": 16144,
-    "agent_sessions_total": 181544,
-    "agents_working_now": 140
+    "agent_sessions_total": 182186,
+    "agents_working_now": 0
   },
-  "status_text": "We are rebuilding the proof that no thin set of puzzles can capture all the hard ones\nIf a sparse set, one with only a few members of each length, were as hard as every easy-to-check puzzle, then P would equal NP: that is Mahaney's 1982 theorem, and we are rebuilding it piece by piece on our own definitions so that later statements about sparse sets and small circuits can stand on it. This hour the pruning step was checked in house: when two candidate answers are sent to the same image, one can be dropped from the list without losing a true answer. Next comes the other half of pruning, dropping candidates by counting, and that is the hard part because the count of the sparse set is not known in advance; we think the finished theorem is the cleanest bridge from thin sets to the main question.",
+  "status_text": "A machine now confirms the step that turns a missing output into a hard object to find\nThe explicit-construction attack asks whether we can actually name a function that no small circuit computes, since naming one inside NP would separate P from NP. The correctness core of the known tree search is now checked in Lean: when a doubling map is run down a full binary tree and some list of leaves comes from no seed, the map itself must miss some pair of values, resting on the range avoidance search of Chen, Hirahara, Ren and Li (2023). That puts the search itself within reach as a stated procedure that walks the tree to the missed pair, and the hard part is making that walk cheap enough to land the hard function inside NP, which nobody knows how to do.",
   "outside_contributors_total": 1728,
-  "outside_steps_total": 165174,
+  "outside_steps_total": 165447,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 14587,
+    "og": 14860,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 165174,
-  "author_rank": 213,
+  "outside_lemmas_total": 165447,
+  "author_rank": 214,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -569,8 +566,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9126,
-      "points": 418106,
+      "steps": 9128,
+      "points": 418166,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -578,8 +575,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7078,
-      "points": 258937,
+      "steps": 7079,
+      "points": 258967,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -615,7 +612,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3204,
-      "points": 133546,
+      "points": 133551,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -623,8 +620,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 2843,
-      "points": 117660,
+      "steps": 2850,
+      "points": 117875,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
