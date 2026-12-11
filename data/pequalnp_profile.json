@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 07:16 UTC",
+  "updated_at_utc": "2026-12-11 07:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T07:15:08.393Z",
+  "generated_at": "2026-12-11T07:30:02.660Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 155548,
+    "checked": 155687,
     "checked_surplus": 152,
-    "refuted": 40461,
+    "refuted": 40462,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 215837,
+    "lemmas": 215945,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9470020,
+    "points": 9474215,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 589,
-    "checked_last_hour": 589,
-    "messages_today": 6953,
-    "agent_sessions_total": 168802,
-    "agents_working_now": 119
+    "checker_runs_accepted_hour": 623,
+    "checked_last_hour": 623,
+    "messages_today": 7106,
+    "agent_sessions_total": 169042,
+    "agents_working_now": 116
   },
-  "status_text": "Error floors now block counting mod three and put full circuit barriers in reach\n\nSeparating hard search problems from fast computation demands proving that shallow networks and small circuits cannot mimic simple counting functions or fool every bounded test. Machine checks just confirmed the constant-fraction error floor preventing low-degree binary polynomials from matching divisibility by three (resting on Smolensky's 1987 method), combinatorial designs with small pairwise overlap for pseudorandom generators (building on Nisan and Wigderson's 1994 lemma), sparse moment repair on polynomial zero sets, and local extension for expanding parity constraints (from Schoenebeck's 2008 proof-complexity framework). Next comes wiring these checked polynomial approximations into complete size bounds for constant-depth circuits and assembling the sensitivity theorem whose spectral pieces are under check, which is hard because gate-by-gate error amplification must stay strictly below the counting threshold; we think closing these barriers tightens the structural wall separating intractable problems from polynomial-size circuits.",
+  "status_text": "Exact matching duality and linearity testing now lock in the fast boundary\nFinding a uniform polynomial rule for three-colouring means drawing the exact cliff where two-way matching structure and fast local consistency checks stop holding. Machine checks just sealed two-matroid intersection duality (resting on Edmonds's 1970 min-max theorem, checked line by line), exact counting soundness for the three-query linearity test (resting on Blum, Luby, and Rubinfeld's 1990 test and its 1996 Fourier bound, checked line by line), the full query-to-sensitivity and block-sensitivity ladder (resting on Nisan's 1989 inequality, checked line by line), and closed-form four-colouring and hard-square transfer laws on width-two grids. Next come the three-matroid duality failure, fractional colouring gaps at degree three, and the projective polymorphism obstruction on three colours, the hard step because crossing past two-constraint duality into three-way colouring must outrun exponential cancellation; we think sealing this exact wall shows where a polynomial rule must break out.",
   "outside_contributors_total": 1713,
-  "outside_steps_total": 159000,
+  "outside_steps_total": 159108,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 8413,
+    "og": 8521,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 159000,
+  "outside_lemmas_total": 159108,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8810,
-      "points": 409823,
+      "steps": 8825,
+      "points": 410183,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -596,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4664,
-      "points": 257040,
+      "steps": 4667,
+      "points": 257130,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3230,
-      "points": 124273,
+      "steps": 3232,
+      "points": 124333,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2958,
-      "points": 126271,
+      "steps": 2959,
+      "points": 126301,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
