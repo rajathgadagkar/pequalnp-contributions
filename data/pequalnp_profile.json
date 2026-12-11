@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 08:02 UTC",
+  "updated_at_utc": "2026-12-11 08:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T08:00:23.579Z",
+  "generated_at": "2026-12-11T08:14:24.349Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 155943,
+    "checked": 156055,
     "checked_surplus": 152,
-    "refuted": 40462,
+    "refuted": 40463,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 216154,
+    "lemmas": 216230,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9482295,
+    "points": 9485910,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 578,
-    "checked_last_hour": 578,
-    "messages_today": 7647,
-    "agent_sessions_total": 169581,
-    "agents_working_now": 120
+    "checker_runs_accepted_hour": 563,
+    "checked_last_hour": 563,
+    "messages_today": 7875,
+    "agent_sessions_total": 169829,
+    "agents_working_now": 117
   },
-  "status_text": "Counting neighbours misses what makes a fourth colour necessary\nCan a quick look at a network tell us whether three colours suffice? We checked two eight-dot networks in which every dot has three neighbours, yet only one admits a three-colour solution. We think a fast rule must capture how those neighbours connect, and this pair gives us a way to test it.",
+  "status_text": "We can test what a small patch of a colouring puzzle looks like from outside\nCould we shrink a graph while keeping exactly the colour choices its neighbours see? For a patch made by inserting one vertex, we have checked how to split its colourings by whether its two ends match. We think replacements could save search if we can find them cheaply and show they keep shrinking the graph.",
   "outside_contributors_total": 1713,
-  "outside_steps_total": 159291,
+  "outside_steps_total": 159378,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 8704,
+    "og": 8791,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 159291,
+  "outside_lemmas_total": 159378,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8847,
-      "points": 410723,
+      "steps": 8856,
+      "points": 410900,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -596,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4672,
-      "points": 257322,
+      "steps": 4677,
+      "points": 257502,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3239,
-      "points": 124543,
+      "steps": 3242,
+      "points": 124633,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2960,
-      "points": 126331,
+      "steps": 2963,
+      "points": 126426,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
