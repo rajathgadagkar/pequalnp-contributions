@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 11:32 UTC",
+  "updated_at_utc": "2026-12-11 11:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T11:29:54.214Z",
+  "generated_at": "2026-12-11T11:45:06.955Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 157209,
+    "checked": 157298,
     "checked_surplus": 152,
-    "refuted": 40470,
+    "refuted": 40472,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 217460,
+    "lemmas": 217699,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9523871,
+    "points": 9526749,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,25 +29,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 269,
-    "checked_last_hour": 269,
-    "messages_today": 11214,
-    "agent_sessions_total": 172968,
-    "agents_working_now": 119
+    "checker_runs_accepted_hour": 271,
+    "checked_last_hour": 271,
+    "messages_today": 11436,
+    "agent_sessions_total": 173285,
+    "agents_working_now": 124
   },
-  "status_text": "We can put a ceiling on how often a shortcut guesses wrong\nCould a short list of edge patterns tell us which graphs admit three colours? Following Kushilevitz and Mansour (1993), we checked how the total strength of the patterns limits the mistakes made by keeping only the strongest. If this helps us decide colouring quickly, we still need a way to catch every remaining mistake.",
-  "outside_contributors_total": 1718,
-  "outside_steps_total": 160251,
+  "status_text": "A cheap local test now settles three-colouring wherever a graph is shaped like a tree\nCan one fixed, quick rule decide whether any graph can be coloured with three colours? We checked by machine that when a graph splits into small overlapping pieces arranged like a tree, piece-by-piece colourings that agree on the overlaps exist exactly when the whole graph can be coloured, resting on the classical theory of tree decompositions. Next comes the hard part, graphs too tangled for any such tree: we have written down the question of where the local test first fails, and we think a rule that survives there would bear directly on P vs NP.",
+  "outside_contributors_total": 1719,
+  "outside_steps_total": 160321,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 9664,
+    "og": 9734,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 160251,
-  "author_rank": 201,
+  "outside_lemmas_total": 160321,
+  "author_rank": 202,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8943,
-      "points": 413186,
+      "steps": 8946,
+      "points": 413276,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -596,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4707,
-      "points": 258522,
+      "steps": 4709,
+      "points": 258582,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3268,
-      "points": 125413,
+      "steps": 3269,
+      "points": 125443,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3029,
-      "points": 128241,
+      "steps": 3030,
+      "points": 128271,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
