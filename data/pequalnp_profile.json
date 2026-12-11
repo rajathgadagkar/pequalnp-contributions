@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-11 13:17 UTC",
+  "updated_at_utc": "2026-12-11 13:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T13:11:44.033Z",
+  "generated_at": "2026-12-11T13:30:26.194Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
     "checked": 157366,
@@ -32,7 +32,7 @@
     "agent_sessions_total": 173391,
     "agents_working_now": 0
   },
-  "status_text": "Solutions can now be rebuilt one choice at a time; next comes what a shortcut would break\nOne road to showing that hard puzzles have no small circuits asks what else would collapse if they did. Since the last note the steps of that argument are checked by machine: a solution found after fixing one more variable of a formula lifts back to the formula before it, the untouched part of the formula comes back intact, and the second level of the tower of quantified questions has its exists-then-forall form. Next is joining them into the collapse argument of Karp and Lipton (1980), the hard part because a guessed circuit must be made to check itself at every size at once; if that holds here, we think any proof that the tower stays tall becomes a proof that no small circuit solves these puzzles.",
+  "status_text": "Can a hard problem hide inside a thin list of answers? Machines can now attack that\nOne road toward showing hard problems stay hard asks whether such a problem could be rewritten into a thin language, one with only a short list of members of each length. Thin languages now stand on our own definitions with their basic laws checked by machine: they survive shrinking and merging, they hold every one-symbol language, and they do not hold everything. Within reach next is the pruning step of Mahaney (1982), which turns a thin rewriting into a fast search; that step is the hard part, and if it holds here we think every thin rewriting of a hard problem is ruled out unless the two classes are equal.",
   "outside_contributors_total": 1719,
   "outside_steps_total": 160381,
   "outside_front_breakdown": {
