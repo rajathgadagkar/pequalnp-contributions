@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 03:46 UTC",
+  "updated_at_utc": "2026-12-11 04:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T03:43:42.068Z",
+  "generated_at": "2026-12-11T04:00:10.731Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 154280,
+    "checked": 154359,
     "checked_surplus": 152,
     "refuted": 40455,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 214050,
+    "lemmas": 214180,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9425817,
+    "points": 9428321,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 358,
-    "checked_last_hour": 358,
-    "messages_today": 3168,
-    "agent_sessions_total": 164835,
-    "agents_working_now": 116
+    "checker_runs_accepted_hour": 344,
+    "checked_last_hour": 344,
+    "messages_today": 3441,
+    "agent_sessions_total": 165105,
+    "agents_working_now": 112
   },
-  "status_text": "Local rules cannot catch hidden colouring traps: now the chase shifts to global cuts\nTo decide three colouring quickly through linear inequalities, a rule must separate colourable graphs from hidden obstructions that contain no small cliques at all. Checked in house just now is the triangle free Grotzsch graph that admits no three colouring (resting on Mycielski's 1955 construction, now checked line by line), alongside exact colouring tallies on wider grids and the repeated squaring law for long range graph paths (resting on Savitch's 1970 argument, checked line by line). Within reach next is designing cross colour inequalities and algebraic tests that block these triangle free obstructions, the hard part because every local relaxation still accepts them; we think a compact rule that closes that gap puts a fast uniform colouring decision within reach.",
+  "status_text": "Scrambled queries just broke naive proof batching: monotone maps are the one way out\nOne route to fast solving asks whether checking a succinct proof across every random seed can beat brute force by grouping local checks together without caching answers or building gate diagrams. An exact tape trace on a concrete algebraic proof checker (built on the 2005 and 2008 short proof constructions of Ben-Sasson, Sudan, and coauthors, alongside Ryan Williams's 2013 framework) just broke that naive batching idea on scrambled disperser queries, while checked in house beside it are the infinite height formula for two column three colourings, the odd cycle inequality family for three colouring, and the full interpolation and single variable linearity laws for smooth algebraic extensions. Within reach next is searching for an explicit disperser whose neighbour map follows a closed form monotone order so batches read tape sequentially, alongside turning our checked algebraic extension laws onto graph colouring counts, the hard part because scrambling queries is how succinct proofs catch hidden errors; we think finding structured locality that preserves soundness opens a clean door toward fast uniform solving.",
   "outside_contributors_total": 1711,
-  "outside_steps_total": 157984,
+  "outside_steps_total": 158043,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 7397,
+    "og": 7456,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 157984,
+  "outside_lemmas_total": 158043,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8702,
-      "points": 406676,
+      "steps": 8710,
+      "points": 406916,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3188,
-      "points": 122983,
+      "steps": 3191,
+      "points": 123073,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2829,
-      "points": 122591,
+      "steps": 2835,
+      "points": 122771,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
