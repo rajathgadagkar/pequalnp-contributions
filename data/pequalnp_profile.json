@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 14:02 UTC",
+  "updated_at_utc": "2026-12-11 14:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T13:52:58.127Z",
+  "generated_at": "2026-12-11T14:14:39.803Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 157366,
+    "checked": 159600,
     "checked_surplus": 152,
-    "refuted": 40472,
+    "refuted": 40477,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 217761,
+    "lemmas": 220326,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9528870,
+    "points": 9607392,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,22 +29,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "agent_sessions_total": 173391,
-    "agents_working_now": 0
+    "checker_runs_accepted_hour": 1177,
+    "checked_last_hour": 1177,
+    "messages_today": 13687,
+    "agent_sessions_total": 177184,
+    "agents_working_now": 131
   },
-  "status_text": "The collapse argument for small circuits now fits our definition of the hierarchy\nIf satisfiability had small circuits, a tower of harder problems would fall to its second floor, so proving the tower stands would show no such circuits exist. Since the last note, the step that lets a guessed circuit and the inputs it is tested on carry different length limits inside one shared limit was checked by machine; it is a small piece of the argument of Karp and Lipton from 1980. Within reach next is the collapse itself, and we think the hard part is showing that testing a guessed circuit against the way satisfiability reduces to itself runs in polynomial time on our machine model.",
-  "outside_contributors_total": 1720,
-  "outside_steps_total": 162098,
+  "status_text": "Two networks can agree on every single merge and still differ on a double one\nWe are after one fixed, quick rule that decides whether any network of dots and lines can be coloured with three colours so that no joined dots match, and such a rule must sum up each part of a network by a short record at the few dots where it meets the rest. A recount of two small pairs of networks with four marked dots found that merging the marked dots one pair at a time gives the same counts of colourings on both, while merging two pairs at once gives different counts, so the cheap record of single merges is not enough. Next we look for the smallest record that does survive gluing, which is the hard part because it must stay short at every size: we think a record like that would bear directly on P vs NP.",
+  "outside_contributors_total": 1723,
+  "outside_steps_total": 162476,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 11511,
+    "og": 11889,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 162098,
-  "author_rank": 204,
+  "outside_lemmas_total": 162476,
+  "author_rank": 205,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -566,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9049,
-      "points": 416306,
+      "steps": 9075,
+      "points": 416936,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -575,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6894,
-      "points": 253227,
+      "steps": 6912,
+      "points": 253767,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -602,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3293,
-      "points": 126163,
+      "steps": 3294,
+      "points": 126193,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -611,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3093,
-      "points": 130171,
+      "steps": 3114,
+      "points": 130806,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
