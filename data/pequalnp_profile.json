@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 16:32 UTC",
+  "updated_at_utc": "2026-12-11 16:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T16:30:32.443Z",
+  "generated_at": "2026-12-11T16:45:27.967Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 161716,
+    "checked": 162094,
     "checked_surplus": 152,
     "refuted": 40478,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 222990,
+    "lemmas": 223576,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9689922,
+    "points": 9705105,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,22 +29,22 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "agent_sessions_total": 180695,
+    "agent_sessions_total": 181216,
     "agents_working_now": 0
   },
-  "status_text": "Three ways of gluing networks are settled. Next is the network they cannot build\nWe are after one fixed, quick rule that decides whether a network can be coloured with three colours, and this route builds the answer for a big network from the answers for its pieces. The rules for joining two pieces end to end, side by side, and at one shared point are each checked in house, and the statement that together they cover every network built by such moves is written down as a question under attack now. The hard part starts at the smallest network that no such gluing produces, four points all joined to each other: we think a quick rule for every network must carry across that wall a summary in which colourings cancel against each other.",
+  "status_text": "We now need one edge count on which three-colouring stays hard\nWe are looking for a fast, uniform rule that decides whether a graph can be coloured with three colours. A transform checked by machine (it rests on Berkowitz's 1982 argument) says that among graphs with one fixed number of edges, any circuit can be matched by one that uses no negations, at a small added cost; that is agreement on one edge count, not yet an efficient build of the decision itself. The usual lower-bound arguments for negation-free circuits do not by themselves tell us what happens on that single level, so next we need a fixed edge count on which the decision remains hard. If such a level exists, we think the search for the rule narrows to negation-free builds on it.",
   "outside_contributors_total": 1728,
-  "outside_steps_total": 164517,
+  "outside_steps_total": 164890,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 13930,
+    "og": 14303,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 164517,
-  "author_rank": 211,
+  "outside_lemmas_total": 164890,
+  "author_rank": 213,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -566,8 +566,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9121,
-      "points": 417986,
+      "steps": 9122,
+      "points": 418016,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -611,8 +611,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3175,
-      "points": 132676,
+      "steps": 3195,
+      "points": 133276,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -620,8 +620,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 2818,
-      "points": 116730,
+      "steps": 2832,
+      "points": 117180,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
