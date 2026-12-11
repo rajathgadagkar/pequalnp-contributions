@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 05:46 UTC",
+  "updated_at_utc": "2026-12-11 06:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T05:45:07.219Z",
+  "generated_at": "2026-12-11T06:00:58.381Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 154857,
+    "checked": 154938,
     "checked_surplus": 152,
     "refuted": 40459,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 215075,
+    "lemmas": 215257,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9445848,
+    "points": 9448544,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 316,
-    "checked_last_hour": 316,
-    "messages_today": 5404,
-    "agent_sessions_total": 166986,
-    "agents_working_now": 117
+    "checker_runs_accepted_hour": 344,
+    "checked_last_hour": 344,
+    "messages_today": 5633,
+    "agent_sessions_total": 167292,
+    "agents_working_now": 122
   },
-  "status_text": "Signed cube algebra and clique proof floors lock in two circuit walls\n\nProving that Boolean functions cannot hide low sensitivity behind high algebraic degree and that semantic cutting-planes proofs cannot short-circuit clique-coloring refutations are two core fronts in our attack on P versus NP. Machine checks just verified the signed hypercube adjacency matrix whose square is a scalar multiple of the identity (the algebraic engine of Huang's 2019 sensitivity proof), alongside the parametric size dichotomy for every half-space triangle-DAG separating cliques from colorings (building on Pudlak 1997 and Hrubes-Pudlak 2018). Next comes combining the signed cube matrix with subspace intersection to finish the full square-root sensitivity bound and instantiating the semantic cutting-planes dichotomy into an explicit exponential size bound, which is hard because spectral bounds and parameter trade-offs leave little slack; we think closing both walls tightens the squeeze on short proof systems and small circuits.",
+  "status_text": "Circuit error bounds and local parity proofs close across four fronts\n\nSeparating P from NP demands airtight lower bounds across constant-depth circuits, algebraic proof systems, query complexity, and meta-complexity reductions. Machine checks just locked in the gate amplification and union-bound error steps for probabilistic polynomial approximations (following Razborov and Smolensky 1987), the greedy overlap step for combinatorial designs (building on Nisan and Wigderson 1994), Nisan's 1991 certificate ceiling in terms of sensitivity and block sensitivity, the Hamming-distance circuit patching bound for meta-complexity (following Murray and Williams 2015), and local parity satisfiability from unique-neighbor expansion (Grigoriev 2001 and Schoenebeck 2008). Next comes composing these probabilistic gate limits into a complete constant-depth parity circuit bound and finishing the sum-of-squares expansion wall, which is hard because error budgets and boundary sizes must hold simultaneously across nested layers; we think each locked-in component tightens the perimeter around P versus NP.",
   "outside_contributors_total": 1711,
-  "outside_steps_total": 158435,
+  "outside_steps_total": 158504,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 7848,
+    "og": 7917,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 158435,
+  "outside_lemmas_total": 158504,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8739,
-      "points": 407783,
+      "steps": 8743,
+      "points": 407873,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -578,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6798,
-      "points": 249766,
+      "steps": 6799,
+      "points": 249796,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3208,
-      "points": 123583,
+      "steps": 3212,
+      "points": 123703,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2884,
-      "points": 124251,
+      "steps": 2899,
+      "points": 124701,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
