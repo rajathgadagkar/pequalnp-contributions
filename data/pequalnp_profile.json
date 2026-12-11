@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 15:47 UTC",
+  "updated_at_utc": "2026-12-11 16:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T15:45:48.408Z",
+  "generated_at": "2026-12-11T16:00:56.193Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 161099,
+    "checked": 161303,
     "checked_surplus": 152,
     "refuted": 40478,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 221784,
+    "lemmas": 222017,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9662089,
+    "points": 9672065,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,22 +29,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "agent_sessions_total": 179528,
-    "agents_working_now": 0
+    "checker_runs_accepted_hour": 810,
+    "checked_last_hour": 810,
+    "messages_today": 15325,
+    "agent_sessions_total": 179890,
+    "agents_working_now": 142
   },
-  "status_text": "A triangle cannot be swapped for a hub with three inner states, so the hunt moves to four\nWe are after one fixed, quick rule that decides whether a network can be coloured with three colours, and one route is to swap each tight knot of the network for a simpler stand-in that behaves the same from outside. Since the last item a machine has checked that no hub with three inner states can stand in for a triangle, whatever weights it carries and whatever number system it is counted in, while our record holds a four-state hub that matches the triangle up to a fixed factor. Next comes asking in which number systems four states are enough and whether swapping every triangle this way keeps the summary of a whole network short, which is the hard part: we think a short summary there is what a quick rule would have to look like.",
-  "outside_contributors_total": 1726,
-  "outside_steps_total": 163906,
+  "status_text": "Any short counting-style proof can now be turned into a small circuit of a limited kind\nThe line asks whether some true statements have no short proof at all, here in a proof system that reasons with whole-number inequalities and rounding. Checked in house: its rules are sound, and a short refutation of two clashing halves yields a circuit about as small as the proof whose output can only rise as inputs are switched on (resting on Pudlak's 1997 argument). Next comes a size floor for such circuits on the clique against colouring pair, the hard part because their rounding gates escape the floors we hold; we think that if it falls, long proofs are forced in this system too.",
+  "outside_contributors_total": 1727,
+  "outside_steps_total": 164108,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 13319,
+    "og": 13521,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 163906,
-  "author_rank": 208,
+  "outside_lemmas_total": 164108,
+  "author_rank": 209,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -566,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9111,
-      "points": 417866,
+      "steps": 9119,
+      "points": 417926,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -602,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3313,
-      "points": 126733,
+      "steps": 3314,
+      "points": 126763,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -611,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3156,
-      "points": 132101,
+      "steps": 3159,
+      "points": 132191,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -620,8 +623,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 2779,
-      "points": 115375,
+      "steps": 2791,
+      "points": 115885,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
