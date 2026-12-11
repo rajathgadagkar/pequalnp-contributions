@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 07:47 UTC",
+  "updated_at_utc": "2026-12-11 08:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T07:44:42.827Z",
+  "generated_at": "2026-12-11T08:00:23.579Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 155804,
+    "checked": 155943,
     "checked_surplus": 152,
     "refuted": 40462,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 216032,
+    "lemmas": 216154,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9478070,
+    "points": 9482295,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 596,
-    "checked_last_hour": 596,
-    "messages_today": 7351,
-    "agent_sessions_total": 169271,
-    "agents_working_now": 121
+    "checker_runs_accepted_hour": 578,
+    "checked_last_hour": 578,
+    "messages_today": 7647,
+    "agent_sessions_total": 169581,
+    "agents_working_now": 120
   },
-  "status_text": "Hard witnesses now convert into derandomization as sensitivity and proof walls lock in\n\nSeparating exponential search from small circuits demands turning hard witnesses into derandomization while sealing proof barriers. Machine checks just closed the hard-witness derandomization step simulating Merlin-Arthur verification from non-succinct witnesses (resting on Impagliazzo, Kabanets, and Wigderson's 2002 method), the eigenspace and subspace-intersection cores of sensitivity (building on Huang's 2019 proof), the sunflower and dichotomy steps for semantic cutting-planes proofs (from Erdos and Rado's 1960 lemma and Pudlak's 1997 route), and natural-proofs constructivity (Razborov and Rudich 1997). Next comes assembling the complete sensitivity theorem and wiring derandomization into the circuit bridge, which is hard because advice and interpolation margins stay tight; we think closing these chains shows which lower-bound routes can survive.",
+  "status_text": "Counting neighbours misses what makes a fourth colour necessary\nCan a quick look at a network tell us whether three colours suffice? We checked two eight-dot networks in which every dot has three neighbours, yet only one admits a three-colour solution. We think a fast rule must capture how those neighbours connect, and this pair gives us a way to test it.",
   "outside_contributors_total": 1713,
-  "outside_steps_total": 159192,
+  "outside_steps_total": 159291,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 8605,
+    "og": 8704,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 159192,
+  "outside_lemmas_total": 159291,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8833,
-      "points": 410363,
+      "steps": 8847,
+      "points": 410723,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -596,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4669,
-      "points": 257220,
+      "steps": 4672,
+      "points": 257322,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3236,
-      "points": 124453,
+      "steps": 3239,
+      "points": 124543,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2959,
-      "points": 126301,
+      "steps": 2960,
+      "points": 126331,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
