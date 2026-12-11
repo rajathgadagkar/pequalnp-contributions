@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-11 12:32 UTC",
+  "updated_at_utc": "2026-12-11 12:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T11:49:05.822Z",
+  "generated_at": "2026-12-11T12:44:26.944Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
     "checked": 157366,
@@ -29,13 +29,10 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 163,
-    "checked_last_hour": 163,
-    "messages_today": 11514,
     "agent_sessions_total": 173391,
-    "agents_working_now": 104
+    "agents_working_now": 0
   },
-  "status_text": "A cheap local test now settles three-colouring wherever a graph is shaped like a tree\nCan one fixed, quick rule decide whether any graph can be coloured with three colours? We checked by machine that when a graph splits into small overlapping pieces arranged like a tree, piece-by-piece colourings that agree on the overlaps exist exactly when the whole graph can be coloured, resting on the classical theory of tree decompositions. Next comes the hard part, graphs too tangled for any such tree: we have written down the question of where the local test first fails, and we think a rule that survives there would bear directly on P vs NP.",
+  "status_text": "The wall against circuits that can never say no is down to one missing bridge\nSeparating P from NP means showing that some explicit problem defeats every small circuit, and the one place where such walls are known is circuits built without negation. For the problem of finding a tightly knit group in a network, the counting lemmas behind the 1985 argument of Razborov, sharpened by Alon and Boppana in 1987, are checked by machine, and the exact statement of the wall is now written down against our own definitions. What is missing is the step that walks through a circuit gate by gate and replaces it with a crude approximation; we think that once it holds, the same machinery can be aimed at the harder question of how much one negation buys.",
   "outside_contributors_total": 1719,
   "outside_steps_total": 160381,
   "outside_front_breakdown": {
