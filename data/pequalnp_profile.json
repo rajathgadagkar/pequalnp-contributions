@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 11:16 UTC",
+  "updated_at_utc": "2026-12-11 11:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T11:15:09.490Z",
+  "generated_at": "2026-12-11T11:29:54.214Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 157157,
+    "checked": 157209,
     "checked_surplus": 152,
     "refuted": 40470,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 217425,
+    "lemmas": 217460,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9522002,
+    "points": 9523871,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 308,
-    "checked_last_hour": 308,
-    "messages_today": 11020,
-    "agent_sessions_total": 172821,
-    "agents_working_now": 122
+    "checker_runs_accepted_hour": 269,
+    "checked_last_hour": 269,
+    "messages_today": 11214,
+    "agent_sessions_total": 172968,
+    "agents_working_now": 119
   },
-  "status_text": "We can count how many clues a colouring predictor would have to learn\nCould small groups of edges reveal whether a graph can be coloured? Using the approach of Linial, Mansour and Nisan (1993), we checked how the list grows when each group contains a fixed maximum number of inputs. What we need next is a guarantee that the interactions left out cannot tip a prediction the wrong way.",
+  "status_text": "We can put a ceiling on how often a shortcut guesses wrong\nCould a short list of edge patterns tell us which graphs admit three colours? Following Kushilevitz and Mansour (1993), we checked how the total strength of the patterns limits the mistakes made by keeping only the strongest. If this helps us decide colouring quickly, we still need a way to catch every remaining mistake.",
   "outside_contributors_total": 1718,
-  "outside_steps_total": 160205,
+  "outside_steps_total": 160251,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 9618,
+    "og": 9664,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 160205,
+  "outside_lemmas_total": 160251,
   "author_rank": 201,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8940,
-      "points": 413066,
+      "steps": 8943,
+      "points": 413186,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3265,
-      "points": 125323,
+      "steps": 3268,
+      "points": 125413,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3026,
-      "points": 128151,
+      "steps": 3029,
+      "points": 128241,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
