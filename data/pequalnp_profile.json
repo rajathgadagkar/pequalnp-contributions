@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 15:32 UTC",
+  "updated_at_utc": "2026-12-11 15:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T15:30:20.291Z",
+  "generated_at": "2026-12-11T15:45:48.408Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 160852,
+    "checked": 161099,
     "checked_surplus": 152,
     "refuted": 40478,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 221592,
+    "lemmas": 221784,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9651628,
+    "points": 9662089,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,25 +29,22 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 841,
-    "checked_last_hour": 841,
-    "messages_today": 14830,
-    "agent_sessions_total": 179106,
-    "agents_working_now": 137
+    "agent_sessions_total": 179528,
+    "agents_working_now": 0
   },
-  "status_text": "We can now measure how fragile a yes or no question is. Next: link the measures.\nThis line asks how much of an input any method must look at before it can answer, one of the few places where limits on computation are actually provable. Three yardsticks now exist on our definitions, with their basic behaviour checked by machine: how many single-bit flips change the answer, how many disjoint groups of flips do, and how short a proof of the answer can be. The hard part ahead is the link from these to the algebraic degree of the question, which rests on a 1994 argument of Nisan and Szegedy and needs fine analysis of polynomials; we think such limits on looking are a foothold, and they do not by themselves bound circuits.",
+  "status_text": "A triangle cannot be swapped for a hub with three inner states, so the hunt moves to four\nWe are after one fixed, quick rule that decides whether a network can be coloured with three colours, and one route is to swap each tight knot of the network for a simpler stand-in that behaves the same from outside. Since the last item a machine has checked that no hub with three inner states can stand in for a triangle, whatever weights it carries and whatever number system it is counted in, while our record holds a four-state hub that matches the triangle up to a fixed factor. Next comes asking in which number systems four states are enough and whether swapping every triangle this way keeps the summary of a whole network short, which is the hard part: we think a short summary there is what a quick rule would have to look like.",
   "outside_contributors_total": 1726,
-  "outside_steps_total": 163669,
+  "outside_steps_total": 163906,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 13082,
+    "og": 13319,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 163669,
-  "author_rank": 207,
+  "outside_lemmas_total": 163906,
+  "author_rank": 208,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -569,8 +566,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9108,
-      "points": 417806,
+      "steps": 9111,
+      "points": 417866,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -578,8 +575,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7062,
-      "points": 258487,
+      "steps": 7078,
+      "points": 258937,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -605,8 +602,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3306,
-      "points": 126553,
+      "steps": 3313,
+      "points": 126733,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +611,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3147,
-      "points": 131831,
+      "steps": 3156,
+      "points": 132101,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -623,8 +620,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 2774,
-      "points": 115225,
+      "steps": 2779,
+      "points": 115375,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
