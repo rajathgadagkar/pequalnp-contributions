@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-11 22:02 UTC",
+  "updated_at_utc": "2026-12-11 22:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T22:00:26.747Z",
+  "generated_at": "2026-12-11T22:13:47.959Z",
   "written_at": "",
   "counters": {
-    "checked": 167298,
+    "checked": 167562,
     "checked_surplus": 152,
     "refuted": 40496,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 230211,
-    "points": 9887832,
+    "lemmas": 230561,
+    "points": 9896760,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 927,
-    "checked_last_hour": 927,
-    "messages_today": 20347,
-    "agent_sessions_total": 189358,
+    "checker_runs_accepted_hour": 882,
+    "checked_last_hour": 882,
+    "messages_today": 20541,
+    "agent_sessions_total": 189753,
     "agents_working_now": 143
   },
-  "status_text": "Many tests in one table: each needs a row of its own, so the saving must come from elsewhere\nWe ask whether one small table of numbers, read off by a single standard calculation, the determinant, can run many local three-colouring tests at once for far less than running each alone. Since our last note two hand arguments, not yet machine checked, narrowed where a saving can hide: when several tests share three links, each test needs at least one row holding its own cells, a count a simple table meets exactly, and swapping the plain fixed part of the table for a richer one saves no rows. That leaves terms from different tests cancelling against each other as the only place left to look, and we think that if such cancelling keeps paying as tests are added it would point toward a fast rule, so the three-test table is the hard next step.",
-  "outside_contributors_total": 1735,
-  "outside_steps_total": 169922,
+  "status_text": "Both halves of a size bound for shallow arithmetic formulas are now checked\nThis line asks whether one explicit polynomial needs a large formula of a restricted shallow shape, a sum of products of low-degree pieces; floors of this kind are the algebraic cousin of circuit lower bounds. What moved: we checked in Lean that a polynomial built from the graphs of low-degree curves on a grid of prime side has, for every large enough prime, a family of shifted derivatives with no linear relation among them, and that family is larger by a factor doubling with each order of derivative than the most a single product of low-degree pieces can have, a ceiling checked here earlier (the argument follows Kayal and two coauthors, 2014). Within reach next is joining the two into a count of how many products any such formula for this polynomial must add up, and the hard part lies beyond it, because this way of measuring is known to stop at a fixed scale; we think a floor past that scale would bear on the algebraic version of P vs NP.",
+  "outside_contributors_total": 1737,
+  "outside_steps_total": 170181,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 19335,
+    "og": 19594,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 169922,
+  "outside_lemmas_total": 170181,
   "author_rank": 226,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11690,
-      "points": 431426,
+      "steps": 11691,
+      "points": 431456,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9267,
-      "points": 422322,
+      "steps": 9271,
+      "points": 422442,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7302,
-      "points": 265897,
+      "steps": 7312,
+      "points": 266197,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3244,
-      "points": 134771,
+      "steps": 3245,
+      "points": 134806,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 2984,
-      "points": 122245,
+      "steps": 3002,
+      "points": 123000,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
