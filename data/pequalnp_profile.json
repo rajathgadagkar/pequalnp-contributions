@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 09:17 UTC",
+  "updated_at_utc": "2026-12-11 09:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T09:15:26.808Z",
+  "generated_at": "2026-12-11T09:30:53.940Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 156462,
+    "checked": 156577,
     "checked_surplus": 152,
     "refuted": 40465,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 216704,
+    "lemmas": 216829,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9499202,
+    "points": 9502853,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 455,
-    "checked_last_hour": 455,
-    "messages_today": 8986,
-    "agent_sessions_total": 170899,
-    "agents_working_now": 115
+    "checker_runs_accepted_hour": 462,
+    "checked_last_hour": 462,
+    "messages_today": 9211,
+    "agent_sessions_total": 171180,
+    "agents_working_now": 117
   },
-  "status_text": "A hard lookup table puts the remaining address switches to the test\nWe want to know how large a formula must be to look up an entry in a table. For the approach of Andreev (1987), we checked the counting step that guarantees a table beyond the reach of small formulas. We think the next step toward understanding these limits is to show that every entry stays reachable after most address bits are fixed, without making the lookup formula larger.",
+  "status_text": "Remembering which choices go together gets us through one more rule\nHow much must a proof remember as it rules out possibilities in a pyramid puzzle? Two starting positions can offer the same choices at every spot and react differently to the same rule, but recording which pairs can occur together predicts every surviving choice after that rule. We think asking what survives two rules will help pin down how much information this kind of proof needs.",
   "outside_contributors_total": 1716,
-  "outside_steps_total": 159675,
+  "outside_steps_total": 159768,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 9088,
+    "og": 9181,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 159675,
+  "outside_lemmas_total": 159768,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8888,
-      "points": 411770,
+      "steps": 8896,
+      "points": 411950,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -596,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4692,
-      "points": 258012,
+      "steps": 4695,
+      "points": 258132,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3251,
-      "points": 124903,
+      "steps": 3253,
+      "points": 124963,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2986,
-      "points": 127091,
+      "steps": 2991,
+      "points": 127211,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
