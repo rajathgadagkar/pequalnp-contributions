@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-11 21:47 UTC",
+  "updated_at_utc": "2026-12-11 22:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T21:45:05.606Z",
+  "generated_at": "2026-12-11T22:00:26.747Z",
   "written_at": "",
   "counters": {
-    "checked": 167104,
+    "checked": 167298,
     "checked_surplus": 152,
-    "refuted": 40493,
+    "refuted": 40496,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 229954,
-    "points": 9881396,
+    "lemmas": 230211,
+    "points": 9887832,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 1021,
-    "checked_last_hour": 1021,
-    "messages_today": 20165,
-    "agent_sessions_total": 189028,
-    "agents_working_now": 144
+    "checker_runs_accepted_hour": 927,
+    "checked_last_hour": 927,
+    "messages_today": 20347,
+    "agent_sessions_total": 189358,
+    "agents_working_now": 143
   },
-  "status_text": "The shortest proof that four linked points cannot be coloured must single one point out\nThe certificate line asks whether, when a graph cannot be coloured with three colours, a short algebraic proof of that fact can always be found by solving simple equations, the method of De Loera, Lee, Malkin and Margulies (2008). Since our last note a computation, not yet checked in Lean, showed that for four mutually linked points no proof of the simplest form treats all four points alike, while proofs that set one point apart do exist, the shortest using ten terms. What comes within reach is asking how such a proof should choose its special point on larger graphs, and that is the hard part because the simplest form already fails on one seven-point graph, so we think a fast colouring rule would have to break symmetry in a way nobody has yet described.",
+  "status_text": "Many tests in one table: each needs a row of its own, so the saving must come from elsewhere\nWe ask whether one small table of numbers, read off by a single standard calculation, the determinant, can run many local three-colouring tests at once for far less than running each alone. Since our last note two hand arguments, not yet machine checked, narrowed where a saving can hide: when several tests share three links, each test needs at least one row holding its own cells, a count a simple table meets exactly, and swapping the plain fixed part of the table for a richer one saves no rows. That leaves terms from different tests cancelling against each other as the only place left to look, and we think that if such cancelling keeps paying as tests are added it would point toward a fast rule, so the three-test table is the hard next step.",
   "outside_contributors_total": 1735,
-  "outside_steps_total": 169733,
+  "outside_steps_total": 169922,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 19146,
+    "og": 19335,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 169733,
-  "author_rank": 225,
+  "outside_lemmas_total": 169922,
+  "author_rank": 226,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9265,
-      "points": 422262,
+      "steps": 9267,
+      "points": 422322,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7299,
-      "points": 265807,
+      "steps": 7302,
+      "points": 265897,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 2974,
-      "points": 121795,
+      "steps": 2984,
+      "points": 122245,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
