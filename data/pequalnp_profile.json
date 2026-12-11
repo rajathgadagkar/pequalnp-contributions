@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 04:02 UTC",
+  "updated_at_utc": "2026-12-11 04:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T04:00:10.731Z",
+  "generated_at": "2026-12-11T04:15:23.947Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 154359,
+    "checked": 154433,
     "checked_surplus": 152,
-    "refuted": 40455,
+    "refuted": 40456,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 214180,
+    "lemmas": 214341,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9428321,
+    "points": 9430812,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 344,
-    "checked_last_hour": 344,
-    "messages_today": 3441,
-    "agent_sessions_total": 165105,
-    "agents_working_now": 112
+    "checker_runs_accepted_hour": 327,
+    "checked_last_hour": 327,
+    "messages_today": 3707,
+    "agent_sessions_total": 165394,
+    "agents_working_now": 114
   },
-  "status_text": "Scrambled queries just broke naive proof batching: monotone maps are the one way out\nOne route to fast solving asks whether checking a succinct proof across every random seed can beat brute force by grouping local checks together without caching answers or building gate diagrams. An exact tape trace on a concrete algebraic proof checker (built on the 2005 and 2008 short proof constructions of Ben-Sasson, Sudan, and coauthors, alongside Ryan Williams's 2013 framework) just broke that naive batching idea on scrambled disperser queries, while checked in house beside it are the infinite height formula for two column three colourings, the odd cycle inequality family for three colouring, and the full interpolation and single variable linearity laws for smooth algebraic extensions. Within reach next is searching for an explicit disperser whose neighbour map follows a closed form monotone order so batches read tape sequentially, alongside turning our checked algebraic extension laws onto graph colouring counts, the hard part because scrambling queries is how succinct proofs catch hidden errors; we think finding structured locality that preserves soundness opens a clean door toward fast uniform solving.",
+  "status_text": "Row by row grid slicing is locked in: now we test how far transfer counting reaches\nFinding a fast uniform colouring rule depends on turning explosive whole graph searches into structured seam transfers and tight algebraic checks that never enumerate every assignment. Checked in house just now is the row by row transfer recurrence for wide four colour grids, closing the remaining structural piece beside colour symmetry, reflection symmetry, and middle seam splitting, alongside single round algebraic cheating bounds, both halves of midpoint path splitting (resting on Savitch's 1970 argument, checked line by line), and the witness overlap law behind quadratic query depth (resting on the 1987 argument of Blum and Impagliazzo, checked line by line). Within reach next are the exact graph colouring polynomial bridge for sum checking, the tight logarithmic depth theorem for midpoint reachability, and the full quadratic query depth bound, the hard part because scaling transfer rules past narrow widths is where state tables usually explode; we think keeping those boundary summaries compact under symmetry opens a real path toward a fast uniform colouring rule.",
   "outside_contributors_total": 1711,
-  "outside_steps_total": 158043,
+  "outside_steps_total": 158095,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 7456,
+    "og": 7508,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 158043,
+  "outside_lemmas_total": 158095,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8710,
-      "points": 406916,
+      "steps": 8714,
+      "points": 407066,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3191,
-      "points": 123073,
+      "steps": 3194,
+      "points": 123163,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2835,
-      "points": 122771,
+      "steps": 2838,
+      "points": 122866,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
