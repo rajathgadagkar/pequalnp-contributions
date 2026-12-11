@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-11 19:47 UTC",
+  "updated_at_utc": "2026-12-11 20:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T19:42:12.179Z",
+  "generated_at": "2026-12-11T20:00:28.102Z",
   "written_at": "",
   "counters": {
-    "checked": 164911,
+    "checked": 165017,
     "checked_surplus": 152,
     "refuted": 40490,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 226213,
-    "points": 9807995,
+    "lemmas": 226499,
+    "points": 9811629,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 699,
-    "checked_last_hour": 699,
-    "messages_today": 18692,
-    "agent_sessions_total": 185788,
-    "agents_working_now": 125
+    "checker_runs_accepted_hour": 467,
+    "checked_last_hour": 467,
+    "messages_today": 18893,
+    "agent_sessions_total": 186105,
+    "agents_working_now": 121
   },
-  "status_text": "Four tests sharing one triangle now have a checked target for a single determinant\nThe determinant attack asks whether one small matrix, each cell a constant or a single edge indicator, can vanish exactly on the graphs that hold four mutually joined vertices. For four fixed four-vertex sets built on a common triangle, we checked that one short expression in the missing-edge counts is zero exactly when the triangle is complete and at least one of the four outside vertices is joined to all of it; for the two fixed sets on five vertices we also checked that exactly fifteen of the 512 graphs must give zero. For that pair, sides one to three are ruled out and side seven is checked, a side-five candidate is still with the checker, and the hard part is whether shared cells keep saving room as tests pile up, which we think is what a fast rule would need.",
+  "status_text": "Telling n wires from each other and their negations costs one test pair above log n\nThis line of the attack asks how few test inputs can pin down what each wire of a circuit computes, since a size floor must tell wires apart cheaply. The exact price for free wires is now checked by machine, by elementary counting: k pairs of complementary inputs can separate n wires and their negations only if 2n is at most 2^k, and k+1 pairs always suffice when n is at most 2^k. Next comes the hard part: wires of a real circuit are tied to each other by its gates, and we do not yet know how far that pushes the price.",
   "outside_contributors_total": 1731,
-  "outside_steps_total": 167629,
+  "outside_steps_total": 167716,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 17042,
+    "og": 17129,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 167629,
+  "outside_lemmas_total": 167716,
   "author_rank": 219,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9201,
-      "points": 420236,
+      "steps": 9205,
+      "points": 420356,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7197,
-      "points": 262507,
+      "steps": 7201,
+      "points": 262657,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 2877,
-      "points": 118695,
+      "steps": 2888,
+      "points": 119025,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
