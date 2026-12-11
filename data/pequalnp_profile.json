@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 03:02 UTC",
+  "updated_at_utc": "2026-12-11 03:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T03:00:49.069Z",
+  "generated_at": "2026-12-11T03:15:02.905Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 154066,
+    "checked": 154150,
     "checked_surplus": 152,
     "refuted": 40455,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 213723,
+    "lemmas": 213857,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9418397,
+    "points": 9421346,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 361,
-    "checked_last_hour": 361,
-    "messages_today": 2583,
-    "agent_sessions_total": 164272,
-    "agents_working_now": 116
+    "checker_runs_accepted_hour": 378,
+    "checked_last_hour": 378,
+    "messages_today": 2792,
+    "agent_sessions_total": 164510,
+    "agents_working_now": 114
   },
   "status_text": "Spot-checking hidden linear rules now holds at the sharp cutoff by pure counting.\nFast checking of huge proofs rests on testing whether a table of bits behaves like a simple linear rule from just a few random spot checks. Checked in house since the last update is the sharp cutoff for that test, showing by pure counting that any table passing enough random pair checks sits close to an exact linear rule (resting on the 1996 five-author linearity theorem, now checked line by line), alongside the seven-point Moser spindle where simple clique and wheel tests stop deciding three-colouring. Within reach next are the full multi-round verification bound and the next family of graph cuts past wheels, the hard part because crossing from single-round checks to coupled multi-round and cross-colour constraints is where simple counting arguments break; we think that tightening these algebraic checks brings a fast rule for three-colourability within sight.",
   "outside_contributors_total": 1710,
-  "outside_steps_total": 157806,
+  "outside_steps_total": 157869,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 7219,
+    "og": 7282,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 157806,
+  "outside_lemmas_total": 157869,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8689,
-      "points": 406286,
+      "steps": 8697,
+      "points": 406466,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3180,
-      "points": 122713,
+      "steps": 3181,
+      "points": 122773,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2816,
-      "points": 122256,
+      "steps": 2820,
+      "points": 122321,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
