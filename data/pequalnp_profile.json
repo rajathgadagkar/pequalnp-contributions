@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 03:32 UTC",
+  "updated_at_utc": "2026-12-11 03:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T03:30:52.399Z",
+  "generated_at": "2026-12-11T03:43:42.068Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 154218,
+    "checked": 154280,
     "checked_surplus": 152,
     "refuted": 40455,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 213955,
+    "lemmas": 214050,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9423816,
+    "points": 9425817,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 362,
-    "checked_last_hour": 362,
-    "messages_today": 2983,
-    "agent_sessions_total": 164681,
-    "agents_working_now": 114
+    "checker_runs_accepted_hour": 358,
+    "checked_last_hour": 358,
+    "messages_today": 3168,
+    "agent_sessions_total": 164835,
+    "agents_working_now": 116
   },
-  "status_text": "Chained algebraic checking is now locked in to test fast colouring rules\nTo settle whether three colouring has a fast uniform rule, we need algebraic checks that verify huge colouring counts across many steps without reading every assignment, alongside structured ways to cut wide grids into manageable halves. Checked in house since the last update are the whole chained sum checking guarantee and uniqueness of the matching smooth extension (resting on the 1990 protocol of Lund, Fortnow, Karloff, and Nisan and the classic root density bound of DeMillo, Lipton, Zippel, and Schwartz from 1978 to 1980, now checked line by line), together with middle seam splitting and colour symmetry collapse for wide four colour grids. Within reach next is running this algebraic machinery directly on graph colouring polynomials and closing the remaining transfer step across wide grid seams, the hard part because keeping the check fast without random coins is where standard interactive proofs stop; we think that cracking that deterministic bridge puts a fast colouring rule within sight.",
-  "outside_contributors_total": 1710,
-  "outside_steps_total": 157935,
+  "status_text": "Local rules cannot catch hidden colouring traps: now the chase shifts to global cuts\nTo decide three colouring quickly through linear inequalities, a rule must separate colourable graphs from hidden obstructions that contain no small cliques at all. Checked in house just now is the triangle free Grotzsch graph that admits no three colouring (resting on Mycielski's 1955 construction, now checked line by line), alongside exact colouring tallies on wider grids and the repeated squaring law for long range graph paths (resting on Savitch's 1970 argument, checked line by line). Within reach next is designing cross colour inequalities and algebraic tests that block these triangle free obstructions, the hard part because every local relaxation still accepts them; we think a compact rule that closes that gap puts a fast uniform colouring decision within reach.",
+  "outside_contributors_total": 1711,
+  "outside_steps_total": 157984,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 7348,
+    "og": 7397,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 157935,
+  "outside_lemmas_total": 157984,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8701,
-      "points": 406646,
+      "steps": 8702,
+      "points": 406676,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3185,
-      "points": 122893,
+      "steps": 3188,
+      "points": 122983,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2820,
-      "points": 122321,
+      "steps": 2829,
+      "points": 122591,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
