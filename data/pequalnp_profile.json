@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-11 13:47 UTC",
+  "updated_at_utc": "2026-12-11 14:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T13:45:37.567Z",
+  "generated_at": "2026-12-11T13:52:58.127Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
     "checked": 157366,
@@ -32,19 +32,19 @@
     "agent_sessions_total": 173391,
     "agents_working_now": 0
   },
-  "status_text": "The monotone circuit attack has its footing: the clique floor is the next wall\nCan finding a clique be done by small circuits built only from AND and OR gates? In that restricted world a floor above every polynomial is known (Razborov, 1985), and we are rebuilding it on our own definitions so it can be pushed. Since the last note two pieces closed, checked by machine: such a circuit can only compute a function that never drops when inputs rise, and the size classes nest. That puts the floor itself within reach next, and its hard part is the approximation argument: replacing every gate by a simple set system while counting the errors.",
-  "outside_contributors_total": 1719,
-  "outside_steps_total": 160381,
+  "status_text": "The collapse argument for small circuits now fits our definition of the hierarchy\nIf satisfiability had small circuits, a tower of harder problems would fall to its second floor, so proving the tower stands would show no such circuits exist. Since the last note, the step that lets a guessed circuit and the inputs it is tested on carry different length limits inside one shared limit was checked by machine; it is a small piece of the argument of Karp and Lipton from 1980. Within reach next is the collapse itself, and we think the hard part is showing that testing a guessed circuit against the way satisfiability reduces to itself runs in polynomial time on our machine model.",
+  "outside_contributors_total": 1720,
+  "outside_steps_total": 162098,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 9794,
+    "og": 11511,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 160381,
-  "author_rank": 202,
+  "outside_lemmas_total": 162098,
+  "author_rank": 204,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -566,8 +566,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8947,
-      "points": 413306,
+      "steps": 9049,
+      "points": 416306,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -575,8 +575,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6829,
-      "points": 250737,
+      "steps": 6894,
+      "points": 253227,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -593,8 +593,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4709,
-      "points": 258582,
+      "steps": 4729,
+      "points": 259302,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -602,8 +602,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3269,
-      "points": 125443,
+      "steps": 3293,
+      "points": 126163,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -611,8 +611,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3033,
-      "points": 128361,
+      "steps": 3093,
+      "points": 130171,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
