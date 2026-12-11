@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 07:02 UTC",
+  "updated_at_utc": "2026-12-11 07:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T07:00:40.403Z",
+  "generated_at": "2026-12-11T07:15:08.393Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 155427,
+    "checked": 155548,
     "checked_surplus": 152,
     "refuted": 40461,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 215759,
+    "lemmas": 215837,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9466038,
+    "points": 9470020,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 520,
-    "checked_last_hour": 520,
-    "messages_today": 6758,
-    "agent_sessions_total": 168546,
-    "agents_working_now": 118
+    "checker_runs_accepted_hour": 589,
+    "checked_last_hour": 589,
+    "messages_today": 6953,
+    "agent_sessions_total": 168802,
+    "agents_working_now": 119
   },
-  "status_text": "Exact integer solvability now marks where easy two-colouring stops and three begins\nFinding a uniform polynomial rule for three-colouring means knowing exactly where integer matrix systems stay solvable in whole numbers and where exact algebraic sums still compress. Machine checks just sealed the full equivalence between whole-number solvability of graph incidence systems and two-colourability (resting on Heller, Tompkins, Hoffman, and Kruskal's 1956 theorem, checked line by line), the exact alternating-sum permanent identity (resting on Ryser's 1963 formula, checked line by line), and full integer frequency inversion on the binary cube (resting on Walsh-Hadamard inversion, checked line by line). Next come two-matroid intersection duality, fractional integrality gaps at degree three, and exact counting soundness for linearity testing, the hard step because moving past whole-number matrix systems and two-way sums must outrun exponential branching; we think pinning down this exact cliff exposes where a fast uniform rule can cross it.",
-  "outside_contributors_total": 1712,
-  "outside_steps_total": 158895,
+  "status_text": "Error floors now block counting mod three and put full circuit barriers in reach\n\nSeparating hard search problems from fast computation demands proving that shallow networks and small circuits cannot mimic simple counting functions or fool every bounded test. Machine checks just confirmed the constant-fraction error floor preventing low-degree binary polynomials from matching divisibility by three (resting on Smolensky's 1987 method), combinatorial designs with small pairwise overlap for pseudorandom generators (building on Nisan and Wigderson's 1994 lemma), sparse moment repair on polynomial zero sets, and local extension for expanding parity constraints (from Schoenebeck's 2008 proof-complexity framework). Next comes wiring these checked polynomial approximations into complete size bounds for constant-depth circuits and assembling the sensitivity theorem whose spectral pieces are under check, which is hard because gate-by-gate error amplification must stay strictly below the counting threshold; we think closing these barriers tightens the structural wall separating intractable problems from polynomial-size circuits.",
+  "outside_contributors_total": 1713,
+  "outside_steps_total": 159000,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 8308,
+    "og": 8413,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 158895,
+  "outside_lemmas_total": 159000,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8793,
-      "points": 409343,
+      "steps": 8810,
+      "points": 409823,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3225,
-      "points": 124123,
+      "steps": 3230,
+      "points": 124273,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2957,
-      "points": 126236,
+      "steps": 2958,
+      "points": 126271,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
