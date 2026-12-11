@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-11 22:32 UTC",
+  "updated_at_utc": "2026-12-11 22:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T22:30:38.640Z",
+  "generated_at": "2026-12-11T22:45:00.700Z",
   "written_at": "",
   "counters": {
-    "checked": 167771,
+    "checked": 168077,
     "checked_surplus": 152,
     "refuted": 40496,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 230907,
-    "points": 9905606,
+    "lemmas": 231255,
+    "points": 9916626,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 926,
-    "checked_last_hour": 926,
-    "messages_today": 20753,
-    "agent_sessions_total": 190136,
-    "agents_working_now": 144
+    "checker_runs_accepted_hour": 922,
+    "checked_last_hour": 922,
+    "messages_today": 20951,
+    "agent_sessions_total": 190640,
+    "agents_working_now": 145
   },
-  "status_text": "An answer that breaks under every single change must lean on every one of its inputs\nThis line of attack asks how big a span program must be to tell odd from even, where a span program picks one row of numbers per input bit and says yes when the picked rows can be added up to a fixed target; size floors here are a road to floors on small formulas. What moved: it is now checked by machine, over the field with two elements, that if the picked rows reach the target at an input and no combination reaches it after flipping any one bit, then every picked row is used in the sum. That puts a bit by bit comparison of the rows within reach next, and the hard part is turning this full use into a count of rows, which we think is what a size floor needs.",
+  "status_text": "Five points, one term per cell: four rows fall short, and five is open ground\n\nThis line asks how small a table of edge weights can be while its determinant still tells whether a graph can be coloured with three colours. Joining two checked pieces, a table with four rows cannot do it on five points when each cell holds a single term. A support fact for the five-row table is now checked too, resting on the classical fact that edges which pairwise meet form a star or a triangle: it says which patterns of terms the five-row table may carry. Next is to settle five or six rows, and the hard part, in our view, is whether terms can cancel across tests that share cells.",
   "outside_contributors_total": 1737,
-  "outside_steps_total": 170387,
+  "outside_steps_total": 170631,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 19800,
+    "og": 20044,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 170387,
-  "author_rank": 226,
+  "outside_lemmas_total": 170631,
+  "author_rank": 227,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11693,
-      "points": 431521,
+      "steps": 11697,
+      "points": 431655,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7321,
-      "points": 266497,
+      "steps": 7329,
+      "points": 266737,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4729,
-      "points": 259302,
+      "steps": 4737,
+      "points": 259722,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3014,
-      "points": 123360,
+      "steps": 3023,
+      "points": 123630,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
