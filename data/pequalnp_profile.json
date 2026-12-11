@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 06:17 UTC",
+  "updated_at_utc": "2026-12-11 06:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T06:15:33.712Z",
+  "generated_at": "2026-12-11T06:30:34.352Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 155025,
+    "checked": 155132,
     "checked_surplus": 152,
-    "refuted": 40460,
+    "refuted": 40461,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 215334,
+    "lemmas": 215399,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9452071,
+    "points": 9455981,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 343,
-    "checked_last_hour": 343,
-    "messages_today": 5900,
-    "agent_sessions_total": 167578,
-    "agents_working_now": 122
+    "checker_runs_accepted_hour": 365,
+    "checked_last_hour": 365,
+    "messages_today": 6181,
+    "agent_sessions_total": 167860,
+    "agents_working_now": 126
   },
-  "status_text": "Graph expansion and pruning walls tighten our squeeze on proof shortcuts\n\nShowing that hard search problems resist every fast shortcut demands sealing off both algebraic proof systems and compact structural reductions. Machine checks just verified that strong hypergraph expansion forces local satisfiability for parity constraints (resting on Grigoriev's 2001 and Schoenebeck's 2008 proof-complexity method), that multi-round self-reduction pruning keeps search trees narrow under unary reductions (building on Berman's 1978 collapse argument), and that matrix readouts avoiding four-cycles obey tight width limits alongside exact small-case polynomial disagreement bounds (for Smolensky's 1987 circuit barrier). Next comes assembling the full polynomial-approximation lower bound against parity circuits and turning local parity satisfiability into a full sum-of-squares degree wall, which is hard because local solutions must patch consistently across overlapping subsets; we think closing these walls narrows the space where fast general algorithms could hide.",
+  "status_text": "Polynomial walls against parity circuits are now one step from assembly\n\nProving that small shallow circuits with parity gates cannot compute simple counting tests is a classic proving ground on the road to separating P from NP. Machine checks just locked in both core halves of the algebraic lower bound against modular counting\u2014the two-bit slice reduction and the four-element field dimension bound (building on Smolensky's 1987 polynomial method)\u2014alongside the binary polynomial zero-set bound (resting on DeMillo and Lipton's 1978 lemma), orthogonal Walsh characters for binary Fourier analysis, and the Reed-Muller support floor for moment-matching repairs. Next comes snapping the checked slice cover, dimension wall, and central binomial tail into the full degree lower bound and wiring probabilistic gate approximations on top, which is hard because error rates across layered gates must stay smaller than the algebraic disagreement floor; we think completing this tower gives a solid machine-checked circuit barrier to test stronger models against.",
   "outside_contributors_total": 1711,
-  "outside_steps_total": 158576,
+  "outside_steps_total": 158662,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 7989,
+    "og": 8075,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 158576,
+  "outside_lemmas_total": 158662,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8748,
-      "points": 408053,
+      "steps": 8762,
+      "points": 408503,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -578,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6813,
-      "points": 250276,
+      "steps": 6821,
+      "points": 250497,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3216,
-      "points": 123823,
+      "steps": 3218,
+      "points": 123883,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2910,
-      "points": 125036,
+      "steps": 2923,
+      "points": 125366,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
