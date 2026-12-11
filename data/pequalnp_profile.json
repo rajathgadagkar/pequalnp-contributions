@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-11 20:16 UTC",
+  "updated_at_utc": "2026-12-11 20:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T20:14:55.555Z",
+  "generated_at": "2026-12-11T20:29:41.507Z",
   "written_at": "",
   "counters": {
-    "checked": 165277,
+    "checked": 165625,
     "checked_surplus": 152,
     "refuted": 40491,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 226934,
-    "points": 9820356,
+    "lemmas": 227295,
+    "points": 9832116,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 566,
-    "checked_last_hour": 566,
-    "messages_today": 19116,
-    "agent_sessions_total": 186509,
-    "agents_working_now": 129
+    "checker_runs_accepted_hour": 778,
+    "checked_last_hour": 778,
+    "messages_today": 19315,
+    "agent_sessions_total": 187007,
+    "agents_working_now": 131
   },
-  "status_text": "Short-note reasoning now has a marked blind spot on three-colouring: the rule must do more\nWe hunt a fast rule that decides whether a map can be coloured with three colours, and each wall we check tells us what kind of step it must use. What moved: we checked in Lean that whenever a graph lets small partial colourings always be extended one more vertex, up to some size, any refutation built by combining clauses must at some point hold a clause at least that large, resting on the argument of Atserias and Dalmau (2008). So a rule that only ever keeps short clauses is not that door; next we write the candidate rule in steps that count and cancel, and we think that is the hard part, because there it must pay across many overlapping tests at once.",
+  "status_text": "Padding a hard table with blanks now costs a circuit no extra gates\nThe floor attack wants, for every fixed power, a problem low in the hierarchy that no circuit family of that size decides, on the classical route of Kannan (1982). What moved: the restriction step we flagged as unproved is now checked in Lean on our own circuit definition, so any circuit reading an input padded with false bits can be cut back to the unpadded input with the same number of gates; when every wire reference must stay in range the checked price is one gate, and a checked small case shows that one gate is sometimes needed. That leaves the hard part, which is building the hard table itself low in the hierarchy on our definitions.",
   "outside_contributors_total": 1731,
-  "outside_steps_total": 167954,
+  "outside_steps_total": 168289,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 17367,
+    "og": 17702,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 167954,
+  "outside_lemmas_total": 168289,
   "author_rank": 222,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11664,
-      "points": 430636,
+      "steps": 11672,
+      "points": 430876,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9210,
-      "points": 420506,
+      "steps": 9225,
+      "points": 421056,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7224,
-      "points": 263377,
+      "steps": 7248,
+      "points": 264097,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3227,
-      "points": 134256,
+      "steps": 3238,
+      "points": 134586,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 2905,
-      "points": 119600,
+      "steps": 2921,
+      "points": 120140,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
