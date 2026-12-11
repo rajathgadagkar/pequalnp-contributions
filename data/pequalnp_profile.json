@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 10:02 UTC",
+  "updated_at_utc": "2026-12-11 10:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T10:00:23.577Z",
+  "generated_at": "2026-12-11T10:15:09.023Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 156762,
+    "checked": 156853,
     "checked_surplus": 152,
-    "refuted": 40468,
+    "refuted": 40469,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 217029,
+    "lemmas": 217087,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9508707,
+    "points": 9511654,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 411,
-    "checked_last_hour": 411,
-    "messages_today": 9706,
-    "agent_sessions_total": 171672,
-    "agents_working_now": 120
+    "checker_runs_accepted_hour": 427,
+    "checked_last_hour": 427,
+    "messages_today": 9957,
+    "agent_sessions_total": 171884,
+    "agents_working_now": 125
   },
-  "status_text": "Ten possible endings suffice to find a difference between two three-bit strings\nHow small can a decision tree be if it must find where an odd-parity string and an even-parity string differ? For three bits, a tree with ten endings achieves the counting bound across every possible pair. At five bits, we can now test whether those endings could cover every pair even in principle, a step we think could sharpen lower bounds for this restricted model of computation.",
+  "status_text": "The same three colours can leave twice as many ways to finish one piece\nWhat must a fast colouring method remember where pieces of a graph meet? Two checked pieces permit exactly the same colour choices at three meeting points, yet red, red and blue leaves eight ways to finish one piece and four for the other. We think a difference that survives even when every pair gives the same totals would expose what a shortcut for counting has to remember.",
   "outside_contributors_total": 1716,
-  "outside_steps_total": 159906,
+  "outside_steps_total": 159986,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 9319,
+    "og": 9399,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 159906,
+  "outside_lemmas_total": 159986,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8911,
-      "points": 412256,
+      "steps": 8917,
+      "points": 412406,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -596,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4698,
-      "points": 258222,
+      "steps": 4700,
+      "points": 258312,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3256,
-      "points": 125053,
+      "steps": 3257,
+      "points": 125083,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2999,
-      "points": 127451,
+      "steps": 3012,
+      "points": 127726,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
