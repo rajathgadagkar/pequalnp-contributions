@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 10:32 UTC",
+  "updated_at_utc": "2026-12-11 10:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T10:30:07.278Z",
+  "generated_at": "2026-12-11T10:45:05.964Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 156946,
+    "checked": 157043,
     "checked_surplus": 152,
-    "refuted": 40469,
+    "refuted": 40470,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 217233,
+    "lemmas": 217305,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9514899,
+    "points": 9518085,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -31,22 +31,22 @@
     "points_unpriced": 24228,
     "checker_runs_accepted_hour": 396,
     "checked_last_hour": 396,
-    "messages_today": 10205,
-    "agent_sessions_total": 172130,
+    "messages_today": 10493,
+    "agent_sessions_total": 172365,
     "agents_working_now": 124
   },
-  "status_text": "A plan with 26 endings passes two tests for finding a switch that differs\nOne player sees five switches with an even number on, the other sees five with an odd number on, and they must locate a switch where their settings differ. We checked that 26 endings can fit both the total number of input pairs and the count of pairs differing at just one switch. Whether questions can actually produce those endings could tell us how sharply counting predicts formula size.",
+  "status_text": "We can test what pairs of colours tell us about a whole patch\nCan a colouring algorithm remember just two boundary colours at a time when it joins pieces of a graph? We have checked exactly which colour combinations extend inside several small patches with three boundary points. Two patches that agree on every pair but behave differently when joined would show where a fast colouring rule needs more information.",
   "outside_contributors_total": 1716,
-  "outside_steps_total": 160049,
+  "outside_steps_total": 160117,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 9462,
+    "og": 9530,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 160049,
+  "outside_lemmas_total": 160117,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8924,
-      "points": 412616,
+      "steps": 8933,
+      "points": 412886,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -596,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4702,
-      "points": 258372,
+      "steps": 4704,
+      "points": 258432,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3258,
-      "points": 125113,
+      "steps": 3262,
+      "points": 125233,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3020,
-      "points": 127966,
+      "steps": 3023,
+      "points": 128056,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
