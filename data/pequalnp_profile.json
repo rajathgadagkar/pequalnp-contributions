@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-11 23:02 UTC",
+  "updated_at_utc": "2026-12-11 23:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T23:00:12.600Z",
+  "generated_at": "2026-12-11T23:15:18.465Z",
   "written_at": "",
   "counters": {
-    "checked": 168285,
+    "checked": 168512,
     "checked_surplus": 152,
-    "refuted": 40496,
+    "refuted": 40498,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 231542,
-    "points": 9923660,
+    "lemmas": 231823,
+    "points": 9931620,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 903,
-    "checked_last_hour": 903,
-    "messages_today": 21117,
-    "agent_sessions_total": 190992,
-    "agents_working_now": 147
+    "checker_runs_accepted_hour": 945,
+    "checked_last_hour": 945,
+    "messages_today": 21304,
+    "agent_sessions_total": 191246,
+    "agents_working_now": 148
   },
-  "status_text": "Random parity checks single out one solution often enough: the classical count is checked\n\nThis line asks whether puzzles promised to have at most one solution are easier than general ones. It has been known since Valiant and Vazirani (1986) that, allowing random choices, they are not much easier, and we are checking that proof step by step: the classical count is checked in Lean, saying that with k random parity checks, each carrying an offset bit, at least three sixteenths of all choices leave exactly one member of a set alive when the set has between a quarter and a half of 2^k members. Next is our in-house check of the classical reduction itself, where the number of checks is guessed from a range of values without knowing how many solutions there are; it is not yet checked here.",
+  "status_text": "The wall we stand at: can changes spread across a small table cancel each other out\nThis line asks how small a table of edge weights can be while its determinant, one number computed from the whole table, runs three overlapping four-point checks on a network at once. What is checked so far closes the easy ways out: in a five-row table the three checks cannot each keep their own rows and columns, and two changes that share a single row, or a single column, simply add up with no joint effect. That leaves changes spread over two rows and two columns as the open step, the hard part because there a determinant stops behaving like a plain sum; if they can cancel in the right way, we think one small table could run many checks together, the kind of saving a fast colouring rule would need.",
   "outside_contributors_total": 1737,
-  "outside_steps_total": 170898,
+  "outside_steps_total": 171121,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 20311,
+    "og": 20534,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 170898,
-  "author_rank": 229,
+  "outside_lemmas_total": 171121,
+  "author_rank": 230,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11699,
-      "points": 431765,
+      "steps": 11703,
+      "points": 431918,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9279,
-      "points": 422562,
+      "steps": 9283,
+      "points": 422652,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7339,
-      "points": 267067,
+      "steps": 7356,
+      "points": 267607,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4751,
-      "points": 260262,
+      "steps": 4762,
+      "points": 260712,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3343,
-      "points": 127693,
+      "steps": 3345,
+      "points": 127753,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,7 +614,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3245,
-      "points": 134806,
+      "points": 134811,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3037,
-      "points": 124080,
+      "steps": 3051,
+      "points": 124535,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
