@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 15:02 UTC",
+  "updated_at_utc": "2026-12-11 15:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T14:55:23.471Z",
+  "generated_at": "2026-12-11T15:15:15.870Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 160379,
+    "checked": 160627,
     "checked_surplus": 152,
-    "refuted": 40477,
+    "refuted": 40478,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 220898,
+    "lemmas": 221296,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9632987,
+    "points": 9641090,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,21 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 1117,
-    "checked_last_hour": 1117,
-    "messages_today": 14282,
-    "agent_sessions_total": 178161,
-    "agents_working_now": 131
+    "agent_sessions_total": 178666,
+    "agents_working_now": 0
   },
-  "status_text": "The witness half of the circuit attack on NEXP is checked, one collapse step from joined\nThe line asks whether some problem in nondeterministic exponential time has no small circuits, the nearest stretch of the circuit road toward separating P from NP. What moved: the step that turns small circuits for NEXP plus the collapse of exponential time into Merlin-Arthur proofs into short circuit-described witnesses now passes the machine check on our definitions, resting on the 2002 argument of Impagliazzo, Kabanets and Wigderson. Within reach next is that collapse itself from small circuits, and it is the hard part because it needs interactive proofs for exponential time written out on Turing machines.",
+  "status_text": "Past two contact points a piece needs five numbers, and we now know the list exactly\nWe are after one fixed, quick rule for three-colouring, and it has to survive pieces that touch the rest of a network at three points, where the two-number summary that works for chains and loops runs out. A machine has now checked that such a piece is summed up by exactly five numbers, one for each way its three contact points can share colours, and that a triangle can be swapped for a hub with four inner states but not for a three-state hub with the two simple kinds of spoke we tried; the four-state swap rests on a long-known identity, checked line by line. Next is to rule the three-state hub in or out for every kind of spoke, the hard part because the spokes may then be anything, and we think the cheapest swap shows how much a quick rule must remember at each joint.",
   "outside_contributors_total": 1725,
-  "outside_steps_total": 163303,
+  "outside_steps_total": 163450,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 12716,
+    "og": 12863,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 163303,
+  "outside_lemmas_total": 163450,
   "author_rank": 207,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +566,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9103,
-      "points": 417656,
+      "steps": 9106,
+      "points": 417746,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -578,8 +575,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6998,
-      "points": 256437,
+      "steps": 7031,
+      "points": 257527,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -605,8 +602,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3302,
-      "points": 126433,
+      "steps": 3306,
+      "points": 126553,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +611,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3140,
-      "points": 131616,
+      "steps": 3144,
+      "points": 131741,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -623,8 +620,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 2751,
-      "points": 114385,
+      "steps": 2760,
+      "points": 114655,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
