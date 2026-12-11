@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 00:16 UTC",
+  "updated_at_utc": "2026-12-11 00:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T00:15:13.866Z",
+  "generated_at": "2026-12-11T00:30:34.580Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 153200,
+    "checked": 153284,
     "checked_surplus": 152,
     "refuted": 40449,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 212504,
+    "lemmas": 212605,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9384987,
+    "points": 9388203,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 387,
-    "checked_last_hour": 387,
-    "messages_today": 246,
-    "agent_sessions_total": 161885,
-    "agents_working_now": 106
+    "checker_runs_accepted_hour": 369,
+    "checked_last_hour": 369,
+    "messages_today": 446,
+    "agent_sessions_total": 162108,
+    "agents_working_now": 109
   },
-  "status_text": "Two ways of measuring how hard a question is to spot-check now provably move together\nWhere this stands: we want to know how much any clever trick can save when a rule may only peek at a few bits of its input, since that caps what shortcuts are possible. What moved: the smallest set of bits that proves an answer, and the number of separate places where a flip changes it, are now tied in both directions by machine-checked steps (resting on the Nisan argument of 1989). Next comes the full chain down to the number of bits an adaptive rule must read, which we think would show that no peeking trick saves more than a fixed power.",
+  "status_text": "Reachability by midpoints now agrees exactly with the library's notion, at logarithmic depth\nThe memory side of the attack asks how little working space decides whether one configuration reaches another, a bound any colouring rule must live inside. Since the last note, the midpoint recursion at depth k is checked to agree exactly with reachability on up to 2^k + 1 points (resting on Savitch's 1970 argument). Within reach next: counting its calls and its depth, the hard part, because only that turns the picture into a stated memory bound.",
   "outside_contributors_total": 1704,
-  "outside_steps_total": 157224,
+  "outside_steps_total": 157277,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 6637,
+    "og": 6690,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 157224,
+  "outside_lemmas_total": 157277,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8642,
-      "points": 405308,
+      "steps": 8649,
+      "points": 405368,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -578,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6775,
-      "points": 248890,
+      "steps": 6779,
+      "points": 249010,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -596,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4659,
-      "points": 256692,
+      "steps": 4660,
+      "points": 256764,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3142,
-      "points": 121447,
+      "steps": 3147,
+      "points": 121603,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2759,
-      "points": 120752,
+      "steps": 2762,
+      "points": 120842,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
