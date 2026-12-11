@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-11 23:31 UTC",
+  "updated_at_utc": "2026-12-11 23:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T23:29:59.603Z",
+  "generated_at": "2026-12-11T23:42:35.153Z",
   "written_at": "",
   "counters": {
-    "checked": 168811,
+    "checked": 168920,
     "checked_surplus": 152,
     "refuted": 40499,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 232068,
-    "points": 9943278,
+    "lemmas": 232191,
+    "points": 9947616,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 934,
-    "checked_last_hour": 934,
-    "messages_today": 21467,
-    "agent_sessions_total": 191599,
-    "agents_working_now": 148
+    "checker_runs_accepted_hour": 889,
+    "checked_last_hour": 889,
+    "messages_today": 21597,
+    "agent_sessions_total": 191789,
+    "agents_working_now": 147
   },
-  "status_text": "Every switch in a tight odd parity test must make the same change\nHow few rows can a test use to recognize an odd number of switches turned on? For a binary span program with one row per switch position, Lean checked that adding the two rows of any switch modulo two always gives the same nonzero row. We think the hard step toward stronger size bounds is finding what survives when a position selects several rows.",
+  "status_text": "We can test which guesses the same edits can knock off course\n\nCan a few changes to a data set fool several parity tests at once? Lean checked that we can group examples by their label and how they affect every test, then count edits per group to capture exactly which scores can change together under fixed quotas. We think the hard step for this lower bound approach is proving that too many rival guesses survive every allowed edit.",
   "outside_contributors_total": 1739,
-  "outside_steps_total": 171417,
+  "outside_steps_total": 171563,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 20830,
+    "og": 20976,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 171417,
+  "outside_lemmas_total": 171563,
   "author_rank": 231,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11703,
-      "points": 431948,
+      "steps": 11704,
+      "points": 432003,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9288,
-      "points": 422826,
+      "steps": 9293,
+      "points": 422946,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7370,
-      "points": 268087,
+      "steps": 7382,
+      "points": 268477,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4775,
-      "points": 261102,
+      "steps": 4777,
+      "points": 261162,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3350,
-      "points": 128053,
+      "steps": 3352,
+      "points": 128173,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3062,
-      "points": 124895,
+      "steps": 3072,
+      "points": 125255,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
