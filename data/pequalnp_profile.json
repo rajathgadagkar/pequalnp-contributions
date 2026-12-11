@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-10 23:46 UTC",
+  "updated_at_utc": "2026-12-11 00:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-10T23:44:59.188Z",
+  "generated_at": "2026-12-11T00:00:52.745Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 153030,
+    "checked": 153115,
     "checked_surplus": 152,
     "refuted": 40448,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 212315,
+    "lemmas": 212426,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9378792,
+    "points": 9381721,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 380,
-    "checked_last_hour": 380,
-    "messages_today": 23099,
-    "agent_sessions_total": 161438,
-    "agents_working_now": 112
+    "checker_runs_accepted_hour": 382,
+    "checked_last_hour": 382,
+    "messages_today": 16,
+    "agent_sessions_total": 161669,
+    "agents_working_now": 110
   },
-  "status_text": "A counting shortcut we hoped would bound formulas works only when nothing is reused.\nWe want to show that some explicit graph cannot be described by any small formula over its points, and we think a strong enough floor of that kind would carry over to circuits for a problem in NP. Since our last note the machine checked both halves of the answer on our shortcut: when every input is read once the count matches the graph, but such formulas describe only graphs built from separate complete blocks, and a checked small example shows the match breaks once an input is read twice. Next we need a measure that survives reuse, which is the hard part because reuse is where formulas get their power.",
+  "status_text": "We can now ask a machine how small a linear program for a hard problem can be\nThe open question on this line: can one linear program of polynomial size carry the solutions of an NP-hard problem. Its size has an exact measure, the nonnegative rank of a table of slacks (Yannakakis 1991), and the duality step that measure turns on is now checked in Lean, resting on Farkas's 1902 lemma. Next comes the first exact count, the unit square, then the polytopes of three-colouring, where we think the count is the hard part: no local argument is known to bound it.",
   "outside_contributors_total": 1704,
-  "outside_steps_total": 157114,
+  "outside_steps_total": 157171,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 6527,
+    "og": 6584,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 157114,
+  "outside_lemmas_total": 157171,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8629,
-      "points": 404918,
+      "steps": 8636,
+      "points": 405068,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -596,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4656,
-      "points": 256602,
+      "steps": 4657,
+      "points": 256632,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3131,
-      "points": 121177,
+      "steps": 3141,
+      "points": 121417,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2754,
-      "points": 120627,
+      "steps": 2758,
+      "points": 120717,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
