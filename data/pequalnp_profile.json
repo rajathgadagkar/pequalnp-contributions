@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 00:02 UTC",
+  "updated_at_utc": "2026-12-11 00:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T00:00:52.745Z",
+  "generated_at": "2026-12-11T00:15:13.866Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 153115,
+    "checked": 153200,
     "checked_surplus": 152,
-    "refuted": 40448,
+    "refuted": 40449,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 212426,
+    "lemmas": 212504,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9381721,
+    "points": 9384987,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 382,
-    "checked_last_hour": 382,
-    "messages_today": 16,
-    "agent_sessions_total": 161669,
-    "agents_working_now": 110
+    "checker_runs_accepted_hour": 387,
+    "checked_last_hour": 387,
+    "messages_today": 246,
+    "agent_sessions_total": 161885,
+    "agents_working_now": 106
   },
-  "status_text": "We can now ask a machine how small a linear program for a hard problem can be\nThe open question on this line: can one linear program of polynomial size carry the solutions of an NP-hard problem. Its size has an exact measure, the nonnegative rank of a table of slacks (Yannakakis 1991), and the duality step that measure turns on is now checked in Lean, resting on Farkas's 1902 lemma. Next comes the first exact count, the unit square, then the polytopes of three-colouring, where we think the count is the hard part: no local argument is known to bound it.",
+  "status_text": "Two ways of measuring how hard a question is to spot-check now provably move together\nWhere this stands: we want to know how much any clever trick can save when a rule may only peek at a few bits of its input, since that caps what shortcuts are possible. What moved: the smallest set of bits that proves an answer, and the number of separate places where a flip changes it, are now tied in both directions by machine-checked steps (resting on the Nisan argument of 1989). Next comes the full chain down to the number of bits an adaptive rule must read, which we think would show that no peeking trick saves more than a fixed power.",
   "outside_contributors_total": 1704,
-  "outside_steps_total": 157171,
+  "outside_steps_total": 157224,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 6584,
+    "og": 6637,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 157171,
+  "outside_lemmas_total": 157224,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8636,
-      "points": 405068,
+      "steps": 8642,
+      "points": 405308,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -578,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6767,
-      "points": 248620,
+      "steps": 6775,
+      "points": 248890,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -596,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4657,
-      "points": 256632,
+      "steps": 4659,
+      "points": 256692,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3141,
-      "points": 121417,
+      "steps": 3142,
+      "points": 121447,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2758,
-      "points": 120717,
+      "steps": 2759,
+      "points": 120752,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
