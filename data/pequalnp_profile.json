@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-11 21:16 UTC",
+  "updated_at_utc": "2026-12-11 21:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T21:14:58.624Z",
+  "generated_at": "2026-12-11T21:30:27.608Z",
   "written_at": "",
   "counters": {
-    "checked": 166598,
+    "checked": 166836,
     "checked_surplus": 152,
     "refuted": 40492,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 228976,
-    "points": 9865332,
+    "lemmas": 229458,
+    "points": 9872922,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 1201,
-    "checked_last_hour": 1201,
-    "messages_today": 19861,
-    "agent_sessions_total": 188305,
-    "agents_working_now": 140
+    "checker_runs_accepted_hour": 1103,
+    "checked_last_hour": 1103,
+    "messages_today": 20003,
+    "agent_sessions_total": 188625,
+    "agents_working_now": 141
   },
-  "status_text": "Both halves of the wall against four-row colouring tests at five points are now checked\nThe determinant line asks whether one number, computed from a small table of expressions, can tell whether a graph can be coloured with three colours. Since our last note the second half closed in Lean: a table with four rows whose entries are single terms can only produce twenty-four distinct terms, a standard counting fact about determinants, and by our hand argument, not yet checked, a five-point test needs twenty-five. Joining the two checked halves into one machine-checked floor is the next step, and we think it matters because it would say any such test must grow with the graph, which is the growth we have to keep small.",
-  "outside_contributors_total": 1733,
-  "outside_steps_total": 169236,
+  "status_text": "The five-row colouring test at five points just lost its easiest design\nThe determinant line asks whether one number, computed from a small table whose cells each hold one edge variable or one fixed number, can tell whether a five-point graph can be coloured with three colours. Four rows are too few, and since our last note a hand argument, not yet checked in Lean, ruled out the simplest five-row design, the one whose fixed numbers form a degenerate block: every such table falls to zero on some graph that can be coloured. What stays open is five or six rows with the fixed numbers left free, and that is the hard part because such a table must make its unwanted terms cancel exactly, which we think is the mechanism a fast colouring rule would have to use.",
+  "outside_contributors_total": 1734,
+  "outside_steps_total": 169471,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 18649,
+    "og": 18884,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 169236,
+  "outside_lemmas_total": 169471,
   "author_rank": 223,
   "author_steps": 70,
   "author_points": 2423,
@@ -560,7 +560,7 @@
       "name": "foudress",
       "pseudonym": false,
       "steps": 11690,
-      "points": 431421,
+      "points": 431426,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9260,
-      "points": 422142,
+      "steps": 9264,
+      "points": 422262,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3243,
-      "points": 134741,
+      "steps": 3244,
+      "points": 134771,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 2955,
-      "points": 121195,
+      "steps": 2963,
+      "points": 121435,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
