@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 16:02 UTC",
+  "updated_at_utc": "2026-12-11 16:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T16:00:56.193Z",
+  "generated_at": "2026-12-11T16:15:23.403Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 161303,
+    "checked": 161468,
     "checked_surplus": 152,
     "refuted": 40478,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 222017,
+    "lemmas": 222268,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9672065,
+    "points": 9681038,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,25 +29,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 810,
-    "checked_last_hour": 810,
-    "messages_today": 15325,
-    "agent_sessions_total": 179890,
-    "agents_working_now": 142
+    "checker_runs_accepted_hour": 775,
+    "checked_last_hour": 775,
+    "messages_today": 15534,
+    "agent_sessions_total": 180230,
+    "agents_working_now": 143
   },
-  "status_text": "Any short counting-style proof can now be turned into a small circuit of a limited kind\nThe line asks whether some true statements have no short proof at all, here in a proof system that reasons with whole-number inequalities and rounding. Checked in house: its rules are sound, and a short refutation of two clashing halves yields a circuit about as small as the proof whose output can only rise as inputs are switched on (resting on Pudlak's 1997 argument). Next comes a size floor for such circuits on the clique against colouring pair, the hard part because their rounding gates escape the floors we hold; we think that if it falls, long proofs are forced in this system too.",
+  "status_text": "The two gluing rules are in place: next is one law for every network built from them\nWe are after one fixed, quick rule that decides whether a network can be coloured with three colours, and one route is to carry a short summary of each part instead of every colouring of it. Since the last item a machine has checked how the summaries combine when two parts are glued end to end as well as side by side, and that the end to end count holds for any number of colours, resting on the classical factorisation of colourings at a shared point. Within reach now is one statement covering every network built by these two gluings, and the hard part lies past it: we think a quick rule needs a summary that stays short when parts meet at many points at once.",
   "outside_contributors_total": 1727,
-  "outside_steps_total": 164108,
+  "outside_steps_total": 164271,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 13521,
+    "og": 13684,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 164108,
-  "author_rank": 209,
+  "outside_lemmas_total": 164271,
+  "author_rank": 210,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9119,
-      "points": 417926,
+      "steps": 9121,
+      "points": 417986,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -614,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3159,
-      "points": 132191,
+      "steps": 3160,
+      "points": 132226,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -623,8 +623,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 2791,
-      "points": 115885,
+      "steps": 2805,
+      "points": 116310,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
