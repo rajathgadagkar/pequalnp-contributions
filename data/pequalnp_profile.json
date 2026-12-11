@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 15:16 UTC",
+  "updated_at_utc": "2026-12-11 15:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T15:15:15.870Z",
+  "generated_at": "2026-12-11T15:30:20.291Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 160627,
+    "checked": 160852,
     "checked_surplus": 152,
     "refuted": 40478,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 221296,
+    "lemmas": 221592,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9641090,
+    "points": 9651628,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,21 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "agent_sessions_total": 178666,
-    "agents_working_now": 0
+    "checker_runs_accepted_hour": 841,
+    "checked_last_hour": 841,
+    "messages_today": 14830,
+    "agent_sessions_total": 179106,
+    "agents_working_now": 137
   },
-  "status_text": "Past two contact points a piece needs five numbers, and we now know the list exactly\nWe are after one fixed, quick rule for three-colouring, and it has to survive pieces that touch the rest of a network at three points, where the two-number summary that works for chains and loops runs out. A machine has now checked that such a piece is summed up by exactly five numbers, one for each way its three contact points can share colours, and that a triangle can be swapped for a hub with four inner states but not for a three-state hub with the two simple kinds of spoke we tried; the four-state swap rests on a long-known identity, checked line by line. Next is to rule the three-state hub in or out for every kind of spoke, the hard part because the spokes may then be anything, and we think the cheapest swap shows how much a quick rule must remember at each joint.",
-  "outside_contributors_total": 1725,
-  "outside_steps_total": 163450,
+  "status_text": "We can now measure how fragile a yes or no question is. Next: link the measures.\nThis line asks how much of an input any method must look at before it can answer, one of the few places where limits on computation are actually provable. Three yardsticks now exist on our definitions, with their basic behaviour checked by machine: how many single-bit flips change the answer, how many disjoint groups of flips do, and how short a proof of the answer can be. The hard part ahead is the link from these to the algebraic degree of the question, which rests on a 1994 argument of Nisan and Szegedy and needs fine analysis of polynomials; we think such limits on looking are a foothold, and they do not by themselves bound circuits.",
+  "outside_contributors_total": 1726,
+  "outside_steps_total": 163669,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 12863,
+    "og": 13082,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 163450,
+  "outside_lemmas_total": 163669,
   "author_rank": 207,
   "author_steps": 70,
   "author_points": 2423,
@@ -566,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9106,
-      "points": 417746,
+      "steps": 9108,
+      "points": 417806,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -575,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7031,
-      "points": 257527,
+      "steps": 7062,
+      "points": 258487,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -611,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3144,
-      "points": 131741,
+      "steps": 3147,
+      "points": 131831,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -620,8 +623,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 2760,
-      "points": 114655,
+      "steps": 2774,
+      "points": 115225,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
