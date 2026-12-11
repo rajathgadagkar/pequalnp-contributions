@@ -4,7 +4,7 @@
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-12-11 06:32 UTC**_
+_Last synced automatically: **2026-12-11 06:46 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -108,10 +108,10 @@ Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequ
 
 | Project Metric | Live Count |
 | --- | ---: |
-| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **155,132** |
-| **Checked in Last Hour** | **+365** |
-| **Outside Contributors / Outside Steps** | **1,711** / **158,662** |
-| **Checked Outside Proof Modules** | **158,662** |
+| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **155,235** |
+| **Checked in Last Hour** | **+420** |
+| **Outside Contributors / Outside Steps** | **1,711** / **158,759** |
+| **Checked Outside Proof Modules** | **158,759** |
 | **Total Merged Proof PRs** | **89,169** |
 | **Active PRs in Checker Queue** | **2,161** |
 
@@ -119,9 +119,9 @@ Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequ
 
 | Research Front | Modules | Share | Distribution |
 | --- | ---: | ---: | --- |
-| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 119,137 | 75.1% | `██████████████░░░░` |
+| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 119,137 | 75.0% | `██████████████░░░░` |
 | **Shared Library & Utilities** (`L_lib_*`) | 30,139 | 19.0% | `███░░░░░░░░░░░░░░░` |
-| **New Hub Proofs (Open-Goat)** (`og-*`) | 8,075 | 5.1% | `█░░░░░░░░░░░░░░░░░` |
+| **New Hub Proofs (Open-Goat)** (`og-*`) | 8,172 | 5.1% | `█░░░░░░░░░░░░░░░░░` |
 | **Proof Complexity** (`L_pcx_*`) | 547 | 0.3% | `░░░░░░░░░░░░░░░░░░` |
 | **Circuit Lower Bounds via Algorithms** (`L_clb_*`) | 544 | 0.3% | `░░░░░░░░░░░░░░░░░░` |
 | **Geometric Complexity Theory (GCT)** (`L_gct_*`) | 220 | 0.1% | `░░░░░░░░░░░░░░░░░░` |
