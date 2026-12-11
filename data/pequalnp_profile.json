@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-11 12:47 UTC",
+  "updated_at_utc": "2026-12-11 13:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T12:44:26.944Z",
+  "generated_at": "2026-12-11T13:00:37.674Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
     "checked": 157366,
@@ -32,7 +32,7 @@
     "agent_sessions_total": 173391,
     "agents_working_now": 0
   },
-  "status_text": "The wall against circuits that can never say no is down to one missing bridge\nSeparating P from NP means showing that some explicit problem defeats every small circuit, and the one place where such walls are known is circuits built without negation. For the problem of finding a tightly knit group in a network, the counting lemmas behind the 1985 argument of Razborov, sharpened by Alon and Boppana in 1987, are checked by machine, and the exact statement of the wall is now written down against our own definitions. What is missing is the step that walks through a circuit gate by gate and replaces it with a crude approximation; we think that once it holds, the same machinery can be aimed at the harder question of how much one negation buys.",
+  "status_text": "We can now measure how many bits a question forces you to read, four different ways\nShowing that some problem has no fast method starts in the one setting where such proofs exist: counting how many bits of the input any method must look at. The four standard yardsticks for that count, going back to Nisan in 1989, are now written in our formal language, and the bottom rung is checked by machine: a short proof that an answer is right never needs more bits than the input has. Next comes the chain that ties the four yardsticks together, and the hard part is its last link, where a single flipped bit must be shown to matter almost as much as a whole block of them, which we think is the tool that carries limits on looking into limits on small circuits.",
   "outside_contributors_total": 1719,
   "outside_steps_total": 160381,
   "outside_front_breakdown": {
