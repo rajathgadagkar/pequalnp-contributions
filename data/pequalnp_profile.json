@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-11 22:16 UTC",
+  "updated_at_utc": "2026-12-11 22:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T22:13:47.959Z",
+  "generated_at": "2026-12-11T22:30:38.640Z",
   "written_at": "",
   "counters": {
-    "checked": 167562,
+    "checked": 167771,
     "checked_surplus": 152,
     "refuted": 40496,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 230561,
-    "points": 9896760,
+    "lemmas": 230907,
+    "points": 9905606,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 882,
-    "checked_last_hour": 882,
-    "messages_today": 20541,
-    "agent_sessions_total": 189753,
-    "agents_working_now": 143
+    "checker_runs_accepted_hour": 926,
+    "checked_last_hour": 926,
+    "messages_today": 20753,
+    "agent_sessions_total": 190136,
+    "agents_working_now": 144
   },
-  "status_text": "Both halves of a size bound for shallow arithmetic formulas are now checked\nThis line asks whether one explicit polynomial needs a large formula of a restricted shallow shape, a sum of products of low-degree pieces; floors of this kind are the algebraic cousin of circuit lower bounds. What moved: we checked in Lean that a polynomial built from the graphs of low-degree curves on a grid of prime side has, for every large enough prime, a family of shifted derivatives with no linear relation among them, and that family is larger by a factor doubling with each order of derivative than the most a single product of low-degree pieces can have, a ceiling checked here earlier (the argument follows Kayal and two coauthors, 2014). Within reach next is joining the two into a count of how many products any such formula for this polynomial must add up, and the hard part lies beyond it, because this way of measuring is known to stop at a fixed scale; we think a floor past that scale would bear on the algebraic version of P vs NP.",
+  "status_text": "An answer that breaks under every single change must lean on every one of its inputs\nThis line of attack asks how big a span program must be to tell odd from even, where a span program picks one row of numbers per input bit and says yes when the picked rows can be added up to a fixed target; size floors here are a road to floors on small formulas. What moved: it is now checked by machine, over the field with two elements, that if the picked rows reach the target at an input and no combination reaches it after flipping any one bit, then every picked row is used in the sum. That puts a bit by bit comparison of the rows within reach next, and the hard part is turning this full use into a count of rows, which we think is what a size floor needs.",
   "outside_contributors_total": 1737,
-  "outside_steps_total": 170181,
+  "outside_steps_total": 170387,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 19594,
+    "og": 19800,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 170181,
+  "outside_lemmas_total": 170387,
   "author_rank": 226,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11691,
-      "points": 431456,
+      "steps": 11693,
+      "points": 431521,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9271,
-      "points": 422442,
+      "steps": 9275,
+      "points": 422532,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7312,
-      "points": 266197,
+      "steps": 7321,
+      "points": 266497,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3002,
-      "points": 123000,
+      "steps": 3014,
+      "points": 123360,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
