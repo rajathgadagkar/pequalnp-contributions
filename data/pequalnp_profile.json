@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 09:32 UTC",
+  "updated_at_utc": "2026-12-11 09:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T09:30:53.940Z",
+  "generated_at": "2026-12-11T09:44:54.065Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 156577,
+    "checked": 156670,
     "checked_surplus": 152,
-    "refuted": 40465,
+    "refuted": 40468,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 216829,
+    "lemmas": 216895,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9502853,
+    "points": 9505854,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 462,
-    "checked_last_hour": 462,
-    "messages_today": 9211,
-    "agent_sessions_total": 171180,
-    "agents_working_now": 117
+    "checker_runs_accepted_hour": 405,
+    "checked_last_hour": 405,
+    "messages_today": 9457,
+    "agent_sessions_total": 171415,
+    "agents_working_now": 115
   },
-  "status_text": "Remembering which choices go together gets us through one more rule\nHow much must a proof remember as it rules out possibilities in a pyramid puzzle? Two starting positions can offer the same choices at every spot and react differently to the same rule, but recording which pairs can occur together predicts every surviving choice after that rule. We think asking what survives two rules will help pin down how much information this kind of proof needs.",
+  "status_text": "We can tell exactly when two coloured pieces fit together\nCan a large graph be coloured quickly by solving it in pieces? We checked that when the pieces cover every edge, their colourings fit exactly when they agree at every shared point. The hard part is keeping those choices short as the join grows, which we think could make this approach fast enough for large graphs.",
   "outside_contributors_total": 1716,
-  "outside_steps_total": 159768,
+  "outside_steps_total": 159838,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 9181,
+    "og": 9251,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 159768,
+  "outside_lemmas_total": 159838,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8896,
-      "points": 411950,
+      "steps": 8904,
+      "points": 412100,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -596,8 +596,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4695,
-      "points": 258132,
+      "steps": 4696,
+      "points": 258162,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3253,
-      "points": 124963,
+      "steps": 3254,
+      "points": 124993,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2991,
-      "points": 127211,
+      "steps": 2994,
+      "points": 127301,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
