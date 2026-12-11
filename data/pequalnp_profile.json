@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 00:46 UTC",
+  "updated_at_utc": "2026-12-11 01:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T00:44:59.880Z",
+  "generated_at": "2026-12-11T01:00:28.299Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 153373,
+    "checked": 153457,
     "checked_surplus": 152,
-    "refuted": 40449,
+    "refuted": 40450,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 212721,
+    "lemmas": 212833,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9392271,
+    "points": 9395353,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 367,
-    "checked_last_hour": 367,
-    "messages_today": 634,
-    "agent_sessions_total": 162294,
-    "agents_working_now": 109
+    "checker_runs_accepted_hour": 370,
+    "checked_last_hour": 370,
+    "messages_today": 852,
+    "agent_sessions_total": 162527,
+    "agents_working_now": 110
   },
-  "status_text": "The colouring count is now a single sum we can probe one edge at a time\nThe counting side of the attack asks whether the number of valid colourings of a map can be rebuilt from a few spot checks at nearby inputs, so that a rule right on most inputs is right on all. Since the last note three pieces closed and are checked: the product over edges that equals one exactly on valid colourings, the sum of those products that equals the count, and the step that pulls one edge's weight out of the product (resting on the 1990 arithmetization of Lund, Fortnow, Karloff and Nisan). Next comes the hard part: the nearby inputs are weighted maps, not real ones, and we think a rule that survives that jump is what the worst case needs.",
+  "status_text": "Trading one piece at a time works for one rulebook. With two it stalls, and we know where.\nThe local-search side of the attack asks how far simple swaps can carry a search when two sets of rules must hold at once, the simplest case that already resembles a hard puzzle. Since the last note the wall is mapped and checked: with one rulebook a stuck search is optimal (resting on Whitney's 1935 exchange argument), with two a search stuck on small swaps can sit at two where three is possible on just five elements and on nothing smaller, and once the pieces carry weights single swaps can be off by any factor. Next comes the hard part: showing that longer chains of swaps close that gap in bounded time, and we think the same chain structure is what a fast rule for colouring would have to exploit.",
   "outside_contributors_total": 1705,
-  "outside_steps_total": 157317,
+  "outside_steps_total": 157373,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 6730,
+    "og": 6786,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 157317,
+  "outside_lemmas_total": 157373,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8654,
-      "points": 405398,
+      "steps": 8657,
+      "points": 405488,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -578,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 6784,
-      "points": 249220,
+      "steps": 6792,
+      "points": 249466,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -597,7 +597,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4661,
-      "points": 256794,
+      "points": 256860,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3153,
-      "points": 121813,
+      "steps": 3155,
+      "points": 121873,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2763,
-      "points": 120872,
+      "steps": 2765,
+      "points": 120932,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
