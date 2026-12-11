@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 04:31 UTC",
+  "updated_at_utc": "2026-12-11 04:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T04:30:41.868Z",
+  "generated_at": "2026-12-11T04:45:15.195Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 154524,
+    "checked": 154592,
     "checked_surplus": 152,
     "refuted": 40457,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 214448,
+    "lemmas": 214528,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9433733,
+    "points": 9436135,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 349,
-    "checked_last_hour": 349,
-    "messages_today": 3995,
-    "agent_sessions_total": 165665,
-    "agents_working_now": 115
+    "checker_runs_accepted_hour": 337,
+    "checked_last_hour": 337,
+    "messages_today": 4302,
+    "agent_sessions_total": 165894,
+    "agents_working_now": 120
   },
-  "status_text": "Local colour rules enter the ring as query limits lock in behind the attack\nFinding a fast uniform colouring rule means replacing brute search with local extension rules whose decision trees stay shallow on every graph. Machine verification just checked the sensitivity floor inside the query hierarchy (resting on Nisan's 1989 block-sensitivity framework, checked line by line), while the local colouring branch opened direct obstruction tests on how neighbourhood tables force colour choices across outside vertices. Within reach next are the full quadratic query-depth theorem, the exact polynomial colouring count for sum checking, and a verdict on whether local table preservation extends colourings past stubborn pockets, the hard part because a single missing local guarantee breaks uniform gluing; we think closing both the query floor and the local extension barrier would open a clean route to a fast general colouring rule.",
+  "status_text": "Single-colour linear shortcuts just fell: cross-colour algebra and kernels take over\nFinding a fast uniform colouring rule means knowing which linear relaxations fail and replacing them with exact algebraic checks and compact local kernels. Machine checks just confirmed the triangle-free Grotzsch graph admits a fractional cover below the colouring threshold (a classical fractional-colouring barrier, checked line by line), ruling out every single-colour independent-set cut family at once, while locking in polynomial edge indicators for sum-checking, the walk-shortening ceiling for midpoint reachability, and a streaming witness basis for local colour extensions. Within reach next are cross-colour cutting planes, exact polynomial colouring counts, and full quadratic query-depth assembly, the hard part because coupling colour classes without blowing up boundary tables is where past relaxations stall; we think combining tight local kernels with cross-colour algebra points straight toward a fast uniform colouring rule.",
   "outside_contributors_total": 1711,
-  "outside_steps_total": 158172,
+  "outside_steps_total": 158224,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 7585,
+    "og": 7637,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 158172,
+  "outside_lemmas_total": 158224,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8717,
-      "points": 407186,
+      "steps": 8723,
+      "points": 407396,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3197,
-      "points": 123223,
+      "steps": 3198,
+      "points": 123253,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2849,
-      "points": 123196,
+      "steps": 2856,
+      "points": 123406,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
