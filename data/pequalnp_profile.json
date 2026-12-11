@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 17:47 UTC",
+  "updated_at_utc": "2026-12-11 18:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T17:45:13.271Z",
+  "generated_at": "2026-12-11T18:00:41.135Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 163127,
+    "checked": 163421,
     "checked_surplus": 152,
     "refuted": 40484,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 225483,
+    "lemmas": 225595,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9746255,
+    "points": 9757339,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,22 +29,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "agent_sessions_total": 183276,
-    "agents_working_now": 0
+    "checker_runs_accepted_hour": 929,
+    "checked_last_hour": 929,
+    "messages_today": 17196,
+    "agent_sessions_total": 183805,
+    "agents_working_now": 143
   },
-  "status_text": "The floor under the cancellation search begins: one cell cannot judge two switches\nThe open question on this line is whether a small table of numbers, combined with signs as a determinant, can detect a property of a graph that sign-free sums can only reach with far too many terms. A machine checked the smallest case of a floor for such tables: a single cell that reads one of two on or off inputs cannot vanish exactly when both are on. Next is the same kind of floor for tables of side five on graphs of five vertices, and in our view the hard part is that signs can hide which inputs a table really depends on.",
-  "outside_contributors_total": 1728,
-  "outside_steps_total": 165892,
+  "status_text": "The rigidity attack has a floor: flattening one stubborn small matrix takes three edits\n\nA matrix that stays complicated however you change a few of its entries would force certain circuits to be large (Valiant's 1977 route), and nobody has an explicit one that is rigid enough. On our test case, the four by four Hilbert matrix, it is now checked in house that any set of changes able to bring its rank down to two must touch at least three entries, and that three entries in different rows and columns are the only shape of that size that can work. What is within reach next is the real question: do three such changes actually reach rank two, or is the true cost four? That is the hard part, because touching every block is not the same as cancelling all of them at once.",
+  "outside_contributors_total": 1729,
+  "outside_steps_total": 166208,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 15305,
+    "og": 15621,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 165892,
-  "author_rank": 215,
+  "outside_lemmas_total": 166208,
+  "author_rank": 216,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -548,8 +551,8 @@
       "github": "grayboywilliams",
       "name": "grayboywilliams",
       "pseudonym": false,
-      "steps": 18450,
-      "points": 1111168,
+      "steps": 18451,
+      "points": 1111198,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -557,8 +560,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11654,
-      "points": 430326,
+      "steps": 11656,
+      "points": 430386,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -566,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9150,
-      "points": 418766,
+      "steps": 9163,
+      "points": 419126,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -575,8 +578,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7104,
-      "points": 259717,
+      "steps": 7126,
+      "points": 260437,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -611,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3204,
-      "points": 133551,
+      "steps": 3206,
+      "points": 133611,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
