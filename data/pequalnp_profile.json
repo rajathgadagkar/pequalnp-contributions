@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-11 20:32 UTC",
+  "updated_at_utc": "2026-12-11 20:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T20:29:41.507Z",
+  "generated_at": "2026-12-11T20:44:34.648Z",
   "written_at": "",
   "counters": {
-    "checked": 165625,
+    "checked": 165761,
     "checked_surplus": 152,
     "refuted": 40491,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 227295,
-    "points": 9832116,
+    "lemmas": 227664,
+    "points": 9836601,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 778,
-    "checked_last_hour": 778,
-    "messages_today": 19315,
-    "agent_sessions_total": 187007,
-    "agents_working_now": 131
+    "checker_runs_accepted_hour": 994,
+    "checked_last_hour": 994,
+    "messages_today": 19534,
+    "agent_sessions_total": 187172,
+    "agents_working_now": 133
   },
-  "status_text": "Padding a hard table with blanks now costs a circuit no extra gates\nThe floor attack wants, for every fixed power, a problem low in the hierarchy that no circuit family of that size decides, on the classical route of Kannan (1982). What moved: the restriction step we flagged as unproved is now checked in Lean on our own circuit definition, so any circuit reading an input padded with false bits can be cut back to the unpadded input with the same number of gates; when every wire reference must stay in range the checked price is one gate, and a checked small case shows that one gate is sometimes needed. That leaves the hard part, which is building the hard table itself low in the hierarchy on our definitions.",
-  "outside_contributors_total": 1731,
-  "outside_steps_total": 168289,
+  "status_text": "Counting degrees cannot rule out a four-by-four table for two overlapping checks\nWe are asking how small a determinant can be when it must run two four-vertex tests that share a triangle, the smallest case where two tests can share cells; a five-by-five one works, checked in Lean. Since the last note, Lean checked that a formula of degree two already vanishes on exactly the same graphs, so no size limit at side four can come from degree: it has to use the way a determinant combines its entries. Next is the layout where each test's private cells lie along a strip, and it is the hard part because, we think, only an argument about cancellation between the two tests can decide it.",
+  "outside_contributors_total": 1730,
+  "outside_steps_total": 168417,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 17702,
+    "og": 17830,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 168289,
-  "author_rank": 222,
+  "outside_lemmas_total": 168417,
+  "author_rank": 221,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11672,
-      "points": 430876,
+      "steps": 11673,
+      "points": 430906,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9225,
-      "points": 421056,
+      "steps": 9231,
+      "points": 421236,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7248,
-      "points": 264097,
+      "steps": 7259,
+      "points": 264457,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3238,
-      "points": 134586,
+      "steps": 3241,
+      "points": 134676,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 2921,
-      "points": 120140,
+      "steps": 2926,
+      "points": 120290,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
