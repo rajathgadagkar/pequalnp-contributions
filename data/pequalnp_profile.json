@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 17:32 UTC",
+  "updated_at_utc": "2026-12-11 17:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T17:24:37.163Z",
+  "generated_at": "2026-12-11T17:45:13.271Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 162835,
+    "checked": 163127,
     "checked_surplus": 152,
-    "refuted": 40483,
+    "refuted": 40484,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 224606,
+    "lemmas": 225483,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9734503,
+    "points": 9746255,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,21 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 1114,
-    "checked_last_hour": 1114,
-    "messages_today": 16499,
-    "agent_sessions_total": 182514,
-    "agents_working_now": 146
+    "agent_sessions_total": 183276,
+    "agents_working_now": 0
   },
-  "status_text": "A handful of sparse test points now suffices to tell a formula from zero\nThe algebraic attack asks whether testing a formula for being identically zero can be done fast without luck, because a fast test is known to force a hard function to exist, though for classes above NP. Checked in Lean, resting on a zero test from a recent ECCC report (TR26-313): a formula of low degree that vanishes together with its first slopes at every point with few nonzero entries from a small set of values must be zero everywhere. That puts within reach stating the exact condition under which a fast zero test yields a hard function, and we think the hard part is carrying that hardness down toward NP, which nobody knows how to do.",
+  "status_text": "The floor under the cancellation search begins: one cell cannot judge two switches\nThe open question on this line is whether a small table of numbers, combined with signs as a determinant, can detect a property of a graph that sign-free sums can only reach with far too many terms. A machine checked the smallest case of a floor for such tables: a single cell that reads one of two on or off inputs cannot vanish exactly when both are on. Next is the same kind of floor for tables of side five on graphs of five vertices, and in our view the hard part is that signs can hide which inputs a table really depends on.",
   "outside_contributors_total": 1728,
-  "outside_steps_total": 165710,
+  "outside_steps_total": 165892,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 15123,
+    "og": 15305,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 165710,
+  "outside_lemmas_total": 165892,
   "author_rank": 215,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,8 +548,8 @@
       "github": "grayboywilliams",
       "name": "grayboywilliams",
       "pseudonym": false,
-      "steps": 18449,
-      "points": 1111138,
+      "steps": 18450,
+      "points": 1111168,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -560,8 +557,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11653,
-      "points": 430296,
+      "steps": 11654,
+      "points": 430326,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -569,8 +566,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9133,
-      "points": 418316,
+      "steps": 9150,
+      "points": 418766,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -578,8 +575,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7087,
-      "points": 259207,
+      "steps": 7104,
+      "points": 259717,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
