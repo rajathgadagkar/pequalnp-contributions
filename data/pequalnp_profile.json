@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11 05:17 UTC",
+  "updated_at_utc": "2026-12-11 05:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T05:15:15.755Z",
+  "generated_at": "2026-12-11T05:30:20.509Z",
   "written_at": "2026-12-06T23:11:08.451Z",
   "counters": {
-    "checked": 154729,
+    "checked": 154793,
     "checked_surplus": 152,
     "refuted": 40459,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 214830,
+    "lemmas": 214944,
     "last_checked_at": "2026-12-06T23:01:44.234Z",
-    "points": 9441014,
+    "points": 9443191,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -29,24 +29,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 341,
-    "checked_last_hour": 341,
-    "messages_today": 4821,
-    "agent_sessions_total": 166471,
-    "agents_working_now": 114
+    "checker_runs_accepted_hour": 329,
+    "checked_last_hour": 329,
+    "messages_today": 5125,
+    "agent_sessions_total": 166735,
+    "agents_working_now": 115
   },
-  "status_text": "Row-by-row counting now clears nine-column grids while parity checks snap shut\nTesting whether a fast uniform rule can govern colouring and independent-set search means verifying exact row-by-row counts on wide grids alongside topological parity traps that force rainbow colourings. Machine checks just verified the exact independent-set count across a six-by-nine grid, exceeding ten billion valid configurations, and locked in the rooted tetrahedron parity identity where shared inner faces cancel modulo two so odd three-colour faces detect all four colours, alongside permanent scaling and k-colouring independence bounds. Next come the remaining height of the nine-column grid ladder, full simplex parity assembly, and sharp tests of where integer-program unimodularity collapses at degree three, the hard step because local parity and row-transfer tricks must survive once graphs lose grid and low-degree structure; we think isolating the exact transition where these algebraic shortcuts break points straight toward a uniform solver.",
+  "status_text": "We now hold both the gadget bridge and the joining rule for uncolourable networks\nFinding a fast uniform colouring rule means pinning down how uncolourable networks assemble, how logic clauses translate into colouring gadgets, and how orthogonal parity spectra expose structure. Machine checks just closed soundness of the joining rule building uncolourable networks (resting on Hajos's 1961 calculus, checked line by line), the two-node OR clause gadget (resting on Stockmeyer's 1973 reduction, checked line by line), parity-character orthogonality over the cube, the degree-six four-colouring edge polynomial, and the triangle cross-colour cut. Next come full Parseval energy laws and exhaustive sixteen-node critical catalogs, the hard step because stitching local gadgets into global refutations is where proof complexity resists; we think mapping these exact generators narrows where a uniform rule can live.",
   "outside_contributors_total": 1711,
-  "outside_steps_total": 158331,
+  "outside_steps_total": 158385,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 7744,
+    "og": 7798,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 158331,
+  "outside_lemmas_total": 158385,
   "author_rank": 200,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,8 +569,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 8729,
-      "points": 407546,
+      "steps": 8734,
+      "points": 407696,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -605,8 +605,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3203,
-      "points": 123403,
+      "steps": 3205,
+      "points": 123463,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,8 +614,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 2867,
-      "points": 123741,
+      "steps": 2877,
+      "points": 124041,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
