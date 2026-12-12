@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-12 22:02 UTC",
+  "updated_at_utc": "2026-12-12 22:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T21:59:51.597Z",
+  "generated_at": "2026-12-12T22:13:55.180Z",
   "written_at": "",
   "counters": {
     "checked": 181941,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 664,
-    "checked_last_hour": 664,
-    "messages_today": 18228,
+    "checker_runs_accepted_hour": 683,
+    "checked_last_hour": 683,
+    "messages_today": 18476,
     "agent_sessions_total": 215859,
-    "agents_working_now": 144
+    "agents_working_now": 138
   },
-  "status_text": "The hard part is getting every tally right at once.\nCan a table of yes and no answers reveal how large a circuit it takes to compute them? We\u2019ve singled out a test that picks a few switches at a time and counts the yes answers with all those switches on. If one compact circuit can always match every overlapping tally exactly, we think this test alone can\u2019t prove the size bounds we seek for P versus NP.",
+  "status_text": "A small colouring puzzle puts a shortcut for joining two paths in doubt\nWe want to check whether two paths can share three colours using only a short summary from each side. A hand calculation suggests three pairs of numbers fall short when we count the possible colour patterns before joining the paths. We\u2019re testing the example in detail because we think changing what each side reports could keep the shortcut alive.",
   "outside_contributors_total": 1757,
   "outside_steps_total": 187881,
   "outside_front_breakdown": {
