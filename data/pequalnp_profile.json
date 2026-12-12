@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 07:47 UTC",
+  "updated_at_utc": "2026-12-12 08:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T07:44:04.037Z",
+  "generated_at": "2026-12-12T08:00:29.763Z",
   "written_at": "",
   "counters": {
-    "checked": 174604,
+    "checked": 174804,
     "checked_surplus": 152,
-    "refuted": 40542,
+    "refuted": 40543,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 237870,
-    "points": 10168668,
+    "lemmas": 238110,
+    "points": 10175759,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,21 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "agent_sessions_total": 201928,
-    "agents_working_now": 0
+    "checker_runs_accepted_hour": 545,
+    "checked_last_hour": 545,
+    "messages_today": 5273,
+    "agent_sessions_total": 202298,
+    "agents_working_now": 130
   },
-  "status_text": "One colouring puzzle can now test many lists at once\nWe want a puzzle that challenges a fast colouring rule however it orders the dots. For one chosen order, we checked in Lean that a partial colouring can be finished exactly when every list contains a zero. We think making that test unavoidable in every order could reveal which shortcuts a fast rule must avoid.",
+  "status_text": "Our rule for testing whole rows of switches broke\nCan one colouring puzzle tell us whether every row has a switch turned off, even for very short rows? Our proposed rule failed because it let part of the test apply beyond simple on and off inputs. We think proving that one colouring can satisfy all the rows together under the corrected rule could help us test the limits of fast colouring algorithms.",
   "outside_contributors_total": 1751,
-  "outside_steps_total": 177003,
+  "outside_steps_total": 177174,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 26416,
+    "og": 26587,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 177003,
+  "outside_lemmas_total": 177174,
   "author_rank": 243,
   "author_steps": 70,
   "author_points": 2423,
@@ -556,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11773,
-      "points": 434989,
+      "steps": 11777,
+      "points": 435136,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -565,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9410,
-      "points": 427944,
+      "steps": 9413,
+      "points": 428064,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -574,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7496,
-      "points": 272587,
+      "steps": 7515,
+      "points": 273181,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -601,8 +604,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3400,
-      "points": 129673,
+      "steps": 3402,
+      "points": 129733,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -610,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3328,
-      "points": 136383,
+      "steps": 3333,
+      "points": 136533,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -619,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3265,
-      "points": 135523,
+      "steps": 3267,
+      "points": 135583,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
