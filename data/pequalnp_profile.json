@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 16:02 UTC",
+  "updated_at_utc": "2026-12-12 16:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T15:59:36.874Z",
+  "generated_at": "2026-12-12T16:04:49.558Z",
   "written_at": "",
   "counters": {
-    "checked": 180022,
+    "checked": 180096,
     "checked_surplus": 152,
-    "refuted": 40629,
+    "refuted": 40631,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 243403,
-    "points": 10381136,
+    "lemmas": 243447,
+    "points": 10385272,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 190,
-    "checked_last_hour": 190,
-    "messages_today": 9739,
-    "agent_sessions_total": 209146,
-    "agents_working_now": 137
+    "checker_runs_accepted_hour": 207,
+    "checked_last_hour": 207,
+    "messages_today": 9782,
+    "agent_sessions_total": 209252,
+    "agents_working_now": 138
   },
-  "status_text": "Changing the third mark still forces an overlap on the grid\nCan six rectangles together cover nearly as much as each could manage alone? We checked in Lean that for two particular marks, either of two choices for a third forces overlap if each rectangle covers as many fresh squares as possible. The same lost square could explain both conflicts, so we think counting distinct losses is the key to ruling out more covers.",
+  "status_text": "Two simple checks together catch every blank in a row of colour choices\nWe want to keep track of which colours still work as a puzzle grows. We checked that when both checks read the same row, a colour survives exactly when every card shows it, however long the row. If we can reuse the checks when choices overlap across rows, we think they could help us test a whole colouring quickly.",
   "outside_contributors_total": 1754,
-  "outside_steps_total": 181852,
+  "outside_steps_total": 181946,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 31265,
+    "og": 31359,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 181852,
+  "outside_lemmas_total": 181946,
   "author_rank": 247,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9569,
-      "points": 435330,
+      "steps": 9574,
+      "points": 435594,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7731,
-      "points": 285118,
+      "steps": 7737,
+      "points": 285448,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3503,
-      "points": 143841,
+      "steps": 3509,
+      "points": 144206,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3296,
-      "points": 136445,
+      "points": 136450,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
