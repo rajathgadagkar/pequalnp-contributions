@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-12 18:47 UTC",
+  "updated_at_utc": "2026-12-12 19:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T18:43:51.732Z",
+  "generated_at": "2026-12-12T18:58:14.393Z",
   "written_at": "",
   "counters": {
     "checked": 180799,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 167,
-    "checked_last_hour": 167,
-    "messages_today": 13024,
+    "checker_runs_accepted_hour": 231,
+    "checked_last_hour": 231,
+    "messages_today": 13382,
     "agent_sessions_total": 211783,
-    "agents_working_now": 144
+    "agents_working_now": 143
   },
-  "status_text": "One of seven colouring cases needs a test all to itself.\nCan we quickly tell whether joining two halves of a network rules out using just three colours? In our example, we checked that every exact split of the seven changed cases into four nonoverlapping tests that examine the halves separately leaves one particular case alone. We think finding a fast colouring method would advance the case for P equalling NP, but can we keep the tests few as the network grows?",
+  "status_text": "Big rectangles cannot face both ways in one part of the grid search\nWe are trying to rule out a short list of rectangles that covers every allowed square.\nAfter a particular opening, we checked in Lean that at most seven more large rectangles can fit without overlap, and that wide and tall ones cannot mix.\nWe think the next test could rule out this opening by measuring how much space overlaps waste.",
   "outside_contributors_total": 1756,
   "outside_steps_total": 182533,
   "outside_front_breakdown": {
