@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 17:32 UTC",
+  "updated_at_utc": "2026-12-12 17:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T17:29:12.487Z",
+  "generated_at": "2026-12-12T17:45:03.117Z",
   "written_at": "",
   "counters": {
-    "checked": 180508,
+    "checked": 180590,
     "checked_surplus": 152,
-    "refuted": 40647,
+    "refuted": 40649,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 243743,
-    "points": 10404482,
+    "lemmas": 243830,
+    "points": 10407795,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,21 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 231,
-    "checked_last_hour": 231,
-    "messages_today": 11336,
-    "agent_sessions_total": 210645,
-    "agents_working_now": 160
+    "agent_sessions_total": 210844,
+    "agents_working_now": 0
   },
-  "status_text": "The cost of counting votes is the next obstacle to building a small circuit\nCan a team of small circuits get every answer right if, for any weighting of the examples, one circuit beats guessing by a fixed margin?\nWe checked in Lean a version of boosting (Freund, 1995) that does this by majority vote, with a bound on the extra parts that grows quadratically with the number of voters.\nWe think cutting that allowance to five gates for each extra voter could sharpen our test of which answer patterns a small circuit can reproduce.",
+  "status_text": "A colouring shortcut still needs a rule that works for every switch\nWe want to reuse a single connection to steer a colouring test between three choices. We checked that two particular changes cannot both work if each leaves one side of that connection untouched, but a separate calculation we relied on only covers one change. We have split off the question of what the wiring itself guarantees, which we think could tell us when a test must read a switch twice.",
   "outside_contributors_total": 1755,
-  "outside_steps_total": 182286,
+  "outside_steps_total": 182327,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 31699,
+    "og": 31740,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 182286,
+  "outside_lemmas_total": 182327,
   "author_rank": 247,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +565,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9585,
-      "points": 436154,
+      "steps": 9587,
+      "points": 436274,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +574,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7765,
-      "points": 287161,
+      "steps": 7771,
+      "points": 287491,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -604,8 +601,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3542,
-      "points": 145481,
+      "steps": 3548,
+      "points": 145739,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
