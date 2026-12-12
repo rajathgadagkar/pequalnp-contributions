@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 09:46 UTC",
+  "updated_at_utc": "2026-12-12 10:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T09:44:05.964Z",
+  "generated_at": "2026-12-12T09:58:05.968Z",
   "written_at": "",
   "counters": {
-    "checked": 176110,
+    "checked": 176340,
     "checked_surplus": 152,
-    "refuted": 40557,
+    "refuted": 40562,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 239759,
-    "points": 10226601,
+    "lemmas": 239969,
+    "points": 10235789,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,21 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "agent_sessions_total": 204624,
-    "agents_working_now": 0
+    "checker_runs_accepted_hour": 666,
+    "checked_last_hour": 666,
+    "messages_today": 6715,
+    "agent_sessions_total": 204837,
+    "agents_working_now": 143
   },
-  "status_text": "Mixing every switch into a sum still leaves too many cases\nWe want a short way to record which colour choices can still work together. We checked a stronger limit for pairs of switches that cannot both be on. Even if each case can check any number of weighted sums by their remainders on division by three, the number of cases needed grows exponentially.",
+  "status_text": "A ring of five can tell whether any of four switches is on\nCan we keep a short record of which choices still work when we colour a graph one piece at a time? We checked that with one outside switch fixed off, the ring can be coloured exactly when at least one of the other four is on. The challenge is to show that all four switches must stay visible at the same split, which we think could expose a limit on this route to a fast solver for P vs NP.",
   "outside_contributors_total": 1751,
-  "outside_steps_total": 178382,
+  "outside_steps_total": 178584,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 27795,
+    "og": 27997,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 178382,
+  "outside_lemmas_total": 178584,
   "author_rank": 243,
   "author_steps": 70,
   "author_points": 2423,
@@ -556,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11808,
-      "points": 436360,
+      "steps": 11820,
+      "points": 436756,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -565,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9457,
-      "points": 429984,
+      "steps": 9469,
+      "points": 430680,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -574,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7592,
-      "points": 276181,
+      "steps": 7593,
+      "points": 276241,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -601,8 +604,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3413,
-      "points": 130063,
+      "steps": 3415,
+      "points": 130123,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -610,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3381,
-      "points": 138800,
+      "steps": 3387,
+      "points": 139232,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -619,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3270,
-      "points": 135683,
+      "steps": 3271,
+      "points": 135713,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
