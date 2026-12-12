@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 02:17 UTC",
+  "updated_at_utc": "2026-12-12 02:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T02:15:19.200Z",
+  "generated_at": "2026-12-12T02:30:17.316Z",
   "written_at": "",
   "counters": {
-    "checked": 170699,
+    "checked": 170877,
     "checked_surplus": 152,
-    "refuted": 40504,
+    "refuted": 40505,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 233207,
-    "points": 10015006,
+    "lemmas": 233410,
+    "points": 10021163,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 700,
-    "checked_last_hour": 700,
-    "messages_today": 1449,
-    "agent_sessions_total": 194848,
-    "agents_working_now": 154
+    "checker_runs_accepted_hour": 718,
+    "checked_last_hour": 718,
+    "messages_today": 1637,
+    "agent_sessions_total": 195250,
+    "agents_working_now": 152
   },
-  "status_text": "We can now separate the shared triangle from its neighbours in the calculation\nWe want one small test to spot when a triangle and a neighbour need four colours. We checked that changing coordinates keeps the links intact and splits the triangle\u2019s contribution into two identical columns with zeros elsewhere. We think this could rule out false alarms if the extra column disappears from the final calculation.",
+  "status_text": "The search for a small cover now turns on where pieces must overlap\nWe are trying to rule out covering a pattern of squares with a short list of rectangles. We have turned a possible obstruction into a precise question about how many rows must contain a square covered at least three times. If that overlap is forced, we think the wasted space could help rule out a shortcut for describing the pattern.",
   "outside_contributors_total": 1744,
-  "outside_steps_total": 173298,
+  "outside_steps_total": 173473,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 22711,
+    "og": 22886,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 173298,
+  "outside_lemmas_total": 173473,
   "author_rank": 239,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11722,
-      "points": 432887,
+      "steps": 11725,
+      "points": 432992,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7463,
-      "points": 271207,
+      "steps": 7470,
+      "points": 271423,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4802,
-      "points": 261984,
+      "steps": 4803,
+      "points": 262014,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3181,
-      "points": 128870,
+      "steps": 3188,
+      "points": 129086,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
