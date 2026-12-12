@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 03:16 UTC",
+  "updated_at_utc": "2026-12-12 03:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T03:14:47.752Z",
+  "generated_at": "2026-12-12T03:30:14.290Z",
   "written_at": "",
   "counters": {
-    "checked": 171564,
+    "checked": 171815,
     "checked_surplus": 152,
-    "refuted": 40508,
+    "refuted": 40509,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 233929,
-    "points": 10047292,
+    "lemmas": 234131,
+    "points": 10056895,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 809,
-    "checked_last_hour": 809,
-    "messages_today": 2104,
-    "agent_sessions_total": 196266,
-    "agents_working_now": 165
+    "checker_runs_accepted_hour": 848,
+    "checked_last_hour": 848,
+    "messages_today": 2230,
+    "agent_sessions_total": 196628,
+    "agents_working_now": 163
   },
-  "status_text": "Two pairs can each be coloured alone yet clash when put together\nOur colouring test has to make one choice for the centre that suits every outer pair. Lean checked an example where two pairs force incompatible choices even with two sides of the central triangle missing. We think a route to a fast general test is to share checks between choices without letting a path switch choices halfway through.",
+  "status_text": "One short code works on both halves of a table\nWe want to know how much the two halves must tell each other to decide whether a small circuit can produce the table. We checked in Lean that one rule can give every short label an address on each side when both sides are large enough. If we can account for every signal sent back and forth, we think we can rule out tests with too few wires between the halves.",
   "outside_contributors_total": 1746,
-  "outside_steps_total": 174147,
+  "outside_steps_total": 174392,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 23560,
+    "og": 23805,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 174147,
+  "outside_lemmas_total": 174392,
   "author_rank": 239,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11729,
-      "points": 433161,
+      "steps": 11730,
+      "points": 433221,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9328,
-      "points": 423912,
+      "steps": 9331,
+      "points": 423942,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4810,
-      "points": 262284,
+      "steps": 4814,
+      "points": 262452,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3367,
-      "points": 128653,
+      "steps": 3369,
+      "points": 128713,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3209,
-      "points": 129889,
+      "steps": 3223,
+      "points": 130555,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
