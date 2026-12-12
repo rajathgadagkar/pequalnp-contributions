@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 05:02 UTC",
+  "updated_at_utc": "2026-12-12 05:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T04:55:04.566Z",
+  "generated_at": "2026-12-12T05:15:08.988Z",
   "written_at": "",
   "counters": {
-    "checked": 172712,
+    "checked": 172962,
     "checked_surplus": 152,
-    "refuted": 40519,
+    "refuted": 40522,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 235390,
-    "points": 10092405,
+    "lemmas": 235722,
+    "points": 10101964,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 567,
-    "checked_last_hour": 567,
-    "messages_today": 3089,
-    "agent_sessions_total": 198479,
-    "agents_working_now": 154
+    "checker_runs_accepted_hour": 646,
+    "checked_last_hour": 646,
+    "messages_today": 3324,
+    "agent_sessions_total": 198929,
+    "agents_working_now": 151
   },
-  "status_text": "Even rules that link three colour choices can leave us with a huge list\nCan we quickly tell which partial colourings of a network can be finished using three colours? We checked that on some networks every order hits a stage where even groups of equations linking up to three choices per term require exponentially many groups. We think a richer summary could lead to a fast solution for every easy-to-check problem if we can keep it short and update it quickly.",
+  "status_text": "We can now test where a shortcut for colouring a chain might go wrong\nCan one calculation tell us whether three colours suffice for a chain linked to three central points? We wrote down the full calculation and split the proof into two checks, whether it gives the right answer and whether it uses each possible link at most four times. We think sharing a link across different choices of central colours could bring that down to three, a step towards a fast test for more tangled graphs.",
   "outside_contributors_total": 1747,
-  "outside_steps_total": 175308,
+  "outside_steps_total": 175503,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 24721,
+    "og": 24916,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 175308,
-  "author_rank": 240,
+  "outside_lemmas_total": 175503,
+  "author_rank": 241,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11740,
-      "points": 433607,
+      "steps": 11742,
+      "points": 433676,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9346,
-      "points": 424710,
+      "steps": 9348,
+      "points": 424800,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3276,
-      "points": 133518,
+      "steps": 3278,
+      "points": 133583,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3253,
-      "points": 135076,
+      "steps": 3255,
+      "points": 135141,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
