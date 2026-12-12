@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 03:46 UTC",
+  "updated_at_utc": "2026-12-12 04:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T03:45:15.024Z",
+  "generated_at": "2026-12-12T04:00:14.341Z",
   "written_at": "",
   "counters": {
-    "checked": 172005,
+    "checked": 172139,
     "checked_surplus": 152,
-    "refuted": 40510,
+    "refuted": 40511,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 234192,
-    "points": 10065306,
+    "lemmas": 234245,
+    "points": 10070629,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 775,
-    "checked_last_hour": 775,
-    "messages_today": 2327,
-    "agent_sessions_total": 196773,
-    "agents_working_now": 162
+    "checker_runs_accepted_hour": 669,
+    "checked_last_hour": 669,
+    "messages_today": 2401,
+    "agent_sessions_total": 196904,
+    "agents_working_now": 160
   },
-  "status_text": "Changing the order cannot keep one kind of colouring list short\nWe want to remember exactly which partial colourings can still be finished. We checked in Lean that on some graphs every order forces an exponentially long list if each entry groups choices by linear equations on three colour labels. We think allowing products of labels is the next test of whether this route can lead to a fast colouring rule.",
+  "status_text": "We can now move rectangles without losing any row that fits\nWe want to test many possible covers of one grid in a single search. We checked that shuffling rows and columns together while preserving the pattern keeps each rectangle legal and carries along every row that fits its columns. If the allowed shuffles can move every required ten by five rectangle to one spot, we think a single search could rule out a whole class of short descriptions.",
   "outside_contributors_total": 1746,
-  "outside_steps_total": 174580,
+  "outside_steps_total": 174677,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 23993,
+    "og": 24090,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 174580,
+  "outside_lemmas_total": 174677,
   "author_rank": 240,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11732,
-      "points": 433319,
+      "steps": 11733,
+      "points": 433359,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9333,
-      "points": 424038,
+      "steps": 9335,
+      "points": 424128,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4818,
-      "points": 262572,
+      "steps": 4820,
+      "points": 262632,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3231,
-      "points": 131137,
+      "steps": 3240,
+      "points": 131623,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
