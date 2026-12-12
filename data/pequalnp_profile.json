@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 12:47 UTC",
+  "updated_at_utc": "2026-12-12 13:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T12:44:29.524Z",
+  "generated_at": "2026-12-12T12:59:08.872Z",
   "written_at": "",
   "counters": {
-    "checked": 178691,
+    "checked": 178868,
     "checked_surplus": 152,
-    "refuted": 40592,
+    "refuted": 40593,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 241676,
-    "points": 10326520,
+    "lemmas": 241801,
+    "points": 10333115,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 985,
-    "checked_last_hour": 985,
-    "messages_today": 8187,
-    "agent_sessions_total": 207272,
-    "agents_working_now": 130
+    "checker_runs_accepted_hour": 813,
+    "checked_last_hour": 813,
+    "messages_today": 8276,
+    "agent_sessions_total": 207326,
+    "agents_working_now": 128
   },
-  "status_text": "A longer chain gives our colouring shortcut a tougher test\nWe want one fast calculation to tell us whether a network can be coloured. We have extended the question from short chains to chains of any length linked to three central dots. We think the key is letting neighbouring links share a colour choice while using each connection only three times.",
-  "outside_contributors_total": 1753,
-  "outside_steps_total": 180681,
+  "status_text": "A narrow block in our table has to reach at least ten rows\nWe want to know whether fourteen blocks can cover every marked square without touching a blank. We checked in Lean that in such a cover with each block enlarged as far as possible, any block using at most three columns must reach ten rows or more, and a block of exactly three columns and ten rows exists on its own. We think testing whether the other thirteen can fit around it could expose a limit on how short a description of the table can be.",
+  "outside_contributors_total": 1754,
+  "outside_steps_total": 180851,
   "outside_front_breakdown": {
     "meta": 119137,
+    "og": 30264,
     "lib": 30139,
-    "og": 30094,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 180681,
-  "author_rank": 244,
+  "outside_lemmas_total": 180851,
+  "author_rank": 245,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11938,
-      "points": 440622,
+      "steps": 11944,
+      "points": 440837,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9525,
-      "points": 433638,
+      "steps": 9530,
+      "points": 433794,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7673,
-      "points": 281419,
+      "steps": 7681,
+      "points": 281971,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -601,28 +601,28 @@
     },
     {
       "rank": 7,
-      "github": "lucashenning",
-      "name": "lucashenning",
-      "pseudonym": false,
-      "steps": 3441,
-      "points": 131023,
-      "first_proof_at": "2026-12-02T19:34:18.921Z"
-    },
-    {
-      "rank": 8,
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3439,
-      "points": 141113,
+      "steps": 3449,
+      "points": 141443,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
+    },
+    {
+      "rank": 8,
+      "github": "lucashenning",
+      "name": "lucashenning",
+      "pseudonym": false,
+      "steps": 3443,
+      "points": 131083,
+      "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
       "rank": 9,
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3288,
+      "steps": 3289,
       "points": 136244,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
