@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 04:32 UTC",
+  "updated_at_utc": "2026-12-12 04:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T04:29:15.575Z",
+  "generated_at": "2026-12-12T04:44:43.903Z",
   "written_at": "",
   "counters": {
-    "checked": 172362,
+    "checked": 172615,
     "checked_surplus": 152,
-    "refuted": 40516,
+    "refuted": 40518,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 234858,
-    "points": 10079488,
+    "lemmas": 235193,
+    "points": 10088876,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 550,
-    "checked_last_hour": 550,
-    "messages_today": 2764,
-    "agent_sessions_total": 197665,
-    "agents_working_now": 154
+    "checker_runs_accepted_hour": 567,
+    "checked_last_hour": 567,
+    "messages_today": 2954,
+    "agent_sessions_total": 198231,
+    "agents_working_now": 151
   },
-  "status_text": "Two rectangles that reach seventeen columns can share at most two rows\nWe are testing whether fourteen rectangles can cover the allowed cells in our grid without piling up three deep on eight different rows. We checked in Lean how the forbidden cells limit each pair of rectangles. The hard part is making every pair obey its limit at once, which we think could expose where small covers fail.",
+  "status_text": "Changing the order cannot always keep groups of colour choices manageable\nWe want to record which partial colourings can still be finished as we work through a graph. We checked in Lean that even on some graphs which need only two colours, every order forces exponentially many groups if each group is described by linear equations on the three colour values. We have now put the same test to equations that can multiply two values, which we think could compress choices that depend on each other.",
   "outside_contributors_total": 1747,
-  "outside_steps_total": 174925,
+  "outside_steps_total": 175170,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 24338,
+    "og": 24583,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 174925,
+  "outside_lemmas_total": 175170,
   "author_rank": 240,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11735,
-      "points": 433452,
+      "steps": 11739,
+      "points": 433572,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9339,
-      "points": 424320,
+      "steps": 9346,
+      "points": 424710,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3370,
-      "points": 128743,
+      "steps": 3373,
+      "points": 128857,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3267,
-      "points": 133074,
+      "steps": 3274,
+      "points": 133416,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3246,
-      "points": 134866,
+      "steps": 3250,
+      "points": 134986,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
