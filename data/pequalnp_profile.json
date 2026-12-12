@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 10:31 UTC",
+  "updated_at_utc": "2026-12-12 10:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T10:30:02.413Z",
+  "generated_at": "2026-12-12T10:41:16.141Z",
   "written_at": "",
   "counters": {
-    "checked": 176722,
+    "checked": 176900,
     "checked_surplus": 152,
-    "refuted": 40567,
+    "refuted": 40568,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 240415,
-    "points": 10250788,
+    "lemmas": 240561,
+    "points": 10257675,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 682,
-    "checked_last_hour": 682,
-    "messages_today": 7060,
-    "agent_sessions_total": 205417,
-    "agents_working_now": 148
+    "checker_runs_accepted_hour": 659,
+    "checked_last_hour": 659,
+    "messages_today": 7169,
+    "agent_sessions_total": 205637,
+    "agents_working_now": 151
   },
-  "status_text": "Two promising limits on how much a single move can cover just failed\nWe\u2019re trying to rule out covering the blanks on a marked grid in fourteen moves. In one branch, we checked in Lean that each of two required squares can separately belong to a block covering at least fifty-three fresh blanks, beating our proposed limit of fifty-two. We think proving that those gains clash could help us bound how much work a circuit can share.",
+  "status_text": "A whole family of fourteen moves still leaves a blank on the grid\nCan fourteen blocks of rows and columns cover every blank without touching a mark? We checked in Lean that they fail if each block is enlarged as far as possible, none covers more than forty-nine cells and two through nine cover exactly that many. We think learning when larger blocks waste space by overlapping could help bound how much work a circuit can share.",
   "outside_contributors_total": 1751,
-  "outside_steps_total": 178929,
+  "outside_steps_total": 179157,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 28342,
+    "og": 28570,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 178929,
+  "outside_lemmas_total": 179157,
   "author_rank": 243,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11834,
-      "points": 437223,
+      "steps": 11844,
+      "points": 437603,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9486,
-      "points": 431430,
+      "steps": 9492,
+      "points": 431718,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7599,
-      "points": 276631,
+      "steps": 7611,
+      "points": 277429,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3417,
-      "points": 130189,
+      "steps": 3420,
+      "points": 130309,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3395,
-      "points": 139507,
+      "steps": 3398,
+      "points": 139615,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3273,
-      "points": 135778,
+      "steps": 3278,
+      "points": 135934,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
