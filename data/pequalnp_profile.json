@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 05:46 UTC",
+  "updated_at_utc": "2026-12-12 06:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T05:45:24.351Z",
+  "generated_at": "2026-12-12T05:59:12.669Z",
   "written_at": "",
   "counters": {
-    "checked": 173298,
+    "checked": 173461,
     "checked_surplus": 152,
-    "refuted": 40528,
+    "refuted": 40530,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 235994,
-    "points": 10115414,
+    "lemmas": 236245,
+    "points": 10122302,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 630,
-    "checked_last_hour": 630,
-    "messages_today": 3675,
-    "agent_sessions_total": 199345,
-    "agents_working_now": 150
+    "checker_runs_accepted_hour": 605,
+    "checked_last_hour": 605,
+    "messages_today": 3818,
+    "agent_sessions_total": 199654,
+    "agents_working_now": 145
   },
-  "status_text": "Two separate comparisons can miss what a single link changes\nWe want to tell whether a network can be coloured by combining information from two parts. Even on a small example, we checked in Lean that adding two products of separate scores cannot capture how removing one link changes the answer. We think letting both parts read some of the same links could keep a fast test within reach.",
-  "outside_contributors_total": 1748,
-  "outside_steps_total": 175809,
+  "status_text": "The opening rectangle alone rules out a clean fit\nWe are testing whether fourteen rectangles can cover the zeros in one grid. We checked that no nine by six rectangle that cannot grow by another row or column can avoid our opening rectangle, even before we choose the next piece. We think measuring how much overlap is forced could rule out more short covers.",
+  "outside_contributors_total": 1749,
+  "outside_steps_total": 175953,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 25222,
+    "og": 25366,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 175809,
-  "author_rank": 241,
+  "outside_lemmas_total": 175953,
+  "author_rank": 242,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -560,7 +560,7 @@
       "name": "foudress",
       "pseudonym": false,
       "steps": 11744,
-      "points": 433753,
+      "points": 433786,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9358,
-      "points": 425286,
+      "steps": 9368,
+      "points": 425760,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7472,
-      "points": 271519,
+      "steps": 7473,
+      "points": 271579,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3376,
-      "points": 128953,
+      "steps": 3379,
+      "points": 129043,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3287,
-      "points": 134273,
+      "steps": 3290,
+      "points": 134429,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3259,
-      "points": 135309,
+      "steps": 3261,
+      "points": 135393,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
