@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 16:47 UTC",
+  "updated_at_utc": "2026-12-12 17:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T16:44:57.061Z",
+  "generated_at": "2026-12-12T17:00:08.895Z",
   "written_at": "",
   "counters": {
-    "checked": 180266,
+    "checked": 180369,
     "checked_surplus": 152,
-    "refuted": 40637,
+    "refuted": 40639,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 243527,
-    "points": 10391941,
+    "lemmas": 243655,
+    "points": 10398427,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 239,
-    "checked_last_hour": 239,
-    "messages_today": 10223,
-    "agent_sessions_total": 209490,
-    "agents_working_now": 161
+    "checker_runs_accepted_hour": 261,
+    "checked_last_hour": 261,
+    "messages_today": 10690,
+    "agent_sessions_total": 210241,
+    "agents_working_now": 155
   },
-  "status_text": "We can count how much work a long rule does even when it gets reused\nHow small can a three-layer test be if changing one bit of any accepted word must make it fail?\nUsing the coding idea of Paturi, Pudl\u00e1k and Zane (1997), we checked in Lean how many words can rely little on long rules and how to add up the shortfalls while charging each rule once.\nWe think this could force larger tests if we can bound how often a single rule matters, even when the accepted words cluster.",
-  "outside_contributors_total": 1754,
-  "outside_steps_total": 182067,
+  "status_text": "The hard part is computing the answers that make every predictor fail\nCan one fast rule defeat a whole list of predictors, even when each learns from earlier mistakes?\nWe checked in Lean a counting step inspired by Kraj\u00ed\u010dek and Oliveira (2017) that gives one set of answers defeating each predictor at a different input length.\nWe think the obstacle to ruling out short proofs of small circuit size is finding a single fast rule that works at every sufficiently large length.",
+  "outside_contributors_total": 1755,
+  "outside_steps_total": 182161,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 31480,
+    "og": 31574,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 182067,
+  "outside_lemmas_total": 182161,
   "author_rank": 247,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9581,
-      "points": 435992,
+      "steps": 9583,
+      "points": 436022,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7742,
-      "points": 285769,
+      "steps": 7750,
+      "points": 286249,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3522,
-      "points": 144750,
+      "steps": 3529,
+      "points": 144990,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3299,
-      "points": 136516,
+      "steps": 3300,
+      "points": 136546,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
