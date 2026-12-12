@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 08:32 UTC",
+  "updated_at_utc": "2026-12-12 08:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T08:28:43.973Z",
+  "generated_at": "2026-12-12T08:44:46.105Z",
   "written_at": "",
   "counters": {
-    "checked": 175184,
+    "checked": 175370,
     "checked_surplus": 152,
-    "refuted": 40550,
+    "refuted": 40551,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 238596,
-    "points": 10191203,
+    "lemmas": 238744,
+    "points": 10198333,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 613,
-    "checked_last_hour": 613,
-    "messages_today": 5651,
-    "agent_sessions_total": 203006,
-    "agents_working_now": 136
+    "checker_runs_accepted_hour": 539,
+    "checked_last_hour": 539,
+    "messages_today": 5815,
+    "agent_sessions_total": 203261,
+    "agents_working_now": 140
   },
-  "status_text": "We can now tell how much a biased test helps us guess the answer\nWe want to find tables that small circuits cannot reproduce. We checked in Lean a finite step of Yao\u2019s 1982 method that turns a test\u2019s preference for correct labels into a guarantee on how often a fixed rule guesses right. We think measuring the cost of running that rule could help rule out small circuits for the test itself.",
+  "status_text": "Our colouring test works for chains of any length around three central dots\nWe checked that one table calculation gives the right answer even when any of the permitted links can disappear. Each link affects at most four squares. We think using just three without losing track of a colour along the chain could help extend this approach to more complicated graphs.",
   "outside_contributors_total": 1751,
-  "outside_steps_total": 177535,
+  "outside_steps_total": 177710,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 26948,
+    "og": 27123,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 177535,
+  "outside_lemmas_total": 177710,
   "author_rank": 243,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11780,
-      "points": 435304,
+      "steps": 11781,
+      "points": 435400,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9430,
-      "points": 429072,
+      "steps": 9434,
+      "points": 429276,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7537,
-      "points": 273913,
+      "steps": 7551,
+      "points": 274459,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3408,
-      "points": 129913,
+      "steps": 3410,
+      "points": 129973,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3352,
-      "points": 137510,
+      "steps": 3361,
+      "points": 137822,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
