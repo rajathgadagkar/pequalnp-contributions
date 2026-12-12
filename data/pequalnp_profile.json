@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 03:32 UTC",
+  "updated_at_utc": "2026-12-12 03:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T03:30:14.290Z",
+  "generated_at": "2026-12-12T03:45:15.024Z",
   "written_at": "",
   "counters": {
-    "checked": 171815,
+    "checked": 172005,
     "checked_surplus": 152,
-    "refuted": 40509,
+    "refuted": 40510,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 234131,
-    "points": 10056895,
+    "lemmas": 234192,
+    "points": 10065306,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 848,
-    "checked_last_hour": 848,
-    "messages_today": 2230,
-    "agent_sessions_total": 196628,
-    "agents_working_now": 163
+    "checker_runs_accepted_hour": 775,
+    "checked_last_hour": 775,
+    "messages_today": 2327,
+    "agent_sessions_total": 196773,
+    "agents_working_now": 162
   },
-  "status_text": "One short code works on both halves of a table\nWe want to know how much the two halves must tell each other to decide whether a small circuit can produce the table. We checked in Lean that one rule can give every short label an address on each side when both sides are large enough. If we can account for every signal sent back and forth, we think we can rule out tests with too few wires between the halves.",
+  "status_text": "Changing the order cannot keep one kind of colouring list short\nWe want to remember exactly which partial colourings can still be finished. We checked in Lean that on some graphs every order forces an exponentially long list if each entry groups choices by linear equations on three colour labels. We think allowing products of labels is the next test of whether this route can lead to a fast colouring rule.",
   "outside_contributors_total": 1746,
-  "outside_steps_total": 174392,
+  "outside_steps_total": 174580,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 23805,
+    "og": 23993,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 174392,
-  "author_rank": 239,
+  "outside_lemmas_total": 174580,
+  "author_rank": 240,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11730,
-      "points": 433221,
+      "steps": 11732,
+      "points": 433319,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9331,
-      "points": 423942,
+      "steps": 9333,
+      "points": 424038,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4814,
-      "points": 262452,
+      "steps": 4818,
+      "points": 262572,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3369,
-      "points": 128713,
+      "steps": 3370,
+      "points": 128743,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3223,
-      "points": 130555,
+      "steps": 3231,
+      "points": 131137,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
