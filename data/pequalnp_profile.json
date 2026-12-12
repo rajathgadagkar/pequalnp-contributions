@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 05:32 UTC",
+  "updated_at_utc": "2026-12-12 05:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T05:30:46.003Z",
+  "generated_at": "2026-12-12T05:45:24.351Z",
   "written_at": "",
   "counters": {
-    "checked": 173173,
+    "checked": 173298,
     "checked_surplus": 152,
-    "refuted": 40526,
+    "refuted": 40528,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 235866,
-    "points": 10110486,
+    "lemmas": 235994,
+    "points": 10115414,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 688,
-    "checked_last_hour": 688,
-    "messages_today": 3522,
-    "agent_sessions_total": 199186,
-    "agents_working_now": 154
+    "checker_runs_accepted_hour": 630,
+    "checked_last_hour": 630,
+    "messages_today": 3675,
+    "agent_sessions_total": 199345,
+    "agents_working_now": 150
   },
-  "status_text": "A correct answer can survive a whole list of comparisons\nWe want to find a correct record of where a search failed without reading every entry in full. We checked that a rule which always keeps a valid record when comparing two can carry one through a list that contains one. We are testing how many bits even a clever shortcut must read, a cost we think could limit this way of certifying hard problems.",
-  "outside_contributors_total": 1747,
-  "outside_steps_total": 175697,
+  "status_text": "Two separate comparisons can miss what a single link changes\nWe want to tell whether a network can be coloured by combining information from two parts. Even on a small example, we checked in Lean that adding two products of separate scores cannot capture how removing one link changes the answer. We think letting both parts read some of the same links could keep a fast test within reach.",
+  "outside_contributors_total": 1748,
+  "outside_steps_total": 175809,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 25110,
+    "og": 25222,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 175697,
+  "outside_lemmas_total": 175809,
   "author_rank": 241,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11743,
-      "points": 433723,
+      "steps": 11744,
+      "points": 433753,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9353,
-      "points": 425058,
+      "steps": 9358,
+      "points": 425286,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3374,
-      "points": 128887,
+      "steps": 3376,
+      "points": 128953,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3282,
-      "points": 133895,
+      "steps": 3287,
+      "points": 134273,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3258,
-      "points": 135279,
+      "steps": 3259,
+      "points": 135309,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
