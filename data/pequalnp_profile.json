@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 06:02 UTC",
+  "updated_at_utc": "2026-12-12 06:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T05:59:12.669Z",
+  "generated_at": "2026-12-12T06:13:54.435Z",
   "written_at": "",
   "counters": {
-    "checked": 173461,
+    "checked": 173598,
     "checked_surplus": 152,
-    "refuted": 40530,
+    "refuted": 40531,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 236245,
-    "points": 10122302,
+    "lemmas": 236507,
+    "points": 10128066,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 605,
-    "checked_last_hour": 605,
-    "messages_today": 3818,
-    "agent_sessions_total": 199654,
-    "agents_working_now": 145
+    "checker_runs_accepted_hour": 527,
+    "checked_last_hour": 527,
+    "messages_today": 4014,
+    "agent_sessions_total": 200063,
+    "agents_working_now": 141
   },
-  "status_text": "The opening rectangle alone rules out a clean fit\nWe are testing whether fourteen rectangles can cover the zeros in one grid. We checked that no nine by six rectangle that cannot grow by another row or column can avoid our opening rectangle, even before we choose the next piece. We think measuring how much overlap is forced could rule out more short covers.",
+  "status_text": "Each link in the centre of our colouring test needs just two entries\nWe want a fast way to decide whether a network can use three colours. For a centre of three points surrounded by separate pairs, we checked in Lean that changing a central link changes exactly two entries in our table. Outer links still change four, and we think sharing entries without mixing incompatible colour choices could help the test reach more networks.",
   "outside_contributors_total": 1749,
-  "outside_steps_total": 175953,
+  "outside_steps_total": 176072,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 25366,
+    "og": 25485,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 175953,
-  "author_rank": 242,
+  "outside_lemmas_total": 176072,
+  "author_rank": 243,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -560,7 +560,7 @@
       "name": "foudress",
       "pseudonym": false,
       "steps": 11744,
-      "points": 433786,
+      "points": 433811,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9368,
-      "points": 425760,
+      "steps": 9375,
+      "points": 426054,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3290,
-      "points": 134429,
+      "steps": 3294,
+      "points": 134614,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3261,
-      "points": 135393,
+      "points": 135398,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
