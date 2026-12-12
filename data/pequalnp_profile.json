@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 04:23 UTC",
+  "updated_at_utc": "2026-12-12 04:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T04:20:58.546Z",
+  "generated_at": "2026-12-12T04:29:15.575Z",
   "written_at": "",
   "counters": {
-    "checked": 172265,
+    "checked": 172362,
     "checked_surplus": 152,
-    "refuted": 40514,
+    "refuted": 40516,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 234603,
-    "points": 10075895,
+    "lemmas": 234858,
+    "points": 10079488,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 540,
-    "checked_last_hour": 540,
-    "messages_today": 2645,
-    "agent_sessions_total": 197321,
-    "agents_working_now": 158
+    "checker_runs_accepted_hour": 550,
+    "checked_last_hour": 550,
+    "messages_today": 2764,
+    "agent_sessions_total": 197665,
+    "agents_working_now": 154
   },
-  "status_text": "Our shortcut for ruling out rectangle covers breaks at six shared rows\nTo rule out small covers of a grid, we tried to limit how many columns two rectangles can reach together. Lean checked that our counting inequality gives a limit of nine columns for seven through nine shared rows, but allows ten at six. We are testing whether the grid itself forbids ten, which we think could help establish how many simple pieces this pattern needs.",
-  "outside_contributors_total": 1746,
-  "outside_steps_total": 174833,
+  "status_text": "Two rectangles that reach seventeen columns can share at most two rows\nWe are testing whether fourteen rectangles can cover the allowed cells in our grid without piling up three deep on eight different rows. We checked in Lean how the forbidden cells limit each pair of rectangles. The hard part is making every pair obey its limit at once, which we think could expose where small covers fail.",
+  "outside_contributors_total": 1747,
+  "outside_steps_total": 174925,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 24246,
+    "og": 24338,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 174833,
+  "outside_lemmas_total": 174925,
   "author_rank": 240,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11733,
-      "points": 433392,
+      "steps": 11735,
+      "points": 433452,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9338,
-      "points": 424284,
+      "steps": 9339,
+      "points": 424320,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3253,
-      "points": 132606,
+      "steps": 3267,
+      "points": 133074,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
