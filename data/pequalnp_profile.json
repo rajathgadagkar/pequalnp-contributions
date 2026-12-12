@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 16:32 UTC",
+  "updated_at_utc": "2026-12-12 16:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T16:30:12.644Z",
+  "generated_at": "2026-12-12T16:44:57.061Z",
   "written_at": "",
   "counters": {
-    "checked": 180221,
+    "checked": 180266,
     "checked_surplus": 152,
     "refuted": 40637,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 243509,
-    "points": 10390190,
+    "lemmas": 243527,
+    "points": 10391941,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 250,
-    "checked_last_hour": 250,
-    "messages_today": 9967,
-    "agent_sessions_total": 209431,
-    "agents_working_now": 134
+    "checker_runs_accepted_hour": 239,
+    "checked_last_hour": 239,
+    "messages_today": 10223,
+    "agent_sessions_total": 209490,
+    "agents_working_now": 161
   },
   "status_text": "We can count how much work a long rule does even when it gets reused\nHow small can a three-layer test be if changing one bit of any accepted word must make it fail?\nUsing the coding idea of Paturi, Pudl\u00e1k and Zane (1997), we checked in Lean how many words can rely little on long rules and how to add up the shortfalls while charging each rule once.\nWe think this could force larger tests if we can bound how often a single rule matters, even when the accepted words cluster.",
   "outside_contributors_total": 1754,
-  "outside_steps_total": 182025,
+  "outside_steps_total": 182067,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 31438,
+    "og": 31480,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 182025,
+  "outside_lemmas_total": 182067,
   "author_rank": 247,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9580,
-      "points": 435962,
+      "steps": 9581,
+      "points": 435992,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7739,
-      "points": 285568,
+      "steps": 7742,
+      "points": 285769,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3518,
-      "points": 144522,
+      "steps": 3522,
+      "points": 144750,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
