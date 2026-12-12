@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 23:16 UTC",
+  "updated_at_utc": "2026-12-12 23:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T23:15:14.179Z",
+  "generated_at": "2026-12-12T23:29:35.464Z",
   "written_at": "",
   "counters": {
-    "checked": 183012,
+    "checked": 183196,
     "checked_surplus": 152,
-    "refuted": 40688,
+    "refuted": 40690,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 247965,
-    "points": 10516654,
+    "lemmas": 248063,
+    "points": 10524275,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 689,
-    "checked_last_hour": 689,
-    "messages_today": 20051,
-    "agent_sessions_total": 217603,
-    "agents_working_now": 135
+    "checker_runs_accepted_hour": 743,
+    "checked_last_hour": 743,
+    "messages_today": 20435,
+    "agent_sessions_total": 217928,
+    "agents_working_now": 132
   },
-  "status_text": "We can now ask which reading orders hide a colour mistake until the seventh entry\nTwo small scans can miss a mistake at seven entries after passing every shorter test. We have split the puzzle by where each scan reads the colours before or after the signal to cross out an entry. We think proving which arrangements can really be wired this way could narrow the search for a fast colouring rule.",
+  "status_text": "A tiny grid could narrow the search for a way to cover a much larger table.\nWe want to know how few rectangles can cover the allowed squares without touching a forbidden one. We can now test a promising shape by looking at the gaps in a three-by-three grid, provided the points line up in two directions. Finding out whether that alignment is forced could help us rule out short descriptions of the table.",
   "outside_contributors_total": 1760,
-  "outside_steps_total": 188952,
+  "outside_steps_total": 189136,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 38365,
+    "og": 38549,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 188952,
+  "outside_lemmas_total": 189136,
   "author_rank": 250,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9658,
-      "points": 439606,
+      "steps": 9661,
+      "points": 439696,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7983,
-      "points": 296227,
+      "steps": 7997,
+      "points": 296857,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 5311,
-      "points": 184318,
+      "steps": 5313,
+      "points": 184619,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3666,
-      "points": 150215,
+      "steps": 3672,
+      "points": 150395,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3323,
-      "points": 137439,
+      "steps": 3327,
+      "points": 137559,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
