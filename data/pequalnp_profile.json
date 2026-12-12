@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 17:02 UTC",
+  "updated_at_utc": "2026-12-12 17:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T17:00:08.895Z",
+  "generated_at": "2026-12-12T17:13:26.549Z",
   "written_at": "",
   "counters": {
-    "checked": 180369,
+    "checked": 180428,
     "checked_surplus": 152,
-    "refuted": 40639,
+    "refuted": 40642,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 243655,
-    "points": 10398427,
+    "lemmas": 243685,
+    "points": 10400962,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 261,
-    "checked_last_hour": 261,
-    "messages_today": 10690,
-    "agent_sessions_total": 210241,
-    "agents_working_now": 155
+    "checker_runs_accepted_hour": 224,
+    "checked_last_hour": 224,
+    "messages_today": 10996,
+    "agent_sessions_total": 210383,
+    "agents_working_now": 158
   },
-  "status_text": "The hard part is computing the answers that make every predictor fail\nCan one fast rule defeat a whole list of predictors, even when each learns from earlier mistakes?\nWe checked in Lean a counting step inspired by Kraj\u00ed\u010dek and Oliveira (2017) that gives one set of answers defeating each predictor at a different input length.\nWe think the obstacle to ruling out short proofs of small circuit size is finding a single fast rule that works at every sufficiently large length.",
+  "status_text": "For one kind of scanner, ruling out singles and pairs rules out every larger group\nCan two scanners together spot a pattern that neither can spot alone? We checked that in our model, if skipping everything always gives a signal and allowed gaps can be joined, a scanner that falls silent for every single choice and every pair stays silent for any larger selection. The scanners can take turns falling silent, so we need to pin down when one must do it throughout before we can tell whether this shortcut could help find solutions as quickly as we can check them.",
   "outside_contributors_total": 1755,
-  "outside_steps_total": 182161,
+  "outside_steps_total": 182213,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 31574,
+    "og": 31626,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 182161,
+  "outside_lemmas_total": 182213,
   "author_rank": 247,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9583,
-      "points": 436022,
+      "steps": 9584,
+      "points": 436052,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7750,
-      "points": 286249,
+      "steps": 7755,
+      "points": 286549,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3529,
-      "points": 144990,
+      "steps": 3536,
+      "points": 145205,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3470,
-      "points": 131839,
+      "steps": 3471,
+      "points": 131869,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3300,
-      "points": 136546,
+      "points": 136551,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
