@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 10:02 UTC",
+  "updated_at_utc": "2026-12-12 10:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T09:58:05.968Z",
+  "generated_at": "2026-12-12T10:14:53.777Z",
   "written_at": "",
   "counters": {
-    "checked": 176340,
+    "checked": 176523,
     "checked_surplus": 152,
-    "refuted": 40562,
+    "refuted": 40563,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 239969,
-    "points": 10235789,
+    "lemmas": 240207,
+    "points": 10242837,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 666,
-    "checked_last_hour": 666,
-    "messages_today": 6715,
-    "agent_sessions_total": 204837,
-    "agents_working_now": 143
+    "checker_runs_accepted_hour": 696,
+    "checked_last_hour": 696,
+    "messages_today": 6903,
+    "agent_sessions_total": 205128,
+    "agents_working_now": 148
   },
-  "status_text": "A ring of five can tell whether any of four switches is on\nCan we keep a short record of which choices still work when we colour a graph one piece at a time? We checked that with one outside switch fixed off, the ring can be coloured exactly when at least one of the other four is on. The challenge is to show that all four switches must stay visible at the same split, which we think could expose a limit on this route to a fast solver for P vs NP.",
+  "status_text": "A colour test may need far less memory than its list of cases suggests\nWe are testing how little a program must remember to finish colouring a graph. We checked in Lean that one way to describe the allowed switch settings needs exponentially many cases, even with unlimited equations per case. We think a fast test might still work if many cases can share the same memory, so we are asking whether a single pass can do that in a suitable order.",
   "outside_contributors_total": 1751,
-  "outside_steps_total": 178584,
+  "outside_steps_total": 178750,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 27997,
+    "og": 28163,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 178584,
+  "outside_lemmas_total": 178750,
   "author_rank": 243,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11820,
-      "points": 436756,
+      "steps": 11824,
+      "points": 436887,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9469,
-      "points": 430680,
+      "steps": 9476,
+      "points": 430920,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3415,
-      "points": 130123,
+      "steps": 3417,
+      "points": 130189,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3387,
-      "points": 139232,
+      "steps": 3390,
+      "points": 139357,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3271,
-      "points": 135713,
+      "points": 135718,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
