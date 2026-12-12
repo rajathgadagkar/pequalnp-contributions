@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 12:32 UTC",
+  "updated_at_utc": "2026-12-12 12:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T12:27:10.943Z",
+  "generated_at": "2026-12-12T12:44:29.524Z",
   "written_at": "",
   "counters": {
-    "checked": 178208,
+    "checked": 178691,
     "checked_surplus": 152,
-    "refuted": 40587,
+    "refuted": 40592,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 241607,
-    "points": 10308224,
+    "lemmas": 241676,
+    "points": 10326520,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,21 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "agent_sessions_total": 207054,
-    "agents_working_now": 0
+    "checker_runs_accepted_hour": 985,
+    "checked_last_hour": 985,
+    "messages_today": 8187,
+    "agent_sessions_total": 207272,
+    "agents_working_now": 130
   },
-  "status_text": "Turning off the middle switch hides the last one from a whole set of checks\nWe want to reuse one chain of three switches to test several colours. We checked that if one score detects exactly when all three are on, turning off the middle switch makes every score on that chain blind to the last switch. We think a fast colouring rule could still use two chains if each sees the changes the other misses.",
+  "status_text": "A longer chain gives our colouring shortcut a tougher test\nWe want one fast calculation to tell us whether a network can be coloured. We have extended the question from short chains to chains of any length linked to three central dots. We think the key is letting neighbouring links share a colour choice while using each connection only three times.",
   "outside_contributors_total": 1753,
-  "outside_steps_total": 180246,
+  "outside_steps_total": 180681,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 29659,
+    "og": 30094,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 180246,
+  "outside_lemmas_total": 180681,
   "author_rank": 244,
   "author_steps": 70,
   "author_points": 2423,
@@ -556,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11920,
-      "points": 440040,
+      "steps": 11938,
+      "points": 440622,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -565,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9515,
-      "points": 433092,
+      "steps": 9525,
+      "points": 433638,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -574,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7655,
-      "points": 280285,
+      "steps": 7673,
+      "points": 281419,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -601,8 +604,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3434,
-      "points": 130783,
+      "steps": 3441,
+      "points": 131023,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -610,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3431,
-      "points": 140868,
+      "steps": 3439,
+      "points": 141113,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -619,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3285,
-      "points": 136148,
+      "steps": 3288,
+      "points": 136244,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
