@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 09:16 UTC",
+  "updated_at_utc": "2026-12-12 09:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T09:13:04.922Z",
+  "generated_at": "2026-12-12T09:28:46.713Z",
   "written_at": "",
   "counters": {
-    "checked": 175658,
+    "checked": 175874,
     "checked_surplus": 152,
     "refuted": 40553,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 239183,
-    "points": 10209461,
+    "lemmas": 239505,
+    "points": 10217529,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,21 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 509,
-    "checked_last_hour": 509,
-    "messages_today": 6205,
-    "agent_sessions_total": 203914,
-    "agents_working_now": 147
+    "agent_sessions_total": 204251,
+    "agents_working_now": 0
   },
-  "status_text": "Our next colouring test asks whether two pairs can agree on the middle\nWe want to shrink the table that decides how to colour a chain around three central dots. We have written down a test in which two separate pairs may require opposite choices at the centre. We think keeping that choice consistent while using each link just three times could help us handle larger networks.",
+  "status_text": "One shape drops out of the hunt for a short way to cover a grid\nWe want to know how few rectangles can cover every zero in a fixed grid without touching a one. We checked in Lean that every nine by six choice of zeros can grow by a row or a column, so we can skip that shape when looking for a cover with as few rectangles as possible. Now we need to bound how much the remaining shapes overlap, a way we think could help expose limits on short computations.",
   "outside_contributors_total": 1751,
-  "outside_steps_total": 177974,
+  "outside_steps_total": 178167,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 27387,
+    "og": 27580,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 177974,
+  "outside_lemmas_total": 178167,
   "author_rank": 243,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +556,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11794,
-      "points": 435889,
+      "steps": 11800,
+      "points": 436093,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +565,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9446,
-      "points": 429744,
+      "steps": 9451,
+      "points": 429864,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +574,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7572,
-      "points": 275287,
+      "steps": 7579,
+      "points": 275587,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -604,8 +601,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3411,
-      "points": 130003,
+      "steps": 3412,
+      "points": 130033,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -613,8 +610,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3370,
-      "points": 138308,
+      "steps": 3373,
+      "points": 138488,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
