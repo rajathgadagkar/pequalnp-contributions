@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 04:02 UTC",
+  "updated_at_utc": "2026-12-12 04:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T04:00:14.341Z",
+  "generated_at": "2026-12-12T04:15:16.059Z",
   "written_at": "",
   "counters": {
-    "checked": 172139,
+    "checked": 172242,
     "checked_surplus": 152,
     "refuted": 40511,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 234245,
-    "points": 10070629,
+    "lemmas": 234532,
+    "points": 10074720,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 669,
-    "checked_last_hour": 669,
-    "messages_today": 2401,
-    "agent_sessions_total": 196904,
-    "agents_working_now": 160
+    "checker_runs_accepted_hour": 586,
+    "checked_last_hour": 586,
+    "messages_today": 2569,
+    "agent_sessions_total": 197201,
+    "agents_working_now": 161
   },
-  "status_text": "We can now move rectangles without losing any row that fits\nWe want to test many possible covers of one grid in a single search. We checked that shuffling rows and columns together while preserving the pattern keeps each rectangle legal and carries along every row that fits its columns. If the allowed shuffles can move every required ten by five rectangle to one spot, we think a single search could rule out a whole class of short descriptions.",
+  "status_text": "One growing table can test three colours for any number of pairs\nWe want a fast colouring test that still works when choices in different pairs depend on each other. Lean checked our table for any number of pairs linked through three central dots, even when links within pairs can come and go. We think sharing more of the calculation without mixing incompatible colours at the centre could help us handle wider networks.",
   "outside_contributors_total": 1746,
-  "outside_steps_total": 174677,
+  "outside_steps_total": 174811,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 24090,
+    "og": 24224,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 174677,
+  "outside_lemmas_total": 174811,
   "author_rank": 240,
   "author_steps": 70,
   "author_points": 2423,
@@ -560,7 +560,7 @@
       "name": "foudress",
       "pseudonym": false,
       "steps": 11733,
-      "points": 433359,
+      "points": 433387,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9335,
-      "points": 424128,
+      "steps": 9338,
+      "points": 424284,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4820,
-      "points": 262632,
+      "steps": 4821,
+      "points": 262662,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -610,21 +610,21 @@
     },
     {
       "rank": 8,
+      "github": "MiguelTorresPerez",
+      "name": "MiguelTorresPerez",
+      "pseudonym": false,
+      "steps": 3251,
+      "points": 132360,
+      "first_proof_at": "2026-11-25T03:58:35.911Z"
+    },
+    {
+      "rank": 9,
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3245,
-      "points": 134831,
+      "points": 134836,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
-    },
-    {
-      "rank": 9,
-      "github": "MiguelTorresPerez",
-      "name": "MiguelTorresPerez",
-      "pseudonym": false,
-      "steps": 3240,
-      "points": 131623,
-      "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
       "rank": 10,
