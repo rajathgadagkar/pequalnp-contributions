@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 18:16 UTC",
+  "updated_at_utc": "2026-12-12 18:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T18:14:13.396Z",
+  "generated_at": "2026-12-12T18:28:38.746Z",
   "written_at": "",
   "counters": {
-    "checked": 180686,
+    "checked": 180719,
     "checked_surplus": 152,
     "refuted": 40655,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 244003,
-    "points": 10411841,
+    "lemmas": 244104,
+    "points": 10413186,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 211,
-    "checked_last_hour": 211,
-    "messages_today": 12310,
-    "agent_sessions_total": 211333,
-    "agents_working_now": 146
+    "checker_runs_accepted_hour": 173,
+    "checked_last_hour": 173,
+    "messages_today": 12659,
+    "agent_sessions_total": 211495,
+    "agents_working_now": 142
   },
-  "status_text": "Our shortcut can keep two colours separate until we ask it to track a third\nWe want a quick way to skip blanks without confusing colours. We checked that two shared calculations can score two colours separately in any mixture, but tracking all three forces some pair to interfere. We think the shortcut stands or falls on whether real colour sequences force that interference.",
+  "status_text": "Where the missing entries sit could matter more than how many are gone\nCan the part of a table we can still read put a limit on how large any missing value can be?\nWe have written down a test that lets us give different weights to the missing entries according to how strongly they affect each other.\nWe think a bound that works even at a missing entry could help rule out simple formulas that imitate a hard function on the rest.",
   "outside_contributors_total": 1755,
-  "outside_steps_total": 182444,
+  "outside_steps_total": 182473,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 31857,
+    "og": 31886,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 182444,
+  "outside_lemmas_total": 182473,
   "author_rank": 247,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9593,
-      "points": 436592,
+      "steps": 9595,
+      "points": 436668,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7776,
-      "points": 287761,
+      "steps": 7780,
+      "points": 288007,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3562,
-      "points": 146239,
+      "steps": 3566,
+      "points": 146365,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
