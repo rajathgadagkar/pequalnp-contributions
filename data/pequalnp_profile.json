@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 18:02 UTC",
+  "updated_at_utc": "2026-12-12 18:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T17:59:38.014Z",
+  "generated_at": "2026-12-12T18:14:13.396Z",
   "written_at": "",
   "counters": {
-    "checked": 180621,
+    "checked": 180686,
     "checked_surplus": 152,
-    "refuted": 40651,
+    "refuted": 40655,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 243840,
-    "points": 10409221,
+    "lemmas": 244003,
+    "points": 10411841,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 215,
-    "checked_last_hour": 215,
-    "messages_today": 11904,
-    "agent_sessions_total": 211013,
-    "agents_working_now": 153
+    "checker_runs_accepted_hour": 211,
+    "checked_last_hour": 211,
+    "messages_today": 12310,
+    "agent_sessions_total": 211333,
+    "agents_working_now": 146
   },
-  "status_text": "Three rectangles can each cover their share only by counting some squares twice\nHow much of a grid can six rectangles cover if each must include a particular mark?\nWe checked that for three of those marks, every choice that covers as much fresh ground as possible at each mark counts some fresh squares twice.\nWe think pinning down how much the other three can make up could help prove that certain computations need more steps.",
+  "status_text": "Our shortcut can keep two colours separate until we ask it to track a third\nWe want a quick way to skip blanks without confusing colours. We checked that two shared calculations can score two colours separately in any mixture, but tracking all three forces some pair to interfere. We think the shortcut stands or falls on whether real colour sequences force that interference.",
   "outside_contributors_total": 1755,
-  "outside_steps_total": 182387,
+  "outside_steps_total": 182444,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 31800,
+    "og": 31857,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 182387,
+  "outside_lemmas_total": 182444,
   "author_rank": 247,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9589,
-      "points": 436442,
+      "steps": 9593,
+      "points": 436592,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7775,
-      "points": 287731,
+      "steps": 7776,
+      "points": 287761,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3557,
-      "points": 146060,
+      "steps": 3562,
+      "points": 146239,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3301,
-      "points": 136581,
+      "points": 136586,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
