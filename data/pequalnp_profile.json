@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 01:16 UTC",
+  "updated_at_utc": "2026-12-12 01:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T01:15:00.242Z",
+  "generated_at": "2026-12-12T01:29:50.546Z",
   "written_at": "",
   "counters": {
-    "checked": 169948,
+    "checked": 170107,
     "checked_surplus": 152,
     "refuted": 40502,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 232740,
-    "points": 9989167,
+    "lemmas": 232785,
+    "points": 9994606,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 709,
-    "checked_last_hour": 709,
-    "messages_today": 739,
-    "agent_sessions_total": 193560,
-    "agents_working_now": 142
+    "checker_runs_accepted_hour": 680,
+    "checked_last_hour": 680,
+    "messages_today": 894,
+    "agent_sessions_total": 193780,
+    "agents_working_now": 147
   },
-  "status_text": "Each extra neighbour now costs just two more rows in our shared triangle test\nWe want a compact way to spot four points all joined to each other, which rules out three colours. We checked in Lean that for any number of candidates around one triangle, a square table with two rows per candidate plus one extra works, using each edge once. We think using some edges twice could shrink the test further, but the saving has to hold as the graph grows.",
-  "outside_contributors_total": 1742,
-  "outside_steps_total": 172553,
+  "status_text": "We can now test a way to fool many counting checks at once\nWe want to know whether counting yes answers in overlapping groups can expose a problem that needs large circuits. A proposed construction tries to reproduce every count by combining simple yes or no votes. We are testing whether each choice of weights admits a vote that beats chance, a step we think could show where this approach to circuit lower bounds fails.",
+  "outside_contributors_total": 1743,
+  "outside_steps_total": 172712,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 21966,
+    "og": 22125,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 172553,
+  "outside_lemmas_total": 172712,
   "author_rank": 236,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11712,
-      "points": 432446,
+      "steps": 11716,
+      "points": 432606,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9320,
-      "points": 423702,
+      "steps": 9324,
+      "points": 423792,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7427,
-      "points": 270007,
+      "steps": 7434,
+      "points": 270217,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4794,
-      "points": 261732,
+      "steps": 4797,
+      "points": 261822,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3354,
-      "points": 128263,
+      "steps": 3357,
+      "points": 128353,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3148,
-      "points": 127665,
+      "steps": 3158,
+      "points": 128115,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
