@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 02:46 UTC",
+  "updated_at_utc": "2026-12-12 03:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T02:45:04.505Z",
+  "generated_at": "2026-12-12T03:00:42.048Z",
   "written_at": "",
   "counters": {
-    "checked": 171147,
+    "checked": 171397,
     "checked_surplus": 152,
-    "refuted": 40506,
+    "refuted": 40507,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 233593,
-    "points": 10031146,
+    "lemmas": 233795,
+    "points": 10040379,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 806,
-    "checked_last_hour": 806,
-    "messages_today": 1791,
-    "agent_sessions_total": 195648,
-    "agents_working_now": 158
+    "checker_runs_accepted_hour": 819,
+    "checked_last_hour": 819,
+    "messages_today": 1962,
+    "agent_sessions_total": 196023,
+    "agents_working_now": 161
   },
-  "status_text": "The smaller colouring test has room for both copies of every outer link\nWe want a compact way to spot four points that need four colours. We checked that every link around a shared triangle fits twice in the smaller table without any entries colliding, for any number of pairs from two up. If we can rule out false alarms when the triangle breaks, we think the same trick could help test larger graphs.",
+  "status_text": "No equal split of the table makes this shortcut cheap\nWe want to tell whether a long list of answers comes from a small circuit. Drawing on classical counting by Shannon in 1949 and Lupanov in 1958, we checked in Lean that any exact test that adds products of separate scores for the two halves needs many terms. We think the next step is to find which circuits would force a short sum.",
   "outside_contributors_total": 1744,
-  "outside_steps_total": 173645,
+  "outside_steps_total": 173918,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 23058,
+    "og": 23331,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 173645,
+  "outside_lemmas_total": 173918,
   "author_rank": 239,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11728,
-      "points": 433087,
+      "steps": 11729,
+      "points": 433132,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4806,
-      "points": 262134,
+      "steps": 4808,
+      "points": 262194,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3358,
-      "points": 128383,
+      "steps": 3360,
+      "points": 128443,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3196,
-      "points": 129326,
+      "steps": 3201,
+      "points": 129482,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
