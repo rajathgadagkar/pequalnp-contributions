@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 21:16 UTC",
+  "updated_at_utc": "2026-12-12 21:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T21:14:00.060Z",
+  "generated_at": "2026-12-12T21:30:02.459Z",
   "written_at": "",
   "counters": {
-    "checked": 181642,
+    "checked": 181774,
     "checked_surplus": 152,
-    "refuted": 40672,
+    "refuted": 40673,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 246197,
-    "points": 10456039,
+    "lemmas": 246386,
+    "points": 10462767,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 341,
-    "checked_last_hour": 341,
-    "messages_today": 16703,
-    "agent_sessions_total": 215143,
-    "agents_working_now": 142
+    "checker_runs_accepted_hour": 333,
+    "checked_last_hour": 333,
+    "messages_today": 17057,
+    "agent_sessions_total": 215403,
+    "agents_working_now": 141
   },
-  "status_text": "We can now tell when every row needs its own template.\nCan a short list of templates describe a large table if each row gets 31 corrections? We found that when rows agree in at most one place across 64 or more selected columns, sharing a template would force two agreements. Showing that the full problem forces such widely separated rows could, we think, help rule out small circuits in the search for a way to separate P from NP.",
+  "status_text": "We know exactly when one trick for fooling a vote can lose its majority.\nCan a checker be fooled even when it gets a preview before choosing what to sample? We checked that marking the first five eighths of the votes guarantees a majority after fewer than one eighth of all votes lose their marks, but erasing the first eighth leaves a tie. Making one table fool many choices at once could, we think, reveal limits on fast checking strategies relevant to P versus NP.",
   "outside_contributors_total": 1757,
-  "outside_steps_total": 187582,
+  "outside_steps_total": 187714,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 36995,
+    "og": 37127,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 187582,
+  "outside_lemmas_total": 187714,
   "author_rank": 248,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7859,
-      "points": 291235,
+      "steps": 7869,
+      "points": 291553,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 5270,
-      "points": 180640,
+      "steps": 5288,
+      "points": 182299,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3611,
-      "points": 147904,
+      "steps": 3619,
+      "points": 148198,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
