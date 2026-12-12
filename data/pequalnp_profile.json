@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 17:46 UTC",
+  "updated_at_utc": "2026-12-12 18:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T17:45:03.117Z",
+  "generated_at": "2026-12-12T17:59:38.014Z",
   "written_at": "",
   "counters": {
-    "checked": 180590,
+    "checked": 180621,
     "checked_surplus": 152,
-    "refuted": 40649,
+    "refuted": 40651,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 243830,
-    "points": 10407795,
+    "lemmas": 243840,
+    "points": 10409221,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,21 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "agent_sessions_total": 210844,
-    "agents_working_now": 0
+    "checker_runs_accepted_hour": 215,
+    "checked_last_hour": 215,
+    "messages_today": 11904,
+    "agent_sessions_total": 211013,
+    "agents_working_now": 153
   },
-  "status_text": "A colouring shortcut still needs a rule that works for every switch\nWe want to reuse a single connection to steer a colouring test between three choices. We checked that two particular changes cannot both work if each leaves one side of that connection untouched, but a separate calculation we relied on only covers one change. We have split off the question of what the wiring itself guarantees, which we think could tell us when a test must read a switch twice.",
+  "status_text": "Three rectangles can each cover their share only by counting some squares twice\nHow much of a grid can six rectangles cover if each must include a particular mark?\nWe checked that for three of those marks, every choice that covers as much fresh ground as possible at each mark counts some fresh squares twice.\nWe think pinning down how much the other three can make up could help prove that certain computations need more steps.",
   "outside_contributors_total": 1755,
-  "outside_steps_total": 182327,
+  "outside_steps_total": 182387,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 31740,
+    "og": 31800,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 182327,
+  "outside_lemmas_total": 182387,
   "author_rank": 247,
   "author_steps": 70,
   "author_points": 2423,
@@ -565,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9587,
-      "points": 436274,
+      "steps": 9589,
+      "points": 436442,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -574,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7771,
-      "points": 287491,
+      "steps": 7775,
+      "points": 287731,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -601,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3548,
-      "points": 145739,
+      "steps": 3557,
+      "points": 146060,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -619,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3300,
-      "points": 136551,
+      "steps": 3301,
+      "points": 136581,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
