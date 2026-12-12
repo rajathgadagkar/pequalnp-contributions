@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-12 19:57 UTC",
+  "updated_at_utc": "2026-12-12 20:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T19:53:51.214Z",
+  "generated_at": "2026-12-12T19:59:12.142Z",
   "written_at": "",
   "counters": {
     "checked": 180920,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 187,
-    "checked_last_hour": 187,
-    "messages_today": 14649,
+    "checker_runs_accepted_hour": 159,
+    "checked_last_hour": 159,
+    "messages_today": 14764,
     "agent_sessions_total": 212200,
-    "agents_working_now": 147
+    "agents_working_now": 145
   },
-  "status_text": "Copying a colour costs space in our shortcut for turning rules into puzzles\nWe want to turn any table of yes and no answers into a small colouring puzzle where each dot has at most four neighbours. We have written down a precise size limit and a way to pass one colour to many dots through chains of triangles. We think counting every copy could show when translating a rule eats up the savings from solving the puzzle quickly.",
+  "status_text": "We can now pin down a pair that keeps matching across the table.\nCan we rule out a shortcut that relies on finding some match in every row?\nWe checked that in one section, a single pair matches so often that both positions must belong to a restricted set.\nDifferent sections may force different pairs, but we think tracing them together could rule out this shortcut for puzzles whose answers are easy to check.",
   "outside_contributors_total": 1756,
   "outside_steps_total": 186860,
   "outside_front_breakdown": {
