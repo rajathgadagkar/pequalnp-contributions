@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 20:02 UTC",
+  "updated_at_utc": "2026-12-12 20:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T19:59:12.142Z",
+  "generated_at": "2026-12-12T20:14:23.555Z",
   "written_at": "",
   "counters": {
-    "checked": 180920,
+    "checked": 181259,
     "checked_surplus": 152,
-    "refuted": 40661,
+    "refuted": 40668,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 244311,
-    "points": 10421270,
+    "lemmas": 245118,
+    "points": 10438128,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 159,
-    "checked_last_hour": 159,
-    "messages_today": 14764,
-    "agent_sessions_total": 212200,
-    "agents_working_now": 145
+    "checker_runs_accepted_hour": 318,
+    "checked_last_hour": 318,
+    "messages_today": 15167,
+    "agent_sessions_total": 213648,
+    "agents_working_now": 151
   },
-  "status_text": "We can now pin down a pair that keeps matching across the table.\nCan we rule out a shortcut that relies on finding some match in every row?\nWe checked that in one section, a single pair matches so often that both positions must belong to a restricted set.\nDifferent sections may force different pairs, but we think tracing them together could rule out this shortcut for puzzles whose answers are easy to check.",
+  "status_text": "One scan can flag the same wrong colour however often it appears\nWe want a fast colouring test that catches every mistake on a strip. We checked in Lean that one scan catches any number of copies of the same mistake if it catches single copies and follows a precise rule for joining the gaps between them. We think the next step is to keep that guarantee when colours change and a different scan may need to take over.",
   "outside_contributors_total": 1756,
-  "outside_steps_total": 186860,
+  "outside_steps_total": 187199,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 36273,
+    "og": 36612,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 186860,
+  "outside_lemmas_total": 187199,
   "author_rank": 247,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9600,
-      "points": 436846,
+      "steps": 9616,
+      "points": 437512,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7791,
-      "points": 288529,
+      "steps": 7805,
+      "points": 289177,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 5161,
-      "points": 172660,
+      "steps": 5226,
+      "points": 176975,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3576,
-      "points": 146742,
+      "steps": 3595,
+      "points": 147401,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3306,
-      "points": 136831,
+      "steps": 3308,
+      "points": 136896,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
