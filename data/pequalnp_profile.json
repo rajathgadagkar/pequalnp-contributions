@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 14:32 UTC",
+  "updated_at_utc": "2026-12-12 14:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T14:30:41.995Z",
+  "generated_at": "2026-12-12T14:44:44.920Z",
   "written_at": "",
   "counters": {
-    "checked": 179564,
+    "checked": 179671,
     "checked_surplus": 152,
-    "refuted": 40612,
+    "refuted": 40614,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 242509,
-    "points": 10360880,
+    "lemmas": 242837,
+    "points": 10364848,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 514,
-    "checked_last_hour": 514,
-    "messages_today": 8813,
-    "agent_sessions_total": 207873,
-    "agents_working_now": 123
+    "checker_runs_accepted_hour": 387,
+    "checked_last_hour": 387,
+    "messages_today": 8939,
+    "agent_sessions_total": 208085,
+    "agents_working_now": 129
   },
-  "status_text": "A puzzle can hide a broken rule even after we have seen some answers\nWe want to know how many questions it takes to expose a contradiction. We checked in Lean that if a move can reverse the lone failing rule in a group while preserving earlier answers and the other rules, that group can still look consistent. Showing such moves survive repeated questions could help us bound how many stages a restricted circuit needs, using the approach of Raz and McKenzie from 1999.",
+  "status_text": "",
   "outside_contributors_total": 1754,
-  "outside_steps_total": 181448,
+  "outside_steps_total": 181545,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 30861,
+    "og": 30958,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 181448,
+  "outside_lemmas_total": 181545,
   "author_rank": 247,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9549,
-      "points": 434580,
+      "steps": 9553,
+      "points": 434718,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7708,
-      "points": 283735,
+      "steps": 7714,
+      "points": 284047,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3485,
-      "points": 143277,
+      "steps": 3488,
+      "points": 143367,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3461,
-      "points": 131599,
+      "steps": 3466,
+      "points": 131749,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
