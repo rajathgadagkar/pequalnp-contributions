@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 00:16 UTC",
+  "updated_at_utc": "2026-12-12 00:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T00:15:06.833Z",
+  "generated_at": "2026-12-12T00:30:32.458Z",
   "written_at": "",
   "counters": {
-    "checked": 169269,
+    "checked": 169461,
     "checked_surplus": 152,
-    "refuted": 40499,
+    "refuted": 40500,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 232364,
-    "points": 9961075,
+    "lemmas": 232441,
+    "points": 9968762,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 712,
-    "checked_last_hour": 712,
-    "messages_today": 178,
-    "agent_sessions_total": 192528,
-    "agents_working_now": 151
+    "checker_runs_accepted_hour": 644,
+    "checked_last_hour": 644,
+    "messages_today": 352,
+    "agent_sessions_total": 192845,
+    "agents_working_now": 150
   },
-  "status_text": "We can now test which links a small colouring grid must read together\nFour dots each lack one link to a shared triangle, and restoring any missing link forces a fourth colour. For several choices of the missing links we checked in Lean that a grid giving the right answer must respond to all four changes together. We are testing whether one selection of cells, one per row and column, must see all four links at once, which we think could narrow the search for a fast colouring rule.",
+  "status_text": "We can measure how much of a calculation survives when we freeze inputs\nWe want to prove that some problems need large circuits even when many wires share the same signal. For formulas, where each use costs a separate copy, our Lean recheck confirmed a key case of the shrinkage bound of H\u00e5stad (1998) and Tal (2014). The obstacle is that a circuit can keep one useful piece alive in many places at once.",
   "outside_contributors_total": 1740,
-  "outside_steps_total": 171874,
+  "outside_steps_total": 172066,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 21287,
+    "og": 21479,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 171874,
+  "outside_lemmas_total": 172066,
   "author_rank": 233,
   "author_steps": 70,
   "author_points": 2423,
@@ -560,7 +560,7 @@
       "name": "foudress",
       "pseudonym": false,
       "steps": 11706,
-      "points": 432161,
+      "points": 432201,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9301,
-      "points": 423066,
+      "steps": 9302,
+      "points": 423096,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7395,
-      "points": 268951,
+      "steps": 7404,
+      "points": 269221,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4785,
-      "points": 261402,
+      "steps": 4788,
+      "points": 261522,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3093,
-      "points": 125890,
+      "steps": 3109,
+      "points": 126400,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
