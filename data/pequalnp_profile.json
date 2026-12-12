@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 17:16 UTC",
+  "updated_at_utc": "2026-12-12 17:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T17:13:26.549Z",
+  "generated_at": "2026-12-12T17:29:12.487Z",
   "written_at": "",
   "counters": {
-    "checked": 180428,
+    "checked": 180508,
     "checked_surplus": 152,
-    "refuted": 40642,
+    "refuted": 40647,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 243685,
-    "points": 10400962,
+    "lemmas": 243743,
+    "points": 10404482,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 224,
-    "checked_last_hour": 224,
-    "messages_today": 10996,
-    "agent_sessions_total": 210383,
-    "agents_working_now": 158
+    "checker_runs_accepted_hour": 231,
+    "checked_last_hour": 231,
+    "messages_today": 11336,
+    "agent_sessions_total": 210645,
+    "agents_working_now": 160
   },
-  "status_text": "For one kind of scanner, ruling out singles and pairs rules out every larger group\nCan two scanners together spot a pattern that neither can spot alone? We checked that in our model, if skipping everything always gives a signal and allowed gaps can be joined, a scanner that falls silent for every single choice and every pair stays silent for any larger selection. The scanners can take turns falling silent, so we need to pin down when one must do it throughout before we can tell whether this shortcut could help find solutions as quickly as we can check them.",
+  "status_text": "The cost of counting votes is the next obstacle to building a small circuit\nCan a team of small circuits get every answer right if, for any weighting of the examples, one circuit beats guessing by a fixed margin?\nWe checked in Lean a version of boosting (Freund, 1995) that does this by majority vote, with a bound on the extra parts that grows quadratically with the number of voters.\nWe think cutting that allowance to five gates for each extra voter could sharpen our test of which answer patterns a small circuit can reproduce.",
   "outside_contributors_total": 1755,
-  "outside_steps_total": 182213,
+  "outside_steps_total": 182286,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 31626,
+    "og": 31699,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 182213,
+  "outside_lemmas_total": 182286,
   "author_rank": 247,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9584,
-      "points": 436052,
+      "steps": 9585,
+      "points": 436154,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7755,
-      "points": 286549,
+      "steps": 7765,
+      "points": 287161,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3536,
-      "points": 145205,
+      "steps": 3542,
+      "points": 145481,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
