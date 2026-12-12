@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 11:46 UTC",
+  "updated_at_utc": "2026-12-12 12:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T11:44:54.017Z",
+  "generated_at": "2026-12-12T11:59:02.075Z",
   "written_at": "",
   "counters": {
-    "checked": 177434,
+    "checked": 177679,
     "checked_surplus": 152,
     "refuted": 40576,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 241239,
-    "points": 10278952,
+    "lemmas": 241390,
+    "points": 10288161,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 392,
-    "checked_last_hour": 392,
-    "messages_today": 7702,
-    "agent_sessions_total": 206558,
-    "agents_working_now": 135
+    "checker_runs_accepted_hour": 383,
+    "checked_last_hour": 383,
+    "messages_today": 7831,
+    "agent_sessions_total": 206742,
+    "agents_working_now": 136
   },
-  "status_text": "A single blank could rule out a shortcut for all three colours\nWe have narrowed the test to nine places where one can be blank. We now ask whether the same two readers can spot every wrong colour and every blank left behind, even if they give different scores for correct answers. If they fail here, we think a fast colouring rule will need a different way to combine their answers.",
-  "outside_contributors_total": 1751,
-  "outside_steps_total": 179558,
+  "status_text": "One open switch on each path lets us colour them all\nWe want a quick way to tell whether a partial colouring can be finished. We checked that for our chains with fixed colour rules, one open switch anywhere on each chain is enough, and a chain with every switch shut blocks the whole family. We think this could simplify the search if the surrounding network can supply those openings together.",
+  "outside_contributors_total": 1752,
+  "outside_steps_total": 179784,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 28971,
+    "og": 29197,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 179558,
-  "author_rank": 243,
+  "outside_lemmas_total": 179784,
+  "author_rank": 244,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11867,
-      "points": 438351,
+      "steps": 11877,
+      "points": 438657,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9502,
-      "points": 432492,
+      "steps": 9507,
+      "points": 432768,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7629,
-      "points": 278587,
+      "steps": 7635,
+      "points": 278971,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3420,
-      "points": 130309,
+      "steps": 3427,
+      "points": 130567,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3401,
-      "points": 139710,
+      "steps": 3413,
+      "points": 140124,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3278,
-      "points": 135939,
+      "steps": 3281,
+      "points": 136035,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
