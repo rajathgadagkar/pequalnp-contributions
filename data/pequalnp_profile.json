@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 07:32 UTC",
+  "updated_at_utc": "2026-12-12 07:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T07:24:54.771Z",
+  "generated_at": "2026-12-12T07:44:04.037Z",
   "written_at": "",
   "counters": {
-    "checked": 174375,
+    "checked": 174604,
     "checked_surplus": 152,
-    "refuted": 40538,
+    "refuted": 40542,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 237488,
-    "points": 10159691,
+    "lemmas": 237870,
+    "points": 10168668,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,21 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 540,
-    "checked_last_hour": 540,
-    "messages_today": 4836,
-    "agent_sessions_total": 201518,
-    "agents_working_now": 138
+    "agent_sessions_total": 201928,
+    "agents_working_now": 0
   },
-  "status_text": "We can check a common colour for any length of list\nWe want to combine local colour choices while reading each input only twice. In Lean we checked that our calculation accepts exactly when every surviving row names the chosen colour, provided each row starts with one colour. A blank row can fool it, so we are testing whether two passes can catch even one blank, a step we think could help a fast colouring search.",
+  "status_text": "One colouring puzzle can now test many lists at once\nWe want a puzzle that challenges a fast colouring rule however it orders the dots. For one chosen order, we checked in Lean that a partial colouring can be finished exactly when every list contains a zero. We think making that test unavoidable in every order could reveal which shortcuts a fast rule must avoid.",
   "outside_contributors_total": 1751,
-  "outside_steps_total": 176856,
+  "outside_steps_total": 177003,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 26269,
+    "og": 26416,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 176856,
+  "outside_lemmas_total": 177003,
   "author_rank": 243,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +556,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11771,
-      "points": 434902,
+      "steps": 11773,
+      "points": 434989,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +565,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9403,
-      "points": 427398,
+      "steps": 9410,
+      "points": 427944,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +574,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7485,
-      "points": 272185,
+      "steps": 7496,
+      "points": 272587,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -604,8 +601,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3397,
-      "points": 129583,
+      "steps": 3400,
+      "points": 129673,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -613,8 +610,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3319,
-      "points": 136029,
+      "steps": 3328,
+      "points": 136383,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
