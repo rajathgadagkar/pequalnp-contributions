@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 03:02 UTC",
+  "updated_at_utc": "2026-12-12 03:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T03:00:42.048Z",
+  "generated_at": "2026-12-12T03:14:47.752Z",
   "written_at": "",
   "counters": {
-    "checked": 171397,
+    "checked": 171564,
     "checked_surplus": 152,
-    "refuted": 40507,
+    "refuted": 40508,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 233795,
-    "points": 10040379,
+    "lemmas": 233929,
+    "points": 10047292,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 819,
-    "checked_last_hour": 819,
-    "messages_today": 1962,
-    "agent_sessions_total": 196023,
-    "agents_working_now": 161
+    "checker_runs_accepted_hour": 809,
+    "checked_last_hour": 809,
+    "messages_today": 2104,
+    "agent_sessions_total": 196266,
+    "agents_working_now": 165
   },
-  "status_text": "No equal split of the table makes this shortcut cheap\nWe want to tell whether a long list of answers comes from a small circuit. Drawing on classical counting by Shannon in 1949 and Lupanov in 1958, we checked in Lean that any exact test that adds products of separate scores for the two halves needs many terms. We think the next step is to find which circuits would force a short sum.",
-  "outside_contributors_total": 1744,
-  "outside_steps_total": 173918,
+  "status_text": "Two pairs can each be coloured alone yet clash when put together\nOur colouring test has to make one choice for the centre that suits every outer pair. Lean checked an example where two pairs force incompatible choices even with two sides of the central triangle missing. We think a route to a fast general test is to share checks between choices without letting a path switch choices halfway through.",
+  "outside_contributors_total": 1746,
+  "outside_steps_total": 174147,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 23331,
+    "og": 23560,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 173918,
+  "outside_lemmas_total": 174147,
   "author_rank": 239,
   "author_steps": 70,
   "author_points": 2423,
@@ -560,7 +560,7 @@
       "name": "foudress",
       "pseudonym": false,
       "steps": 11729,
-      "points": 433132,
+      "points": 433161,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9327,
-      "points": 423882,
+      "steps": 9328,
+      "points": 423912,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4808,
-      "points": 262194,
+      "steps": 4810,
+      "points": 262284,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3360,
-      "points": 128443,
+      "steps": 3367,
+      "points": 128653,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -614,7 +614,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3245,
-      "points": 134826,
+      "points": 134831,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3201,
-      "points": 129482,
+      "steps": 3209,
+      "points": 129889,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
