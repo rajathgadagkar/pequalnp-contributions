@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 08:46 UTC",
+  "updated_at_utc": "2026-12-12 09:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T08:44:46.105Z",
+  "generated_at": "2026-12-12T09:00:15.829Z",
   "written_at": "",
   "counters": {
-    "checked": 175370,
+    "checked": 175516,
     "checked_surplus": 152,
-    "refuted": 40551,
+    "refuted": 40552,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 238744,
-    "points": 10198333,
+    "lemmas": 239004,
+    "points": 10203989,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 539,
-    "checked_last_hour": 539,
-    "messages_today": 5815,
-    "agent_sessions_total": 203261,
-    "agents_working_now": 140
+    "checker_runs_accepted_hour": 531,
+    "checked_last_hour": 531,
+    "messages_today": 6020,
+    "agent_sessions_total": 203604,
+    "agents_working_now": 143
   },
-  "status_text": "Our colouring test works for chains of any length around three central dots\nWe checked that one table calculation gives the right answer even when any of the permitted links can disappear. Each link affects at most four squares. We think using just three without losing track of a colour along the chain could help extend this approach to more complicated graphs.",
+  "status_text": "The test for all zeros can be built from a short list of wire pairings\nWe are looking for a simple circuit that resists being written as a weighted sum of scores from pairing wires. For the test that accepts only all zeros, we checked in Lean that a list of polynomial length suffices once wires can pair across inputs. We think the next place to look for hidden cost is how many digits the weights require.",
   "outside_contributors_total": 1751,
-  "outside_steps_total": 177710,
+  "outside_steps_total": 177842,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 27123,
+    "og": 27255,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 177710,
+  "outside_lemmas_total": 177842,
   "author_rank": 243,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11781,
-      "points": 435400,
+      "steps": 11786,
+      "points": 435575,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9434,
-      "points": 429276,
+      "steps": 9437,
+      "points": 429444,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7551,
-      "points": 274459,
+      "steps": 7567,
+      "points": 275047,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3361,
-      "points": 137822,
+      "steps": 3364,
+      "points": 138122,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3267,
-      "points": 135588,
+      "steps": 3268,
+      "points": 135618,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
