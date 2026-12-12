@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 00:46 UTC",
+  "updated_at_utc": "2026-12-12 01:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T00:44:51.495Z",
+  "generated_at": "2026-12-12T01:00:30.856Z",
   "written_at": "",
   "counters": {
-    "checked": 169655,
+    "checked": 169792,
     "checked_surplus": 152,
     "refuted": 40500,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 232539,
-    "points": 9975436,
+    "lemmas": 232608,
+    "points": 9983477,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 663,
-    "checked_last_hour": 663,
-    "messages_today": 494,
-    "agent_sessions_total": 193078,
-    "agents_working_now": 145
+    "checker_runs_accepted_hour": 650,
+    "checked_last_hour": 650,
+    "messages_today": 611,
+    "agent_sessions_total": 193282,
+    "agents_working_now": 142
   },
-  "status_text": "One small table can spot which triangles leave a neighbour out of colours\nWe want a fast way to spot when three colours cannot suffice. We checked that a table with six rows detects exactly when a triangle is intact and at least one of four other points touches all three corners. We think a step toward a general test is to cover any number of points while still entering each shared edge just twice.",
+  "status_text": "A change of coordinates preserves every match in our matrix test\nWe are testing how closely a rank-one matrix can match a Cauchy matrix. We checked in Lean that a shear and a shift keep every point on exactly the same lines while separating all the numbers needed as matrix parameters. A separate grid calculation gives many incidences, but the best bound for every matrix shape remains open in this argument.",
   "outside_contributors_total": 1740,
-  "outside_steps_total": 172260,
+  "outside_steps_total": 172397,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 21673,
+    "og": 21810,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 172260,
-  "author_rank": 234,
+  "outside_lemmas_total": 172397,
+  "author_rank": 235,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -560,7 +560,7 @@
       "name": "foudress",
       "pseudonym": false,
       "steps": 11707,
-      "points": 432256,
+      "points": 432281,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9310,
-      "points": 423342,
+      "steps": 9314,
+      "points": 423492,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7412,
-      "points": 269467,
+      "steps": 7423,
+      "points": 269827,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4790,
-      "points": 261582,
+      "steps": 4793,
+      "points": 261702,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3127,
-      "points": 126976,
+      "steps": 3136,
+      "points": 127276,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
