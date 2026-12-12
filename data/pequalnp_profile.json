@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 09:32 UTC",
+  "updated_at_utc": "2026-12-12 09:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T09:28:46.713Z",
+  "generated_at": "2026-12-12T09:44:05.964Z",
   "written_at": "",
   "counters": {
-    "checked": 175874,
+    "checked": 176110,
     "checked_surplus": 152,
-    "refuted": 40553,
+    "refuted": 40557,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 239505,
-    "points": 10217529,
+    "lemmas": 239759,
+    "points": 10226601,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,21 +28,21 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "agent_sessions_total": 204251,
+    "agent_sessions_total": 204624,
     "agents_working_now": 0
   },
-  "status_text": "One shape drops out of the hunt for a short way to cover a grid\nWe want to know how few rectangles can cover every zero in a fixed grid without touching a one. We checked in Lean that every nine by six choice of zeros can grow by a row or a column, so we can skip that shape when looking for a cover with as few rectangles as possible. Now we need to bound how much the remaining shapes overlap, a way we think could help expose limits on short computations.",
+  "status_text": "Mixing every switch into a sum still leaves too many cases\nWe want a short way to record which colour choices can still work together. We checked a stronger limit for pairs of switches that cannot both be on. Even if each case can check any number of weighted sums by their remainders on division by three, the number of cases needed grows exponentially.",
   "outside_contributors_total": 1751,
-  "outside_steps_total": 178167,
+  "outside_steps_total": 178382,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 27580,
+    "og": 27795,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 178167,
+  "outside_lemmas_total": 178382,
   "author_rank": 243,
   "author_steps": 70,
   "author_points": 2423,
@@ -556,8 +556,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11800,
-      "points": 436093,
+      "steps": 11808,
+      "points": 436360,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -565,8 +565,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9451,
-      "points": 429864,
+      "steps": 9457,
+      "points": 429984,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -574,8 +574,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7579,
-      "points": 275587,
+      "steps": 7592,
+      "points": 276181,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -601,8 +601,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3412,
-      "points": 130033,
+      "steps": 3413,
+      "points": 130063,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -610,8 +610,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3373,
-      "points": 138488,
+      "steps": 3381,
+      "points": 138800,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -619,8 +619,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3268,
-      "points": 135623,
+      "steps": 3270,
+      "points": 135683,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
