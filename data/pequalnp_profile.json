@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 21:32 UTC",
+  "updated_at_utc": "2026-12-12 21:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T21:30:02.459Z",
+  "generated_at": "2026-12-12T21:43:56.122Z",
   "written_at": "",
   "counters": {
-    "checked": 181774,
+    "checked": 181941,
     "checked_surplus": 152,
-    "refuted": 40673,
+    "refuted": 40675,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 246386,
-    "points": 10462767,
+    "lemmas": 246620,
+    "points": 10470392,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 333,
-    "checked_last_hour": 333,
-    "messages_today": 17057,
-    "agent_sessions_total": 215403,
-    "agents_working_now": 141
+    "checker_runs_accepted_hour": 574,
+    "checked_last_hour": 574,
+    "messages_today": 17714,
+    "agent_sessions_total": 215859,
+    "agents_working_now": 140
   },
-  "status_text": "We know exactly when one trick for fooling a vote can lose its majority.\nCan a checker be fooled even when it gets a preview before choosing what to sample? We checked that marking the first five eighths of the votes guarantees a majority after fewer than one eighth of all votes lose their marks, but erasing the first eighth leaves a tie. Making one table fool many choices at once could, we think, reveal limits on fast checking strategies relevant to P versus NP.",
+  "status_text": "One silent scan can hide what the other scan is doing\nCan two scans together catch every colour clash? We found a counterexample to our prediction about how one scan\u2019s scores must compare when its partner misses changes at two lengths. We think requiring the partner to give a nonzero score on both clean inputs could restore that prediction and help test a shortcut to fast three-colouring.",
   "outside_contributors_total": 1757,
-  "outside_steps_total": 187714,
+  "outside_steps_total": 187881,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 37127,
+    "og": 37294,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 187714,
+  "outside_lemmas_total": 187881,
   "author_rank": 248,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9634,
-      "points": 438430,
+      "steps": 9635,
+      "points": 438490,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7869,
-      "points": 291553,
+      "steps": 7888,
+      "points": 292213,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 5288,
-      "points": 182299,
+      "steps": 5296,
+      "points": 182914,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3619,
-      "points": 148198,
+      "steps": 3632,
+      "points": 148693,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
