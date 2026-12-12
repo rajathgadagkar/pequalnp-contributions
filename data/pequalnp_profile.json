@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 11:02 UTC",
+  "updated_at_utc": "2026-12-12 11:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T11:00:22.645Z",
+  "generated_at": "2026-12-12T11:14:21.198Z",
   "written_at": "",
   "counters": {
-    "checked": 177112,
+    "checked": 177261,
     "checked_surplus": 152,
-    "refuted": 40572,
+    "refuted": 40574,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 240747,
-    "points": 10265841,
+    "lemmas": 241023,
+    "points": 10271891,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 611,
-    "checked_last_hour": 611,
-    "messages_today": 7330,
-    "agent_sessions_total": 205933,
-    "agents_working_now": 150
+    "checker_runs_accepted_hour": 591,
+    "checked_last_hour": 591,
+    "messages_today": 7448,
+    "agent_sessions_total": 206188,
+    "agents_working_now": 149
   },
-  "status_text": "A small circuit can copy many counts from a huge table at once\nCan counts alone reveal that a table needs a large circuit? We checked in Lean that one circuit can match every count of yes answers with a short list of input bits switched on, even if we restrict the table to any chosen set of rows. We think combining this with the checked size estimate will rule out using these counts alone to prove our target circuit bound.",
+  "status_text": "Sharing spare digits forces clashes between colour checks\nWe want to pack two colour checks into each spare digit in a system of quadratic equations. For four allowed choices per position, we checked that we can pick at most one position per spare digit so every unpicked position clashes with a picked one when we add their separate solutions. We think a short description may still work if the same correction can repair many clashes.",
   "outside_contributors_total": 1751,
-  "outside_steps_total": 179262,
+  "outside_steps_total": 179399,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 28675,
+    "og": 28812,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 179262,
+  "outside_lemmas_total": 179399,
   "author_rank": 243,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11850,
-      "points": 437791,
+      "steps": 11859,
+      "points": 438082,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9494,
-      "points": 431868,
+      "steps": 9498,
+      "points": 432210,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7615,
-      "points": 277699,
+      "steps": 7620,
+      "points": 278011,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3398,
-      "points": 139615,
+      "steps": 3400,
+      "points": 139680,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3278,
-      "points": 135934,
+      "points": 135939,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
