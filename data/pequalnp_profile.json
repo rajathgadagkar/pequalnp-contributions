@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-12 20:32 UTC",
+  "updated_at_utc": "2026-12-12 20:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T20:29:37.866Z",
+  "generated_at": "2026-12-12T20:42:30.402Z",
   "written_at": "",
   "counters": {
     "checked": 181259,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 324,
-    "checked_last_hour": 324,
-    "messages_today": 15598,
+    "checker_runs_accepted_hour": 302,
+    "checked_last_hour": 302,
+    "messages_today": 15886,
     "agent_sessions_total": 213648,
-    "agents_working_now": 152
+    "agents_working_now": 148
   },
-  "status_text": "How much work can a single rule do when a checker uses it over and over?\nWe want to show that a shallow circuit needs many different rules to spot every one-bit error in a code.\nWe have set out a sharper test that gives each rule less credit for a catch when it examines more bits.\nWe think it could raise the minimum circuit size if we can bound the total credit for a rule across every place it appears.",
+  "status_text": "How much smaller can a code reader get by reusing the same test?\nWe want to know how small a three-layer circuit can be if it accepts every valid code and catches every single changed bit. Our proposed limit on how many bits the tests can predict depends on counting a shared test only once, even when it helps catch errors in many places. If we can bound that combined reach, we think we can rule out small circuits for this narrow case on the road to P versus NP.",
   "outside_contributors_total": 1756,
   "outside_steps_total": 187199,
   "outside_front_breakdown": {
