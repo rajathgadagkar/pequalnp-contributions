@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 02:02 UTC",
+  "updated_at_utc": "2026-12-12 02:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T02:00:26.863Z",
+  "generated_at": "2026-12-12T02:15:19.200Z",
   "written_at": "",
   "counters": {
-    "checked": 170492,
+    "checked": 170699,
     "checked_surplus": 152,
-    "refuted": 40503,
+    "refuted": 40504,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 233066,
-    "points": 10007668,
+    "lemmas": 233207,
+    "points": 10015006,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 678,
-    "checked_last_hour": 678,
-    "messages_today": 1298,
-    "agent_sessions_total": 194527,
-    "agents_working_now": 153
+    "checker_runs_accepted_hour": 700,
+    "checked_last_hour": 700,
+    "messages_today": 1449,
+    "agent_sessions_total": 194848,
+    "agents_working_now": 154
   },
-  "status_text": "One small circuit can match many overlapping counts at once\nWe are testing whether group totals can reveal that a problem needs a large circuit. Lean checked that on any chosen set of bit strings, one circuit of subexponential size can match all the yes totals for groups defined by requiring up to logarithmically many bits to be on. We think this limits what these counts can tell us about circuit size, so the next question is which stronger tests can tell the answers apart.",
+  "status_text": "We can now separate the shared triangle from its neighbours in the calculation\nWe want one small test to spot when a triangle and a neighbour need four colours. We checked that changing coordinates keeps the links intact and splits the triangle\u2019s contribution into two identical columns with zeros elsewhere. We think this could rule out false alarms if the extra column disappears from the final calculation.",
   "outside_contributors_total": 1744,
-  "outside_steps_total": 173095,
+  "outside_steps_total": 173298,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 22508,
+    "og": 22711,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 173095,
-  "author_rank": 238,
+  "outside_lemmas_total": 173298,
+  "author_rank": 239,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11718,
-      "points": 432724,
+      "steps": 11722,
+      "points": 432887,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7455,
-      "points": 270937,
+      "steps": 7463,
+      "points": 271207,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4799,
-      "points": 261885,
+      "steps": 4802,
+      "points": 261984,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -614,7 +614,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3245,
-      "points": 134821,
+      "points": 134826,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3172,
-      "points": 128565,
+      "steps": 3181,
+      "points": 128870,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
