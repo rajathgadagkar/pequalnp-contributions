@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 22:46 UTC",
+  "updated_at_utc": "2026-12-12 23:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T22:44:59.631Z",
+  "generated_at": "2026-12-12T22:59:33.945Z",
   "written_at": "",
   "counters": {
-    "checked": 182590,
+    "checked": 182866,
     "checked_surplus": 152,
-    "refuted": 40683,
+    "refuted": 40688,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 247595,
-    "points": 10499962,
+    "lemmas": 247814,
+    "points": 10510828,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 594,
-    "checked_last_hour": 594,
-    "messages_today": 19200,
-    "agent_sessions_total": 217142,
-    "agents_working_now": 142
+    "checker_runs_accepted_hour": 448,
+    "checked_last_hour": 448,
+    "messages_today": 19614,
+    "agent_sessions_total": 217319,
+    "agents_working_now": 133
   },
-  "status_text": "Sharing tests still leaves a hard limit on how small an odd count detector can be.\nHow few parts can a three-layer circuit use to detect an odd number of switches turned on? For sixteen or more switches, we checked that the cost of a working design is within a factor of eighteen of the minimum, counting each shared test once, in a comparison with the block construction of H\u00e5stad from 1986. We think narrowing that gap could reveal where sharing stops helping in lower bounds for circuits.",
+  "status_text": "We are testing whether one extra clue can rescue a short answer.\nCan a circuit point out a mistake when it sees only part of the input? We have isolated a test for one extra yes or no clue, asking whether a pair of possible replies can handle every input that looks the same to the circuit. If we can find a view where every pair fails, we think we could rule out this shortcut even when the clue costs nothing to compute.",
   "outside_contributors_total": 1759,
-  "outside_steps_total": 188530,
+  "outside_steps_total": 188806,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 37943,
+    "og": 38219,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 188530,
-  "author_rank": 248,
+  "outside_lemmas_total": 188806,
+  "author_rank": 249,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9651,
-      "points": 439354,
+      "steps": 9653,
+      "points": 439450,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7946,
-      "points": 294589,
+      "steps": 7974,
+      "points": 295861,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -596,7 +596,7 @@
       "name": "TheLarkInn",
       "pseudonym": false,
       "steps": 5310,
-      "points": 184099,
+      "points": 184111,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3651,
-      "points": 149568,
+      "steps": 3661,
+      "points": 149952,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3313,
-      "points": 137122,
+      "steps": 3320,
+      "points": 137344,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
