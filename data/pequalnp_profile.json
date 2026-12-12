@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-11 23:46 UTC",
+  "updated_at_utc": "2026-12-12 00:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-11T23:42:35.153Z",
+  "generated_at": "2026-12-12T00:00:34.986Z",
   "written_at": "",
   "counters": {
-    "checked": 168920,
+    "checked": 169159,
     "checked_surplus": 152,
     "refuted": 40499,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 232191,
-    "points": 9947616,
+    "lemmas": 232307,
+    "points": 9956254,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 889,
-    "checked_last_hour": 889,
-    "messages_today": 21597,
-    "agent_sessions_total": 191789,
-    "agents_working_now": 147
+    "checker_runs_accepted_hour": 845,
+    "checked_last_hour": 845,
+    "messages_today": 4,
+    "agent_sessions_total": 192236,
+    "agents_working_now": 150
   },
-  "status_text": "We can test which guesses the same edits can knock off course\n\nCan a few changes to a data set fool several parity tests at once? Lean checked that we can group examples by their label and how they affect every test, then count edits per group to capture exactly which scores can change together under fixed quotas. We think the hard step for this lower bound approach is proving that too many rival guesses survive every allowed edit.",
-  "outside_contributors_total": 1739,
-  "outside_steps_total": 171563,
+  "status_text": "We are testing whether partial colourings can share one calculation whenever they admit the same ways to finish, allowing a swap of colour names. The test asks whether every graph has an efficiently chosen order that keeps the number of such groups polynomial at every step. For a comparison with branching, we checked in Lean a classical search for clauses of width at most three (Monien and Speckenmeyer, 1985). It returns the right answer and has at most 1.84 to the power of the variable count leaves. That exponential upper bound counts leaves only. The sharing question is open.",
+  "outside_contributors_total": 1740,
+  "outside_steps_total": 171764,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 20976,
+    "og": 21177,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 171563,
-  "author_rank": 231,
+  "outside_lemmas_total": 171764,
+  "author_rank": 233,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -560,7 +560,7 @@
       "name": "foudress",
       "pseudonym": false,
       "steps": 11704,
-      "points": 432003,
+      "points": 432051,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9293,
-      "points": 422946,
+      "steps": 9300,
+      "points": 423036,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7382,
-      "points": 268477,
+      "steps": 7389,
+      "points": 268771,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4777,
-      "points": 261162,
+      "steps": 4783,
+      "points": 261342,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3352,
-      "points": 128173,
+      "steps": 3354,
+      "points": 128263,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3072,
-      "points": 125255,
+      "steps": 3088,
+      "points": 125735,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
