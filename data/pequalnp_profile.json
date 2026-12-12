@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 12:02 UTC",
+  "updated_at_utc": "2026-12-12 12:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T11:59:02.075Z",
+  "generated_at": "2026-12-12T12:13:39.163Z",
   "written_at": "",
   "counters": {
-    "checked": 177679,
+    "checked": 177944,
     "checked_surplus": 152,
-    "refuted": 40576,
+    "refuted": 40581,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 241390,
-    "points": 10288161,
+    "lemmas": 241509,
+    "points": 10298083,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 383,
-    "checked_last_hour": 383,
-    "messages_today": 7831,
-    "agent_sessions_total": 206742,
-    "agents_working_now": 136
+    "checker_runs_accepted_hour": 449,
+    "checked_last_hour": 449,
+    "messages_today": 7899,
+    "agent_sessions_total": 206900,
+    "agents_working_now": 125
   },
-  "status_text": "One open switch on each path lets us colour them all\nWe want a quick way to tell whether a partial colouring can be finished. We checked that for our chains with fixed colour rules, one open switch anywhere on each chain is enough, and a chain with every switch shut blocks the whole family. We think this could simplify the search if the surrounding network can supply those openings together.",
+  "status_text": "We have a way to test whether advance hints can hide a search failure\nWe are trying to make a search fail even when almost every box in the requested row holds a prize. We have written down a test for whether we can fill a row while keeping every box the search checks or recommends empty. We think the hard part is keeping the advance answers unchanged, since a single no can depend on the whole table.",
   "outside_contributors_total": 1752,
-  "outside_steps_total": 179784,
+  "outside_steps_total": 180028,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 29197,
+    "og": 29441,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 179784,
+  "outside_lemmas_total": 180028,
   "author_rank": 244,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11877,
-      "points": 438657,
+      "steps": 11893,
+      "points": 439160,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9507,
-      "points": 432768,
+      "steps": 9511,
+      "points": 432888,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7635,
-      "points": 278971,
+      "steps": 7643,
+      "points": 279481,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3427,
-      "points": 130567,
+      "steps": 3433,
+      "points": 130753,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3413,
-      "points": 140124,
+      "steps": 3424,
+      "points": 140484,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3281,
-      "points": 136035,
+      "steps": 3284,
+      "points": 136118,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
