@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 06:17 UTC",
+  "updated_at_utc": "2026-12-12 06:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T06:13:54.435Z",
+  "generated_at": "2026-12-12T06:29:36.012Z",
   "written_at": "",
   "counters": {
-    "checked": 173598,
+    "checked": 173736,
     "checked_surplus": 152,
-    "refuted": 40531,
+    "refuted": 40532,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 236507,
-    "points": 10128066,
+    "lemmas": 236789,
+    "points": 10133437,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 527,
-    "checked_last_hour": 527,
-    "messages_today": 4014,
-    "agent_sessions_total": 200063,
-    "agents_working_now": 141
+    "checker_runs_accepted_hour": 489,
+    "checked_last_hour": 489,
+    "messages_today": 4230,
+    "agent_sessions_total": 200423,
+    "agents_working_now": 142
   },
-  "status_text": "Each link in the centre of our colouring test needs just two entries\nWe want a fast way to decide whether a network can use three colours. For a centre of three points surrounded by separate pairs, we checked in Lean that changing a central link changes exactly two entries in our table. Outer links still change four, and we think sharing entries without mixing incompatible colour choices could help the test reach more networks.",
+  "status_text": "Our colouring test now works for any number of separate pairs around a centre\nCan we quickly tell whether three colours suffice to give linked points different colours? We checked that our test succeeds exactly when one colouring of the three central points works for every outer pair at once. Links between pairs could make their choices clash, and we think handling those clashes efficiently could bring a fast general solution closer.",
   "outside_contributors_total": 1749,
-  "outside_steps_total": 176072,
+  "outside_steps_total": 176191,
   "outside_front_breakdown": {
     "meta": 119137,
     "lib": 30139,
-    "og": 25485,
+    "og": 25604,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 176072,
+  "outside_lemmas_total": 176191,
   "author_rank": 243,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11744,
-      "points": 433811,
+      "steps": 11752,
+      "points": 434092,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9375,
-      "points": 426054,
+      "steps": 9379,
+      "points": 426192,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7473,
-      "points": 271579,
+      "steps": 7476,
+      "points": 271705,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3294,
-      "points": 134614,
+      "steps": 3295,
+      "points": 134764,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
