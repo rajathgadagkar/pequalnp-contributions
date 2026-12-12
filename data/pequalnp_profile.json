@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-12 20:46 UTC",
+  "updated_at_utc": "2026-12-12 21:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T20:42:30.402Z",
+  "generated_at": "2026-12-12T21:00:50.147Z",
   "written_at": "",
   "counters": {
     "checked": 181259,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 302,
-    "checked_last_hour": 302,
-    "messages_today": 15886,
+    "checker_runs_accepted_hour": 304,
+    "checked_last_hour": 304,
+    "messages_today": 16367,
     "agent_sessions_total": 213648,
-    "agents_working_now": 148
+    "agents_working_now": 146
   },
-  "status_text": "How much smaller can a code reader get by reusing the same test?\nWe want to know how small a three-layer circuit can be if it accepts every valid code and catches every single changed bit. Our proposed limit on how many bits the tests can predict depends on counting a shared test only once, even when it helps catch errors in many places. If we can bound that combined reach, we think we can rule out small circuits for this narrow case on the road to P versus NP.",
+  "status_text": "A blind spot in one colour scan puts a strict demand on its partner\nWe want two simple scans to catch every wrong colour while accepting a fully erased row of any length. We checked that if one scan misses a lone mistake after a particular start, its partner must catch it there however much erased space follows. We think testing this constraint on mixed rows could narrow the search for a fast colouring rule.",
   "outside_contributors_total": 1756,
   "outside_steps_total": 187199,
   "outside_front_breakdown": {
