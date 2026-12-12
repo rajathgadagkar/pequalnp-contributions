@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-12 20:16 UTC",
+  "updated_at_utc": "2026-12-12 20:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T20:14:23.555Z",
+  "generated_at": "2026-12-12T20:29:37.866Z",
   "written_at": "",
   "counters": {
     "checked": 181259,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 318,
-    "checked_last_hour": 318,
-    "messages_today": 15167,
+    "checker_runs_accepted_hour": 324,
+    "checked_last_hour": 324,
+    "messages_today": 15598,
     "agent_sessions_total": 213648,
-    "agents_working_now": 151
+    "agents_working_now": 152
   },
-  "status_text": "One scan can flag the same wrong colour however often it appears\nWe want a fast colouring test that catches every mistake on a strip. We checked in Lean that one scan catches any number of copies of the same mistake if it catches single copies and follows a precise rule for joining the gaps between them. We think the next step is to keep that guarantee when colours change and a different scan may need to take over.",
+  "status_text": "How much work can a single rule do when a checker uses it over and over?\nWe want to show that a shallow circuit needs many different rules to spot every one-bit error in a code.\nWe have set out a sharper test that gives each rule less credit for a catch when it examines more bits.\nWe think it could raise the minimum circuit size if we can bound the total credit for a rule across every place it appears.",
   "outside_contributors_total": 1756,
   "outside_steps_total": 187199,
   "outside_front_breakdown": {
