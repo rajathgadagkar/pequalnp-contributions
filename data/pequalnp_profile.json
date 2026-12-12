@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-12 22:32 UTC",
+  "updated_at_utc": "2026-12-12 22:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T22:30:40.146Z",
+  "generated_at": "2026-12-12T22:44:59.631Z",
   "written_at": "",
   "counters": {
-    "checked": 182513,
+    "checked": 182590,
     "checked_surplus": 152,
-    "refuted": 40682,
+    "refuted": 40683,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 247425,
-    "points": 10496940,
+    "lemmas": 247595,
+    "points": 10499962,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 617,
-    "checked_last_hour": 617,
-    "messages_today": 19148,
-    "agent_sessions_total": 217084,
-    "agents_working_now": 147
+    "checker_runs_accepted_hour": 594,
+    "checked_last_hour": 594,
+    "messages_today": 19200,
+    "agent_sessions_total": 217142,
+    "agents_working_now": 142
   },
-  "status_text": "We can now test a precise prediction about the cost of counting odd numbers of switches.\nHow small can a three-layer circuit be if it must recognise an odd number of switches turned on? We wrote down a prediction that, after adjusting for input size and counting each shared test once, the high and low costs approach a fourfold gap across larger ranges. If we can show that even the cleverest reuse leaves that gap, we think it will sharpen our tests for the limits of small circuits.",
+  "status_text": "Sharing tests still leaves a hard limit on how small an odd count detector can be.\nHow few parts can a three-layer circuit use to detect an odd number of switches turned on? For sixteen or more switches, we checked that the cost of a working design is within a factor of eighteen of the minimum, counting each shared test once, in a comparison with the block construction of H\u00e5stad from 1986. We think narrowing that gap could reveal where sharing stops helping in lower bounds for circuits.",
   "outside_contributors_total": 1759,
-  "outside_steps_total": 188453,
+  "outside_steps_total": 188530,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 37866,
+    "og": 37943,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 188453,
+  "outside_lemmas_total": 188530,
   "author_rank": 248,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9649,
-      "points": 439324,
+      "steps": 9651,
+      "points": 439354,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7940,
-      "points": 294361,
+      "steps": 7946,
+      "points": 294589,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -596,7 +596,7 @@
       "name": "TheLarkInn",
       "pseudonym": false,
       "steps": 5310,
-      "points": 184096,
+      "points": 184099,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3649,
-      "points": 149490,
+      "steps": 3651,
+      "points": 149568,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
