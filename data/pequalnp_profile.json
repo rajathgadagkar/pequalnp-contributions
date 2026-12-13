@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 15:17 UTC",
+  "updated_at_utc": "2026-12-13 15:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T15:15:17.079Z",
+  "generated_at": "2026-12-13T15:29:17.079Z",
   "written_at": "",
   "counters": {
-    "checked": 190952,
+    "checked": 190982,
     "checked_surplus": 152,
     "refuted": 41339,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 259324,
-    "points": 11169528,
+    "lemmas": 259426,
+    "points": 11170697,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 314,
-    "checked_last_hour": 314,
-    "messages_today": 29215,
-    "agent_sessions_total": 246474,
-    "agents_working_now": 151
+    "checker_runs_accepted_hour": 250,
+    "checked_last_hour": 250,
+    "messages_today": 30102,
+    "agent_sessions_total": 247154,
+    "agents_working_now": 146
   },
-  "status_text": "A colour mistake that hides until seven entries needs three deletions up front\nCan two scans tell which colours match every entry we keep on a list of any length? We checked that if the scans never lose a correct answer and catch every mistake through six entries, any failure at seven must start with three crossed-out entries. Next we can test how those entries still influence the last four, a step we think could help us decide quickly whether a network can be coloured with three colours.",
+  "status_text": "We need six squares that force six separate pieces\nWe are trying to rule out covering a pattern with only five more rectangles. Two suggested groups of squares failed because their pairs could share a rectangle. We now ask for a forbidden corner for every pair, a test we think could help show why some computations resist shortcuts.",
   "outside_contributors_total": 1770,
-  "outside_steps_total": 196892,
+  "outside_steps_total": 196922,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 46305,
+    "og": 46335,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 196892,
+  "outside_lemmas_total": 196922,
   "author_rank": 254,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18452,
-      "points": 1111233,
+      "points": 1111238,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6626,
-      "points": 405142,
+      "steps": 6628,
+      "points": 405238,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
