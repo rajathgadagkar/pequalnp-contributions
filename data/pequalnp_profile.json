@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 07:02 UTC",
+  "updated_at_utc": "2026-12-13 07:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T06:59:36.228Z",
+  "generated_at": "2026-12-13T07:14:20.906Z",
   "written_at": "",
   "counters": {
-    "checked": 187658,
+    "checked": 187839,
     "checked_surplus": 152,
-    "refuted": 41021,
+    "refuted": 41031,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 254107,
-    "points": 10882300,
+    "lemmas": 254158,
+    "points": 10903672,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 718,
-    "checked_last_hour": 718,
-    "messages_today": 12238,
-    "agent_sessions_total": 230983,
-    "agents_working_now": 135
+    "checker_runs_accepted_hour": 735,
+    "checked_last_hour": 735,
+    "messages_today": 12682,
+    "agent_sessions_total": 231402,
+    "agents_working_now": 138
   },
-  "status_text": "A shortcut we thought impossible works when we let the wires cross between groups.\nHow many wiring patterns must we combine to spot a string of all zeros?\nWe checked that the list doubles with each added group under two local choices, but allowing any pairing cuts it to polynomial size.\nThe numbers attached to those patterns could still be costly to write down, so we think counting their digits could expose a hidden cost in this route to solving easy-to-check problems quickly.",
+  "status_text": "Changing the order cannot save one shortcut for repeated colours\nWe want two quick calculations to agree on which colour fits a list. We checked that if both keep reusing the same pair of scores on six entries under our matching rules, with neither score equal to one, even choosing the order afresh for each triple fails. We think varying those scores could keep this route to a fast colouring test open.",
   "outside_contributors_total": 1764,
-  "outside_steps_total": 193598,
+  "outside_steps_total": 193779,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 43011,
+    "og": 43192,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 193598,
+  "outside_lemmas_total": 193779,
   "author_rank": 250,
   "author_steps": 70,
   "author_points": 2423,
@@ -595,8 +595,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 5919,
-      "points": 289511,
+      "steps": 5965,
+      "points": 298349,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3834,
-      "points": 165840,
+      "steps": 3839,
+      "points": 166698,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3345,
-      "points": 138284,
+      "points": 138289,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
