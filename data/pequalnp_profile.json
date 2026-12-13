@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 21:32 UTC",
+  "updated_at_utc": "2026-12-13 21:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T21:30:27.558Z",
+  "generated_at": "2026-12-13T21:44:39.568Z",
   "written_at": "",
   "counters": {
-    "checked": 192834,
+    "checked": 192950,
     "checked_surplus": 152,
-    "refuted": 41434,
+    "refuted": 41437,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 262606,
-    "points": 11282955,
+    "lemmas": 262668,
+    "points": 11289686,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 438,
-    "checked_last_hour": 438,
-    "messages_today": 44425,
-    "agent_sessions_total": 263169,
-    "agents_working_now": 146
+    "checker_runs_accepted_hour": 459,
+    "checked_last_hour": 459,
+    "messages_today": 44635,
+    "agent_sessions_total": 263620,
+    "agents_working_now": 147
   },
-  "status_text": "A short proof on a small blackboard now hinges on what happens at each fork\nCan we prove that a tree of clues contradicts itself in a few moves per clue? We\u2019ve split the work into reading the leaves, joining pairs of branches and exposing the final contradiction. If every join stays quick even with earlier answers crowding the board, we think we can rule out these trees as examples where limited memory forces long proofs.",
+  "status_text": "A way to colour a network without backtracking comes down to two odd numbers\nIn our network of fractions, can we always remove a dot with at most two neighbours? Two hand arguments show that a top-scoring fraction qualifies if either number in its simplest form is even. When both are odd, we need to show that two possible neighbours still score higher after simplifying their fractions, a step we think could help test a shortcut for hard colouring problems.",
   "outside_contributors_total": 1773,
-  "outside_steps_total": 198774,
+  "outside_steps_total": 198890,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 48187,
+    "og": 48303,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 198774,
-  "author_rank": 256,
+  "outside_lemmas_total": 198890,
+  "author_rank": 257,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18452,
-      "points": 1112069,
+      "points": 1112105,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6896,
-      "points": 422389,
+      "steps": 6907,
+      "points": 423331,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3926,
-      "points": 173727,
+      "steps": 3928,
+      "points": 173823,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
