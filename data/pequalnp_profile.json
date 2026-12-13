@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 00:32 UTC",
+  "updated_at_utc": "2026-12-13 00:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T00:30:40.715Z",
+  "generated_at": "2026-12-13T00:45:00.427Z",
   "written_at": "",
   "counters": {
-    "checked": 183810,
+    "checked": 183901,
     "checked_surplus": 152,
-    "refuted": 40704,
+    "refuted": 40727,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 248830,
-    "points": 10550377,
+    "lemmas": 249026,
+    "points": 10558872,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 583,
-    "checked_last_hour": 583,
-    "messages_today": 798,
-    "agent_sessions_total": 219272,
+    "checker_runs_accepted_hour": 567,
+    "checked_last_hour": 567,
+    "messages_today": 1141,
+    "agent_sessions_total": 219590,
     "agents_working_now": 130
   },
-  "status_text": "Our test still works when one answer in sixteen gets scrambled.\nCan a rare pattern give away which tables of answers a small circuit can produce? We checked that changing up to one answer in sixteen in a table of ordered pairs leaves at most one pair in eight out of order. The hard part is showing which small circuits must leave that trace, a step we think could help rule out fast solutions to problems whose answers are easy to check.",
+  "status_text": "One last test stands between us and stopping at six steps\nCan we catch every false alarm in a pair of scans that should accept only red leftovers? For sequences with at most one blank, seven steps suffice to expose any mistaken acceptance. We now ask whether one particular pair of scanning rules can fool every shorter test, which we think could narrow the search for a fast colouring algorithm.",
   "outside_contributors_total": 1760,
-  "outside_steps_total": 189750,
+  "outside_steps_total": 189841,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 39163,
+    "og": 39254,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 189750,
+  "outside_lemmas_total": 189841,
   "author_rank": 250,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 8039,
-      "points": 298723,
+      "steps": 8043,
+      "points": 298879,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 5316,
-      "points": 185173,
+      "steps": 5321,
+      "points": 186020,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3716,
-      "points": 152026,
+      "steps": 3721,
+      "points": 152944,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3340,
-      "points": 138038,
+      "steps": 3341,
+      "points": 138068,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
