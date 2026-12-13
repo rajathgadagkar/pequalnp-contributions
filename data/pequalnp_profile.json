@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 06:16 UTC",
+  "updated_at_utc": "2026-12-13 06:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T06:14:12.029Z",
+  "generated_at": "2026-12-13T06:30:25.103Z",
   "written_at": "",
   "counters": {
-    "checked": 187042,
+    "checked": 187267,
     "checked_surplus": 152,
-    "refuted": 40995,
+    "refuted": 41005,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 253768,
-    "points": 10818932,
+    "lemmas": 253950,
+    "points": 10842428,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 666,
-    "checked_last_hour": 666,
-    "messages_today": 10730,
-    "agent_sessions_total": 229516,
-    "agents_working_now": 142
+    "checker_runs_accepted_hour": 642,
+    "checked_last_hour": 642,
+    "messages_today": 11279,
+    "agent_sessions_total": 230075,
+    "agents_working_now": 136
   },
-  "status_text": "One colour check needs three independent scores from each reader\nWe want two readers to tell which colour, if any, matches every entry we kept. For one arrangement we checked that the pair must sometimes fail if either reader can always calculate one colour score from the other two by a fixed weighted sum. We think turning independent scores directly into memory slots could help narrow the search for a fast colouring rule.",
+  "status_text": "Giving one guess three votes puts more of our bets near a hidden target\nWe want to keep a hard case in a list even when we cannot tell which one it is. In a test with four patterns, we checked that giving the central pattern three votes puts at least four of six votes within one flip of any target on the list. If that advantage holds for longer lists with few votes, we think it could help rule out small circuits.",
   "outside_contributors_total": 1764,
-  "outside_steps_total": 192982,
+  "outside_steps_total": 193207,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 42395,
+    "og": 42620,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 192982,
+  "outside_lemmas_total": 193207,
   "author_rank": 250,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9667,
-      "points": 440158,
+      "steps": 9668,
+      "points": 440188,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 8243,
-      "points": 311114,
+      "steps": 8247,
+      "points": 311576,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 5801,
-      "points": 268653,
+      "steps": 5846,
+      "points": 276707,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3822,
-      "points": 163842,
+      "steps": 3829,
+      "points": 164982,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
