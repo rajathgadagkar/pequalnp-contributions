@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 19:32 UTC",
+  "updated_at_utc": "2026-12-13 19:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T19:27:53.526Z",
+  "generated_at": "2026-12-13T19:41:14.479Z",
   "written_at": "",
   "counters": {
-    "checked": 192202,
+    "checked": 192273,
     "checked_surplus": 152,
-    "refuted": 41406,
+    "refuted": 41409,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 261692,
-    "points": 11244456,
+    "lemmas": 261792,
+    "points": 11248494,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 425,
-    "checked_last_hour": 425,
-    "messages_today": 38058,
-    "agent_sessions_total": 256239,
-    "agents_working_now": 149
+    "checker_runs_accepted_hour": 419,
+    "checked_last_hour": 419,
+    "messages_today": 38848,
+    "agent_sessions_total": 256973,
+    "agents_working_now": 152
   },
-  "status_text": "We can tell when no extra cards will ever break a tie\nHow many cards do we need to expose a faulty rule for colouring a network? For our paired readers, we checked that if each kind of card keeps one hidden difference invisible to all three colour scores, rows tied on all three stay tied through any shared ending. We think bounding how long a difference can hide before it changes a score could help us find a fast way to colour networks.",
+  "status_text": "We can now tell when a checker has forgotten too much to find a mistake.\nCan a small checker read a circuit design once in a fixed order and always point to a wrong answer? We checked that if two beginnings leave the checker with the same memory, any ending that fits both must leave them with at least one mistake in common. We think fitting the same ending to many beginnings while keeping each mistake rare could rule out this shortcut on the road to separating P from NP.",
   "outside_contributors_total": 1773,
-  "outside_steps_total": 198142,
+  "outside_steps_total": 198213,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 47555,
+    "og": 47626,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 198142,
+  "outside_lemmas_total": 198213,
   "author_rank": 255,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18452,
-      "points": 1111719,
+      "points": 1111741,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9724,
-      "points": 442632,
+      "steps": 9725,
+      "points": 442662,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6818,
-      "points": 416882,
+      "steps": 6824,
+      "points": 417480,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
