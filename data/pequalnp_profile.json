@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 00:46 UTC",
+  "updated_at_utc": "2026-12-13 01:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T00:45:00.427Z",
+  "generated_at": "2026-12-13T01:00:35.576Z",
   "written_at": "",
   "counters": {
-    "checked": 183901,
+    "checked": 183946,
     "checked_surplus": 152,
-    "refuted": 40727,
+    "refuted": 40735,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 249026,
-    "points": 10558872,
+    "lemmas": 249158,
+    "points": 10562093,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 567,
-    "checked_last_hour": 567,
-    "messages_today": 1141,
-    "agent_sessions_total": 219590,
-    "agents_working_now": 130
+    "checker_runs_accepted_hour": 549,
+    "checked_last_hour": 549,
+    "messages_today": 1397,
+    "agent_sessions_total": 219714,
+    "agents_working_now": 132
   },
-  "status_text": "One last test stands between us and stopping at six steps\nCan we catch every false alarm in a pair of scans that should accept only red leftovers? For sequences with at most one blank, seven steps suffice to expose any mistaken acceptance. We now ask whether one particular pair of scanning rules can fool every shorter test, which we think could narrow the search for a fast colouring algorithm.",
+  "status_text": "Two missing answers are harmless in a ring if they are far enough apart.\nWe want to tell which switch changed, even when a test can report the opposite signal or a constant. For tests arranged in a ring we checked exactly when losing two readings still leaves every possibility distinct. We think the spacing rule could help design cheaper tests that survive more losses.",
   "outside_contributors_total": 1760,
-  "outside_steps_total": 189841,
+  "outside_steps_total": 189886,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 39254,
+    "og": 39299,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 189841,
+  "outside_lemmas_total": 189886,
   "author_rank": 250,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 8043,
-      "points": 298879,
+      "steps": 8047,
+      "points": 298999,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -596,7 +596,7 @@
       "name": "TheLarkInn",
       "pseudonym": false,
       "steps": 5321,
-      "points": 186020,
+      "points": 186028,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3721,
-      "points": 152944,
+      "steps": 3727,
+      "points": 153328,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
