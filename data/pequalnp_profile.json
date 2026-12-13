@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 08:02 UTC",
+  "updated_at_utc": "2026-12-13 08:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T07:59:31.294Z",
+  "generated_at": "2026-12-13T08:14:08.554Z",
   "written_at": "",
   "counters": {
-    "checked": 188283,
+    "checked": 188401,
     "checked_surplus": 152,
-    "refuted": 41123,
+    "refuted": 41146,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 254369,
-    "points": 10957890,
+    "lemmas": 254463,
+    "points": 10975104,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 674,
-    "checked_last_hour": 674,
-    "messages_today": 14220,
-    "agent_sessions_total": 232725,
+    "checker_runs_accepted_hour": 635,
+    "checked_last_hour": 635,
+    "messages_today": 14737,
+    "agent_sessions_total": 233153,
     "agents_working_now": 133
   },
-  "status_text": "A shared set of paths could let two colour checks stay within budget\nWe want to wire two colour readers together while letting each input switch appear only twice. We have split the design into paths shared by all three scores and paths that change with the chosen colour. If the wiring stays small and counts each path exactly once, we could turn a working pair of score rules into part of a fast colouring test.",
+  "status_text": "One extra colour signal can hide a mistake until the seventh mark\nWe want short tests that expose faulty colour readers. We checked that two readers storing two numbers each can pass every test up to six marks yet accept a bad list of seven, even while accepting every valid list. In this model the delay is impossible if the second reader sees only which marks are deleted, a clue we think could narrow the search for a fast colouring test.",
   "outside_contributors_total": 1765,
-  "outside_steps_total": 194223,
+  "outside_steps_total": 194341,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 43636,
+    "og": 43754,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 194223,
+  "outside_lemmas_total": 194341,
   "author_rank": 251,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6055,
-      "points": 320825,
+      "steps": 6089,
+      "points": 329263,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3850,
-      "points": 168923,
+      "steps": 3851,
+      "points": 169223,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3346,
-      "points": 138319,
+      "points": 138324,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
