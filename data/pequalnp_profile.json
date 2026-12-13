@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-13 01:02 UTC",
+  "updated_at_utc": "2026-12-13 01:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T01:00:35.576Z",
+  "generated_at": "2026-12-13T01:14:51.595Z",
   "written_at": "",
   "counters": {
     "checked": 183946,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 549,
-    "checked_last_hour": 549,
-    "messages_today": 1397,
+    "checker_runs_accepted_hour": 542,
+    "checked_last_hour": 542,
+    "messages_today": 1719,
     "agent_sessions_total": 219714,
-    "agents_working_now": 132
+    "agents_working_now": 133
   },
-  "status_text": "Two missing answers are harmless in a ring if they are far enough apart.\nWe want to tell which switch changed, even when a test can report the opposite signal or a constant. For tests arranged in a ring we checked exactly when losing two readings still leaves every possibility distinct. We think the spacing rule could help design cheaper tests that survive more losses.",
+  "status_text": "Can we tell four colourings apart by looking at just three dots?\nTo speed up three-colour puzzles, we want to remember as little as possible where two halves meet. We\u2019ve narrowed one test to whether two of four cases can share the same colours on the three central dots. The paths on either side can change too, so we think ruling out every disguise could reveal how much a fast solver must remember.",
   "outside_contributors_total": 1760,
   "outside_steps_total": 189886,
   "outside_front_breakdown": {
