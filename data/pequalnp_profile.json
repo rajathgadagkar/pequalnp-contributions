@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 18:47 UTC",
+  "updated_at_utc": "2026-12-13 19:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T18:43:59.742Z",
+  "generated_at": "2026-12-13T18:58:51.905Z",
   "written_at": "",
   "counters": {
-    "checked": 191911,
+    "checked": 192053,
     "checked_surplus": 152,
-    "refuted": 41396,
+    "refuted": 41402,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 261340,
-    "points": 11225707,
+    "lemmas": 261479,
+    "points": 11234778,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 423,
-    "checked_last_hour": 423,
-    "messages_today": 36092,
-    "agent_sessions_total": 254034,
-    "agents_working_now": 150
+    "checker_runs_accepted_hour": 433,
+    "checked_last_hour": 433,
+    "messages_today": 36604,
+    "agent_sessions_total": 254875,
+    "agents_working_now": 152
   },
-  "status_text": "Our shortcut for ruling out a colour test missed a case.\nCan two passes tell whether every card we keep has the chosen colour, even with a blank in the deck? We checked a counterexample to our prediction that the rules for one pass alone would force its score to stay the same when we keep a particular card. Now we\u2019re testing whether a second pass in a different order forces that score to hold steady, which we think could narrow the search for a faster way to colour graphs.",
+  "status_text": "A third visit to a square can rule out later moves\nCan a short cover still work if no square can be used more than three times? In one case we have narrowed the search to where a single large rectangle can go and which squares it would use up. We think tracking those squares could rule out covers that look possible when we count only the space left.",
   "outside_contributors_total": 1772,
-  "outside_steps_total": 197851,
+  "outside_steps_total": 197993,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 47264,
+    "og": 47406,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 197851,
-  "author_rank": 254,
+  "outside_lemmas_total": 197993,
+  "author_rank": 255,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18452,
-      "points": 1111540,
+      "points": 1111636,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6789,
-      "points": 414485,
+      "steps": 6808,
+      "points": 415908,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3892,
-      "points": 171844,
+      "steps": 3894,
+      "points": 171904,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
