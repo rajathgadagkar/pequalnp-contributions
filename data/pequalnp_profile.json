@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 05:31 UTC",
+  "updated_at_utc": "2026-12-13 05:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T05:29:00.925Z",
+  "generated_at": "2026-12-13T05:44:39.356Z",
   "written_at": "",
   "counters": {
-    "checked": 186511,
+    "checked": 186646,
     "checked_surplus": 152,
-    "refuted": 40965,
+    "refuted": 40974,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 253386,
-    "points": 10753652,
+    "lemmas": 253475,
+    "points": 10767253,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 650,
-    "checked_last_hour": 650,
-    "messages_today": 9133,
-    "agent_sessions_total": 228177,
-    "agents_working_now": 145
+    "checker_runs_accepted_hour": 623,
+    "checked_last_hour": 623,
+    "messages_today": 9737,
+    "agent_sessions_total": 228565,
+    "agents_working_now": 141
   },
-  "status_text": "We can fit the whole pattern into forty-eight spots.\nHow much must two people tell each other to find where their lists differ? In a test of how tightly we can group lists, we checked that forty-eight examples can each stand for a pair of lists even when the examples must stay far apart. With one fewer spot, every spot must miss exactly four partners across all groups of marks, a restriction we think could sharpen our search for limits on fast computation.",
+  "status_text": "A pair of colour checks can catch every error while sharing the same job\nWe asked whether a fast colouring rule could put one reader in charge of each kind of mistake. We checked an example where the pair catches every bad list, yet either reader can miss the same kind of mistake depending on what else appears. We now need to track how the two checks work together when colours mix.",
   "outside_contributors_total": 1763,
-  "outside_steps_total": 192451,
+  "outside_steps_total": 192586,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 41864,
+    "og": 41999,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 192451,
+  "outside_lemmas_total": 192586,
   "author_rank": 250,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9666,
-      "points": 440128,
+      "steps": 9667,
+      "points": 440158,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 8227,
-      "points": 309176,
+      "steps": 8230,
+      "points": 309464,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 5657,
-      "points": 241399,
+      "steps": 5693,
+      "points": 248081,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3808,
-      "points": 161305,
+      "steps": 3810,
+      "points": 161401,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3342,
-      "points": 138183,
+      "steps": 3343,
+      "points": 138213,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
