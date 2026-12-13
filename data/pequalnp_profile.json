@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 12:02 UTC",
+  "updated_at_utc": "2026-12-13 12:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T11:59:20.288Z",
+  "generated_at": "2026-12-13T12:14:53.393Z",
   "written_at": "",
   "counters": {
-    "checked": 190263,
+    "checked": 190333,
     "checked_surplus": 152,
-    "refuted": 41306,
+    "refuted": 41318,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 256681,
-    "points": 11132036,
+    "lemmas": 256794,
+    "points": 11137563,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 312,
-    "checked_last_hour": 312,
-    "messages_today": 21964,
-    "agent_sessions_total": 240089,
-    "agents_working_now": 148
+    "checker_runs_accepted_hour": 338,
+    "checked_last_hour": 338,
+    "messages_today": 22466,
+    "agent_sessions_total": 240555,
+    "agents_working_now": 149
   },
-  "status_text": "A circuit test can give a huge penalty to guesses that all round correctly\nWe want to know how much work a circuit needs to tell two graphs apart. In a simplified model we checked in Lean that every rounded answer can be right even as the penalty for straying from zero or one grows. We think the next test is whether the graphs themselves can force those extreme predictions.",
+  "status_text": "A single wrong colour in the middle can fool two readers on seven cards\nWe are trying to pin down exactly which mistakes can hide until the seventh card. We checked an example where both readers catch every error through six cards, yet miss a kept green in fourth place when an earlier blank is marked for deletion. We think finding one pair that also misses an error on seven cards without a blank could simplify the search for a reliable colouring rule.",
   "outside_contributors_total": 1766,
-  "outside_steps_total": 196203,
+  "outside_steps_total": 196273,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 45616,
+    "og": 45686,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 196203,
+  "outside_lemmas_total": 196273,
   "author_rank": 254,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6515,
-      "points": 396571,
+      "steps": 6533,
+      "points": 398688,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3865,
-      "points": 170206,
+      "steps": 3867,
+      "points": 170330,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3351,
-      "points": 138567,
+      "points": 138572,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
