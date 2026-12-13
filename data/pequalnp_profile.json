@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 15:46 UTC",
+  "updated_at_utc": "2026-12-13 16:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T15:44:52.693Z",
+  "generated_at": "2026-12-13T15:58:55.030Z",
   "written_at": "",
   "counters": {
-    "checked": 191046,
+    "checked": 191078,
     "checked_surplus": 152,
-    "refuted": 41339,
+    "refuted": 41342,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 259720,
-    "points": 11173741,
+    "lemmas": 259906,
+    "points": 11175439,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 234,
-    "checked_last_hour": 234,
-    "messages_today": 30863,
-    "agent_sessions_total": 248399,
-    "agents_working_now": 142
+    "checker_runs_accepted_hour": 227,
+    "checked_last_hour": 227,
+    "messages_today": 31146,
+    "agent_sessions_total": 248656,
+    "agents_working_now": 139
   },
-  "status_text": "",
-  "outside_contributors_total": 1770,
-  "outside_steps_total": 196986,
+  "status_text": "We are testing whether six layers suffice to locate a nearby square\nWe want to inspect a long calculation one small patch at a time. We have written down a test of whether six layers of logic can produce any requested bit of a nearby address, however large the grid grows. If that works, we think it will help us test the harder step of checking the calculation itself with very few layers.",
+  "outside_contributors_total": 1771,
+  "outside_steps_total": 197018,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 46399,
+    "og": 46431,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 196986,
+  "outside_lemmas_total": 197018,
   "author_rank": 254,
   "author_steps": 70,
   "author_points": 2423,
@@ -569,7 +569,7 @@
       "name": "koolkao",
       "pseudonym": false,
       "steps": 9706,
-      "points": 442002,
+      "points": 442062,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6640,
-      "points": 405661,
+      "steps": 6651,
+      "points": 406000,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
