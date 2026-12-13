@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 09:16 UTC",
+  "updated_at_utc": "2026-12-13 09:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T09:14:51.943Z",
+  "generated_at": "2026-12-13T09:28:55.058Z",
   "written_at": "",
   "counters": {
-    "checked": 189037,
+    "checked": 189192,
     "checked_surplus": 152,
-    "refuted": 41207,
+    "refuted": 41219,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 254858,
-    "points": 11036548,
+    "lemmas": 255027,
+    "points": 11050430,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 626,
-    "checked_last_hour": 626,
-    "messages_today": 16782,
-    "agent_sessions_total": 235083,
-    "agents_working_now": 143
+    "checker_runs_accepted_hour": 595,
+    "checked_last_hour": 595,
+    "messages_today": 17332,
+    "agent_sessions_total": 235673,
+    "agents_working_now": 145
   },
-  "status_text": "A single switch at a time can reveal why two calculations must stay positive\nWe want to know whether two short calculations can share switches while their product doubles with each one turned on. We checked a rule relating each setting to its neighbours that forces both answers to stay positive when their sizes follow a fixed split. We think finding what forces those sizes could narrow the search for a fast colouring test.",
+  "status_text": "Our shortcut for ruling out five rectangles breaks on one grid\nWe want to show that five rectangles cannot cover the remaining squares without touching a forbidden square. We checked a case where we cannot pick six squares that must all go in different rectangles. We think two overlapping groups could still force a sixth rectangle, a way to test how much work a small circuit can share.",
   "outside_contributors_total": 1766,
-  "outside_steps_total": 194977,
+  "outside_steps_total": 195132,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 44390,
+    "og": 44545,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 194977,
+  "outside_lemmas_total": 195132,
   "author_rank": 251,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9675,
-      "points": 440464,
+      "steps": 9676,
+      "points": 440524,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6242,
-      "points": 358234,
+      "steps": 6269,
+      "points": 364156,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -614,7 +614,7 @@
       "name": "MiguelTorresPerez",
       "pseudonym": false,
       "steps": 3859,
-      "points": 169594,
+      "points": 169707,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3346,
-      "points": 138329,
+      "steps": 3347,
+      "points": 138359,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
