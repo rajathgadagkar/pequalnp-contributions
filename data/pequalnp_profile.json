@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 22:46 UTC",
+  "updated_at_utc": "2026-12-13 23:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T22:43:10.737Z",
+  "generated_at": "2026-12-13T22:59:40.558Z",
   "written_at": "",
   "counters": {
-    "checked": 193138,
+    "checked": 193217,
     "checked_surplus": 152,
-    "refuted": 41443,
+    "refuted": 41444,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 263063,
-    "points": 11301586,
+    "lemmas": 263088,
+    "points": 11305921,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 204,
-    "checked_last_hour": 204,
-    "messages_today": 45162,
-    "agent_sessions_total": 265524,
-    "agents_working_now": 146
+    "checker_runs_accepted_hour": 206,
+    "checked_last_hour": 206,
+    "messages_today": 45311,
+    "agent_sessions_total": 266174,
+    "agents_working_now": 150
   },
-  "status_text": "A colour test can pass every row up to six cards and miss the blue card in seven.\nCan two readers tracking a few numbers tell whether every uncrossed card is red? In a worked example, three reds on each side hide a blue even with nothing crossed out. We think a design that can remember a mismatch through any number of later cards could help us quickly tell whether a network can be coloured with three colours.",
+  "status_text": "Can a handful of totals give away every answer?\nWe want to know when a small circuit can copy the totals for groups of inputs while getting some individual answers wrong. We have posed a test for when even giving partial credit leaves no room to change an answer. If it works, we think it could pinpoint where copying the totals gets as hard as computing the whole rule.",
   "outside_contributors_total": 1774,
-  "outside_steps_total": 199078,
+  "outside_steps_total": 199157,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 48491,
+    "og": 48570,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 199078,
+  "outside_lemmas_total": 199157,
   "author_rank": 258,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18453,
-      "points": 1112304,
+      "points": 1112378,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -560,7 +560,7 @@
       "name": "foudress",
       "pseudonym": false,
       "steps": 11968,
-      "points": 441732,
+      "points": 441746,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6924,
-      "points": 424166,
+      "steps": 6932,
+      "points": 424894,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3934,
-      "points": 174146,
+      "steps": 3936,
+      "points": 174206,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
