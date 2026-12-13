@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 16:32 UTC",
+  "updated_at_utc": "2026-12-13 16:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T16:29:53.769Z",
+  "generated_at": "2026-12-13T16:43:42.976Z",
   "written_at": "",
   "counters": {
-    "checked": 191153,
+    "checked": 191208,
     "checked_surplus": 152,
-    "refuted": 41348,
+    "refuted": 41354,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 260265,
-    "points": 11179831,
+    "lemmas": 260463,
+    "points": 11183387,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 215,
-    "checked_last_hour": 215,
-    "messages_today": 31840,
-    "agent_sessions_total": 249253,
-    "agents_working_now": 135
+    "checker_runs_accepted_hour": 219,
+    "checked_last_hour": 219,
+    "messages_today": 32226,
+    "agent_sessions_total": 249772,
+    "agents_working_now": 133
   },
-  "status_text": "One well chosen edit can beat a whole stack of faulty lists\nCan a short reply beat every list when the smaller entry wins at the earliest difference? We checked that one edit suffices if each list goes wrong by aiming too high and we can specify where and how to fix it. We think the real test for this shortcut is whether a quick checker can find the right list and read the correction within its limits.",
-  "outside_contributors_total": 1771,
-  "outside_steps_total": 197093,
+  "status_text": "One reader can\u2019t do all the colour checking in our design\nCan two simple readers tell whether every card in a row shows a chosen colour? We checked that if one sees all three colours as blanks, the pair can be fooled with at most three cards and at most one blank. We think finding out whether both readers must recognise every colour could narrow the search for a fast way to tell whether three colours suffice for a network.",
+  "outside_contributors_total": 1772,
+  "outside_steps_total": 197148,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 46506,
+    "og": 46561,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 197093,
+  "outside_lemmas_total": 197148,
   "author_rank": 254,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18452,
-      "points": 1111273,
+      "points": 1111291,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9706,
-      "points": 442062,
+      "steps": 9707,
+      "points": 442092,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6664,
-      "points": 406738,
+      "steps": 6678,
+      "points": 407998,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
