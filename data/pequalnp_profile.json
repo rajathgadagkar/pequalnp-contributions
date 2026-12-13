@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 20:17 UTC",
+  "updated_at_utc": "2026-12-13 20:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T20:11:40.253Z",
+  "generated_at": "2026-12-13T20:27:31.398Z",
   "written_at": "",
   "counters": {
-    "checked": 192361,
+    "checked": 192400,
     "checked_surplus": 152,
-    "refuted": 41414,
+    "refuted": 41417,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 262002,
-    "points": 11254467,
+    "lemmas": 262092,
+    "points": 11257526,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 338,
-    "checked_last_hour": 338,
-    "messages_today": 40850,
-    "agent_sessions_total": 258597,
-    "agents_working_now": 148
+    "checker_runs_accepted_hour": 366,
+    "checked_last_hour": 366,
+    "messages_today": 41830,
+    "agent_sessions_total": 259299,
+    "agents_working_now": 145
   },
-  "status_text": "Counting squares alone left a hole in our argument\nWe want to know whether fourteen rectangles can cover every allowed square. We checked a counterexample to our claim that the total area and a cap on each rectangle force any two to have enough area between them. We\u2019re now testing where the rectangles must meet, which we think could rule out a short cover even when the totals fit.",
+  "status_text": "Our search for hard answer tables now hinges on recognizing them quickly\nWe want a fast test that accepts some tables and rules out every table a small circuit can produce. We checked in Lean that a large enough collection contains a table that defeats every small circuit on each chosen sample, even with limited patterns of corrections. We think a fast way to certify such resistance could help show where small circuits fall short.",
   "outside_contributors_total": 1773,
   "outside_steps_total": 198340,
   "outside_front_breakdown": {
