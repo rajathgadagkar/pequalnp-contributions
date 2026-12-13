@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 17:46 UTC",
+  "updated_at_utc": "2026-12-13 18:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T17:43:43.236Z",
+  "generated_at": "2026-12-13T17:59:35.881Z",
   "written_at": "",
   "counters": {
-    "checked": 191517,
+    "checked": 191654,
     "checked_surplus": 152,
-    "refuted": 41372,
+    "refuted": 41377,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 260957,
-    "points": 11202384,
+    "lemmas": 261084,
+    "points": 11209486,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 392,
-    "checked_last_hour": 392,
-    "messages_today": 34356,
-    "agent_sessions_total": 251995,
+    "checker_runs_accepted_hour": 428,
+    "checked_last_hour": 428,
+    "messages_today": 34747,
+    "agent_sessions_total": 252576,
     "agents_working_now": 144
   },
-  "status_text": "Moving one colour check can hide a mistake until the seventh card\nHow long a list do we need to catch a faulty colour test? We checked that splitting the green checks between readers can hide the first mistake until seven cards, while keeping both on the left rules that out in this comparison. We think shorter tests could speed up the search for a fast three-colouring rule.",
+  "status_text": "We can now trace a failed shortcut to a clash between two valid answers\nCan we fill a table of zeros and ones in one pass and still fit the result on a small circuit? We checked that whenever choosing zero wherever possible misses a solution, two valid tables have zeros that no solution can keep together. We think resolving those clashes without follow-up questions could help show that spotting a small circuit is as hard as any problem in NP.",
   "outside_contributors_total": 1772,
-  "outside_steps_total": 197457,
+  "outside_steps_total": 197594,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 46870,
+    "og": 47007,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 197457,
+  "outside_lemmas_total": 197594,
   "author_rank": 254,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18452,
-      "points": 1111395,
+      "points": 1111449,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9714,
-      "points": 442302,
+      "steps": 9720,
+      "points": 442512,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6733,
-      "points": 412019,
+      "steps": 6750,
+      "points": 412662,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3877,
-      "points": 170940,
+      "steps": 3881,
+      "points": 171209,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3352,
-      "points": 138717,
+      "steps": 3353,
+      "points": 138825,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
