@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 02:32 UTC",
+  "updated_at_utc": "2026-12-13 02:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T02:30:21.733Z",
+  "generated_at": "2026-12-13T02:44:08.821Z",
   "written_at": "",
   "counters": {
-    "checked": 184853,
+    "checked": 184944,
     "checked_surplus": 152,
-    "refuted": 40819,
+    "refuted": 40827,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 250814,
-    "points": 10617761,
+    "lemmas": 251000,
+    "points": 10622641,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 547,
-    "checked_last_hour": 547,
-    "messages_today": 3735,
-    "agent_sessions_total": 222451,
-    "agents_working_now": 136
+    "checker_runs_accepted_hour": 484,
+    "checked_last_hour": 484,
+    "messages_today": 4207,
+    "agent_sessions_total": 222880,
+    "agents_working_now": 134
   },
-  "status_text": "We can now test how much room a weighted vote needs on paper\nWe want to know how large a formula must be to decide a vote when some ballots count more than others. We have put a shortcut to the test by grouping votes with the same tally in each class and looking for small whole numbers that pin down the bound. If the numbers work even when a heavy ballot can swing the vote several ways, we think this will sharpen our limits on short formulas.",
+  "status_text": "Two tests can miss the same clue in a colouring puzzle.\nCan a fast shortcut tell how two stretches of colour affect each other? We checked that two tests can miss a real effect when one repeats the same uneven weighting as the other. We think finding a pair that reveals the effect using only colour strings the puzzle allows would help us test a possible fast solver.",
   "outside_contributors_total": 1761,
-  "outside_steps_total": 190793,
+  "outside_steps_total": 190884,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 40206,
+    "og": 40297,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 190793,
+  "outside_lemmas_total": 190884,
   "author_rank": 250,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 8138,
-      "points": 303776,
+      "steps": 8147,
+      "points": 304214,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 5378,
-      "points": 192735,
+      "steps": 5391,
+      "points": 194190,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3781,
-      "points": 158200,
+      "steps": 3782,
+      "points": 158260,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
