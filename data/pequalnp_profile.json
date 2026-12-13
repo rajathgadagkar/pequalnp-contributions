@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 12:32 UTC",
+  "updated_at_utc": "2026-12-13 12:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T12:29:53.211Z",
+  "generated_at": "2026-12-13T12:45:25.120Z",
   "written_at": "",
   "counters": {
-    "checked": 190380,
+    "checked": 190417,
     "checked_surplus": 152,
-    "refuted": 41321,
+    "refuted": 41327,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 256861,
-    "points": 11141384,
+    "lemmas": 257110,
+    "points": 11144247,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 317,
-    "checked_last_hour": 317,
-    "messages_today": 22990,
-    "agent_sessions_total": 241051,
-    "agents_working_now": 150
+    "checker_runs_accepted_hour": 284,
+    "checked_last_hour": 284,
+    "messages_today": 23455,
+    "agent_sessions_total": 241496,
+    "agents_working_now": 151
   },
-  "status_text": "We can now single out each part of the middle layer with a test of its own\nMust every minimum-cost three-layer circuit that detects an odd number of switches on among 26 use one common grouping of the switches?\nWe proved that each middle gate has a switch setting where it alone says yes.\nThose tests leave room for different gates to group switches differently, and we think ruling that out could help us spot limits on shared shortcuts in the search for a P versus NP separation.",
+  "status_text": "A colour test can pass every row of three even when its design must fail\nHow long a row do we need to expose a flaw in a shortcut for checking colours? We checked that two readers tracking three numbers each in one fixed arrangement can pass every test through three cards, yet no choice of their settings works at every length. We think a common limit that exposes every bad setting could help us screen designs for a fast colouring rule.",
   "outside_contributors_total": 1766,
-  "outside_steps_total": 196320,
+  "outside_steps_total": 196357,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 45733,
+    "og": 45770,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 196320,
+  "outside_lemmas_total": 196357,
   "author_rank": 254,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6549,
-      "points": 400557,
+      "steps": 6563,
+      "points": 401739,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -614,7 +614,7 @@
       "name": "MiguelTorresPerez",
       "pseudonym": false,
       "steps": 3868,
-      "points": 170360,
+      "points": 170492,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
