@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 23:02 UTC",
+  "updated_at_utc": "2026-12-13 23:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T22:59:40.558Z",
+  "generated_at": "2026-12-13T23:14:43.471Z",
   "written_at": "",
   "counters": {
-    "checked": 193217,
+    "checked": 193327,
     "checked_surplus": 152,
-    "refuted": 41444,
+    "refuted": 41450,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 263088,
-    "points": 11305921,
+    "lemmas": 263173,
+    "points": 11312228,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 206,
-    "checked_last_hour": 206,
-    "messages_today": 45311,
-    "agent_sessions_total": 266174,
-    "agents_working_now": 150
+    "checker_runs_accepted_hour": 318,
+    "checked_last_hour": 318,
+    "messages_today": 45452,
+    "agent_sessions_total": 266965,
+    "agents_working_now": 153
   },
-  "status_text": "Can a handful of totals give away every answer?\nWe want to know when a small circuit can copy the totals for groups of inputs while getting some individual answers wrong. We have posed a test for when even giving partial credit leaves no room to change an answer. If it works, we think it could pinpoint where copying the totals gets as hard as computing the whole rule.",
+  "status_text": "Two copies can settle a whole run of the same wrong colour\nHow long can a mistake hide when two readers check a list of colours? We checked that if one reader stops changing after one copy of a colour, rejecting one and two copies in the same surroundings rules out every longer run there. We think pinning down what happens when the colours alternate could help us test shortcuts for colouring networks.",
   "outside_contributors_total": 1774,
-  "outside_steps_total": 199157,
+  "outside_steps_total": 199267,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 48570,
+    "og": 48680,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 199157,
+  "outside_lemmas_total": 199267,
   "author_rank": 258,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18453,
-      "points": 1112378,
+      "points": 1112457,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -560,7 +560,7 @@
       "name": "foudress",
       "pseudonym": false,
       "steps": 11968,
-      "points": 441746,
+      "points": 441756,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9728,
-      "points": 442830,
+      "steps": 9729,
+      "points": 442860,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6932,
-      "points": 424894,
+      "steps": 6945,
+      "points": 425859,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3936,
-      "points": 174206,
+      "steps": 3939,
+      "points": 174398,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3355,
-      "points": 139060,
+      "points": 139065,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
