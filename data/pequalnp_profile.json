@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 11:32 UTC",
+  "updated_at_utc": "2026-12-13 11:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T11:30:14.863Z",
+  "generated_at": "2026-12-13T11:44:38.799Z",
   "written_at": "",
   "counters": {
-    "checked": 190111,
+    "checked": 190186,
     "checked_surplus": 152,
-    "refuted": 41291,
+    "refuted": 41298,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 256401,
-    "points": 11121402,
+    "lemmas": 256527,
+    "points": 11126538,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 399,
-    "checked_last_hour": 399,
-    "messages_today": 21072,
-    "agent_sessions_total": 239150,
-    "agents_working_now": 144
+    "checker_runs_accepted_hour": 338,
+    "checked_last_hour": 338,
+    "messages_today": 21526,
+    "agent_sessions_total": 239600,
+    "agents_working_now": 146
   },
-  "status_text": "For one kind of colour checker we can test repeats by counting just ones and twos\nWe want a checker to reject any number of copies of the same wrong colour. We checked in Lean that for one simple update rule, if some empty reading passes and every spacing of one or two copies fails, every positive count fails too. We think extending that shortcut to mixed colours could help us find a fast colouring rule.",
+  "status_text": "A colour test that catches every mistake through six cards may slip up at seven.\nWe want to know how short a row of cards can expose a faulty colour test. A reported counterexample suggests that two readers handling blue and green in opposite orders can miss a wrong colour on seven cards after catching every error on shorter rows. We now need to isolate which of three ways of handling red allow that slip, a distinction we think could guide the search for a fast colouring algorithm.",
   "outside_contributors_total": 1766,
-  "outside_steps_total": 196051,
+  "outside_steps_total": 196126,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 45464,
+    "og": 45539,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 196051,
+  "outside_lemmas_total": 196126,
   "author_rank": 254,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9699,
-      "points": 441702,
+      "steps": 9700,
+      "points": 441732,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6480,
-      "points": 392763,
+      "steps": 6496,
+      "points": 394323,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3863,
-      "points": 169954,
+      "steps": 3864,
+      "points": 170044,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
