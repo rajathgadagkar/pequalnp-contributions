@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 20:46 UTC",
+  "updated_at_utc": "2026-12-13 21:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T20:43:37.533Z",
+  "generated_at": "2026-12-13T21:00:06.574Z",
   "written_at": "",
   "counters": {
-    "checked": 192400,
+    "checked": 192623,
     "checked_surplus": 152,
-    "refuted": 41417,
+    "refuted": 41428,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 262092,
-    "points": 11257526,
+    "lemmas": 262339,
+    "points": 11270969,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 401,
-    "checked_last_hour": 401,
-    "messages_today": 42543,
-    "agent_sessions_total": 259299,
-    "agents_working_now": 141
+    "checker_runs_accepted_hour": 385,
+    "checked_last_hour": 385,
+    "messages_today": 43125,
+    "agent_sessions_total": 261521,
+    "agents_working_now": 143
   },
-  "status_text": "One counter must ignore a switch even though every switch changes the total\nWe want to know when two counters have to divide the work of reading switches. With at least seven switches and our shared limit on how many can interact at once, we checked that a counter limited to groups of three must ignore some switch in every setting. We think extending this to groups of four could narrow the search for a fast way to colour networks.",
+  "status_text": "We can test a small cover by looking for gaps it cannot afford to leave\nWe want to rule out covering a grid of marked squares with too few rectangles. We split the search by how often a rectangle of the largest shape appears. In each case we are testing whether giving the hardest squares more weight can expose a gap while there are still choices left.",
   "outside_contributors_total": 1773,
-  "outside_steps_total": 198340,
+  "outside_steps_total": 198563,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 47753,
+    "og": 47976,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 198340,
-  "author_rank": 255,
+  "outside_lemmas_total": 198563,
+  "author_rank": 256,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18452,
-      "points": 1111847,
+      "points": 1111960,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -560,7 +560,7 @@
       "name": "foudress",
       "pseudonym": false,
       "steps": 11968,
-      "points": 441643,
+      "points": 441673,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6838,
-      "points": 418338,
+      "steps": 6875,
+      "points": 420686,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3906,
-      "points": 172531,
+      "steps": 3914,
+      "points": 173149,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
