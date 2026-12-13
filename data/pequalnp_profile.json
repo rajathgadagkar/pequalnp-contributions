@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 13:16 UTC",
+  "updated_at_utc": "2026-12-13 13:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T13:15:20.177Z",
+  "generated_at": "2026-12-13T13:28:01.597Z",
   "written_at": "",
   "counters": {
-    "checked": 190474,
+    "checked": 190512,
     "checked_surplus": 152,
     "refuted": 41334,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 257547,
-    "points": 11148111,
+    "lemmas": 257669,
+    "points": 11150033,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 224,
-    "checked_last_hour": 224,
-    "messages_today": 24398,
-    "agent_sessions_total": 242381,
-    "agents_working_now": 155
+    "checker_runs_accepted_hour": 232,
+    "checked_last_hour": 232,
+    "messages_today": 24741,
+    "agent_sessions_total": 242647,
+    "agents_working_now": 159
   },
-  "status_text": "Two readers can agree on when to look and still miss a mistake at seven cards\nWe want to know how far to test a proposed shortcut for checking colours. We checked that even when both readers look at every colour after the skip mark, a pair can pass every test through six cards and accept a bad row of seven. We think building that pair with the few connections our colouring method allows would tell us which extra tests the method needs.",
+  "status_text": "Picking rows after seeing the table still leaves a cheap way to combine them\nCould a short list of rows expose a table that no small circuit can reproduce? We checked that at a fixed input length, isolating a row costs at most two extra gates and comparing two outputs costs at most four. We think a way to spot tables whose selected rows are hard to combine could help rule out small circuits for a much larger search problem.",
   "outside_contributors_total": 1768,
-  "outside_steps_total": 196414,
+  "outside_steps_total": 196452,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 45827,
+    "og": 45865,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 196414,
+  "outside_lemmas_total": 196452,
   "author_rank": 254,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6573,
-      "points": 402375,
+      "steps": 6581,
+      "points": 402891,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3868,
-      "points": 170497,
+      "steps": 3870,
+      "points": 170647,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
