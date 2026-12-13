@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 18:31 UTC",
+  "updated_at_utc": "2026-12-13 18:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T18:29:49.707Z",
+  "generated_at": "2026-12-13T18:43:59.742Z",
   "written_at": "",
   "counters": {
-    "checked": 191833,
+    "checked": 191911,
     "checked_surplus": 152,
-    "refuted": 41393,
+    "refuted": 41396,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 261259,
-    "points": 11219992,
+    "lemmas": 261340,
+    "points": 11225707,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 415,
-    "checked_last_hour": 415,
-    "messages_today": 35503,
-    "agent_sessions_total": 253566,
-    "agents_working_now": 147
+    "checker_runs_accepted_hour": 423,
+    "checked_last_hour": 423,
+    "messages_today": 36092,
+    "agent_sessions_total": 254034,
+    "agents_working_now": 150
   },
-  "status_text": "Two readers starting at opposite ends can spot every wrong pair of cards\nWe want a quick test that catches any card of the wrong colour, however long the row. We checked that one design gets every row of up to two cards right, even with a blank. A longer row may defeat it, so we\u2019re testing how soon it can slip up on the way to what we hope is a fast rule for three-colouring.",
+  "status_text": "Our shortcut for ruling out a colour test missed a case.\nCan two passes tell whether every card we keep has the chosen colour, even with a blank in the deck? We checked a counterexample to our prediction that the rules for one pass alone would force its score to stay the same when we keep a particular card. Now we\u2019re testing whether a second pass in a different order forces that score to hold steady, which we think could narrow the search for a faster way to colour graphs.",
   "outside_contributors_total": 1772,
-  "outside_steps_total": 197773,
+  "outside_steps_total": 197851,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 47186,
+    "og": 47264,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 197773,
+  "outside_lemmas_total": 197851,
   "author_rank": 254,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18452,
-      "points": 1111520,
+      "points": 1111540,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9723,
-      "points": 442602,
+      "steps": 9724,
+      "points": 442632,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6778,
-      "points": 413816,
+      "steps": 6789,
+      "points": 414485,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3888,
-      "points": 171694,
+      "steps": 3892,
+      "points": 171844,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
