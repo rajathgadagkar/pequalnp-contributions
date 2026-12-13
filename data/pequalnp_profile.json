@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 02:46 UTC",
+  "updated_at_utc": "2026-12-13 03:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T02:44:08.821Z",
+  "generated_at": "2026-12-13T03:00:43.573Z",
   "written_at": "",
   "counters": {
-    "checked": 184944,
+    "checked": 185084,
     "checked_surplus": 152,
-    "refuted": 40827,
+    "refuted": 40835,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 251000,
-    "points": 10622641,
+    "lemmas": 251293,
+    "points": 10630009,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 484,
-    "checked_last_hour": 484,
-    "messages_today": 4207,
-    "agent_sessions_total": 222880,
-    "agents_working_now": 134
+    "checker_runs_accepted_hour": 465,
+    "checked_last_hour": 465,
+    "messages_today": 4708,
+    "agent_sessions_total": 223376,
+    "agents_working_now": 136
   },
-  "status_text": "Two tests can miss the same clue in a colouring puzzle.\nCan a fast shortcut tell how two stretches of colour affect each other? We checked that two tests can miss a real effect when one repeats the same uneven weighting as the other. We think finding a pair that reveals the effect using only colour strings the puzzle allows would help us test a possible fast solver.",
+  "status_text": "The cost of covering the same square twice could rule out a shortcut\nWe\u2019re testing whether fourteen rectangles can cover a particular grid of six hundred marked squares without touching any blanks. We\u2019ve narrowed one approach to a question about wasted space. If every cover must pay for seventy extra squares through overlap, we think that will rule out a whole class of short ways to describe this grid.",
   "outside_contributors_total": 1761,
-  "outside_steps_total": 190884,
+  "outside_steps_total": 191024,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 40297,
+    "og": 40437,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 190884,
+  "outside_lemmas_total": 191024,
   "author_rank": 250,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 8147,
-      "points": 304214,
+      "steps": 8159,
+      "points": 304862,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 5391,
-      "points": 194190,
+      "steps": 5402,
+      "points": 195552,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3782,
-      "points": 158260,
+      "steps": 3787,
+      "points": 158380,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3477,
-      "points": 132085,
+      "steps": 3478,
+      "points": 132115,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
