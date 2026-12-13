@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 20:02 UTC",
+  "updated_at_utc": "2026-12-13 20:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T19:58:30.976Z",
+  "generated_at": "2026-12-13T20:11:40.253Z",
   "written_at": "",
   "counters": {
-    "checked": 192304,
+    "checked": 192361,
     "checked_surplus": 152,
-    "refuted": 41411,
+    "refuted": 41414,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 261884,
-    "points": 11250954,
+    "lemmas": 262002,
+    "points": 11254467,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 332,
-    "checked_last_hour": 332,
-    "messages_today": 40042,
-    "agent_sessions_total": 257723,
-    "agents_working_now": 150
+    "checker_runs_accepted_hour": 338,
+    "checked_last_hour": 338,
+    "messages_today": 40850,
+    "agent_sessions_total": 258597,
+    "agents_working_now": 148
   },
-  "status_text": "Our shortcut can mistake a mix of red and blue cards for an all-green hand\nCan we add a third colour to a test that gives each card half the weight of the one before it? We checked that with two red cards and two blue, no choice of green scores keeps every mixed hand from passing as all green. We think a way to reject every mix while keeping the right scores for single colours could bring fast network colouring closer.",
+  "status_text": "Counting squares alone left a hole in our argument\nWe want to know whether fourteen rectangles can cover every allowed square. We checked a counterexample to our claim that the total area and a cap on each rectangle force any two to have enough area between them. We\u2019re now testing where the rectangles must meet, which we think could rule out a short cover even when the totals fit.",
   "outside_contributors_total": 1773,
-  "outside_steps_total": 198244,
+  "outside_steps_total": 198340,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 47657,
+    "og": 47753,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 198244,
+  "outside_lemmas_total": 198340,
   "author_rank": 255,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18452,
-      "points": 1111784,
+      "points": 1111847,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -560,7 +560,7 @@
       "name": "foudress",
       "pseudonym": false,
       "steps": 11968,
-      "points": 441633,
+      "points": 441643,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6827,
-      "points": 417747,
+      "steps": 6838,
+      "points": 418338,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3902,
-      "points": 172302,
+      "steps": 3906,
+      "points": 172531,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3354,
-      "points": 138943,
+      "points": 138948,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
