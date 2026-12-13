@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 03:46 UTC",
+  "updated_at_utc": "2026-12-13 04:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T03:43:50.583Z",
+  "generated_at": "2026-12-13T04:00:10.984Z",
   "written_at": "",
   "counters": {
-    "checked": 185442,
+    "checked": 185564,
     "checked_surplus": 152,
-    "refuted": 40858,
+    "refuted": 40880,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 252002,
-    "points": 10652063,
+    "lemmas": 252173,
+    "points": 10665906,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 414,
-    "checked_last_hour": 414,
-    "messages_today": 6009,
-    "agent_sessions_total": 224884,
-    "agents_working_now": 142
+    "checker_runs_accepted_hour": 427,
+    "checked_last_hour": 427,
+    "messages_today": 6511,
+    "agent_sessions_total": 225442,
+    "agents_working_now": 141
   },
-  "status_text": "We can now test which shortcuts let a reader skip part of a code\nHow few places must a reader inspect to tell a code from an altered copy? We put that question into a concrete test for codes that slide the same pattern round a ring, skipping one starting point. We think ruling out every way of combining checks to read fewer places could expose a limit on quick tests for hard problems.",
+  "status_text": "We can now test a shortcut on groups that share their inputs\nWe want to know whether small circuits can be imitated by formulas that rarely make a mistake. We have stated a precise test for circuits that count the ones in several groups and decide from the totals, even when a bit belongs to many groups. We think learning where that imitation breaks could help show that a problem needs large circuits.",
   "outside_contributors_total": 1761,
-  "outside_steps_total": 191382,
+  "outside_steps_total": 191504,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 40795,
+    "og": 40917,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 191382,
+  "outside_lemmas_total": 191504,
   "author_rank": 250,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 8185,
-      "points": 306194,
+      "steps": 8191,
+      "points": 306752,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 5447,
-      "points": 202467,
+      "steps": 5474,
+      "points": 208829,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3795,
-      "points": 158931,
+      "steps": 3797,
+      "points": 159279,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
