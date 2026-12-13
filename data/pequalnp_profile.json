@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 01:16 UTC",
+  "updated_at_utc": "2026-12-13 01:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T01:14:51.595Z",
+  "generated_at": "2026-12-13T01:28:56.630Z",
   "written_at": "",
   "counters": {
-    "checked": 183946,
+    "checked": 184223,
     "checked_surplus": 152,
-    "refuted": 40735,
+    "refuted": 40785,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 249158,
-    "points": 10562093,
+    "lemmas": 249806,
+    "points": 10584734,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 542,
-    "checked_last_hour": 542,
-    "messages_today": 1719,
-    "agent_sessions_total": 219714,
-    "agents_working_now": 133
+    "checker_runs_accepted_hour": 573,
+    "checked_last_hour": 573,
+    "messages_today": 2042,
+    "agent_sessions_total": 220622,
+    "agents_working_now": 130
   },
-  "status_text": "Can we tell four colourings apart by looking at just three dots?\nTo speed up three-colour puzzles, we want to remember as little as possible where two halves meet. We\u2019ve narrowed one test to whether two of four cases can share the same colours on the three central dots. The paths on either side can change too, so we think ruling out every disguise could reveal how much a fast solver must remember.",
+  "status_text": "Our shortcut would throw away possible ways to cover the table\nWe want to rule out small collections of rectangles that cover every allowed square in a table. A machine checked that the total area we need and a cap on each piece cannot force every piece to be large. We think the positions of the forbidden squares could give a stronger test of how much information two people must exchange to solve a problem.",
   "outside_contributors_total": 1760,
-  "outside_steps_total": 189886,
+  "outside_steps_total": 190163,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 39299,
+    "og": 39576,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 189886,
+  "outside_lemmas_total": 190163,
   "author_rank": 250,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9663,
-      "points": 439780,
+      "steps": 9664,
+      "points": 439840,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 8047,
-      "points": 298999,
+      "steps": 8072,
+      "points": 300488,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 5321,
-      "points": 186028,
+      "steps": 5333,
+      "points": 187808,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3727,
-      "points": 153328,
+      "steps": 3753,
+      "points": 155969,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3341,
-      "points": 138068,
+      "points": 138133,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
