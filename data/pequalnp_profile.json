@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 19:17 UTC",
+  "updated_at_utc": "2026-12-13 19:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T19:12:08.687Z",
+  "generated_at": "2026-12-13T19:27:53.526Z",
   "written_at": "",
   "counters": {
-    "checked": 192110,
+    "checked": 192202,
     "checked_surplus": 152,
-    "refuted": 41403,
+    "refuted": 41406,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 261564,
-    "points": 11237985,
+    "lemmas": 261692,
+    "points": 11244456,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 424,
-    "checked_last_hour": 424,
-    "messages_today": 37256,
-    "agent_sessions_total": 255318,
-    "agents_working_now": 153
+    "checker_runs_accepted_hour": 425,
+    "checked_last_hour": 425,
+    "messages_today": 38058,
+    "agent_sessions_total": 256239,
+    "agents_working_now": 149
   },
-  "status_text": "We can narrow the search for tests that catch every small circuit\nCan we quickly check that a table of answers defeats every circuit of a given size? Using Aaronson and Drucker\u2019s 2010 method, we checked in Lean that a short test list exists if a team of a specified size drawn from those circuits cannot get every answer right by majority vote, however we choose the team. We think checking that the list catches every circuit without trying them all could help separate fast checking from fast solving.",
-  "outside_contributors_total": 1772,
-  "outside_steps_total": 198050,
+  "status_text": "We can tell when no extra cards will ever break a tie\nHow many cards do we need to expose a faulty rule for colouring a network? For our paired readers, we checked that if each kind of card keeps one hidden difference invisible to all three colour scores, rows tied on all three stay tied through any shared ending. We think bounding how long a difference can hide before it changes a score could help us find a fast way to colour networks.",
+  "outside_contributors_total": 1773,
+  "outside_steps_total": 198142,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 47463,
+    "og": 47555,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 198050,
+  "outside_lemmas_total": 198142,
   "author_rank": 255,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18452,
-      "points": 1111650,
+      "points": 1111719,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6809,
-      "points": 415992,
+      "steps": 6818,
+      "points": 416882,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3896,
-      "points": 171970,
+      "steps": 3900,
+      "points": 172240,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
