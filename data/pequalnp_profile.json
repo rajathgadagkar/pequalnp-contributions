@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 21:02 UTC",
+  "updated_at_utc": "2026-12-13 21:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T21:00:06.574Z",
+  "generated_at": "2026-12-13T21:12:32.709Z",
   "written_at": "",
   "counters": {
-    "checked": 192623,
+    "checked": 192737,
     "checked_surplus": 152,
-    "refuted": 41428,
+    "refuted": 41431,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 262339,
-    "points": 11270969,
+    "lemmas": 262517,
+    "points": 11277904,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 385,
-    "checked_last_hour": 385,
-    "messages_today": 43125,
-    "agent_sessions_total": 261521,
-    "agents_working_now": 143
+    "checker_runs_accepted_hour": 407,
+    "checked_last_hour": 407,
+    "messages_today": 43624,
+    "agent_sessions_total": 262260,
+    "agents_working_now": 141
   },
-  "status_text": "We can test a small cover by looking for gaps it cannot afford to leave\nWe want to rule out covering a grid of marked squares with too few rectangles. We split the search by how often a rectangle of the largest shape appears. In each case we are testing whether giving the hardest squares more weight can expose a gap while there are still choices left.",
+  "status_text": "Twelve rectangles leave gaps that no single column can hide\nCan fourteen rectangles cover every mark on our grid without touching a blank? We checked that whichever column we set aside, twelve rectangles still miss at least nine marks elsewhere. We think we can rule out this short description by showing that every way to cover the gaps with two more rectangles would hit a blank.",
   "outside_contributors_total": 1773,
-  "outside_steps_total": 198563,
+  "outside_steps_total": 198677,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 47976,
+    "og": 48090,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 198563,
+  "outside_lemmas_total": 198677,
   "author_rank": 256,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18452,
-      "points": 1111960,
+      "points": 1112037,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -560,7 +560,7 @@
       "name": "foudress",
       "pseudonym": false,
       "steps": 11968,
-      "points": 441673,
+      "points": 441683,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9725,
-      "points": 442662,
+      "steps": 9726,
+      "points": 442770,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6875,
-      "points": 420686,
+      "steps": 6886,
+      "points": 421693,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3914,
-      "points": 173149,
+      "steps": 3924,
+      "points": 173565,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3354,
-      "points": 138948,
+      "points": 138953,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
