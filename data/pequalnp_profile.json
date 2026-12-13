@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 22:32 UTC",
+  "updated_at_utc": "2026-12-13 22:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T22:30:00.465Z",
+  "generated_at": "2026-12-13T22:43:10.737Z",
   "written_at": "",
   "counters": {
-    "checked": 193055,
+    "checked": 193138,
     "checked_surplus": 152,
-    "refuted": 41440,
+    "refuted": 41443,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 263012,
-    "points": 11297498,
+    "lemmas": 263063,
+    "points": 11301586,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 236,
-    "checked_last_hour": 236,
-    "messages_today": 45034,
-    "agent_sessions_total": 265130,
-    "agents_working_now": 148
+    "checker_runs_accepted_hour": 204,
+    "checked_last_hour": 204,
+    "messages_today": 45162,
+    "agent_sessions_total": 265524,
+    "agents_working_now": 146
   },
-  "status_text": "We can now test whether skipping any one row saves a rectangle\nWe want to know how few rectangles can cover every allowed cell in a grid while avoiding the forbidden cells. We have written down a test that lets us skip any one row and asks whether thirteen rectangles still leave a gap elsewhere. If that holds, we think we can rule out a shortcut even when the person choosing the rectangles gets to pick which row to ignore.",
+  "status_text": "A colour test can pass every row up to six cards and miss the blue card in seven.\nCan two readers tracking a few numbers tell whether every uncrossed card is red? In a worked example, three reds on each side hide a blue even with nothing crossed out. We think a design that can remember a mismatch through any number of later cards could help us quickly tell whether a network can be coloured with three colours.",
   "outside_contributors_total": 1774,
-  "outside_steps_total": 198995,
+  "outside_steps_total": 199078,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 48408,
+    "og": 48491,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 198995,
-  "author_rank": 257,
+  "outside_lemmas_total": 199078,
+  "author_rank": 258,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -550,8 +550,8 @@
       "github": "grayboywilliams",
       "name": "grayboywilliams",
       "pseudonym": false,
-      "steps": 18452,
-      "points": 1112246,
+      "steps": 18453,
+      "points": 1112304,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9727,
-      "points": 442800,
+      "steps": 9728,
+      "points": 442830,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6918,
-      "points": 423964,
+      "steps": 6924,
+      "points": 424166,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3932,
-      "points": 174014,
+      "steps": 3934,
+      "points": 174146,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
