@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 13:46 UTC",
+  "updated_at_utc": "2026-12-13 14:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T13:44:25.837Z",
+  "generated_at": "2026-12-13T13:59:38.301Z",
   "written_at": "",
   "counters": {
-    "checked": 190566,
+    "checked": 190686,
     "checked_surplus": 152,
-    "refuted": 41336,
+    "refuted": 41337,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 257848,
-    "points": 11152378,
+    "lemmas": 258262,
+    "points": 11157360,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 251,
-    "checked_last_hour": 251,
-    "messages_today": 25227,
-    "agent_sessions_total": 243032,
-    "agents_working_now": 156
+    "checker_runs_accepted_hour": 319,
+    "checked_last_hour": 319,
+    "messages_today": 25691,
+    "agent_sessions_total": 243616,
+    "agents_working_now": 146
   },
-  "status_text": "Two readers can handle pairs of cards even when one sees red and blue as blanks\nWe want two simple readers that can spot a wrong colour at any length. We checked in Lean that they can handle every legal row of up to two cards even when one reader treats red, blue and blank alike. We are testing three cards with no green, where only the other reader sees the colours, because we think sharing the work could lead to a fast colouring test.",
+  "status_text": "We know how much faster the check must run to pay for a longer input\nOne route to ruling out small circuits needs a way to check proposed answers within a tight time limit. For the longer inputs in our plan, we verified exactly when the savings cover the extra work and when they eventually fall short. We think building a checker that meets this limit could extend what we can rule out about small circuits on the road to P versus NP.",
   "outside_contributors_total": 1769,
-  "outside_steps_total": 196506,
+  "outside_steps_total": 196626,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 45919,
+    "og": 46039,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 196506,
+  "outside_lemmas_total": 196626,
   "author_rank": 254,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9701,
-      "points": 441762,
+      "steps": 9703,
+      "points": 441882,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6587,
-      "points": 403155,
+      "steps": 6601,
+      "points": 403794,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3871,
-      "points": 170677,
+      "steps": 3875,
+      "points": 170797,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
