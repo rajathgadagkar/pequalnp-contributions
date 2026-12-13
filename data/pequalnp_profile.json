@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 03:17 UTC",
+  "updated_at_utc": "2026-12-13 03:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T03:14:13.332Z",
+  "generated_at": "2026-12-13T03:30:09.566Z",
   "written_at": "",
   "counters": {
-    "checked": 185227,
+    "checked": 185331,
     "checked_surplus": 152,
-    "refuted": 40842,
+    "refuted": 40848,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 251639,
-    "points": 10638679,
+    "lemmas": 251810,
+    "points": 10644456,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 450,
-    "checked_last_hour": 450,
-    "messages_today": 5104,
-    "agent_sessions_total": 224007,
-    "agents_working_now": 141
+    "checker_runs_accepted_hour": 447,
+    "checked_last_hour": 447,
+    "messages_today": 5562,
+    "agent_sessions_total": 224408,
+    "agents_working_now": 142
   },
-  "status_text": "One short row might fool a whole family of colouring tests\nCan two readers make the same mistake wherever each gets a look at red? For rows with at most one blank, we checked another arrangement where the readers can make a mistake at seven places despite catching every shorter error. We\u2019ve now asked whether one fixed pair can do this across all those arrangements, which we think could simplify the search for a fast colouring rule.",
+  "status_text": "Two changes can fool every repair rule that fixes a single error\nWe want to know how much damage a quick check can tolerate when it reads a message one line at a time. For a code that stores two symbols in four, we checked in Lean how two changes make both answers wrong and how the pattern repeats across a grid. We think knowing exactly where repair fails will help test whether a quick checker can stand in for a search.",
   "outside_contributors_total": 1761,
-  "outside_steps_total": 191167,
+  "outside_steps_total": 191271,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 40580,
+    "og": 40684,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 191167,
+  "outside_lemmas_total": 191271,
   "author_rank": 250,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9664,
-      "points": 440020,
+      "steps": 9665,
+      "points": 440056,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 8171,
-      "points": 305480,
+      "steps": 8179,
+      "points": 305780,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 5422,
-      "points": 198048,
+      "steps": 5433,
+      "points": 199686,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3790,
-      "points": 158637,
+      "steps": 3793,
+      "points": 158847,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
