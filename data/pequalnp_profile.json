@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 22:02 UTC",
+  "updated_at_utc": "2026-12-13 22:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T22:00:34.545Z",
+  "generated_at": "2026-12-13T22:15:20.471Z",
   "written_at": "",
   "counters": {
-    "checked": 193019,
+    "checked": 193041,
     "checked_surplus": 152,
-    "refuted": 41438,
+    "refuted": 41440,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 262737,
-    "points": 11293348,
+    "lemmas": 262955,
+    "points": 11296639,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 430,
-    "checked_last_hour": 430,
-    "messages_today": 44744,
-    "agent_sessions_total": 264095,
-    "agents_working_now": 141
+    "checker_runs_accepted_hour": 377,
+    "checked_last_hour": 377,
+    "messages_today": 44916,
+    "agent_sessions_total": 264610,
+    "agents_working_now": 149
   },
-  "status_text": "A tiny broken file can send our checker on a long search\nOur test for small circuits needs a checker that stays fast even when a file promises a huge table it never supplies. We have separated a missing stop mark from a record that ends too soon. We think bounding the work in both cases will let us use the checker without assuming every proof arrives intact.",
+  "status_text": "We are testing a colour check where only blue is visible from both ends\nOur two scans must agree on which colours remain after cards are crossed out. We have split a design that shows red only to the left scan and green only to the right into cases that can be tested on three cards. We think this could help us colour networks quickly if the same rules work on lists of any length.",
   "outside_contributors_total": 1773,
-  "outside_steps_total": 198959,
+  "outside_steps_total": 198981,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 48372,
+    "og": 48394,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 198959,
+  "outside_lemmas_total": 198981,
   "author_rank": 257,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18452,
-      "points": 1112135,
+      "points": 1112178,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -560,7 +560,7 @@
       "name": "foudress",
       "pseudonym": false,
       "steps": 11968,
-      "points": 441699,
+      "points": 441722,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6912,
-      "points": 423562,
+      "steps": 6916,
+      "points": 423778,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3931,
-      "points": 173979,
+      "steps": 3932,
+      "points": 174014,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3355,
-      "points": 139055,
+      "points": 139060,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
