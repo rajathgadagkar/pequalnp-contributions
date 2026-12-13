@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 06:47 UTC",
+  "updated_at_utc": "2026-12-13 07:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T06:44:30.511Z",
+  "generated_at": "2026-12-13T06:59:36.228Z",
   "written_at": "",
   "counters": {
-    "checked": 187447,
+    "checked": 187658,
     "checked_surplus": 152,
-    "refuted": 41014,
+    "refuted": 41021,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 254028,
-    "points": 10859535,
+    "lemmas": 254107,
+    "points": 10882300,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 695,
-    "checked_last_hour": 695,
-    "messages_today": 11705,
-    "agent_sessions_total": 230506,
-    "agents_working_now": 139
+    "checker_runs_accepted_hour": 718,
+    "checked_last_hour": 718,
+    "messages_today": 12238,
+    "agent_sessions_total": 230983,
+    "agents_working_now": 135
   },
-  "status_text": "Mixing colours can change which reader catches a mistake\nWe want two simple readers to catch every wrong colour on a list. We checked in Lean that when each wrong colour appears alone we can use the same rule for spacing the entries we keep. A checked example shows why that idea stops short when colours mix, since the reader that catches blue alone can miss blue beside green.",
+  "status_text": "A shortcut we thought impossible works when we let the wires cross between groups.\nHow many wiring patterns must we combine to spot a string of all zeros?\nWe checked that the list doubles with each added group under two local choices, but allowing any pairing cuts it to polynomial size.\nThe numbers attached to those patterns could still be costly to write down, so we think counting their digits could expose a hidden cost in this route to solving easy-to-check problems quickly.",
   "outside_contributors_total": 1764,
-  "outside_steps_total": 193387,
+  "outside_steps_total": 193598,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 42800,
+    "og": 43011,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 193387,
+  "outside_lemmas_total": 193598,
   "author_rank": 250,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 8251,
-      "points": 312044,
+      "steps": 8254,
+      "points": 312632,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 5882,
-      "points": 283955,
+      "steps": 5919,
+      "points": 289511,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3833,
-      "points": 165540,
+      "steps": 3834,
+      "points": 165840,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3344,
-      "points": 138248,
+      "steps": 3345,
+      "points": 138284,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
