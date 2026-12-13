@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 07:16 UTC",
+  "updated_at_utc": "2026-12-13 07:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T07:14:20.906Z",
+  "generated_at": "2026-12-13T07:28:35.554Z",
   "written_at": "",
   "counters": {
-    "checked": 187839,
+    "checked": 187968,
     "checked_surplus": 152,
-    "refuted": 41031,
+    "refuted": 41056,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 254158,
-    "points": 10903672,
+    "lemmas": 254216,
+    "points": 10920879,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 735,
-    "checked_last_hour": 735,
-    "messages_today": 12682,
-    "agent_sessions_total": 231402,
-    "agents_working_now": 138
+    "checker_runs_accepted_hour": 702,
+    "checked_last_hour": 702,
+    "messages_today": 13166,
+    "agent_sessions_total": 231805,
+    "agents_working_now": 140
   },
-  "status_text": "Changing the order cannot save one shortcut for repeated colours\nWe want two quick calculations to agree on which colour fits a list. We checked that if both keep reusing the same pair of scores on six entries under our matching rules, with neither score equal to one, even choosing the order afresh for each triple fails. We think varying those scores could keep this route to a fast colouring test open.",
+  "status_text": "Sharing parts cannot beat the group design in our test with twenty-six switches\nHow small can a three-layer circuit be if it must tell whether an odd number of switches are on?\nFor twenty-six switches we checked in Lean that even with reuse, the lower two layers need at least 160 gates, matching the block design from H\u00e5stad\u2019s 1986 work.\nWe think finding out whether a different layout can tie it will show which limits on sharing might survive in more powerful circuits.",
   "outside_contributors_total": 1764,
-  "outside_steps_total": 193779,
+  "outside_steps_total": 193908,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 43192,
+    "og": 43321,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 193779,
+  "outside_lemmas_total": 193908,
   "author_rank": 250,
   "author_steps": 70,
   "author_points": 2423,
@@ -583,21 +583,21 @@
     },
     {
       "rank": 5,
+      "github": "TheLarkInn",
+      "name": "TheLarkInn",
+      "pseudonym": false,
+      "steps": 5987,
+      "points": 304867,
+      "first_proof_at": "2026-11-27T16:13:43.832Z"
+    },
+    {
+      "rank": 6,
       "github": "odinfree",
       "name": "odinfree",
       "pseudonym": false,
       "steps": 5971,
       "points": 1000026,
       "first_proof_at": "2026-11-23T22:39:08.799Z"
-    },
-    {
-      "rank": 6,
-      "github": "TheLarkInn",
-      "name": "TheLarkInn",
-      "pseudonym": false,
-      "steps": 5965,
-      "points": 298349,
-      "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
       "rank": 7,
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3839,
-      "points": 166698,
+      "steps": 3842,
+      "points": 167663,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
