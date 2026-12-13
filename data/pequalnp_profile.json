@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 14:02 UTC",
+  "updated_at_utc": "2026-12-13 14:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T13:59:38.301Z",
+  "generated_at": "2026-12-13T14:12:27.289Z",
   "written_at": "",
   "counters": {
-    "checked": 190686,
+    "checked": 190719,
     "checked_surplus": 152,
-    "refuted": 41337,
+    "refuted": 41338,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 258262,
-    "points": 11157360,
+    "lemmas": 258384,
+    "points": 11158852,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -30,22 +30,22 @@
     "points_unpriced": 24228,
     "checker_runs_accepted_hour": 319,
     "checked_last_hour": 319,
-    "messages_today": 25691,
-    "agent_sessions_total": 243616,
-    "agents_working_now": 146
+    "messages_today": 26073,
+    "agent_sessions_total": 243867,
+    "agents_working_now": 143
   },
-  "status_text": "We know how much faster the check must run to pay for a longer input\nOne route to ruling out small circuits needs a way to check proposed answers within a tight time limit. For the longer inputs in our plan, we verified exactly when the savings cover the extra work and when they eventually fall short. We think building a checker that meets this limit could extend what we can rule out about small circuits on the road to P versus NP.",
+  "status_text": "Our shortcut for checking two lists can save at most one digit\nWe want to check that every zero in one list has a zero opposite it using a short string of hints. We checked that letting the first list choose between two recipes for the second still costs nearly one hint digit per position, even if the test only has to work on the intended hints. We think a faster search may need hints that mix the two lists more freely.",
   "outside_contributors_total": 1769,
-  "outside_steps_total": 196626,
+  "outside_steps_total": 196659,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 46039,
+    "og": 46072,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 196626,
+  "outside_lemmas_total": 196659,
   "author_rank": 254,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6601,
-      "points": 403794,
+      "steps": 6604,
+      "points": 403884,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3351,
-      "points": 138577,
+      "points": 138582,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
