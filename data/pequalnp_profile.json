@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 16:02 UTC",
+  "updated_at_utc": "2026-12-13 16:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T15:58:55.030Z",
+  "generated_at": "2026-12-13T16:15:10.341Z",
   "written_at": "",
   "counters": {
-    "checked": 191078,
+    "checked": 191107,
     "checked_surplus": 152,
     "refuted": 41342,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 259906,
-    "points": 11175439,
+    "lemmas": 260094,
+    "points": 11176918,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 227,
-    "checked_last_hour": 227,
-    "messages_today": 31146,
-    "agent_sessions_total": 248656,
+    "checker_runs_accepted_hour": 205,
+    "checked_last_hour": 205,
+    "messages_today": 31463,
+    "agent_sessions_total": 248907,
     "agents_working_now": 139
   },
-  "status_text": "We are testing whether six layers suffice to locate a nearby square\nWe want to inspect a long calculation one small patch at a time. We have written down a test of whether six layers of logic can produce any requested bit of a nearby address, however large the grid grows. If that works, we think it will help us test the harder step of checking the calculation itself with very few layers.",
+  "status_text": "Three labels can tell us exactly how many colour patterns a bridge rules out\nCan we quickly tell whether three colours suffice for a network? In our two-path model we checked that sharing whether one link is present lets us discard impossible matches before reusing three labels. We think computing those labels with few looks at each link could bring a fast colouring test closer on this route to P versus NP.",
   "outside_contributors_total": 1771,
-  "outside_steps_total": 197018,
+  "outside_steps_total": 197047,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 46431,
+    "og": 46460,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 197018,
+  "outside_lemmas_total": 197047,
   "author_rank": 254,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18452,
-      "points": 1111253,
+      "points": 1111268,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6651,
-      "points": 406000,
+      "steps": 6653,
+      "points": 406087,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3351,
-      "points": 138587,
+      "points": 138592,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
