@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 08:17 UTC",
+  "updated_at_utc": "2026-12-13 08:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T08:14:08.554Z",
+  "generated_at": "2026-12-13T08:27:49.557Z",
   "written_at": "",
   "counters": {
-    "checked": 188401,
+    "checked": 188560,
     "checked_surplus": 152,
-    "refuted": 41146,
+    "refuted": 41165,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 254463,
-    "points": 10975104,
+    "lemmas": 254557,
+    "points": 10993328,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 635,
-    "checked_last_hour": 635,
-    "messages_today": 14737,
-    "agent_sessions_total": 233153,
-    "agents_working_now": 133
+    "checker_runs_accepted_hour": 642,
+    "checked_last_hour": 642,
+    "messages_today": 15204,
+    "agent_sessions_total": 233633,
+    "agents_working_now": 135
   },
-  "status_text": "One extra colour signal can hide a mistake until the seventh mark\nWe want short tests that expose faulty colour readers. We checked that two readers storing two numbers each can pass every test up to six marks yet accept a bad list of seven, even while accepting every valid list. In this model the delay is impossible if the second reader sees only which marks are deleted, a clue we think could narrow the search for a fast colouring test.",
+  "status_text": "We can test the cost of losing one bit by pairing inputs\n\nOur circuit attack now asks how often a shortcut can predict an answer after losing just one bit. We have split off a test that pairs inputs differing only in their last bit and counts how often their answers disagree. The harder part is to rule out better predictions when each table gets to choose which information to lose.",
   "outside_contributors_total": 1765,
-  "outside_steps_total": 194341,
+  "outside_steps_total": 194583,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 43754,
+    "og": 43996,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 194341,
+  "outside_lemmas_total": 194583,
   "author_rank": 251,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9670,
-      "points": 440284,
+      "steps": 9672,
+      "points": 440374,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6089,
-      "points": 329263,
+      "steps": 6150,
+      "points": 343405,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3851,
-      "points": 169223,
+      "steps": 3854,
+      "points": 169450,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
