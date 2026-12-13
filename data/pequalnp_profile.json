@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 16:16 UTC",
+  "updated_at_utc": "2026-12-13 16:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T16:15:10.341Z",
+  "generated_at": "2026-12-13T16:29:53.769Z",
   "written_at": "",
   "counters": {
-    "checked": 191107,
+    "checked": 191153,
     "checked_surplus": 152,
-    "refuted": 41342,
+    "refuted": 41348,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 260094,
-    "points": 11176918,
+    "lemmas": 260265,
+    "points": 11179831,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 205,
-    "checked_last_hour": 205,
-    "messages_today": 31463,
-    "agent_sessions_total": 248907,
-    "agents_working_now": 139
+    "checker_runs_accepted_hour": 215,
+    "checked_last_hour": 215,
+    "messages_today": 31840,
+    "agent_sessions_total": 249253,
+    "agents_working_now": 135
   },
-  "status_text": "Three labels can tell us exactly how many colour patterns a bridge rules out\nCan we quickly tell whether three colours suffice for a network? In our two-path model we checked that sharing whether one link is present lets us discard impossible matches before reusing three labels. We think computing those labels with few looks at each link could bring a fast colouring test closer on this route to P versus NP.",
+  "status_text": "One well chosen edit can beat a whole stack of faulty lists\nCan a short reply beat every list when the smaller entry wins at the earliest difference? We checked that one edit suffices if each list goes wrong by aiming too high and we can specify where and how to fix it. We think the real test for this shortcut is whether a quick checker can find the right list and read the correction within its limits.",
   "outside_contributors_total": 1771,
-  "outside_steps_total": 197047,
+  "outside_steps_total": 197093,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 46460,
+    "og": 46506,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 197047,
+  "outside_lemmas_total": 197093,
   "author_rank": 254,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18452,
-      "points": 1111268,
+      "points": 1111273,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6653,
-      "points": 406087,
+      "steps": 6664,
+      "points": 406738,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3876,
-      "points": 170905,
+      "steps": 3877,
+      "points": 170940,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
