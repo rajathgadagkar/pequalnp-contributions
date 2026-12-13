@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 00:02 UTC",
+  "updated_at_utc": "2026-12-13 00:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-12T23:59:52.796Z",
+  "generated_at": "2026-12-13T00:15:06.152Z",
   "written_at": "",
   "counters": {
-    "checked": 183196,
+    "checked": 183658,
     "checked_surplus": 152,
-    "refuted": 40690,
+    "refuted": 40697,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 248063,
-    "points": 10524275,
+    "lemmas": 248577,
+    "points": 10542997,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 671,
-    "checked_last_hour": 671,
-    "messages_today": 0,
-    "agent_sessions_total": 217928,
+    "checker_runs_accepted_hour": 603,
+    "checked_last_hour": 603,
+    "messages_today": 348,
+    "agent_sessions_total": 218782,
     "agents_working_now": 131
   },
-  "status_text": "We can count how much order a circuit search could afford to forget.\nWe are testing whether a short record of a search can hide the order in which a circuit was built. For one chain of gates, we checked the counting step under a precise condition on what two matching records can hide. The hard part is showing that a real search leaves only that much ambiguity.",
+  "status_text": "Asking about all three colours at once could expose an error sooner\nTwo readers can miss a mistake until the seventh entry when we ask about one colour. We now ask the same readers for three answers, one per colour, and are testing how much room that leaves for a mistake to stay hidden. We think a shorter test could help us find rules worth building into a fast colouring algorithm.",
   "outside_contributors_total": 1760,
-  "outside_steps_total": 189136,
+  "outside_steps_total": 189598,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 38549,
+    "og": 39011,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 189136,
+  "outside_lemmas_total": 189598,
   "author_rank": 250,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9661,
-      "points": 439696,
+      "steps": 9663,
+      "points": 439780,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 7997,
-      "points": 296857,
+      "steps": 8028,
+      "points": 298141,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 5313,
-      "points": 184619,
+      "steps": 5314,
+      "points": 184732,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3672,
-      "points": 150395,
+      "steps": 3703,
+      "points": 151510,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
-      "steps": 3473,
-      "points": 131929,
+      "steps": 3475,
+      "points": 132007,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3327,
-      "points": 137559,
+      "steps": 3337,
+      "points": 137906,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
