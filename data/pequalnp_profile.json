@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-13 20:31 UTC",
+  "updated_at_utc": "2026-12-13 20:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T20:27:31.398Z",
+  "generated_at": "2026-12-13T20:43:37.533Z",
   "written_at": "",
   "counters": {
     "checked": 192400,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 366,
-    "checked_last_hour": 366,
-    "messages_today": 41830,
+    "checker_runs_accepted_hour": 401,
+    "checked_last_hour": 401,
+    "messages_today": 42543,
     "agent_sessions_total": 259299,
-    "agents_working_now": 145
+    "agents_working_now": 141
   },
-  "status_text": "Our search for hard answer tables now hinges on recognizing them quickly\nWe want a fast test that accepts some tables and rules out every table a small circuit can produce. We checked in Lean that a large enough collection contains a table that defeats every small circuit on each chosen sample, even with limited patterns of corrections. We think a fast way to certify such resistance could help show where small circuits fall short.",
+  "status_text": "One counter must ignore a switch even though every switch changes the total\nWe want to know when two counters have to divide the work of reading switches. With at least seven switches and our shared limit on how many can interact at once, we checked that a counter limited to groups of three must ignore some switch in every setting. We think extending this to groups of four could narrow the search for a fast way to colour networks.",
   "outside_contributors_total": 1773,
   "outside_steps_total": 198340,
   "outside_front_breakdown": {
