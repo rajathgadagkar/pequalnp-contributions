@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 03:02 UTC",
+  "updated_at_utc": "2026-12-13 03:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T03:00:43.573Z",
+  "generated_at": "2026-12-13T03:14:13.332Z",
   "written_at": "",
   "counters": {
-    "checked": 185084,
+    "checked": 185227,
     "checked_surplus": 152,
-    "refuted": 40835,
+    "refuted": 40842,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 251293,
-    "points": 10630009,
+    "lemmas": 251639,
+    "points": 10638679,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 465,
-    "checked_last_hour": 465,
-    "messages_today": 4708,
-    "agent_sessions_total": 223376,
-    "agents_working_now": 136
+    "checker_runs_accepted_hour": 450,
+    "checked_last_hour": 450,
+    "messages_today": 5104,
+    "agent_sessions_total": 224007,
+    "agents_working_now": 141
   },
-  "status_text": "The cost of covering the same square twice could rule out a shortcut\nWe\u2019re testing whether fourteen rectangles can cover a particular grid of six hundred marked squares without touching any blanks. We\u2019ve narrowed one approach to a question about wasted space. If every cover must pay for seventy extra squares through overlap, we think that will rule out a whole class of short ways to describe this grid.",
+  "status_text": "One short row might fool a whole family of colouring tests\nCan two readers make the same mistake wherever each gets a look at red? For rows with at most one blank, we checked another arrangement where the readers can make a mistake at seven places despite catching every shorter error. We\u2019ve now asked whether one fixed pair can do this across all those arrangements, which we think could simplify the search for a fast colouring rule.",
   "outside_contributors_total": 1761,
-  "outside_steps_total": 191024,
+  "outside_steps_total": 191167,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 40437,
+    "og": 40580,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 191024,
+  "outside_lemmas_total": 191167,
   "author_rank": 250,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 8159,
-      "points": 304862,
+      "steps": 8171,
+      "points": 305480,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 5402,
-      "points": 195552,
+      "steps": 5422,
+      "points": 198048,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3787,
-      "points": 158380,
+      "steps": 3790,
+      "points": 158637,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3341,
-      "points": 138138,
+      "points": 138143,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
