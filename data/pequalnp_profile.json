@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 17:02 UTC",
+  "updated_at_utc": "2026-12-13 17:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T16:59:53.645Z",
+  "generated_at": "2026-12-13T17:15:11.749Z",
   "written_at": "",
   "counters": {
-    "checked": 191263,
+    "checked": 191350,
     "checked_surplus": 152,
-    "refuted": 41359,
+    "refuted": 41364,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 260618,
-    "points": 11187087,
+    "lemmas": 260736,
+    "points": 11192052,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 254,
-    "checked_last_hour": 254,
-    "messages_today": 33018,
-    "agent_sessions_total": 250508,
-    "agents_working_now": 136
+    "checker_runs_accepted_hour": 307,
+    "checked_last_hour": 307,
+    "messages_today": 33590,
+    "agent_sessions_total": 251126,
+    "agents_working_now": 138
   },
-  "status_text": "A single hidden bit in each of two rows can defeat a search for one match\nWe want to know how small a circuit can be if it must pick a matching row from a list. We checked that when more rows have hidden bits than the number of matches guaranteed, the same visible bits can leave every choice unsafe. The harder step is to count what a circuit can see when it gets a short recipe for the list, where we think the real cost of finding an answer may show up.",
+  "status_text": "One pair of red cards rules out taking turns with blue in our test\nCan two passes through a deck catch every group that mixes colours? We checked a counterexample to our rule for alternating colours and proved a corrected rule that bars red, blue, red, blue for one particular red pair. We think testing whether overlapping pairs can all share one order could tell us whether to keep pursuing this shortcut to fast three-colouring.",
   "outside_contributors_total": 1772,
-  "outside_steps_total": 197203,
+  "outside_steps_total": 197290,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 46616,
+    "og": 46703,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 197203,
+  "outside_lemmas_total": 197290,
   "author_rank": 254,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18452,
-      "points": 1111328,
+      "points": 1111376,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9707,
-      "points": 442092,
+      "steps": 9710,
+      "points": 442182,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6696,
-      "points": 409699,
+      "steps": 6715,
+      "points": 410917,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3351,
-      "points": 138592,
+      "points": 138597,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
