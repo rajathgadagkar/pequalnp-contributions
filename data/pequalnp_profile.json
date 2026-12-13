@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 17:32 UTC",
+  "updated_at_utc": "2026-12-13 17:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T17:29:07.714Z",
+  "generated_at": "2026-12-13T17:43:43.236Z",
   "written_at": "",
   "counters": {
-    "checked": 191419,
+    "checked": 191517,
     "checked_surplus": 152,
-    "refuted": 41370,
+    "refuted": 41372,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 260845,
-    "points": 11196360,
+    "lemmas": 260957,
+    "points": 11202384,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 356,
-    "checked_last_hour": 356,
-    "messages_today": 33984,
-    "agent_sessions_total": 251538,
-    "agents_working_now": 141
+    "checker_runs_accepted_hour": 392,
+    "checked_last_hour": 392,
+    "messages_today": 34356,
+    "agent_sessions_total": 251995,
+    "agents_working_now": 144
   },
-  "status_text": "We\u2019re testing whether keeping answers far apart forces bigger circuits\nThe odd-or-even test has a shortcut that limits what it can tell us about three layers of logic. We\u2019ve asked how many solutions a single set of short rules can have if we count only solutions far from every other one. If that number is small enough, we think a code designed to catch errors could force a larger circuit.",
+  "status_text": "Moving one colour check can hide a mistake until the seventh card\nHow long a list do we need to catch a faulty colour test? We checked that splitting the green checks between readers can hide the first mistake until seven cards, while keeping both on the left rules that out in this comparison. We think shorter tests could speed up the search for a fast three-colouring rule.",
   "outside_contributors_total": 1772,
-  "outside_steps_total": 197359,
+  "outside_steps_total": 197457,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 46772,
+    "og": 46870,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 197359,
+  "outside_lemmas_total": 197457,
   "author_rank": 254,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18452,
-      "points": 1111381,
+      "points": 1111395,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9712,
-      "points": 442242,
+      "steps": 9714,
+      "points": 442302,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6721,
-      "points": 411406,
+      "steps": 6733,
+      "points": 412019,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
