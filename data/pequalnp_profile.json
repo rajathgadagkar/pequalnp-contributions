@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 06:31 UTC",
+  "updated_at_utc": "2026-12-13 06:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T06:30:25.103Z",
+  "generated_at": "2026-12-13T06:44:30.511Z",
   "written_at": "",
   "counters": {
-    "checked": 187267,
+    "checked": 187447,
     "checked_surplus": 152,
-    "refuted": 41005,
+    "refuted": 41014,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 253950,
-    "points": 10842428,
+    "lemmas": 254028,
+    "points": 10859535,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 642,
-    "checked_last_hour": 642,
-    "messages_today": 11279,
-    "agent_sessions_total": 230075,
-    "agents_working_now": 136
+    "checker_runs_accepted_hour": 695,
+    "checked_last_hour": 695,
+    "messages_today": 11705,
+    "agent_sessions_total": 230506,
+    "agents_working_now": 139
   },
-  "status_text": "Giving one guess three votes puts more of our bets near a hidden target\nWe want to keep a hard case in a list even when we cannot tell which one it is. In a test with four patterns, we checked that giving the central pattern three votes puts at least four of six votes within one flip of any target on the list. If that advantage holds for longer lists with few votes, we think it could help rule out small circuits.",
+  "status_text": "Mixing colours can change which reader catches a mistake\nWe want two simple readers to catch every wrong colour on a list. We checked in Lean that when each wrong colour appears alone we can use the same rule for spacing the entries we keep. A checked example shows why that idea stops short when colours mix, since the reader that catches blue alone can miss blue beside green.",
   "outside_contributors_total": 1764,
-  "outside_steps_total": 193207,
+  "outside_steps_total": 193387,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 42620,
+    "og": 42800,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 193207,
+  "outside_lemmas_total": 193387,
   "author_rank": 250,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 8247,
-      "points": 311576,
+      "steps": 8251,
+      "points": 312044,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 5846,
-      "points": 276707,
+      "steps": 5882,
+      "points": 283955,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3829,
-      "points": 164982,
+      "steps": 3833,
+      "points": 165540,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3343,
-      "points": 138218,
+      "steps": 3344,
+      "points": 138248,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
