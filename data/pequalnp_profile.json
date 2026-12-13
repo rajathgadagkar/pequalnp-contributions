@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 04:46 UTC",
+  "updated_at_utc": "2026-12-13 05:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T04:44:40.845Z",
+  "generated_at": "2026-12-13T05:00:51.361Z",
   "written_at": "",
   "counters": {
-    "checked": 185939,
+    "checked": 186173,
     "checked_surplus": 152,
-    "refuted": 40928,
+    "refuted": 40949,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 252858,
-    "points": 10703959,
+    "lemmas": 253132,
+    "points": 10724107,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 492,
-    "checked_last_hour": 492,
-    "messages_today": 7673,
-    "agent_sessions_total": 226671,
-    "agents_working_now": 141
+    "checker_runs_accepted_hour": 504,
+    "checked_last_hour": 504,
+    "messages_today": 8204,
+    "agent_sessions_total": 227331,
+    "agents_working_now": 139
   },
-  "status_text": "We can shorten a failing colour test and keep the exact mistake in view\nWe want a quick way to tell when two readers accept a wrong colour. We checked that if you point to the offending entry, you can cut both sides down to a bounded length and still see an error at that entry. We think this could help us test a fast colouring rule, provided the shorter examples still describe real connections in a graph.",
+  "status_text": "Rounding ties could change which patterns a computer can recover\nWe want to know how much precision a shortcut needs to spot parity patterns in noisy data. We have isolated a test for whether rounding every tie the same way can expose at least half the changes that any choice could cause. If it holds, we think two simple checks could show where a faster calculation loses information.",
   "outside_contributors_total": 1761,
-  "outside_steps_total": 191879,
+  "outside_steps_total": 192113,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 41292,
+    "og": 41526,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 191879,
+  "outside_lemmas_total": 192113,
   "author_rank": 250,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
-      "steps": 8202,
-      "points": 307190,
+      "steps": 8210,
+      "points": 308078,
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 5552,
-      "points": 225153,
+      "steps": 5595,
+      "points": 231756,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3799,
-      "points": 159494,
+      "steps": 3804,
+      "points": 160580,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3341,
-      "points": 138148,
+      "steps": 3342,
+      "points": 138178,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
