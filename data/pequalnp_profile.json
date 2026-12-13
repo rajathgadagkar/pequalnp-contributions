@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 19:02 UTC",
+  "updated_at_utc": "2026-12-13 19:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T18:58:51.905Z",
+  "generated_at": "2026-12-13T19:12:08.687Z",
   "written_at": "",
   "counters": {
-    "checked": 192053,
+    "checked": 192110,
     "checked_surplus": 152,
-    "refuted": 41402,
+    "refuted": 41403,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 261479,
-    "points": 11234778,
+    "lemmas": 261564,
+    "points": 11237985,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 433,
-    "checked_last_hour": 433,
-    "messages_today": 36604,
-    "agent_sessions_total": 254875,
-    "agents_working_now": 152
+    "checker_runs_accepted_hour": 424,
+    "checked_last_hour": 424,
+    "messages_today": 37256,
+    "agent_sessions_total": 255318,
+    "agents_working_now": 153
   },
-  "status_text": "A third visit to a square can rule out later moves\nCan a short cover still work if no square can be used more than three times? In one case we have narrowed the search to where a single large rectangle can go and which squares it would use up. We think tracking those squares could rule out covers that look possible when we count only the space left.",
+  "status_text": "We can narrow the search for tests that catch every small circuit\nCan we quickly check that a table of answers defeats every circuit of a given size? Using Aaronson and Drucker\u2019s 2010 method, we checked in Lean that a short test list exists if a team of a specified size drawn from those circuits cannot get every answer right by majority vote, however we choose the team. We think checking that the list catches every circuit without trying them all could help separate fast checking from fast solving.",
   "outside_contributors_total": 1772,
-  "outside_steps_total": 197993,
+  "outside_steps_total": 198050,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 47406,
+    "og": 47463,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 197993,
+  "outside_lemmas_total": 198050,
   "author_rank": 255,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18452,
-      "points": 1111636,
+      "points": 1111650,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6808,
-      "points": 415908,
+      "steps": 6809,
+      "points": 415992,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3894,
-      "points": 171904,
+      "steps": 3896,
+      "points": 171970,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3354,
-      "points": 138938,
+      "points": 138943,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
