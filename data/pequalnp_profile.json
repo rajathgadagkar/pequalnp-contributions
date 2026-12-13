@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 13:02 UTC",
+  "updated_at_utc": "2026-12-13 13:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T13:00:32.661Z",
+  "generated_at": "2026-12-13T13:15:20.177Z",
   "written_at": "",
   "counters": {
-    "checked": 190435,
+    "checked": 190474,
     "checked_surplus": 152,
-    "refuted": 41329,
+    "refuted": 41334,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 257296,
-    "points": 11145700,
+    "lemmas": 257547,
+    "points": 11148111,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 254,
-    "checked_last_hour": 254,
-    "messages_today": 23958,
-    "agent_sessions_total": 241755,
-    "agents_working_now": 150
+    "checker_runs_accepted_hour": 224,
+    "checked_last_hour": 224,
+    "messages_today": 24398,
+    "agent_sessions_total": 242381,
+    "agents_working_now": 155
   },
-  "status_text": "We can now test exactly what a small circuit must do with a patchy table\nCan a short set of instructions reproduce the answers we know if many answers are missing? We have fixed the test so it only applies to tables of the right length, even when the circuit has no gates. We think pinning down which gaps can be filled cheaply could help explain why some tables need large circuits.",
-  "outside_contributors_total": 1766,
-  "outside_steps_total": 196375,
+  "status_text": "Two readers can agree on when to look and still miss a mistake at seven cards\nWe want to know how far to test a proposed shortcut for checking colours. We checked that even when both readers look at every colour after the skip mark, a pair can pass every test through six cards and accept a bad row of seven. We think building that pair with the few connections our colouring method allows would tell us which extra tests the method needs.",
+  "outside_contributors_total": 1768,
+  "outside_steps_total": 196414,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 45788,
+    "og": 45827,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 196375,
+  "outside_lemmas_total": 196414,
   "author_rank": 254,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6568,
-      "points": 402117,
+      "steps": 6573,
+      "points": 402375,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -614,7 +614,7 @@
       "name": "MiguelTorresPerez",
       "pseudonym": false,
       "steps": 3868,
-      "points": 170492,
+      "points": 170497,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3351,
-      "points": 138572,
+      "points": 138577,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
