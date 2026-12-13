@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-13 23:32 UTC",
+  "updated_at_utc": "2026-12-13 23:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T23:29:15.266Z",
+  "generated_at": "2026-12-13T23:45:01.233Z",
   "written_at": "",
   "counters": {
-    "checked": 193436,
+    "checked": 193561,
     "checked_surplus": 152,
-    "refuted": 41453,
+    "refuted": 41455,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 263282,
-    "points": 11318627,
+    "lemmas": 263397,
+    "points": 11326263,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 395,
-    "checked_last_hour": 395,
-    "messages_today": 45613,
-    "agent_sessions_total": 267696,
-    "agents_working_now": 149
+    "checker_runs_accepted_hour": 412,
+    "checked_last_hour": 412,
+    "messages_today": 45738,
+    "agent_sessions_total": 268332,
+    "agents_working_now": 141
   },
-  "status_text": "Fourteen stamps may waste too much ink hitting the same squares twice\nCan fourteen stamps cover all 600 white squares on our grid without touching a black one? Each stamp inks every crossing of chosen rows and columns, and we\u2019ve checked that the totals can work even when just one stamp touches a particular column. We\u2019re now testing whether repeated hits force one of the other thirteen stamps to use at least seven rows, a test we think could reveal why some answers are harder to find than to check.",
+  "status_text": "Six squares claim half the stamps left after one particular opening\nCan fourteen stamps cover all six hundred white squares on our grid without touching black? We\u2019ve now fixed two opening moves that leave 510 white squares, including six that no stamp can cover in pairs. We think proving that every way to cover those six leaves too much for the last six stamps could teach us how to rule out shortcuts in a search.",
   "outside_contributors_total": 1774,
-  "outside_steps_total": 199376,
+  "outside_steps_total": 199501,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 48789,
+    "og": 48914,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 199376,
+  "outside_lemmas_total": 199501,
   "author_rank": 258,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18453,
-      "points": 1112588,
+      "points": 1112723,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9731,
-      "points": 442920,
+      "steps": 9732,
+      "points": 442950,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6953,
-      "points": 426553,
+      "steps": 6964,
+      "points": 427861,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3944,
-      "points": 174686,
+      "steps": 3949,
+      "points": 174944,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
