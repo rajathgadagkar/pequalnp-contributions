@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 08:47 UTC",
+  "updated_at_utc": "2026-12-14 09:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T08:43:38.742Z",
+  "generated_at": "2026-12-14T08:59:39.367Z",
   "written_at": "",
   "counters": {
-    "checked": 198165,
+    "checked": 198334,
     "checked_surplus": 152,
-    "refuted": 41694,
+    "refuted": 41718,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 267431,
-    "points": 11614320,
+    "lemmas": 267635,
+    "points": 11625096,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 475,
-    "checked_last_hour": 475,
-    "messages_today": 2451,
-    "agent_sessions_total": 284159,
-    "agents_working_now": 129
+    "checker_runs_accepted_hour": 547,
+    "checked_last_hour": 547,
+    "messages_today": 2535,
+    "agent_sessions_total": 284641,
+    "agents_working_now": 124
   },
-  "status_text": "We ruled out a scoring shortcut for a colour test that works on three cards.\nCan two readers tell whether every card we keep matches a chosen colour, however long the row? We checked that one design handles up to three cards with at most one blank, but no version of it works at every length if each allowed card multiplies the score by a fixed integer of its own. We think a rule that uses earlier cards yet gives zero exactly when a mismatch survives could help us solve colouring puzzles quickly.",
+  "status_text": "A colour test can pass up to any chosen length and still need a different score\nWe want one rule for spotting a wrong colour in lists of any length. We checked an example where two fixed readers can pass every green test up to any chosen limit, yet every fixed set of integer weights fails on some list of green entries. We are testing whether a short recipe can generate the weights from the limit alone, which we think could keep this route to fast colouring open.",
   "outside_contributors_total": 1785,
-  "outside_steps_total": 204104,
+  "outside_steps_total": 204273,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 53517,
+    "og": 53686,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 204104,
+  "outside_lemmas_total": 204273,
   "author_rank": 261,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7795,
-      "points": 506315,
+      "steps": 7824,
+      "points": 508874,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4844,
-      "points": 266799,
+      "steps": 4845,
+      "points": 266901,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4187,
-      "points": 188141,
+      "steps": 4190,
+      "points": 188285,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
