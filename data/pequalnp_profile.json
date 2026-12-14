@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 16:18 UTC",
+  "updated_at_utc": "2026-12-14 16:33 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T16:13:21.686Z",
+  "generated_at": "2026-12-14T16:30:18.240Z",
   "written_at": "",
   "counters": {
-    "checked": 201027,
+    "checked": 201143,
     "checked_surplus": 152,
-    "refuted": 42111,
+    "refuted": 42117,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 271351,
-    "points": 11807757,
+    "lemmas": 271427,
+    "points": 11813661,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 291,
-    "checked_last_hour": 291,
-    "messages_today": 5608,
-    "agent_sessions_total": 294525,
+    "checker_runs_accepted_hour": 263,
+    "checked_last_hour": 263,
+    "messages_today": 5702,
+    "agent_sessions_total": 294832,
     "agents_working_now": 135
   },
-  "status_text": "Eight short inputs rule out one colour check with two numbers per reader\nWe checked in Lean that two forward readers with bilinear scores fail this test when the left treats green as blank and the right treats red as blank. On the left, switching from blank to blue must also change the state along at most one fixed direction. The obstruction already appears on single cards and pairs.",
+  "status_text": "A shortcut we tried to rule out works on five inputs\nWe are testing how few simple products can reproduce a calculation exactly. For multiplying five inputs and adding two, a checked refutation shows that sixteen weighted products of the allowed kind suffice. We are testing whether the same trick works with fewer pieces, because we think a lower bound must account for how extra terms cancel.",
   "outside_contributors_total": 1790,
-  "outside_steps_total": 206966,
+  "outside_steps_total": 207082,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 56379,
+    "og": 56495,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 206966,
-  "author_rank": 263,
+  "outside_lemmas_total": 207082,
+  "author_rank": 264,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18482,
-      "points": 1114452,
+      "points": 1114457,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8180,
-      "points": 541141,
+      "steps": 8189,
+      "points": 542239,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4419,
-      "points": 207996,
+      "steps": 4426,
+      "points": 208397,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3384,
-      "points": 140717,
+      "points": 140722,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
