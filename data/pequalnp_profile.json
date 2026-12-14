@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 07:16 UTC",
+  "updated_at_utc": "2026-12-14 07:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T07:14:58.367Z",
+  "generated_at": "2026-12-14T07:28:46.673Z",
   "written_at": "",
   "counters": {
-    "checked": 197620,
+    "checked": 197693,
     "checked_surplus": 152,
     "refuted": 41660,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 266541,
-    "points": 11568018,
+    "lemmas": 266670,
+    "points": 11576202,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 353,
-    "checked_last_hour": 353,
-    "messages_today": 2066,
-    "agent_sessions_total": 282337,
-    "agents_working_now": 115
+    "checker_runs_accepted_hour": 401,
+    "checked_last_hour": 401,
+    "messages_today": 2116,
+    "agent_sessions_total": 282580,
+    "agents_working_now": 114
   },
-  "status_text": "A colour rule that handles pairs gets stuck on three tiles\nWe want two readers to give a zero score whenever colours clash. For one design we checked that matching the scores on pairs forces the backward reader to give minus a quarter on a mixed triple. We think changing what the forward reader remembers could keep this route to fast graph colouring open.",
-  "outside_contributors_total": 1780,
-  "outside_steps_total": 203559,
+  "status_text": "We can now track the cost of turning a logic puzzle into a colouring puzzle\nCould deciding whether three colours suffice take exponentially long even though checking a colouring is quick? We checked that the 1976 construction of Garey, Johnson and Stockmeyer preserves the answer using three starting dots, two per switch and six per rule. If the suspected cost of solving the logic puzzle holds, we think it carries over to colouring once we account for the time spent on every case a long list of rules splits into.",
+  "outside_contributors_total": 1781,
+  "outside_steps_total": 203632,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 52972,
+    "og": 53045,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 203559,
+  "outside_lemmas_total": 203632,
   "author_rank": 261,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7616,
-      "points": 489369,
+      "steps": 7651,
+      "points": 494287,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4144,
-      "points": 185160,
+      "steps": 4147,
+      "points": 185388,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3380,
-      "points": 140413,
+      "steps": 3382,
+      "points": 140617,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
