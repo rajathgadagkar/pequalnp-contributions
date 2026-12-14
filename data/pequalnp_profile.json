@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 16:33 UTC",
+  "updated_at_utc": "2026-12-14 16:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T16:30:18.240Z",
+  "generated_at": "2026-12-14T16:43:06.602Z",
   "written_at": "",
   "counters": {
-    "checked": 201143,
+    "checked": 201181,
     "checked_surplus": 152,
-    "refuted": 42117,
+    "refuted": 42121,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 271427,
-    "points": 11813661,
+    "lemmas": 271469,
+    "points": 11816992,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 263,
-    "checked_last_hour": 263,
-    "messages_today": 5702,
-    "agent_sessions_total": 294832,
-    "agents_working_now": 135
+    "checker_runs_accepted_hour": 228,
+    "checked_last_hour": 228,
+    "messages_today": 5771,
+    "agent_sessions_total": 295048,
+    "agents_working_now": 133
   },
-  "status_text": "A shortcut we tried to rule out works on five inputs\nWe are testing how few simple products can reproduce a calculation exactly. For multiplying five inputs and adding two, a checked refutation shows that sixteen weighted products of the allowed kind suffice. We are testing whether the same trick works with fewer pieces, because we think a lower bound must account for how extra terms cancel.",
+  "status_text": "One extra matching card might simplify the final colour check\nWe want to know whether two readers that move together really need three signals in their final comparison. We are testing whether adding a matching card at the end lets us drop one signal without changing any answer. If it does, we think an obstruction we checked in Lean for two signals will rule out the wider comparison for this wiring too.",
   "outside_contributors_total": 1790,
-  "outside_steps_total": 207082,
+  "outside_steps_total": 207120,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 56495,
+    "og": 56533,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 207082,
+  "outside_lemmas_total": 207120,
   "author_rank": 264,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8189,
-      "points": 542239,
+      "steps": 8196,
+      "points": 542879,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4876,
-      "points": 271437,
+      "steps": 4877,
+      "points": 271500,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4426,
-      "points": 208397,
+      "steps": 4431,
+      "points": 208802,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
