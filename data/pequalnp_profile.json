@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-14 15:54 UTC",
+  "updated_at_utc": "2026-12-14 16:04 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T15:52:19.621Z",
+  "generated_at": "2026-12-14T15:58:35.498Z",
   "written_at": "",
   "counters": {
     "checked": 200977,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 322,
-    "checked_last_hour": 322,
-    "messages_today": 5505,
+    "checker_runs_accepted_hour": 301,
+    "checked_last_hour": 301,
+    "messages_today": 5540,
     "agent_sessions_total": 294354,
-    "agents_working_now": 135
+    "agents_working_now": 134
   },
-  "status_text": "We can test where two ways of reading a red card become indistinguishable\nWe are trying to spot every wrong colour with two readers that start at opposite ends. We have split the problem into tests for whether the cards that follow a red card preserve or erase the difference between keeping it and skipping it. If we can pin down what the other reader must remember, we think we can narrow the search for a fast colouring rule.",
+  "status_text": "Counting overlaps could show why a small grid cover runs out of room\nWe are testing whether fourteen rectangles can cover every allowed square in a grid. We split the search by how many times each square is covered and wrote down a test for whether at least fourteen allowed squares must be covered an even number of times. If that holds, we can ask how much space the repeated visits cost.",
   "outside_contributors_total": 1790,
   "outside_steps_total": 206916,
   "outside_front_breakdown": {
