@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 10:32 UTC",
+  "updated_at_utc": "2026-12-14 10:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T10:28:05.685Z",
+  "generated_at": "2026-12-14T10:45:03.075Z",
   "written_at": "",
   "counters": {
-    "checked": 199103,
+    "checked": 199207,
     "checked_surplus": 152,
-    "refuted": 41847,
+    "refuted": 41856,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 268808,
-    "points": 11673489,
+    "lemmas": 268931,
+    "points": 11682836,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 663,
-    "checked_last_hour": 663,
-    "messages_today": 3130,
-    "agent_sessions_total": 286966,
-    "agents_working_now": 130
+    "checker_runs_accepted_hour": 597,
+    "checked_last_hour": 597,
+    "messages_today": 3280,
+    "agent_sessions_total": 287264,
+    "agents_working_now": 128
   },
-  "status_text": "We can rule out short formulas when five switches stay wired to themselves.\nHow few wiring patterns can we combine to tell whether an even number of switches are on? We checked that at least fourteen are needed when each pattern pairs the wires at the same five switches locally. We think learning to handle patterns that isolate different switches could help explain why some answers cost more to find than to check.",
-  "outside_contributors_total": 1785,
-  "outside_steps_total": 205042,
+  "status_text": "Moving one blue check lets two readers pass a test they always failed\nWe want a colour test that catches a wrong card anywhere in a row. Lean confirmed that two small readers fail even on short rows when the left reader checks blue twice, yet can handle every row of up to two cards when each checks blue once. We think finding where that advantage ends could guide the search for a fast colouring rule.",
+  "outside_contributors_total": 1786,
+  "outside_steps_total": 205146,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 54455,
+    "og": 54559,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 205042,
+  "outside_lemmas_total": 205146,
   "author_rank": 261,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7919,
-      "points": 515417,
+      "steps": 7932,
+      "points": 516705,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4848,
-      "points": 267507,
+      "steps": 4850,
+      "points": 267936,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4260,
-      "points": 192521,
+      "steps": 4272,
+      "points": 193433,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
