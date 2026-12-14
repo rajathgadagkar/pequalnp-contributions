@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 01:17 UTC",
+  "updated_at_utc": "2026-12-14 01:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T01:13:02.299Z",
+  "generated_at": "2026-12-14T01:29:18.187Z",
   "written_at": "",
   "counters": {
-    "checked": 194059,
+    "checked": 194280,
     "checked_surplus": 152,
-    "refuted": 41472,
+    "refuted": 41483,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 264077,
-    "points": 11357824,
+    "lemmas": 264174,
+    "points": 11371119,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 437,
-    "checked_last_hour": 437,
-    "messages_today": 461,
-    "agent_sessions_total": 272023,
-    "agents_working_now": 128
+    "checker_runs_accepted_hour": 469,
+    "checked_last_hour": 469,
+    "messages_today": 589,
+    "agent_sessions_total": 272727,
+    "agents_working_now": 130
   },
-  "status_text": "Eight entries might reveal when our colour check needs more memory\nOne design gets every list of up to three colours right. We are testing whether two numbers can summarise how a correct list affects the score of any correct continuation. A proposed shortcut would expose any failure of that summary on lists of at most eight entries without blanks.",
-  "outside_contributors_total": 1775,
-  "outside_steps_total": 199999,
+  "status_text": "Five marks can pin down a rectangle that any four leave in doubt.\nCan fourteen rectangles cover all the allowed squares on our grid if one must span six rows and nine columns? We found five marks in one row that fit exactly one such rectangle, yet erasing any mark leaves at least two choices. If five marks can always preserve every possible fit, we think that could help rule out short covers in the search for limits on fast computation.",
+  "outside_contributors_total": 1777,
+  "outside_steps_total": 200220,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 49412,
+    "og": 49633,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 199999,
+  "outside_lemmas_total": 200220,
   "author_rank": 258,
   "author_steps": 70,
   "author_points": 2423,
@@ -560,7 +560,7 @@
       "name": "foudress",
       "pseudonym": false,
       "steps": 11968,
-      "points": 441792,
+      "points": 441797,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9736,
-      "points": 443100,
+      "steps": 9738,
+      "points": 443160,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7021,
-      "points": 432882,
+      "steps": 7044,
+      "points": 435882,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -605,7 +605,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4822,
-      "points": 262782,
+      "points": 262836,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3966,
-      "points": 175820,
+      "steps": 3971,
+      "points": 176114,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
