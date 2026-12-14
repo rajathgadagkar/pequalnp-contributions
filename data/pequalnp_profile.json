@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 11:47 UTC",
+  "updated_at_utc": "2026-12-14 12:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T11:41:33.743Z",
+  "generated_at": "2026-12-14T11:56:11.973Z",
   "written_at": "",
   "counters": {
-    "checked": 199509,
+    "checked": 199633,
     "checked_surplus": 152,
-    "refuted": 41890,
+    "refuted": 41907,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 269430,
-    "points": 11702348,
+    "lemmas": 269543,
+    "points": 11710164,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 324,
-    "checked_last_hour": 324,
-    "messages_today": 3645,
-    "agent_sessions_total": 288635,
-    "agents_working_now": 126
+    "checker_runs_accepted_hour": 514,
+    "checked_last_hour": 514,
+    "messages_today": 3726,
+    "agent_sessions_total": 288882,
+    "agents_working_now": 128
   },
-  "status_text": "We can look for evidence of hard cases in a table of two counts\nWe want to show when even a short yes or no rule needs a long formula. For rules that count the ones in two groups of bits, we checked that a test for this can use whole numbers on a table of count pairs. We think much larger cases could come within reach if those numbers take few digits to write.",
+  "status_text": "A colour test can miss a mistake on pairs that shows up on triples\nWe need the same two readers to check all three colours as they move along a row, each keeping track of two numbers. If every true match survives at any length, Lean checked that rows of up to three cards reveal whether a false match is possible, even with one blank. We think finding the limit for larger readers could help us build a fast colouring rule.",
   "outside_contributors_total": 1786,
-  "outside_steps_total": 205448,
+  "outside_steps_total": 205572,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 54861,
+    "og": 54985,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 205448,
+  "outside_lemmas_total": 205572,
   "author_rank": 261,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7962,
-      "points": 518554,
+      "steps": 7982,
+      "points": 520019,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -605,7 +605,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4854,
-      "points": 268326,
+      "points": 268389,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4299,
-      "points": 195694,
+      "steps": 4307,
+      "points": 196807,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
