@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 22:17 UTC",
+  "updated_at_utc": "2026-12-14 22:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T22:13:38.142Z",
+  "generated_at": "2026-12-14T22:29:23.683Z",
   "written_at": "",
   "counters": {
-    "checked": 201820,
+    "checked": 201888,
     "checked_surplus": 152,
-    "refuted": 42169,
+    "refuted": 42173,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 273110,
-    "points": 11871593,
+    "lemmas": 273243,
+    "points": 11876050,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 282,
-    "checked_last_hour": 282,
-    "messages_today": 8309,
-    "agent_sessions_total": 301352,
-    "agents_working_now": 136
+    "checker_runs_accepted_hour": 338,
+    "checked_last_hour": 338,
+    "messages_today": 8461,
+    "agent_sessions_total": 301595,
+    "agents_working_now": 138
   },
-  "status_text": "One colour test breaks if skipping a blank erases too much\nWe are testing whether two readers scanning in opposite directions can catch every wrong colour. For one wiring, we checked in Lean that each reader must preserve at least two independent directions when it skips a blank, even on tests of just three cards. We think learning whether both can get by with exactly two will narrow the search for a fast graph colouring rule.",
+  "status_text": "A test that resets its switches has less room for errors than we thought\nCan a short test identify a hidden wire even when some readings are wrong? A counterexample broke our estimate of how much room is left for mistakes when the switches return to the start. We think showing exactly when two wires can give the same faulty record would put a limit on this way of testing small circuits.",
   "outside_contributors_total": 1793,
-  "outside_steps_total": 207759,
+  "outside_steps_total": 207827,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 57172,
+    "og": 57240,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 207759,
+  "outside_lemmas_total": 207827,
   "author_rank": 265,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9763,
-      "points": 443922,
+      "steps": 9764,
+      "points": 443964,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8389,
-      "points": 565201,
+      "steps": 8399,
+      "points": 566571,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4879,
-      "points": 271990,
+      "steps": 4881,
+      "points": 272104,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
