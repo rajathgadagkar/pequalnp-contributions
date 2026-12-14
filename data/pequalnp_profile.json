@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 05:32 UTC",
+  "updated_at_utc": "2026-12-14 05:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T05:30:31.997Z",
+  "generated_at": "2026-12-14T05:44:29.907Z",
   "written_at": "",
   "counters": {
-    "checked": 196896,
+    "checked": 197012,
     "checked_surplus": 152,
-    "refuted": 41612,
+    "refuted": 41613,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 265629,
-    "points": 11512751,
+    "lemmas": 265676,
+    "points": 11519725,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 695,
-    "checked_last_hour": 695,
-    "messages_today": 1661,
-    "agent_sessions_total": 279670,
-    "agents_working_now": 120
+    "checker_runs_accepted_hour": 605,
+    "checked_last_hour": 605,
+    "messages_today": 1724,
+    "agent_sessions_total": 279951,
+    "agents_working_now": 113
   },
-  "status_text": "The puzzle now is whether merging paths can save even one switch\nHow many switches must we lock in a triangular maze to force every path to end at an even exit? We\u2019ve checked that locking the bottom row works and proposed a test for when scattered locks can match that cost. If even paths that merge can\u2019t beat it, we think the maze could help us study why finding a solution might be harder than checking it.",
+  "status_text": "We can stop at 512 switches in one search for a simpler colour test\nWe want to know whether a rule built from groups of up to four switches can depend on every switch. For the powers of two we allow, we checked that above 512 switches at least one can always be ignored. We now have to use the second half of the rule to push that limit down to eight, which we think could help simplify a test for colouring networks.",
   "outside_contributors_total": 1780,
-  "outside_steps_total": 202836,
+  "outside_steps_total": 202952,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 52249,
+    "og": 52365,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 202836,
+  "outside_lemmas_total": 202952,
   "author_rank": 260,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7344,
-      "points": 463437,
+      "steps": 7377,
+      "points": 465967,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4116,
-      "points": 183551,
+      "steps": 4117,
+      "points": 183581,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3360,
-      "points": 139413,
+      "steps": 3364,
+      "points": 139587,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
