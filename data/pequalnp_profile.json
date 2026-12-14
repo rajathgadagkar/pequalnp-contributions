@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 19:02 UTC",
+  "updated_at_utc": "2026-12-14 19:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T18:58:54.640Z",
+  "generated_at": "2026-12-14T19:13:10.789Z",
   "written_at": "",
   "counters": {
-    "checked": 201426,
+    "checked": 201480,
     "checked_surplus": 152,
-    "refuted": 42145,
+    "refuted": 42150,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 271842,
-    "points": 11837109,
+    "lemmas": 272018,
+    "points": 11843397,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 55,
-    "checked_last_hour": 55,
-    "messages_today": 6699,
-    "agent_sessions_total": 297180,
-    "agents_working_now": 125
+    "checker_runs_accepted_hour": 69,
+    "checked_last_hour": 69,
+    "messages_today": 6806,
+    "agent_sessions_total": 297683,
+    "agents_working_now": 129
   },
-  "status_text": "We can now test whether choosing each question as we go saves any work\nWe want to know if a verifier can recover a hidden value by adapting each query to earlier replies. We have put a precise test into Lean for a model in which different formulas can encode the same table of bits. If even one possible sequence of replies that pins down the answer forces as many queries as there are entries, we think this route to a faster verifier may be blocked.",
-  "outside_contributors_total": 1792,
-  "outside_steps_total": 207365,
+  "status_text": "We can put an exact limit on what two missing tests can hide\nWe want to know how well a simple formula can hide a large error on a few inputs. For formulas that combine only small groups of bits at a time, we checked the exact limit when two tests are missing, and it can be reached when the tests differ in one bit. If we can handle larger groups of missing tests, we think we can rule out more shortcuts for solving problems whose answers are easy to check.",
+  "outside_contributors_total": 1793,
+  "outside_steps_total": 207419,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 56778,
+    "og": 56832,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 207365,
+  "outside_lemmas_total": 207419,
   "author_rank": 264,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18482,
-      "points": 1114467,
+      "points": 1114472,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8279,
-      "points": 551978,
+      "steps": 8302,
+      "points": 554827,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -605,7 +605,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4879,
-      "points": 271686,
+      "points": 271731,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3384,
-      "points": 140732,
+      "points": 140737,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
