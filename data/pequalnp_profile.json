@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 09:46 UTC",
+  "updated_at_utc": "2026-12-14 10:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T09:42:46.509Z",
+  "generated_at": "2026-12-14T09:58:46.103Z",
   "written_at": "",
   "counters": {
-    "checked": 198620,
+    "checked": 198837,
     "checked_surplus": 152,
-    "refuted": 41760,
+    "refuted": 41812,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 268207,
-    "points": 11642555,
+    "lemmas": 268457,
+    "points": 11656410,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 533,
-    "checked_last_hour": 533,
-    "messages_today": 2807,
-    "agent_sessions_total": 285607,
-    "agents_working_now": 121
+    "checker_runs_accepted_hour": 638,
+    "checked_last_hour": 638,
+    "messages_today": 2918,
+    "agent_sessions_total": 286218,
+    "agents_working_now": 119
   },
-  "status_text": "Our next colour test lets the gaps between two cards grow without limit\nWe want two readers starting at opposite ends to spot any card of the wrong colour that survives crossing out. We have set a test that leaves at most two cards but allows the readers to pass any number of crossed out cards along the way. If the gaps alone can force a mistake, we think we can rule out this design for fast graph colouring without trying longer strings of kept cards.",
+  "status_text": "One marked square lets us change the scoring rule for each possible cover\nCan eleven more rectangles cover the gaps in our grid? We checked in Lean that we can score the gaps differently for each choice of rectangle over one marked square. If we can make the remaining ten fall short in every case, we think this will help pin down how much work a simple circuit must do.",
   "outside_contributors_total": 1785,
-  "outside_steps_total": 204559,
+  "outside_steps_total": 204776,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 53972,
+    "og": 54189,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 204559,
+  "outside_lemmas_total": 204776,
   "author_rank": 261,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7876,
-      "points": 512276,
+      "steps": 7895,
+      "points": 513505,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4845,
-      "points": 267009,
+      "steps": 4847,
+      "points": 267399,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4211,
-      "points": 189256,
+      "steps": 4239,
+      "points": 190408,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
