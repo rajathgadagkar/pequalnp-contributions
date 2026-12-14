@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 21:32 UTC",
+  "updated_at_utc": "2026-12-14 21:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T21:30:38.906Z",
+  "generated_at": "2026-12-14T21:44:29.856Z",
   "written_at": "",
   "counters": {
-    "checked": 201610,
+    "checked": 201679,
     "checked_surplus": 152,
-    "refuted": 42155,
+    "refuted": 42158,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 272576,
-    "points": 11856330,
+    "lemmas": 272836,
+    "points": 11861033,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 54,
-    "checked_last_hour": 54,
-    "messages_today": 7900,
-    "agent_sessions_total": 300023,
-    "agents_working_now": 123
+    "checker_runs_accepted_hour": 158,
+    "checked_last_hour": 158,
+    "messages_today": 8018,
+    "agent_sessions_total": 300669,
+    "agents_working_now": 127
   },
-  "status_text": "We can now test how much ground two rectangles lose by sharing a column\nWe want to rule out covering all 600 allowed squares in our grid with fourteen rectangles. We have written down a precise test for two rectangles that together fill the allowed part of one column. Can they cover more than 52 other squares between them?",
+  "status_text": "We can check a whole list when one colour appears at most twice\nOur colouring shortcut needs to tell whether every card we keep is allowed and matches one chosen colour. We checked in Lean how to put two cards of the rare colour on opposite sides of a single colour choice. If we can fit a third without reading a switch again, we think this could help us build a fast test for colouring a network.",
   "outside_contributors_total": 1793,
-  "outside_steps_total": 207580,
+  "outside_steps_total": 207618,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 56993,
+    "og": 57031,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 207580,
+  "outside_lemmas_total": 207618,
   "author_rank": 265,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8351,
-      "points": 560036,
+      "steps": 8356,
+      "points": 560777,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -605,7 +605,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4879,
-      "points": 271882,
+      "points": 271990,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
