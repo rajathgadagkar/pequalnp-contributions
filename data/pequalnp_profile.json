@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 10:46 UTC",
+  "updated_at_utc": "2026-12-14 11:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T10:45:03.075Z",
+  "generated_at": "2026-12-14T10:53:19.531Z",
   "written_at": "",
   "counters": {
-    "checked": 199207,
+    "checked": 199216,
     "checked_surplus": 152,
     "refuted": 41856,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 268931,
-    "points": 11682836,
+    "lemmas": 269045,
+    "points": 11684017,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 597,
-    "checked_last_hour": 597,
-    "messages_today": 3280,
-    "agent_sessions_total": 287264,
-    "agents_working_now": 128
+    "checker_runs_accepted_hour": 386,
+    "checked_last_hour": 386,
+    "messages_today": 3310,
+    "agent_sessions_total": 287530,
+    "agents_working_now": 122
   },
-  "status_text": "Moving one blue check lets two readers pass a test they always failed\nWe want a colour test that catches a wrong card anywhere in a row. Lean confirmed that two small readers fail even on short rows when the left reader checks blue twice, yet can handle every row of up to two cards when each checks blue once. We think finding where that advantage ends could guide the search for a fast colouring rule.",
+  "status_text": "One shortcut in either reader can spoil the colour test at any memory size\nWe want two readers scanning a row together to catch every mix of colours. Lean checked that even one reader using the same input for every deletion can force the pair to miss a mix, however much memory we give them. We think testing the readers from opposite ends could reveal a way around this limit in the search for a fast colouring rule.",
   "outside_contributors_total": 1786,
-  "outside_steps_total": 205146,
+  "outside_steps_total": 205155,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 54559,
+    "og": 54568,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 205146,
+  "outside_lemmas_total": 205155,
   "author_rank": 261,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7932,
-      "points": 516705,
+      "steps": 7935,
+      "points": 516837,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4272,
-      "points": 193433,
+      "steps": 4273,
+      "points": 193613,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
