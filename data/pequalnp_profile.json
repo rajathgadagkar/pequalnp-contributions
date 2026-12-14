@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 02:17 UTC",
+  "updated_at_utc": "2026-12-14 02:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T02:14:17.736Z",
+  "generated_at": "2026-12-14T02:30:17.511Z",
   "written_at": "",
   "counters": {
-    "checked": 194674,
+    "checked": 194914,
     "checked_surplus": 152,
-    "refuted": 41498,
+    "refuted": 41505,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 264403,
-    "points": 11396024,
+    "lemmas": 264501,
+    "points": 11408768,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 571,
-    "checked_last_hour": 571,
-    "messages_today": 844,
-    "agent_sessions_total": 274159,
-    "agents_working_now": 131
+    "checker_runs_accepted_hour": 692,
+    "checked_last_hour": 692,
+    "messages_today": 925,
+    "agent_sessions_total": 274809,
+    "agents_working_now": 129
   },
-  "status_text": "Two ways to look for red pass every test through three entries\nWe want one fast colour check that works on lists of any length. We verified two designs on short lists, one sharing the two looks at red between readers and one giving both to a single reader. We are testing whether either can catch every wrong colour on longer lists, a step we think could help make the full colouring search fast.",
+  "status_text": "Repeated coverage gives us a way to split a stubborn grid puzzle\nWe are trying to rule out a short list of rectangles that covers every allowed square without touching a forbidden one. For one fixed opening we checked that it is enough to settle a smaller set of cases, starting with whether any square gets covered too often. We think the pattern of overlaps may expose a cost that total area misses.",
   "outside_contributors_total": 1778,
-  "outside_steps_total": 200614,
+  "outside_steps_total": 200854,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 50027,
+    "og": 50267,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 200614,
+  "outside_lemmas_total": 200854,
   "author_rank": 259,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18454,
-      "points": 1113409,
+      "points": 1113542,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -560,7 +560,7 @@
       "name": "foudress",
       "pseudonym": false,
       "steps": 11969,
-      "points": 441873,
+      "points": 441886,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9739,
-      "points": 443190,
+      "steps": 9740,
+      "points": 443220,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7097,
-      "points": 441563,
+      "steps": 7119,
+      "points": 443768,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -605,7 +605,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4823,
-      "points": 262983,
+      "points": 263037,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3986,
-      "points": 176719,
+      "steps": 3999,
+      "points": 177181,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
