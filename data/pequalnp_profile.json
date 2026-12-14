@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 08:02 UTC",
+  "updated_at_utc": "2026-12-14 08:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T08:00:46.773Z",
+  "generated_at": "2026-12-14T08:14:01.274Z",
   "written_at": "",
   "counters": {
-    "checked": 197884,
+    "checked": 197949,
     "checked_surplus": 152,
-    "refuted": 41668,
+    "refuted": 41675,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 266992,
-    "points": 11594288,
+    "lemmas": 267100,
+    "points": 11600204,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 363,
-    "checked_last_hour": 363,
-    "messages_today": 2234,
-    "agent_sessions_total": 283290,
-    "agents_working_now": 115
+    "checker_runs_accepted_hour": 381,
+    "checked_last_hour": 381,
+    "messages_today": 2305,
+    "agent_sessions_total": 283492,
+    "agents_working_now": 120
   },
-  "status_text": "We can tell exactly how many erasures our test can survive\nWe want to know when short calculations can expose a contradiction in a puzzle about odd and even totals. We checked that each further erasure costs at most one clue that appears an odd number of times, and that this limit can be reached until those clues run out. If we can keep enough clues across every relevant group of rules, we think we can rule out one shortcut for finding contradictions.",
+  "status_text": "One pair of readers can check all three colours on a two-entry list\nCan two readers tell whether every uncrossed entry has the chosen colour on lists of any length? We checked that one pair scanning left to right gets all three colours right on lists of up to two entries with at most one blank. If the same rules handle every triple, even with a blank in the middle, we think this design could help us test quickly whether three colours suffice for a network.",
   "outside_contributors_total": 1783,
-  "outside_steps_total": 203823,
+  "outside_steps_total": 203888,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 53236,
+    "og": 53301,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 203823,
+  "outside_lemmas_total": 203888,
   "author_rank": 261,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18482,
-      "points": 1114412,
+      "points": 1114417,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7719,
-      "points": 501440,
+      "steps": 7739,
+      "points": 503065,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4841,
-      "points": 266259,
+      "steps": 4842,
+      "points": 266463,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4172,
-      "points": 187308,
+      "steps": 4175,
+      "points": 187500,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3383,
-      "points": 140647,
+      "points": 140652,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
