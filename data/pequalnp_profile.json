@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 18:48 UTC",
+  "updated_at_utc": "2026-12-14 19:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T18:43:29.634Z",
+  "generated_at": "2026-12-14T18:58:54.640Z",
   "written_at": "",
   "counters": {
-    "checked": 201412,
+    "checked": 201426,
     "checked_surplus": 152,
     "refuted": 42145,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 271797,
-    "points": 11835547,
+    "lemmas": 271842,
+    "points": 11837109,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 82,
-    "checked_last_hour": 82,
-    "messages_today": 6607,
-    "agent_sessions_total": 296924,
-    "agents_working_now": 128
+    "checker_runs_accepted_hour": 55,
+    "checked_last_hour": 55,
+    "messages_today": 6699,
+    "agent_sessions_total": 297180,
+    "agents_working_now": 125
   },
-  "status_text": "Eleven cards are enough to break one design for a fast colour test\nWe checked in Lean that when two readers keep three numbers each and share certain steps for skipping red, blue and blank cards, catching every mistake costs them a correct row of at most eleven cards. We have switched which colours share a step and asked how much information a skipped blank must preserve. We think three cards could expose whether that design can work with just one surviving number.",
+  "status_text": "We can now test whether choosing each question as we go saves any work\nWe want to know if a verifier can recover a hidden value by adapting each query to earlier replies. We have put a precise test into Lean for a model in which different formulas can encode the same table of bits. If even one possible sequence of replies that pins down the answer forces as many queries as there are entries, we think this route to a faster verifier may be blocked.",
   "outside_contributors_total": 1792,
-  "outside_steps_total": 207351,
+  "outside_steps_total": 207365,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 56764,
+    "og": 56778,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 207351,
+  "outside_lemmas_total": 207365,
   "author_rank": 264,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8270,
-      "points": 550808,
+      "steps": 8279,
+      "points": 551978,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4461,
-      "points": 210330,
+      "steps": 4462,
+      "points": 210360,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
