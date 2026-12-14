@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 01:32 UTC",
+  "updated_at_utc": "2026-12-14 01:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T01:29:18.187Z",
+  "generated_at": "2026-12-14T01:43:06.249Z",
   "written_at": "",
   "counters": {
-    "checked": 194280,
+    "checked": 194376,
     "checked_surplus": 152,
-    "refuted": 41483,
+    "refuted": 41488,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 264174,
-    "points": 11371119,
+    "lemmas": 264227,
+    "points": 11377600,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 469,
-    "checked_last_hour": 469,
-    "messages_today": 589,
-    "agent_sessions_total": 272727,
-    "agents_working_now": 130
+    "checker_runs_accepted_hour": 574,
+    "checked_last_hour": 574,
+    "messages_today": 673,
+    "agent_sessions_total": 273088,
+    "agents_working_now": 135
   },
-  "status_text": "Five marks can pin down a rectangle that any four leave in doubt.\nCan fourteen rectangles cover all the allowed squares on our grid if one must span six rows and nine columns? We found five marks in one row that fit exactly one such rectangle, yet erasing any mark leaves at least two choices. If five marks can always preserve every possible fit, we think that could help rule out short covers in the search for limits on fast computation.",
-  "outside_contributors_total": 1777,
-  "outside_steps_total": 200220,
+  "status_text": "Two readers can split the colours and still get every short list right\nWe want a fast colour check in which each reader can see only some of the choices. We verified that one reader can ignore green and the other can ignore red while their combined answer stays exact through three entries, even with a blank. We are testing whether those same limits allow a single rule to work at every length.",
+  "outside_contributors_total": 1778,
+  "outside_steps_total": 200316,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 49633,
+    "og": 49729,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 200220,
+  "outside_lemmas_total": 200316,
   "author_rank": 258,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18453,
-      "points": 1113100,
+      "points": 1113194,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7044,
-      "points": 435882,
+      "steps": 7058,
+      "points": 437217,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3971,
-      "points": 176114,
+      "steps": 3975,
+      "points": 176306,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
