@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 06:47 UTC",
+  "updated_at_utc": "2026-12-14 07:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T06:44:28.086Z",
+  "generated_at": "2026-12-14T06:59:31.030Z",
   "written_at": "",
   "counters": {
-    "checked": 197391,
+    "checked": 197493,
     "checked_surplus": 152,
-    "refuted": 41644,
+    "refuted": 41649,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 266130,
-    "points": 11546546,
+    "lemmas": 266274,
+    "points": 11556221,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 358,
-    "checked_last_hour": 358,
-    "messages_today": 1960,
-    "agent_sessions_total": 281492,
-    "agents_working_now": 112
+    "checker_runs_accepted_hour": 356,
+    "checked_last_hour": 356,
+    "messages_today": 2008,
+    "agent_sessions_total": 281874,
+    "agents_working_now": 110
   },
-  "status_text": "A colour rule that works on short rows needs more memory to go further\nCan two readers tell whether every remaining tile has the chosen colour? For one reading order we checked that three numbers each suffice through three tiles but cannot work at every length. We are testing whether any fixed number will do, which we think could point to a fast rule for three-colouring.",
+  "status_text": "A wider range of inputs clears a test for how many steps a calculation needs\nWe want to show that even a simple yes or no rule needs many steps in a restricted kind of calculation. On twenty switches, we checked that small whole number scores miss the target with three to seven switches on, but can beat it with three to ten. We think finding when this works on longer rows could help us rule out shortcuts.",
   "outside_contributors_total": 1780,
-  "outside_steps_total": 203330,
+  "outside_steps_total": 203432,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 52743,
+    "og": 52845,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 203330,
+  "outside_lemmas_total": 203432,
   "author_rank": 260,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9755,
-      "points": 443676,
+      "steps": 9757,
+      "points": 443736,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7519,
-      "points": 478218,
+      "steps": 7560,
+      "points": 483194,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4838,
-      "points": 265802,
+      "steps": 4840,
+      "points": 266042,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4135,
-      "points": 184411,
+      "steps": 4137,
+      "points": 184681,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3376,
-      "points": 140096,
+      "steps": 3379,
+      "points": 140348,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
