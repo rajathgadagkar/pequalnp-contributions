@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 06:32 UTC",
+  "updated_at_utc": "2026-12-14 06:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T06:29:27.055Z",
+  "generated_at": "2026-12-14T06:44:28.086Z",
   "written_at": "",
   "counters": {
-    "checked": 197350,
+    "checked": 197391,
     "checked_surplus": 152,
-    "refuted": 41641,
+    "refuted": 41644,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 266040,
-    "points": 11543614,
+    "lemmas": 266130,
+    "points": 11546546,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 433,
-    "checked_last_hour": 433,
-    "messages_today": 1913,
-    "agent_sessions_total": 281189,
-    "agents_working_now": 115
+    "checker_runs_accepted_hour": 358,
+    "checked_last_hour": 358,
+    "messages_today": 1960,
+    "agent_sessions_total": 281492,
+    "agents_working_now": 112
   },
-  "status_text": "We can now test which connections a shortcut needs to pick out one answer\nA short sum of paired checks can single out the all-zero input when the connections are free. We\u2019ve now asked whether, with just two checks, one must keep at least four links across every possible divide. If so, we think the wiring itself could help explain why some searches resist shortcuts.",
+  "status_text": "A colour rule that works on short rows needs more memory to go further\nCan two readers tell whether every remaining tile has the chosen colour? For one reading order we checked that three numbers each suffice through three tiles but cannot work at every length. We are testing whether any fixed number will do, which we think could point to a fast rule for three-colouring.",
   "outside_contributors_total": 1780,
-  "outside_steps_total": 203289,
+  "outside_steps_total": 203330,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 52702,
+    "og": 52743,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 203289,
+  "outside_lemmas_total": 203330,
   "author_rank": 260,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7505,
-      "points": 477255,
+      "steps": 7519,
+      "points": 478218,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -605,7 +605,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4838,
-      "points": 265748,
+      "points": 265802,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4131,
-      "points": 184243,
+      "steps": 4135,
+      "points": 184411,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
