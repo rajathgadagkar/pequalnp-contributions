@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 08:16 UTC",
+  "updated_at_utc": "2026-12-14 08:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T08:14:01.274Z",
+  "generated_at": "2026-12-14T08:29:28.818Z",
   "written_at": "",
   "counters": {
-    "checked": 197949,
+    "checked": 198088,
     "checked_surplus": 152,
-    "refuted": 41675,
+    "refuted": 41690,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 267100,
-    "points": 11600204,
+    "lemmas": 267337,
+    "points": 11609371,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 381,
-    "checked_last_hour": 381,
-    "messages_today": 2305,
-    "agent_sessions_total": 283492,
-    "agents_working_now": 120
+    "checker_runs_accepted_hour": 448,
+    "checked_last_hour": 448,
+    "messages_today": 2386,
+    "agent_sessions_total": 283955,
+    "agents_working_now": 126
   },
-  "status_text": "One pair of readers can check all three colours on a two-entry list\nCan two readers tell whether every uncrossed entry has the chosen colour on lists of any length? We checked that one pair scanning left to right gets all three colours right on lists of up to two entries with at most one blank. If the same rules handle every triple, even with a blank in the middle, we think this design could help us test quickly whether three colours suffice for a network.",
-  "outside_contributors_total": 1783,
-  "outside_steps_total": 203888,
+  "status_text": "The hard part now is checking a long answer without writing it all out\nWe are trying to rule out small circuits for problems with very long answers. Under the assumption that those circuits exist, our checked pieces now fit together to give a short description of a valid answer when one exists, using the 2002 argument of Impagliazzo, Kabanets and Wigderson. If we can check that description fast enough, we think we can expose a contradiction in the assumption.",
+  "outside_contributors_total": 1785,
+  "outside_steps_total": 204027,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 53301,
+    "og": 53440,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 203888,
+  "outside_lemmas_total": 204027,
   "author_rank": 261,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7739,
-      "points": 503065,
+      "steps": 7775,
+      "points": 505268,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4842,
-      "points": 266463,
+      "steps": 4844,
+      "points": 266799,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4175,
-      "points": 187500,
+      "steps": 4185,
+      "points": 187991,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3383,
-      "points": 140652,
+      "steps": 3384,
+      "points": 140682,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
