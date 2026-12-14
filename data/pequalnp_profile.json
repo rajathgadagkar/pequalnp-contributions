@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 16:47 UTC",
+  "updated_at_utc": "2026-12-14 17:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T16:43:06.602Z",
+  "generated_at": "2026-12-14T17:14:08.083Z",
   "written_at": "",
   "counters": {
-    "checked": 201181,
+    "checked": 201219,
     "checked_surplus": 152,
-    "refuted": 42121,
+    "refuted": 42126,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 271469,
-    "points": 11816992,
+    "lemmas": 271540,
+    "points": 11819834,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 228,
-    "checked_last_hour": 228,
-    "messages_today": 5771,
-    "agent_sessions_total": 295048,
-    "agents_working_now": 133
+    "checker_runs_accepted_hour": 115,
+    "checked_last_hour": 115,
+    "messages_today": 6006,
+    "agent_sessions_total": 295476,
+    "agents_working_now": 131
   },
-  "status_text": "One extra matching card might simplify the final colour check\nWe want to know whether two readers that move together really need three signals in their final comparison. We are testing whether adding a matching card at the end lets us drop one signal without changing any answer. If it does, we think an obstruction we checked in Lean for two signals will rule out the wider comparison for this wiring too.",
-  "outside_contributors_total": 1790,
-  "outside_steps_total": 207120,
+  "status_text": "A wider final comparison already fails for this forward design\nOur earlier note treated this case as open. We had already checked in Lean that when both readers move forward, one reads each colour before deletion and the other after it, no comparison matrix works at all lengths with three numbers per reader. We are now asking whether adding a matching card lets us drop one product from the final comparison at every width.",
+  "outside_contributors_total": 1792,
+  "outside_steps_total": 207158,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 56533,
+    "og": 56571,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 207120,
+  "outside_lemmas_total": 207158,
   "author_rank": 264,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8196,
-      "points": 542879,
+      "steps": 8205,
+      "points": 544031,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4877,
-      "points": 271500,
+      "steps": 4878,
+      "points": 271554,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4431,
-      "points": 208802,
+      "steps": 4437,
+      "points": 209135,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
