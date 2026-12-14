@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 04:02 UTC",
+  "updated_at_utc": "2026-12-14 04:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T03:59:32.257Z",
+  "generated_at": "2026-12-14T04:14:36.920Z",
   "written_at": "",
   "counters": {
-    "checked": 195853,
+    "checked": 196078,
     "checked_surplus": 152,
-    "refuted": 41539,
+    "refuted": 41552,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 264991,
-    "points": 11454427,
+    "lemmas": 265117,
+    "points": 11466652,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 752,
-    "checked_last_hour": 752,
-    "messages_today": 1306,
-    "agent_sessions_total": 277271,
+    "checker_runs_accepted_hour": 750,
+    "checked_last_hour": 750,
+    "messages_today": 1361,
+    "agent_sessions_total": 277783,
     "agents_working_now": 127
   },
-  "status_text": "Losing one fixed vote can force a longer chain of decisions\nHow many rounds of voting does a circuit need if a tie counts as yes? For ten possible inputs we checked that one vote fixed at no can make the difference between one round and four, with the same rule giving the exact limit as the list grows. We think the next test is whether a similar delay survives when the circuit can use other kinds of gates.",
+  "status_text": "Three entries could rule out a whole family of colour tests\nCan one fixed rule tell whether every entry in a list has the chosen colour, however long the list gets? We checked that a shared score with one adjustment per colour works for pairs and are now testing two adjustments on lists of up to three. The same rule must catch a blank in any position, a hurdle we think matters for finding a fast way to colour networks.",
   "outside_contributors_total": 1780,
-  "outside_steps_total": 201793,
+  "outside_steps_total": 202018,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 51206,
+    "og": 51431,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 201793,
+  "outside_lemmas_total": 202018,
   "author_rank": 260,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "grayboywilliams",
       "name": "grayboywilliams",
       "pseudonym": false,
-      "steps": 18456,
-      "points": 1113612,
+      "steps": 18459,
+      "points": 1113707,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -560,7 +560,7 @@
       "name": "foudress",
       "pseudonym": false,
       "steps": 11969,
-      "points": 441934,
+      "points": 441961,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7201,
-      "points": 449807,
+      "steps": 7228,
+      "points": 452334,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -605,7 +605,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4827,
-      "points": 263840,
+      "points": 264056,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4048,
-      "points": 179376,
+      "steps": 4065,
+      "points": 180486,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3356,
-      "points": 139115,
+      "steps": 3357,
+      "points": 139192,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
