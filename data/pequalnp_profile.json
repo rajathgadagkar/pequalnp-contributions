@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 09:16 UTC",
+  "updated_at_utc": "2026-12-14 09:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T09:15:11.285Z",
+  "generated_at": "2026-12-14T09:29:10.812Z",
   "written_at": "",
   "counters": {
-    "checked": 198400,
+    "checked": 198554,
     "checked_surplus": 152,
-    "refuted": 41723,
+    "refuted": 41753,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 267721,
-    "points": 11629121,
+    "lemmas": 268064,
+    "points": 11638532,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 558,
-    "checked_last_hour": 558,
-    "messages_today": 2674,
-    "agent_sessions_total": 284880,
-    "agents_working_now": 131
+    "checker_runs_accepted_hour": 552,
+    "checked_last_hour": 552,
+    "messages_today": 2742,
+    "agent_sessions_total": 285372,
+    "agents_working_now": 128
   },
-  "status_text": "Two readers can handle every pair of cards in our colour test\nWe want two simple readers to tell whether every card we keep has the colour we ask for. We checked that one design can do this for all lists of up to two cards with at most one blank. To reach three cards both readers must be able to tell a kept blank from a discarded one, a constraint we think could help us find a fast colouring rule.",
+  "status_text": "We now know when one row can stand in for all twenty-five\nCan fourteen rectangles cover every zero in our grid without touching a one? We\u2019ve checked that one row\u2019s overlap test carries over to every row if we can shuffle any row to the top while preserving the grid\u2019s pattern and the overlap scores. We think finding scores that catch wasted space even when several rectangles share a cell could help rule out small circuits for some problems.",
   "outside_contributors_total": 1785,
-  "outside_steps_total": 204339,
+  "outside_steps_total": 204493,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 53752,
+    "og": 53906,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 204339,
+  "outside_lemmas_total": 204493,
   "author_rank": 261,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7838,
-      "points": 509928,
+      "steps": 7865,
+      "points": 511533,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -605,7 +605,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4845,
-      "points": 266955,
+      "points": 267009,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4191,
-      "points": 188332,
+      "steps": 4211,
+      "points": 189202,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
