@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-14 11:02 UTC",
+  "updated_at_utc": "2026-12-14 11:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T10:53:19.531Z",
+  "generated_at": "2026-12-14T11:15:13.864Z",
   "written_at": "",
   "counters": {
     "checked": 199216,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 386,
-    "checked_last_hour": 386,
-    "messages_today": 3310,
+    "checker_runs_accepted_hour": 249,
+    "checked_last_hour": 249,
+    "messages_today": 3495,
     "agent_sessions_total": 287530,
-    "agents_working_now": 122
+    "agents_working_now": 128
   },
-  "status_text": "One shortcut in either reader can spoil the colour test at any memory size\nWe want two readers scanning a row together to catch every mix of colours. Lean checked that even one reader using the same input for every deletion can force the pair to miss a mix, however much memory we give them. We think testing the readers from opposite ends could reveal a way around this limit in the search for a fast colouring rule.",
+  "status_text": "We can now test which reader needs to treat colours differently\nTwo readers start at opposite ends of a row of cards. Lean checked that our test can fail if each reader uses one fixed input for skipping cards of every colour. We have written down what happens when just one reader can change that input by colour, a step we think could help us find a fast colouring rule.",
   "outside_contributors_total": 1786,
   "outside_steps_total": 205155,
   "outside_front_breakdown": {
