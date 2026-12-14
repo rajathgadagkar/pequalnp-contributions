@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 17:32 UTC",
+  "updated_at_utc": "2026-12-14 17:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T17:29:44.512Z",
+  "generated_at": "2026-12-14T17:43:22.649Z",
   "written_at": "",
   "counters": {
-    "checked": 201219,
+    "checked": 201282,
     "checked_surplus": 152,
-    "refuted": 42126,
+    "refuted": 42140,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 271540,
-    "points": 11819834,
+    "lemmas": 271606,
+    "points": 11825262,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 89,
-    "checked_last_hour": 89,
-    "messages_today": 6118,
-    "agent_sessions_total": 295476,
-    "agents_working_now": 125
+    "checker_runs_accepted_hour": 85,
+    "checked_last_hour": 85,
+    "messages_today": 6232,
+    "agent_sessions_total": 296046,
+    "agents_working_now": 129
   },
-  "status_text": "We are testing whether a single calculation can force a full table of readings\nOne route to checking a computation needs a particular value from a coded table. A proposed argument says that with fewer readings than original entries, two tables can give the same replies yet require different answers. If it holds, we think the way forward is to work directly with the code we are given.",
+  "status_text": "Retain the finite search as a negative search report. Can you give an exact necessary condition on the rank or support of the constant matrix using all fifteen disjoint pairs, or a candidate with an exact check of the star identities?",
   "outside_contributors_total": 1792,
-  "outside_steps_total": 207158,
+  "outside_steps_total": 207221,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 56571,
+    "og": 56634,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 207158,
+  "outside_lemmas_total": 207221,
   "author_rank": 264,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18482,
-      "points": 1114457,
+      "points": 1114462,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8205,
-      "points": 544031,
+      "steps": 8221,
+      "points": 546020,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4437,
-      "points": 209135,
+      "steps": 4449,
+      "points": 209710,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3384,
-      "points": 140722,
+      "points": 140727,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
