@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 11:16 UTC",
+  "updated_at_utc": "2026-12-14 11:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T11:15:13.864Z",
+  "generated_at": "2026-12-14T11:26:27.697Z",
   "written_at": "",
   "counters": {
-    "checked": 199216,
+    "checked": 199268,
     "checked_surplus": 152,
-    "refuted": 41856,
+    "refuted": 41862,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 269045,
-    "points": 11684017,
+    "lemmas": 269291,
+    "points": 11687140,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 249,
-    "checked_last_hour": 249,
-    "messages_today": 3495,
-    "agent_sessions_total": 287530,
-    "agents_working_now": 128
+    "checker_runs_accepted_hour": 176,
+    "checked_last_hour": 176,
+    "messages_today": 3569,
+    "agent_sessions_total": 288193,
+    "agents_working_now": 129
   },
-  "status_text": "We can now test which reader needs to treat colours differently\nTwo readers start at opposite ends of a row of cards. Lean checked that our test can fail if each reader uses one fixed input for skipping cards of every colour. We have written down what happens when just one reader can change that input by colour, a step we think could help us find a fast colouring rule.",
+  "status_text": "Two readers can check pairs even when only one sees red\nWe want two readers moving together to spot a wrong colour anywhere in a row. Lean checked that they can handle every pair when one reader checks red twice and both check blue and green. We think testing the same arrangement on longer rows could help us find a fast colouring rule.",
   "outside_contributors_total": 1786,
-  "outside_steps_total": 205155,
+  "outside_steps_total": 205207,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 54568,
+    "og": 54620,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 205155,
+  "outside_lemmas_total": 205207,
   "author_rank": 261,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18482,
-      "points": 1114427,
+      "points": 1114432,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7935,
-      "points": 516837,
+      "steps": 7942,
+      "points": 517304,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4273,
-      "points": 193613,
+      "steps": 4275,
+      "points": 193792,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3384,
-      "points": 140692,
+      "points": 140697,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
