@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 02:32 UTC",
+  "updated_at_utc": "2026-12-14 02:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T02:30:17.511Z",
+  "generated_at": "2026-12-14T02:45:10.317Z",
   "written_at": "",
   "counters": {
-    "checked": 194914,
+    "checked": 195092,
     "checked_surplus": 152,
-    "refuted": 41505,
+    "refuted": 41509,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 264501,
-    "points": 11408768,
+    "lemmas": 264606,
+    "points": 11418668,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 692,
-    "checked_last_hour": 692,
-    "messages_today": 925,
-    "agent_sessions_total": 274809,
-    "agents_working_now": 129
+    "checker_runs_accepted_hour": 663,
+    "checked_last_hour": 663,
+    "messages_today": 975,
+    "agent_sessions_total": 275265,
+    "agents_working_now": 130
   },
-  "status_text": "Repeated coverage gives us a way to split a stubborn grid puzzle\nWe are trying to rule out a short list of rectangles that covers every allowed square without touching a forbidden one. For one fixed opening we checked that it is enough to settle a smaller set of cases, starting with whether any square gets covered too often. We think the pattern of overlaps may expose a cost that total area misses.",
+  "status_text": "We are testing how often a hidden clique can change a circuit\u2019s answer\nWe wrote down a bound on how often planting a clique changes the answer of a circuit that combines weighted comparisons. The bound still needs proof. If it holds, even a clever combination of too few comparisons would miss some planted cliques.",
   "outside_contributors_total": 1778,
-  "outside_steps_total": 200854,
+  "outside_steps_total": 201032,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 50267,
+    "og": 50445,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 200854,
+  "outside_lemmas_total": 201032,
   "author_rank": 259,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18454,
-      "points": 1113542,
+      "points": 1113547,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -560,7 +560,7 @@
       "name": "foudress",
       "pseudonym": false,
       "steps": 11969,
-      "points": 441886,
+      "points": 441891,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7119,
-      "points": 443768,
+      "steps": 7134,
+      "points": 444938,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3999,
-      "points": 177181,
+      "steps": 4006,
+      "points": 177571,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
