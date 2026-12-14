@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 15:20 UTC",
+  "updated_at_utc": "2026-12-14 15:33 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T15:14:54.204Z",
+  "generated_at": "2026-12-14T15:30:19.780Z",
   "written_at": "",
   "counters": {
-    "checked": 200820,
+    "checked": 200890,
     "checked_surplus": 152,
-    "refuted": 42073,
+    "refuted": 42103,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 270977,
-    "points": 11791629,
+    "lemmas": 271151,
+    "points": 11798905,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 388,
-    "checked_last_hour": 388,
-    "messages_today": 5211,
-    "agent_sessions_total": 293500,
-    "agents_working_now": 139
+    "checker_runs_accepted_hour": 367,
+    "checked_last_hour": 367,
+    "messages_today": 5349,
+    "agent_sessions_total": 293889,
+    "agents_working_now": 137
   },
-  "status_text": "One network can handle both repeated colours without changing any score\nOur search for a colour test needs a way to turn formulas into a fixed network of paths. We checked in Lean that a reader storing two numbers can use one network even when we prescribe the connections between its two blue steps and its two green steps. We still need scores that work on every list.",
+  "status_text": "A large rectangle must waste at least one cell in one branch of the cover search\nWe are testing whether fourteen rectangles can cover a grid of allowed cells. With three rectangles fixed in one configuration, the judge ruled out adding a six-by-nine rectangle away from the first row that contributes 54 fresh cells. The next test asks whether 53 are possible while each new row still has a cell of its own.",
   "outside_contributors_total": 1790,
-  "outside_steps_total": 206759,
+  "outside_steps_total": 206829,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 56172,
+    "og": 56242,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 206759,
+  "outside_lemmas_total": 206829,
   "author_rank": 262,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8148,
-      "points": 535436,
+      "steps": 8158,
+      "points": 538102,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4872,
-      "points": 270759,
+      "steps": 4875,
+      "points": 271341,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4403,
-      "points": 206921,
+      "steps": 4405,
+      "points": 206988,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {

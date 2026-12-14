@@ -1,7 +1,7 @@
 {
   "author": "rajathgadagkar",
   "repo": "open-goat/pequalnp-proofs",
-  "updated_at_utc": "2026-12-14 15:20 UTC",
+  "updated_at_utc": "2026-12-14 15:33 UTC",
   "stats": {
     "total_prs": 90,
     "unique_steps": 86,
@@ -11,8 +11,8 @@
     "accepted_slot_capped": 2,
     "open": 4,
     "closed_total": 80,
-    "superseded_or_queue_closed": 13,
-    "closed_other": 3,
+    "superseded_or_queue_closed": 14,
+    "closed_other": 2,
     "rejected": 0,
     "total_lines_added": 18702
   },
@@ -1449,8 +1449,8 @@
       "state": "closed",
       "merged": false,
       "accepted": false,
-      "status": "\u26ab Closed",
-      "note": "Closed",
+      "status": "\u26aa Superseded",
+      "note": "Valid proof; an earlier PR for this step merged first",
       "body": "## Summary\nLean 4 proof of **`PEqualNP.Outside.L_meta_1753`** (superseded by an earlier accepted PR for the same gap).\n\n## Statement\nVerifies that the explicit 6-gate fan-in-two AND/OR circuit `C` (`output = 10`, reading only earlier wires on 5 inputs) computes the 5-edge graph function `(x\u2080 \u2227 x\u2081) \u2228 (x\u2081 \u2227 x\u2082) \u2228 (x\u2080 \u2227 x\u2082) \u2228 (x\u2081 \u2227 x\u2083) \u2228 (x\u2082 \u2227 x\u2084)` across all `2\u2075` inputs `Fin 5 \u2192 Bool`.\n\n## Proof Overview\n- Checks gate count, output wire index, fan-in-two AND/OR well-formedness, and full truth-table equivalence over `Fin 5 \u2192 Bool` by finite evaluation.",
       "additions": 5,
       "deletions": 0,
