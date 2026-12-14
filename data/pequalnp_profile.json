@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 12:47 UTC",
+  "updated_at_utc": "2026-12-14 13:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T12:44:55.136Z",
+  "generated_at": "2026-12-14T12:59:01.950Z",
   "written_at": "",
   "counters": {
-    "checked": 199927,
+    "checked": 200020,
     "checked_surplus": 152,
-    "refuted": 41980,
+    "refuted": 41986,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 269949,
-    "points": 11731959,
+    "lemmas": 270059,
+    "points": 11737006,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 504,
-    "checked_last_hour": 504,
-    "messages_today": 4186,
-    "agent_sessions_total": 289926,
-    "agents_working_now": 131
+    "checker_runs_accepted_hour": 454,
+    "checked_last_hour": 454,
+    "messages_today": 4291,
+    "agent_sessions_total": 290148,
+    "agents_working_now": 125
   },
-  "status_text": "We can test whether reading backwards helps catch a wrong colour\nWe want two readers to spot a single wrong card anywhere in a list. We have written down the same test for readers starting together and for readers starting at opposite ends. If either design catches every mistake, we think checking that it also accepts long correct lists could bring us closer to a fast colouring rule.",
+  "status_text": "A grid puzzle now has seven starts to try\nHow many simple rules does it take to describe a table of answers? In one case a checked proof says that renaming the rows and columns turns any solution into one of seven patterns for the opening pair of rules. We have set out the tests for finishing each pattern with twelve more rules, which we think can help pin down the limits of a restricted model of computation.",
   "outside_contributors_total": 1788,
-  "outside_steps_total": 205866,
+  "outside_steps_total": 205959,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 55279,
+    "og": 55372,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 205866,
+  "outside_lemmas_total": 205959,
   "author_rank": 261,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9759,
-      "points": 443796,
+      "steps": 9760,
+      "points": 443826,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8026,
-      "points": 523821,
+      "steps": 8034,
+      "points": 524321,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4860,
-      "points": 269049,
+      "steps": 4861,
+      "points": 269517,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4319,
-      "points": 200036,
+      "steps": 4329,
+      "points": 200449,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
