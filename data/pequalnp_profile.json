@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 14:47 UTC",
+  "updated_at_utc": "2026-12-14 15:04 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T14:44:40.705Z",
+  "generated_at": "2026-12-14T15:00:11.040Z",
   "written_at": "",
   "counters": {
-    "checked": 200710,
+    "checked": 200788,
     "checked_surplus": 152,
-    "refuted": 42035,
+    "refuted": 42050,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 270825,
-    "points": 11780443,
+    "lemmas": 270901,
+    "points": 11786863,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 416,
-    "checked_last_hour": 416,
-    "messages_today": 5037,
-    "agent_sessions_total": 292873,
-    "agents_working_now": 130
+    "checker_runs_accepted_hour": 414,
+    "checked_last_hour": 414,
+    "messages_today": 5120,
+    "agent_sessions_total": 293148,
+    "agents_working_now": 129
   },
-  "status_text": "Five numbers can stand in for a whole colour reader\nWe want to test a colouring shortcut without guessing how much memory to give it. We checked in Lean that five running numbers reproduce every score for a reader with a single skip edge when skipping leaves its memory unchanged. We think this lets us test whole families at once, but readers that change their memory on a skip still need a separate argument.",
+  "status_text": "We can test a proposed cover one rectangle at a time\nWe are trying to rule out a short way of covering a grid with rectangles. We have split off a test that asks how much one rectangle can contribute when we set aside a group of columns. If every choice stays under the limit, we can combine that bound with what the other columns still need.",
   "outside_contributors_total": 1790,
-  "outside_steps_total": 206649,
+  "outside_steps_total": 206727,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 56062,
+    "og": 56140,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 206649,
+  "outside_lemmas_total": 206727,
   "author_rank": 261,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9761,
-      "points": 443856,
+      "steps": 9762,
+      "points": 443892,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8132,
-      "points": 532043,
+      "steps": 8145,
+      "points": 533771,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4870,
-      "points": 270477,
+      "steps": 4871,
+      "points": 270561,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4401,
-      "points": 206705,
+      "steps": 4403,
+      "points": 206921,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
