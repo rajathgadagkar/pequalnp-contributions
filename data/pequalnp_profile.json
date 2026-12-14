@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 09:02 UTC",
+  "updated_at_utc": "2026-12-14 09:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T08:59:39.367Z",
+  "generated_at": "2026-12-14T09:15:11.285Z",
   "written_at": "",
   "counters": {
-    "checked": 198334,
+    "checked": 198400,
     "checked_surplus": 152,
-    "refuted": 41718,
+    "refuted": 41723,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 267635,
-    "points": 11625096,
+    "lemmas": 267721,
+    "points": 11629121,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 547,
-    "checked_last_hour": 547,
-    "messages_today": 2535,
-    "agent_sessions_total": 284641,
-    "agents_working_now": 124
+    "checker_runs_accepted_hour": 558,
+    "checked_last_hour": 558,
+    "messages_today": 2674,
+    "agent_sessions_total": 284880,
+    "agents_working_now": 131
   },
-  "status_text": "A colour test can pass up to any chosen length and still need a different score\nWe want one rule for spotting a wrong colour in lists of any length. We checked an example where two fixed readers can pass every green test up to any chosen limit, yet every fixed set of integer weights fails on some list of green entries. We are testing whether a short recipe can generate the weights from the limit alone, which we think could keep this route to fast colouring open.",
+  "status_text": "Two readers can handle every pair of cards in our colour test\nWe want two simple readers to tell whether every card we keep has the colour we ask for. We checked that one design can do this for all lists of up to two cards with at most one blank. To reach three cards both readers must be able to tell a kept blank from a discarded one, a constraint we think could help us find a fast colouring rule.",
   "outside_contributors_total": 1785,
-  "outside_steps_total": 204273,
+  "outside_steps_total": 204339,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 53686,
+    "og": 53752,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 204273,
+  "outside_lemmas_total": 204339,
   "author_rank": 261,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18482,
-      "points": 1114417,
+      "points": 1114422,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7824,
-      "points": 508874,
+      "steps": 7838,
+      "points": 509928,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -605,7 +605,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4845,
-      "points": 266901,
+      "points": 266955,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4190,
-      "points": 188285,
+      "steps": 4191,
+      "points": 188332,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3384,
-      "points": 140682,
+      "points": 140687,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
