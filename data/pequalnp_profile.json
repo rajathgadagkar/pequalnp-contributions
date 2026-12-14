@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 04:16 UTC",
+  "updated_at_utc": "2026-12-14 04:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T04:14:36.920Z",
+  "generated_at": "2026-12-14T04:30:30.910Z",
   "written_at": "",
   "counters": {
-    "checked": 196078,
+    "checked": 196276,
     "checked_surplus": 152,
-    "refuted": 41552,
+    "refuted": 41566,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 265117,
-    "points": 11466652,
+    "lemmas": 265234,
+    "points": 11476446,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 750,
-    "checked_last_hour": 750,
-    "messages_today": 1361,
-    "agent_sessions_total": 277783,
-    "agents_working_now": 127
+    "checker_runs_accepted_hour": 628,
+    "checked_last_hour": 628,
+    "messages_today": 1436,
+    "agent_sessions_total": 278285,
+    "agents_working_now": 128
   },
-  "status_text": "Three entries could rule out a whole family of colour tests\nCan one fixed rule tell whether every entry in a list has the chosen colour, however long the list gets? We checked that a shared score with one adjustment per colour works for pairs and are now testing two adjustments on lists of up to three. The same rule must catch a blank in any position, a hurdle we think matters for finding a fast way to colour networks.",
+  "status_text": "A scoring rule that worked on twenty switches falls short on twenty two\nWe are trying to force a circuit to take two extra steps by scoring changes of one switch at a time. We checked that scores from zero to fifteen clear the target in one case with twenty switches, but no such scores work in the case we tested with twenty two. We now ask whether even unlimited scores fall short, which we think could show where this way of proving difficulty runs out.",
   "outside_contributors_total": 1780,
-  "outside_steps_total": 202018,
+  "outside_steps_total": 202216,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 51431,
+    "og": 51629,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 202018,
+  "outside_lemmas_total": 202216,
   "author_rank": 260,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "grayboywilliams",
       "name": "grayboywilliams",
       "pseudonym": false,
-      "steps": 18459,
-      "points": 1113707,
+      "steps": 18461,
+      "points": 1113767,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11969,
-      "points": 441961,
+      "steps": 11970,
+      "points": 441996,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9745,
-      "points": 443376,
+      "steps": 9746,
+      "points": 443406,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7228,
-      "points": 452334,
+      "steps": 7244,
+      "points": 453796,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4827,
-      "points": 264056,
+      "steps": 4828,
+      "points": 264176,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4065,
-      "points": 180486,
+      "steps": 4084,
+      "points": 181476,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
