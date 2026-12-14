@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 22:02 UTC",
+  "updated_at_utc": "2026-12-14 22:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T21:59:49.691Z",
+  "generated_at": "2026-12-14T22:13:38.142Z",
   "written_at": "",
   "counters": {
-    "checked": 201745,
+    "checked": 201820,
     "checked_surplus": 152,
-    "refuted": 42163,
+    "refuted": 42169,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 272975,
-    "points": 11866534,
+    "lemmas": 273110,
+    "points": 11871593,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 221,
-    "checked_last_hour": 221,
-    "messages_today": 8190,
-    "agent_sessions_total": 300946,
-    "agents_working_now": 126
+    "checker_runs_accepted_hour": 282,
+    "checked_last_hour": 282,
+    "messages_today": 8309,
+    "agent_sessions_total": 301352,
+    "agents_working_now": 136
   },
-  "status_text": "Sharing a row squeezes the space left for the third rectangle\nWe are testing how few rectangles can cover a grid of allowed squares. For three rectangles covering one row, we now have examples suggesting two ways to share as many other rows as possible. We think testing whether these patterns fit together across the grid could show why a short description runs out of room.",
+  "status_text": "One colour test breaks if skipping a blank erases too much\nWe are testing whether two readers scanning in opposite directions can catch every wrong colour. For one wiring, we checked in Lean that each reader must preserve at least two independent directions when it skips a blank, even on tests of just three cards. We think learning whether both can get by with exactly two will narrow the search for a fast graph colouring rule.",
   "outside_contributors_total": 1793,
-  "outside_steps_total": 207684,
+  "outside_steps_total": 207759,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 57097,
+    "og": 57172,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 207684,
+  "outside_lemmas_total": 207759,
   "author_rank": 265,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18482,
-      "points": 1114482,
+      "points": 1114487,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8376,
-      "points": 563599,
+      "steps": 8389,
+      "points": 565201,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -614,7 +614,7 @@
       "name": "MiguelTorresPerez",
       "pseudonym": false,
       "steps": 4471,
-      "points": 210966,
+      "points": 211064,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3384,
-      "points": 140747,
+      "points": 140752,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
