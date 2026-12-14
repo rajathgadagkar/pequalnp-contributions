@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 03:02 UTC",
+  "updated_at_utc": "2026-12-14 03:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T02:59:01.127Z",
+  "generated_at": "2026-12-14T03:14:08.398Z",
   "written_at": "",
   "counters": {
-    "checked": 195190,
+    "checked": 195407,
     "checked_surplus": 152,
-    "refuted": 41512,
+    "refuted": 41525,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 264709,
-    "points": 11424427,
+    "lemmas": 264813,
+    "points": 11434512,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 711,
-    "checked_last_hour": 711,
-    "messages_today": 1035,
-    "agent_sessions_total": 275600,
-    "agents_working_now": 130
+    "checker_runs_accepted_hour": 784,
+    "checked_last_hour": 784,
+    "messages_today": 1111,
+    "agent_sessions_total": 276149,
+    "agents_working_now": 129
   },
-  "status_text": "We can pinpoint when biased readings hide a jump\nWe want a small circuit to find where a test starts succeeding more often along a chain. In the chains we studied, we checked that bias as small as a quarter of the promised average rise can foil even a search that learns from each reading. Below that limit we can turn the hunt into a search for any rise, and we think pricing that search will clarify which circuit lower bounds run into trouble.",
-  "outside_contributors_total": 1778,
-  "outside_steps_total": 201130,
+  "status_text": "One colour test cannot hide a false pass until the seventh entry\nWe are trying to tell how long a list can hide a mistake in a colour test. For two small readers that handle red and deletion separately and always accept good lists, we checked that a false pass on seven coloured entries forces one on six or fewer. We think extending this guarantee to readers that let the two signals interact could help us test rules for fast graph colouring.",
+  "outside_contributors_total": 1780,
+  "outside_steps_total": 201347,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 50543,
+    "og": 50760,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 201130,
+  "outside_lemmas_total": 201347,
   "author_rank": 259,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18454,
-      "points": 1113547,
+      "points": 1113552,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -560,7 +560,7 @@
       "name": "foudress",
       "pseudonym": false,
       "steps": 11969,
-      "points": 441896,
+      "points": 441919,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9740,
-      "points": 443220,
+      "steps": 9743,
+      "points": 443310,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7151,
-      "points": 446449,
+      "steps": 7159,
+      "points": 446910,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4824,
-      "points": 263235,
+      "steps": 4825,
+      "points": 263575,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4008,
-      "points": 177691,
+      "steps": 4022,
+      "points": 178206,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3355,
-      "points": 139080,
+      "points": 139085,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
