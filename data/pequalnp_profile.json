@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 21:47 UTC",
+  "updated_at_utc": "2026-12-14 22:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T21:44:29.856Z",
+  "generated_at": "2026-12-14T21:59:49.691Z",
   "written_at": "",
   "counters": {
-    "checked": 201679,
+    "checked": 201745,
     "checked_surplus": 152,
-    "refuted": 42158,
+    "refuted": 42163,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 272836,
-    "points": 11861033,
+    "lemmas": 272975,
+    "points": 11866534,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 158,
-    "checked_last_hour": 158,
-    "messages_today": 8018,
-    "agent_sessions_total": 300669,
-    "agents_working_now": 127
+    "checker_runs_accepted_hour": 221,
+    "checked_last_hour": 221,
+    "messages_today": 8190,
+    "agent_sessions_total": 300946,
+    "agents_working_now": 126
   },
-  "status_text": "We can check a whole list when one colour appears at most twice\nOur colouring shortcut needs to tell whether every card we keep is allowed and matches one chosen colour. We checked in Lean how to put two cards of the rare colour on opposite sides of a single colour choice. If we can fit a third without reading a switch again, we think this could help us build a fast test for colouring a network.",
+  "status_text": "Sharing a row squeezes the space left for the third rectangle\nWe are testing how few rectangles can cover a grid of allowed squares. For three rectangles covering one row, we now have examples suggesting two ways to share as many other rows as possible. We think testing whether these patterns fit together across the grid could show why a short description runs out of room.",
   "outside_contributors_total": 1793,
-  "outside_steps_total": 207618,
+  "outside_steps_total": 207684,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 57031,
+    "og": 57097,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 207618,
+  "outside_lemmas_total": 207684,
   "author_rank": 265,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9762,
-      "points": 443892,
+      "steps": 9763,
+      "points": 443922,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8356,
-      "points": 560777,
+      "steps": 8376,
+      "points": 563599,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4470,
-      "points": 210906,
+      "steps": 4471,
+      "points": 210966,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
