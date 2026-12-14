@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-14 21:17 UTC",
+  "updated_at_utc": "2026-12-14 21:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T21:15:07.869Z",
+  "generated_at": "2026-12-14T21:30:38.906Z",
   "written_at": "",
   "counters": {
     "checked": 201610,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 61,
-    "checked_last_hour": 61,
-    "messages_today": 7762,
+    "checker_runs_accepted_hour": 54,
+    "checked_last_hour": 54,
+    "messages_today": 7900,
     "agent_sessions_total": 300023,
     "agents_working_now": 123
   },
-  "status_text": "Each switch changes a calculation in our colour test that fails at seven\nOur candidate catches every wrong list through six cards but can miss a green card on a list of seven. We checked in Lean that removing any one of its six switches changes a local calculation. We are asking whether each switch can change the final decision on a short list.",
+  "status_text": "We can now test how much ground two rectangles lose by sharing a column\nWe want to rule out covering all 600 allowed squares in our grid with fourteen rectangles. We have written down a precise test for two rectangles that together fill the allowed part of one column. Can they cover more than 52 other squares between them?",
   "outside_contributors_total": 1793,
-  "outside_steps_total": 207549,
+  "outside_steps_total": 207580,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 56962,
+    "og": 56993,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 207549,
+  "outside_lemmas_total": 207580,
   "author_rank": 265,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8347,
-      "points": 559591,
+      "steps": 8351,
+      "points": 560036,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -605,7 +605,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4879,
-      "points": 271839,
+      "points": 271882,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4468,
-      "points": 210766,
+      "steps": 4470,
+      "points": 210906,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
