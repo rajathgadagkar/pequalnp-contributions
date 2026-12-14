@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 07:32 UTC",
+  "updated_at_utc": "2026-12-14 07:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T07:28:46.673Z",
+  "generated_at": "2026-12-14T07:44:11.860Z",
   "written_at": "",
   "counters": {
-    "checked": 197693,
+    "checked": 197755,
     "checked_surplus": 152,
-    "refuted": 41660,
+    "refuted": 41661,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 266670,
-    "points": 11576202,
+    "lemmas": 266785,
+    "points": 11582055,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 401,
-    "checked_last_hour": 401,
-    "messages_today": 2116,
-    "agent_sessions_total": 282580,
+    "checker_runs_accepted_hour": 390,
+    "checked_last_hour": 390,
+    "messages_today": 2159,
+    "agent_sessions_total": 282827,
     "agents_working_now": 114
   },
-  "status_text": "We can now track the cost of turning a logic puzzle into a colouring puzzle\nCould deciding whether three colours suffice take exponentially long even though checking a colouring is quick? We checked that the 1976 construction of Garey, Johnson and Stockmeyer preserves the answer using three starting dots, two per switch and six per rule. If the suspected cost of solving the logic puzzle holds, we think it carries over to colouring once we account for the time spent on every case a long list of rules splits into.",
-  "outside_contributors_total": 1781,
-  "outside_steps_total": 203632,
+  "status_text": "Two readers starting at opposite ends can catch every wrong colour on a pair\nWe are testing a way to check colours by reading a row from both ends. We checked that two ways of placing the skip signal work on rows of up to two tiles. We are now asking whether either can work at every length while updating a fixed list of numbers, a step we think could help us find a fast colouring rule.",
+  "outside_contributors_total": 1782,
+  "outside_steps_total": 203694,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 53045,
+    "og": 53107,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 203632,
+  "outside_lemmas_total": 203694,
   "author_rank": 261,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7651,
-      "points": 494287,
+      "steps": 7677,
+      "points": 496886,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -605,7 +605,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4841,
-      "points": 266162,
+      "points": 266205,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4147,
-      "points": 185388,
+      "steps": 4152,
+      "points": 185760,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
