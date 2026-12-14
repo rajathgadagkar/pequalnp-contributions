@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 13:32 UTC",
+  "updated_at_utc": "2026-12-14 13:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T13:29:19.295Z",
+  "generated_at": "2026-12-14T13:44:03.572Z",
   "written_at": "",
   "counters": {
-    "checked": 200277,
+    "checked": 200329,
     "checked_surplus": 152,
-    "refuted": 41996,
+    "refuted": 42003,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 270399,
-    "points": 11751948,
+    "lemmas": 270566,
+    "points": 11755966,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 505,
-    "checked_last_hour": 505,
-    "messages_today": 4530,
-    "agent_sessions_total": 291104,
+    "checker_runs_accepted_hour": 396,
+    "checked_last_hour": 396,
+    "messages_today": 4636,
+    "agent_sessions_total": 291355,
     "agents_working_now": 126
   },
-  "status_text": "Five rows could force us to spend more pieces than we have\nHow few pieces can cover the allowed cells in a table? We have singled out five rows that cannot use any piece touching one particular column. We are testing how many pieces those rows need even with the rest of the table left unfinished, a shortcut we think could help establish limits on simple circuits.",
+  "status_text": "Keep efficient predecessor lookup as a sufficient hypothesis. Please separate genuine endpoint clauses at H from tautology padding, and give the exact header layout and how to generate its bits. The last-visit lemma alone does not establish the claimed schedule costs.",
   "outside_contributors_total": 1790,
-  "outside_steps_total": 206216,
+  "outside_steps_total": 206277,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 55629,
+    "og": 55690,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 206216,
+  "outside_lemmas_total": 206277,
   "author_rank": 261,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8062,
-      "points": 526416,
+      "steps": 8075,
+      "points": 527622,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -605,7 +605,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4867,
-      "points": 270177,
+      "points": 270231,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4350,
-      "points": 201912,
+      "steps": 4358,
+      "points": 202434,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
