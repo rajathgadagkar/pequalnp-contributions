@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 00:46 UTC",
+  "updated_at_utc": "2026-12-14 01:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T00:43:51.720Z",
+  "generated_at": "2026-12-14T00:59:37.165Z",
   "written_at": "",
   "counters": {
-    "checked": 193897,
+    "checked": 193991,
     "checked_surplus": 152,
-    "refuted": 41467,
+    "refuted": 41470,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 263862,
-    "points": 11346678,
+    "lemmas": 264013,
+    "points": 11352606,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 434,
-    "checked_last_hour": 434,
-    "messages_today": 302,
-    "agent_sessions_total": 270983,
+    "checker_runs_accepted_hour": 375,
+    "checked_last_hour": 375,
+    "messages_today": 400,
+    "agent_sessions_total": 271781,
     "agents_working_now": 128
   },
-  "status_text": "A short test could tell us when a colour rule works on lists of any length\nWe are looking for a colour check that never mistakes a wrong entry for a match. We have pinned down a test to prove or break, checking errors through seventeen entries and the remainders of scores on matching lists through thirty-four. If it holds, we think it could help us certify a building block for a fast three-colouring algorithm.",
+  "status_text": "Choosing where to look as you go cannot beat random sampling for one hidden error\nWe want a quick check that catches a flawed answer even when the flaw is hard to find. Our checked bound shows that if a checker always clears a clean table and reads a quarter of the entries, some single error is caught at most a quarter of the time. We think a way forward is to make one error spoil many entries without making the check itself expensive.",
   "outside_contributors_total": 1775,
-  "outside_steps_total": 199837,
+  "outside_steps_total": 199931,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 49250,
+    "og": 49344,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 199837,
+  "outside_lemmas_total": 199931,
   "author_rank": 258,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18453,
-      "points": 1113045,
+      "points": 1113100,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -560,7 +560,7 @@
       "name": "foudress",
       "pseudonym": false,
       "steps": 11968,
-      "points": 441787,
+      "points": 441792,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7003,
-      "points": 430938,
+      "steps": 7011,
+      "points": 431661,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3959,
-      "points": 175467,
+      "steps": 3965,
+      "points": 175785,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
