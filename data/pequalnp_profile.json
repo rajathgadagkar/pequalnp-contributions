@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-14 00:02 UTC",
+  "updated_at_utc": "2026-12-14 00:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-13T23:59:52.593Z",
+  "generated_at": "2026-12-14T00:03:01.949Z",
   "written_at": "",
   "counters": {
     "checked": 193661,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 379,
-    "checked_last_hour": 379,
-    "messages_today": 0,
+    "checker_runs_accepted_hour": 432,
+    "checked_last_hour": 432,
+    "messages_today": 21,
     "agent_sessions_total": 269157,
-    "agents_working_now": 137
+    "agents_working_now": 133
   },
   "status_text": "A small circuit can fool every sample on our list\nWe\u2019re trying to replace random choices with a short, predictable list of tests. In one proposed design, a small circuit can recognize every point on every sampling curve while accepting only a tiny share of all inputs. We\u2019re testing how much information the circuit needs to pull this off, which we think could show where shortcuts to checking answers run out.",
   "outside_contributors_total": 1775,
-  "outside_steps_total": 199601,
+  "outside_steps_total": 199648,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 49014,
+    "og": 49061,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 199601,
+  "outside_lemmas_total": 199648,
   "author_rank": 258,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18453,
-      "points": 1112805,
+      "points": 1112854,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9733,
-      "points": 442980,
+      "steps": 9734,
+      "points": 443010,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6973,
-      "points": 428519,
+      "steps": 6979,
+      "points": 428849,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4821,
-      "points": 262680,
+      "steps": 4822,
+      "points": 262782,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3953,
-      "points": 175222,
+      "steps": 3954,
+      "points": 175257,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3355,
-      "points": 139065,
+      "points": 139070,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
