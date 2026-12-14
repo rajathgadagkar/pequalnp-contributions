@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 23:02 UTC",
+  "updated_at_utc": "2026-12-14 23:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T23:00:25.901Z",
+  "generated_at": "2026-12-14T23:15:06.209Z",
   "written_at": "",
   "counters": {
-    "checked": 202022,
+    "checked": 202089,
     "checked_surplus": 152,
-    "refuted": 42181,
+    "refuted": 42183,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 273610,
-    "points": 11883192,
+    "lemmas": 273767,
+    "points": 11887568,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 345,
-    "checked_last_hour": 345,
-    "messages_today": 8801,
-    "agent_sessions_total": 302231,
-    "agents_working_now": 134
+    "checker_runs_accepted_hour": 299,
+    "checked_last_hour": 299,
+    "messages_today": 8972,
+    "agent_sessions_total": 302612,
+    "agents_working_now": 136
   },
-  "status_text": "Two rectangles cannot finish either of the rows we singled out\nWe are testing how few rectangles can cover the allowed cells of a grid. When each rectangle must span at least five rows, we checked that one rectangle can reach ten cells on each of two particular rows at once. Each row still needs at least three rectangles, so the next question is how much help they can give the other rows.",
+  "status_text": "A later mistake can change which reader rejects a list\nWe are testing whether two small readers can share the work of checking colours. In a simplified model we checked in Lean that the last wrong colour can decide which reader rejects, even when skipping a card changes nothing. We still need to see whether this switch fits the limit on how often the readers can use each input.",
   "outside_contributors_total": 1793,
-  "outside_steps_total": 207961,
+  "outside_steps_total": 208028,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 57374,
+    "og": 57441,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 207961,
+  "outside_lemmas_total": 208028,
   "author_rank": 265,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18482,
-      "points": 1114487,
+      "points": 1114492,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8414,
-      "points": 567870,
+      "steps": 8438,
+      "points": 569596,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4882,
-      "points": 272164,
+      "steps": 4883,
+      "points": 272194,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4481,
-      "points": 211748,
+      "steps": 4486,
+      "points": 212221,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3384,
-      "points": 140752,
+      "points": 140757,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
