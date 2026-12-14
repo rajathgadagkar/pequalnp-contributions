@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-14 17:17 UTC",
+  "updated_at_utc": "2026-12-14 17:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T17:14:08.083Z",
+  "generated_at": "2026-12-14T17:29:44.512Z",
   "written_at": "",
   "counters": {
     "checked": 201219,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 115,
-    "checked_last_hour": 115,
-    "messages_today": 6006,
+    "checker_runs_accepted_hour": 89,
+    "checked_last_hour": 89,
+    "messages_today": 6118,
     "agent_sessions_total": 295476,
-    "agents_working_now": 131
+    "agents_working_now": 125
   },
-  "status_text": "A wider final comparison already fails for this forward design\nOur earlier note treated this case as open. We had already checked in Lean that when both readers move forward, one reads each colour before deletion and the other after it, no comparison matrix works at all lengths with three numbers per reader. We are now asking whether adding a matching card lets us drop one product from the final comparison at every width.",
+  "status_text": "We are testing whether a single calculation can force a full table of readings\nOne route to checking a computation needs a particular value from a coded table. A proposed argument says that with fewer readings than original entries, two tables can give the same replies yet require different answers. If it holds, we think the way forward is to work directly with the code we are given.",
   "outside_contributors_total": 1792,
   "outside_steps_total": 207158,
   "outside_front_breakdown": {
