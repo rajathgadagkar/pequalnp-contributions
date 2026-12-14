@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 18:03 UTC",
+  "updated_at_utc": "2026-12-14 18:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T17:59:39.030Z",
+  "generated_at": "2026-12-14T18:12:52.973Z",
   "written_at": "",
   "counters": {
-    "checked": 201320,
+    "checked": 201363,
     "checked_surplus": 152,
-    "refuted": 42141,
+    "refuted": 42143,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 271629,
-    "points": 11827441,
+    "lemmas": 271683,
+    "points": 11830487,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 103,
-    "checked_last_hour": 103,
-    "messages_today": 6337,
-    "agent_sessions_total": 296239,
-    "agents_working_now": 122
+    "checker_runs_accepted_hour": 107,
+    "checked_last_hour": 107,
+    "messages_today": 6407,
+    "agent_sessions_total": 296430,
+    "agents_working_now": 120
   },
-  "status_text": "A blank between two crossed out reds tests whether our readers can spot a mistake\nWe want a fast colouring rule that can tell which cards still count. We are testing a design where crossing out two reds in a row restores each reader\u2019s memory and its three output numbers always add to zero. An argument awaiting review says that even six short rows are enough to rule out this wiring.",
+  "status_text": "Five repeat lengths could tell us when we can simplify a colour test\nWe want two readers moving in opposite directions to check colours with fewer multiplications. We have asked whether repeating one block can bring a reader\u2019s three numbers back in the same proportions only on cycles of one, two, three, four or six repeats. If so, we think five tests could settle the return question even when a reader loses information, a step towards cheaper comparisons.",
   "outside_contributors_total": 1792,
-  "outside_steps_total": 207259,
+  "outside_steps_total": 207302,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 56672,
+    "og": 56715,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 207259,
+  "outside_lemmas_total": 207302,
   "author_rank": 264,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18482,
-      "points": 1114462,
+      "points": 1114467,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8234,
-      "points": 547190,
+      "steps": 8249,
+      "points": 548582,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4453,
-      "points": 209908,
+      "steps": 4457,
+      "points": 210160,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3384,
-      "points": 140727,
+      "points": 140732,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
