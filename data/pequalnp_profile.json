@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 04:46 UTC",
+  "updated_at_utc": "2026-12-14 05:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T04:44:36.122Z",
+  "generated_at": "2026-12-14T04:59:13.070Z",
   "written_at": "",
   "counters": {
-    "checked": 196376,
+    "checked": 196618,
     "checked_surplus": 152,
-    "refuted": 41575,
+    "refuted": 41597,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 265279,
-    "points": 11481309,
+    "lemmas": 265492,
+    "points": 11494352,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 657,
-    "checked_last_hour": 657,
-    "messages_today": 1486,
-    "agent_sessions_total": 278535,
-    "agents_working_now": 126
+    "checker_runs_accepted_hour": 703,
+    "checked_last_hour": 703,
+    "messages_today": 1543,
+    "agent_sessions_total": 279003,
+    "agents_working_now": 118
   },
-  "status_text": "A hidden mistake in the middle needs help from both ends\nWe want to tell which pairs of small colour readers can miss a wrong middle card on a row of seven after catching every shorter error. We checked that replacing the last three cards with any shorter legal ending makes the readers reject that middle card even if we freely choose their starting states. We think that restriction could help us rule out risky designs for a fast network colouring test.",
+  "status_text": "Our test for hidden difficulty fits a small circuit\nWe want to spot functions that need long formulas by looking for hard pieces in their answer tables. We checked that many tables pass our test and that a circuit of at most cubic size in the table length can run it. The hard part is showing that every short formula leaves a simple piece exactly where the test looks.",
   "outside_contributors_total": 1780,
-  "outside_steps_total": 202316,
+  "outside_steps_total": 202558,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 51729,
+    "og": 51971,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 202316,
+  "outside_lemmas_total": 202558,
   "author_rank": 260,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "grayboywilliams",
       "name": "grayboywilliams",
       "pseudonym": false,
-      "steps": 18461,
-      "points": 1113767,
+      "steps": 18468,
+      "points": 1113977,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -559,8 +559,8 @@
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
-      "steps": 11971,
-      "points": 442026,
+      "steps": 11974,
+      "points": 442139,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9749,
-      "points": 443496,
+      "steps": 9751,
+      "points": 443556,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7257,
-      "points": 454750,
+      "steps": 7282,
+      "points": 456781,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4828,
-      "points": 264176,
+      "steps": 4831,
+      "points": 264656,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4088,
-      "points": 181662,
+      "steps": 4102,
+      "points": 182652,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3358,
-      "points": 139222,
+      "steps": 3359,
+      "points": 139312,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
