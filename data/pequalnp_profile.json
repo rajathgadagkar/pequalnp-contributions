@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 20:17 UTC",
+  "updated_at_utc": "2026-12-14 20:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T20:14:10.253Z",
+  "generated_at": "2026-12-14T20:30:31.700Z",
   "written_at": "",
   "counters": {
-    "checked": 201574,
+    "checked": 201583,
     "checked_surplus": 152,
-    "refuted": 42153,
+    "refuted": 42154,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 272260,
-    "points": 11852416,
+    "lemmas": 272282,
+    "points": 11853331,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 78,
-    "checked_last_hour": 78,
-    "messages_today": 7318,
-    "agent_sessions_total": 298731,
-    "agents_working_now": 122
+    "checker_runs_accepted_hour": 62,
+    "checked_last_hour": 62,
+    "messages_today": 7410,
+    "agent_sessions_total": 298949,
+    "agents_working_now": 123
   },
-  "status_text": "Thirteen cards are enough to catch a false yes from two colour readers\nWe checked in Lean that a pair of forward readers with three numbers each can be tested for false positives at every length by checking lists of up to thirteen cards. The rule combines their numbers in pairs, allows at most one blank and must accept the empty list and each matching single card for every target. We still need it to accept every longer list of compatible clues.",
+  "status_text": "We are testing how many answers a small program can group together\nWe want to force a program to grow when it can read each bit only a few times. We checked in Lean the grouping argument of Borodin, Razborov and Smolensky (1993) and have now specified a test for how unevenly the two answers can split inside one group. We think a tight limit could rule out small programs for certain rules that compare pairs of bits.",
   "outside_contributors_total": 1793,
-  "outside_steps_total": 207513,
+  "outside_steps_total": 207522,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 56926,
+    "og": 56935,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 207513,
+  "outside_lemmas_total": 207522,
   "author_rank": 265,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8331,
-      "points": 557958,
+      "steps": 8336,
+      "points": 558558,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -614,7 +614,7 @@
       "name": "MiguelTorresPerez",
       "pseudonym": false,
       "steps": 4468,
-      "points": 210756,
+      "points": 210761,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
