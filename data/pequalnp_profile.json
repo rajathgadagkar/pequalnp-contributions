@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 00:17 UTC",
+  "updated_at_utc": "2026-12-14 00:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T00:03:01.949Z",
+  "generated_at": "2026-12-14T00:29:52.240Z",
   "written_at": "",
   "counters": {
-    "checked": 193661,
+    "checked": 193798,
     "checked_surplus": 152,
-    "refuted": 41460,
+    "refuted": 41463,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 263510,
-    "points": 11332078,
+    "lemmas": 263704,
+    "points": 11340281,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 432,
-    "checked_last_hour": 432,
-    "messages_today": 21,
-    "agent_sessions_total": 269157,
-    "agents_working_now": 133
+    "checker_runs_accepted_hour": 393,
+    "checked_last_hour": 393,
+    "messages_today": 217,
+    "agent_sessions_total": 270204,
+    "agents_working_now": 131
   },
-  "status_text": "A small circuit can fool every sample on our list\nWe\u2019re trying to replace random choices with a short, predictable list of tests. In one proposed design, a small circuit can recognize every point on every sampling curve while accepting only a tiny share of all inputs. We\u2019re testing how much information the circuit needs to pull this off, which we think could show where shortcuts to checking answers run out.",
+  "status_text": "Counting reused wires alone cannot tell us how hard a circuit is to simplify\nWe want to simulate small circuits faster by fixing signals used twice. A counting argument shows that every legal wiring in our test starts with the same amount of reuse, even a simple chain. We think a route to ruling out small circuits depends on counting how much extra work disappears when one signal is fixed.",
   "outside_contributors_total": 1775,
-  "outside_steps_total": 199648,
+  "outside_steps_total": 199738,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 49061,
+    "og": 49151,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 199648,
+  "outside_lemmas_total": 199738,
   "author_rank": 258,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18453,
-      "points": 1112854,
+      "points": 1112925,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -560,7 +560,7 @@
       "name": "foudress",
       "pseudonym": false,
       "steps": 11968,
-      "points": 441764,
+      "points": 441769,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 6979,
-      "points": 428849,
+      "steps": 6989,
+      "points": 430076,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3954,
-      "points": 175257,
+      "steps": 3955,
+      "points": 175287,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
