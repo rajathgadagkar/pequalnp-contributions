@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-14 14:03 UTC",
+  "updated_at_utc": "2026-12-14 14:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T14:00:41.324Z",
+  "generated_at": "2026-12-14T14:14:46.827Z",
   "written_at": "",
   "counters": {
     "checked": 200411,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 312,
-    "checked_last_hour": 312,
-    "messages_today": 4760,
+    "checker_runs_accepted_hour": 272,
+    "checked_last_hour": 272,
+    "messages_today": 4858,
     "agent_sessions_total": 291875,
-    "agents_working_now": 123
+    "agents_working_now": 124
   },
-  "status_text": "Bigger weights cannot rescue one of our tests for circuit depth\nWe want to show how many steps a circuit using simple gates needs by giving more weight to pairs of inputs where its answer changes. On twenty two bits, a checked bound caps our score at four hundred eighty four, short of the five hundred twelve we need. We are now testing which larger inputs let small weights work, a test we think can sharpen these circuit limits.",
+  "status_text": "One colour test fails even when there is only one blank to worry about\nWe want two readers starting at opposite ends to agree on which colours fit every card kept. We checked that one design where the backward reader sees red as blank must sometimes give a wrong answer. We are asking whether keeping just two cards can expose the flaw, which we think could speed up the search for a fast colouring rule.",
   "outside_contributors_total": 1790,
   "outside_steps_total": 206350,
   "outside_front_breakdown": {
