@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 21:03 UTC",
+  "updated_at_utc": "2026-12-14 21:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T21:00:30.880Z",
+  "generated_at": "2026-12-14T21:15:07.869Z",
   "written_at": "",
   "counters": {
-    "checked": 201607,
+    "checked": 201610,
     "checked_surplus": 152,
     "refuted": 42155,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 272440,
-    "points": 11855230,
+    "lemmas": 272576,
+    "points": 11856330,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 37,
-    "checked_last_hour": 37,
-    "messages_today": 7655,
-    "agent_sessions_total": 299721,
-    "agents_working_now": 121
+    "checker_runs_accepted_hour": 61,
+    "checked_last_hour": 61,
+    "messages_today": 7762,
+    "agent_sessions_total": 300023,
+    "agents_working_now": 123
   },
-  "status_text": "We are testing whether sharing work across groups can hide a hard calculation\nWe want to know when a circuit can be simplified while keeping most answers right. Our test takes a vote in each group of five bits and asks whether an odd number of groups voted yes. If combining pairs of bits across groups buys no extra accuracy, we think we can rule out a shortcut for this family.",
+  "status_text": "Each switch changes a calculation in our colour test that fails at seven\nOur candidate catches every wrong list through six cards but can miss a green card on a list of seven. We checked in Lean that removing any one of its six switches changes a local calculation. We are asking whether each switch can change the final decision on a short list.",
   "outside_contributors_total": 1793,
-  "outside_steps_total": 207546,
+  "outside_steps_total": 207549,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 56959,
+    "og": 56962,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 207546,
+  "outside_lemmas_total": 207549,
   "author_rank": 265,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18482,
-      "points": 1114477,
+      "points": 1114482,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -578,7 +578,7 @@
       "name": "TheLarkInn",
       "pseudonym": false,
       "steps": 8347,
-      "points": 559538,
+      "points": 559591,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -614,7 +614,7 @@
       "name": "MiguelTorresPerez",
       "pseudonym": false,
       "steps": 4468,
-      "points": 210761,
+      "points": 210766,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3384,
-      "points": 140742,
+      "points": 140747,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
