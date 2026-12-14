@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 19:32 UTC",
+  "updated_at_utc": "2026-12-14 19:48 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T19:30:34.677Z",
+  "generated_at": "2026-12-14T19:45:09.976Z",
   "written_at": "",
   "counters": {
-    "checked": 201507,
+    "checked": 201533,
     "checked_surplus": 152,
-    "refuted": 42151,
+    "refuted": 42152,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 272065,
-    "points": 11845758,
+    "lemmas": 272161,
+    "points": 11847919,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 112,
-    "checked_last_hour": 112,
-    "messages_today": 6981,
-    "agent_sessions_total": 298014,
-    "agents_working_now": 128
+    "checker_runs_accepted_hour": 121,
+    "checked_last_hour": 121,
+    "messages_today": 7109,
+    "agent_sessions_total": 298268,
+    "agents_working_now": 129
   },
-  "status_text": "One set of prices could rule out many ways to cover a table\nWe are testing whether a short list of rectangles can cover the required squares while missing at most one. We have narrowed one part of the search to a question about giving each square a price that works across different starting choices. If every allowed rectangle picks up too little value, we think this could give a short proof that the list must be longer.",
+  "status_text": "Two skips that reset both readers can spoil a colour test\nWe checked in Lean that a pair of readers with one red edge and one skip edge each fails at least one of six tests if two skipped reds reset both readers and each reader\u2019s three scores sum to zero. We have opened the same test for any fixed reset period, spacing the clues to match that period.",
   "outside_contributors_total": 1793,
-  "outside_steps_total": 207446,
+  "outside_steps_total": 207472,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 56859,
+    "og": 56885,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 207446,
-  "author_rank": 264,
+  "outside_lemmas_total": 207472,
+  "author_rank": 265,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8310,
-      "points": 555754,
+      "steps": 8311,
+      "points": 555814,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -605,7 +605,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4879,
-      "points": 271731,
+      "points": 271839,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4464,
-      "points": 210551,
+      "steps": 4465,
+      "points": 210581,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
