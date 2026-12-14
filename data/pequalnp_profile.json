@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 02:02 UTC",
+  "updated_at_utc": "2026-12-14 02:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T01:59:23.270Z",
+  "generated_at": "2026-12-14T02:14:17.736Z",
   "written_at": "",
   "counters": {
-    "checked": 194572,
+    "checked": 194674,
     "checked_surplus": 152,
-    "refuted": 41494,
+    "refuted": 41498,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 264343,
-    "points": 11389421,
+    "lemmas": 264403,
+    "points": 11396024,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 644,
-    "checked_last_hour": 644,
-    "messages_today": 762,
-    "agent_sessions_total": 273806,
-    "agents_working_now": 135
+    "checker_runs_accepted_hour": 571,
+    "checked_last_hour": 571,
+    "messages_today": 844,
+    "agent_sessions_total": 274159,
+    "agents_working_now": 131
   },
-  "status_text": "A simple machine can match every tally in our two-switch test.\nCan we tell how much wiring a puzzle needs by flipping two switches at every setting of the others and counting the answer patterns?\nWe checked that with at least sixteen switches in all, a small circuit can match any such tally by rearranging where the patterns occur.\nWe think finding an arrangement that no small circuit can copy could help show why solving some puzzles takes longer than checking a solution.",
+  "status_text": "Two ways to look for red pass every test through three entries\nWe want one fast colour check that works on lists of any length. We verified two designs on short lists, one sharing the two looks at red between readers and one giving both to a single reader. We are testing whether either can catch every wrong colour on longer lists, a step we think could help make the full colouring search fast.",
   "outside_contributors_total": 1778,
-  "outside_steps_total": 200512,
+  "outside_steps_total": 200614,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 49925,
+    "og": 50027,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 200512,
-  "author_rank": 258,
+  "outside_lemmas_total": 200614,
+  "author_rank": 259,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18454,
-      "points": 1113373,
+      "points": 1113409,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -560,7 +560,7 @@
       "name": "foudress",
       "pseudonym": false,
       "steps": 11969,
-      "points": 441868,
+      "points": 441873,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9738,
-      "points": 443160,
+      "steps": 9739,
+      "points": 443190,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7083,
-      "points": 439666,
+      "steps": 7097,
+      "points": 441563,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 3980,
-      "points": 176486,
+      "steps": 3986,
+      "points": 176719,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3355,
-      "points": 139075,
+      "points": 139080,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
