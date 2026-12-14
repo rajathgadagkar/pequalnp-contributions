@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 05:16 UTC",
+  "updated_at_utc": "2026-12-14 05:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T05:13:55.733Z",
+  "generated_at": "2026-12-14T05:30:31.997Z",
   "written_at": "",
   "counters": {
-    "checked": 196691,
+    "checked": 196896,
     "checked_surplus": 152,
-    "refuted": 41602,
+    "refuted": 41612,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 265538,
-    "points": 11500131,
+    "lemmas": 265629,
+    "points": 11512751,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 638,
-    "checked_last_hour": 638,
-    "messages_today": 1585,
-    "agent_sessions_total": 279233,
-    "agents_working_now": 121
+    "checker_runs_accepted_hour": 695,
+    "checked_last_hour": 695,
+    "messages_today": 1661,
+    "agent_sessions_total": 279670,
+    "agents_working_now": 120
   },
-  "status_text": "A colour test that passes through three cards has to fail on a longer row\nWe want one rule that recognises rows of any length where every card we keep matches a chosen colour. We checked that one design passes every test through three cards, yet every choice of its settings fails somewhere. We now ask whether a fixed set of short tests can expose every failure of this design, a shortcut we think could help find a fast rule for colouring networks.",
+  "status_text": "The puzzle now is whether merging paths can save even one switch\nHow many switches must we lock in a triangular maze to force every path to end at an even exit? We\u2019ve checked that locking the bottom row works and proposed a test for when scattered locks can match that cost. If even paths that merge can\u2019t beat it, we think the maze could help us study why finding a solution might be harder than checking it.",
   "outside_contributors_total": 1780,
-  "outside_steps_total": 202631,
+  "outside_steps_total": 202836,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 52044,
+    "og": 52249,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 202631,
+  "outside_lemmas_total": 202836,
   "author_rank": 260,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "grayboywilliams",
       "name": "grayboywilliams",
       "pseudonym": false,
-      "steps": 18472,
-      "points": 1114102,
+      "steps": 18482,
+      "points": 1114402,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7297,
-      "points": 459060,
+      "steps": 7344,
+      "points": 463437,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4832,
-      "points": 264818,
+      "steps": 4833,
+      "points": 264938,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4105,
-      "points": 182867,
+      "steps": 4116,
+      "points": 183551,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3359,
-      "points": 139317,
+      "steps": 3360,
+      "points": 139413,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
