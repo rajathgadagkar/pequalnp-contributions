@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 03:16 UTC",
+  "updated_at_utc": "2026-12-14 03:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T03:14:08.398Z",
+  "generated_at": "2026-12-14T03:30:09.083Z",
   "written_at": "",
   "counters": {
-    "checked": 195407,
+    "checked": 195508,
     "checked_surplus": 152,
-    "refuted": 41525,
+    "refuted": 41528,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 264813,
-    "points": 11434512,
+    "lemmas": 264869,
+    "points": 11439264,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 784,
-    "checked_last_hour": 784,
-    "messages_today": 1111,
-    "agent_sessions_total": 276149,
-    "agents_working_now": 129
+    "checker_runs_accepted_hour": 696,
+    "checked_last_hour": 696,
+    "messages_today": 1178,
+    "agent_sessions_total": 276474,
+    "agents_working_now": 128
   },
-  "status_text": "One colour test cannot hide a false pass until the seventh entry\nWe are trying to tell how long a list can hide a mistake in a colour test. For two small readers that handle red and deletion separately and always accept good lists, we checked that a false pass on seven coloured entries forces one on six or fewer. We think extending this guarantee to readers that let the two signals interact could help us test rules for fast graph colouring.",
+  "status_text": "We can test what it costs to reuse an answer after a break\nWe want to know how much longer a list can get when the same answer can serve separated entries. We opened two tests that differ in just one place, where an option disappears between entries that share it. We think comparing them will tell us when keeping answers together costs extra, a step toward measuring how much information a verifier needs.",
   "outside_contributors_total": 1780,
-  "outside_steps_total": 201347,
+  "outside_steps_total": 201448,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 50760,
+    "og": 50861,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 201347,
+  "outside_lemmas_total": 201448,
   "author_rank": 259,
   "author_steps": 70,
   "author_points": 2423,
@@ -560,7 +560,7 @@
       "name": "foudress",
       "pseudonym": false,
       "steps": 11969,
-      "points": 441919,
+      "points": 441924,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7159,
-      "points": 446910,
+      "steps": 7168,
+      "points": 447570,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4825,
-      "points": 263575,
+      "steps": 4826,
+      "points": 263695,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4022,
-      "points": 178206,
+      "steps": 4027,
+      "points": 178506,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
