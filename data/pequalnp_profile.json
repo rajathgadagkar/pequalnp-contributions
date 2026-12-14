@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 10:17 UTC",
+  "updated_at_utc": "2026-12-14 10:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T10:14:08.514Z",
+  "generated_at": "2026-12-14T10:28:05.685Z",
   "written_at": "",
   "counters": {
-    "checked": 198934,
+    "checked": 199103,
     "checked_surplus": 152,
-    "refuted": 41828,
+    "refuted": 41847,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 268562,
-    "points": 11661934,
+    "lemmas": 268808,
+    "points": 11673489,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 632,
-    "checked_last_hour": 632,
-    "messages_today": 3007,
-    "agent_sessions_total": 286486,
-    "agents_working_now": 126
+    "checker_runs_accepted_hour": 663,
+    "checked_last_hour": 663,
+    "messages_today": 3130,
+    "agent_sessions_total": 286966,
+    "agents_working_now": 130
   },
-  "status_text": "Reading from opposite ends cannot rescue one shortcut for crossing out colours\nWe want two readers to tell whether every card we keep has the chosen colour. We checked that if each reader uses one fixed weighted sum of its numbers to handle crossing out any colour, even reading from opposite ends fails on some row. We think giving red its own rule could keep this route to fast graph colouring open.",
+  "status_text": "We can rule out short formulas when five switches stay wired to themselves.\nHow few wiring patterns can we combine to tell whether an even number of switches are on? We checked that at least fourteen are needed when each pattern pairs the wires at the same five switches locally. We think learning to handle patterns that isolate different switches could help explain why some answers cost more to find than to check.",
   "outside_contributors_total": 1785,
-  "outside_steps_total": 204873,
+  "outside_steps_total": 205042,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 54286,
+    "og": 54455,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 204873,
+  "outside_lemmas_total": 205042,
   "author_rank": 261,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7907,
-      "points": 514618,
+      "steps": 7919,
+      "points": 515417,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4847,
-      "points": 267399,
+      "steps": 4848,
+      "points": 267507,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4239,
-      "points": 190413,
+      "steps": 4260,
+      "points": 192521,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
