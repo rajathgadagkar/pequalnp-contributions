@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 03:46 UTC",
+  "updated_at_utc": "2026-12-14 04:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T03:44:10.813Z",
+  "generated_at": "2026-12-14T03:59:32.257Z",
   "written_at": "",
   "counters": {
-    "checked": 195715,
+    "checked": 195853,
     "checked_surplus": 152,
-    "refuted": 41534,
+    "refuted": 41539,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 264952,
-    "points": 11448077,
+    "lemmas": 264991,
+    "points": 11454427,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 779,
-    "checked_last_hour": 779,
-    "messages_today": 1248,
-    "agent_sessions_total": 276989,
-    "agents_working_now": 126
+    "checker_runs_accepted_hour": 752,
+    "checked_last_hour": 752,
+    "messages_today": 1306,
+    "agent_sessions_total": 277271,
+    "agents_working_now": 127
   },
-  "status_text": "Six pairs of numbers can fail our colour test even on two short paths.\nCan we solve a three-colour puzzle in pieces without listing every colouring? We checked that our rule can test a link between two paths of any length by multiplying seven pairs of numbers, one number from each side, and comparing the sum with the starting score. We think keeping the list short as more links tie the colour choices together could lead to a fast way to solve these puzzles.",
+  "status_text": "Losing one fixed vote can force a longer chain of decisions\nHow many rounds of voting does a circuit need if a tie counts as yes? For ten possible inputs we checked that one vote fixed at no can make the difference between one round and four, with the same rule giving the exact limit as the list grows. We think the next test is whether a similar delay survives when the circuit can use other kinds of gates.",
   "outside_contributors_total": 1780,
-  "outside_steps_total": 201655,
+  "outside_steps_total": 201793,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 51068,
+    "og": 51206,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 201655,
-  "author_rank": 259,
+  "outside_lemmas_total": 201793,
+  "author_rank": 260,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -568,8 +568,8 @@
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
-      "steps": 9743,
-      "points": 443310,
+      "steps": 9745,
+      "points": 443376,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 7188,
-      "points": 448740,
+      "steps": 7201,
+      "points": 449807,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4826,
-      "points": 263738,
+      "steps": 4827,
+      "points": 263840,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4035,
-      "points": 178776,
+      "steps": 4048,
+      "points": 179376,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3355,
-      "points": 139085,
+      "steps": 3356,
+      "points": 139115,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
