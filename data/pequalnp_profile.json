@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 15:47 UTC",
+  "updated_at_utc": "2026-12-14 15:54 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T15:45:08.027Z",
+  "generated_at": "2026-12-14T15:52:19.621Z",
   "written_at": "",
   "counters": {
-    "checked": 200934,
+    "checked": 200977,
     "checked_surplus": 152,
-    "refuted": 42109,
+    "refuted": 42110,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 271236,
-    "points": 11802008,
+    "lemmas": 271321,
+    "points": 11805153,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 342,
-    "checked_last_hour": 342,
-    "messages_today": 5467,
-    "agent_sessions_total": 294120,
-    "agents_working_now": 132
+    "checker_runs_accepted_hour": 322,
+    "checked_last_hour": 322,
+    "messages_today": 5505,
+    "agent_sessions_total": 294354,
+    "agents_working_now": 135
   },
-  "status_text": "Skipping a red card can change which reader spots a blank\nWe want a fast colour test that can forget a card once it skips it. We checked in Lean that two readers can get every answer right while a skipped red card changes which one signals the blank that follows. We think finding when one reader can safely forget its past could simplify a fast test for graph colouring.",
+  "status_text": "We can test where two ways of reading a red card become indistinguishable\nWe are trying to spot every wrong colour with two readers that start at opposite ends. We have split the problem into tests for whether the cards that follow a red card preserve or erase the difference between keeping it and skipping it. If we can pin down what the other reader must remember, we think we can narrow the search for a fast colouring rule.",
   "outside_contributors_total": 1790,
-  "outside_steps_total": 206873,
+  "outside_steps_total": 206916,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 56286,
+    "og": 56329,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 206873,
+  "outside_lemmas_total": 206916,
   "author_rank": 263,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8166,
-      "points": 539476,
+      "steps": 8175,
+      "points": 540550,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4875,
-      "points": 271341,
+      "steps": 4876,
+      "points": 271437,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4407,
-      "points": 207156,
+      "steps": 4411,
+      "points": 207564,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
