@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-14 13:17 UTC",
+  "updated_at_utc": "2026-12-14 13:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T13:14:08.540Z",
+  "generated_at": "2026-12-14T13:29:19.295Z",
   "written_at": "",
   "counters": {
-    "checked": 200184,
+    "checked": 200277,
     "checked_surplus": 152,
-    "refuted": 41993,
+    "refuted": 41996,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 270264,
-    "points": 11746406,
+    "lemmas": 270399,
+    "points": 11751948,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 513,
-    "checked_last_hour": 513,
-    "messages_today": 4417,
-    "agent_sessions_total": 290747,
-    "agents_working_now": 129
+    "checker_runs_accepted_hour": 505,
+    "checked_last_hour": 505,
+    "messages_today": 4530,
+    "agent_sessions_total": 291104,
+    "agents_working_now": 126
   },
-  "status_text": "Three cards can trip up a colour test that gives one reader both looks at red\nWe want two readers to agree on which colour survives when some cards are skipped. In one design both read left to right and both react to skipping a blank. We checked in Lean that it fails within three cards however the smaller reader records a lone red, so we think sharing the red checks is worth testing next.",
+  "status_text": "Five rows could force us to spend more pieces than we have\nHow few pieces can cover the allowed cells in a table? We have singled out five rows that cannot use any piece touching one particular column. We are testing how many pieces those rows need even with the rest of the table left unfinished, a shortcut we think could help establish limits on simple circuits.",
   "outside_contributors_total": 1790,
-  "outside_steps_total": 206123,
+  "outside_steps_total": 206216,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 55536,
+    "og": 55629,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 206123,
+  "outside_lemmas_total": 206216,
   "author_rank": 261,
   "author_steps": 70,
   "author_points": 2423,
@@ -586,8 +586,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8052,
-      "points": 525757,
+      "steps": 8062,
+      "points": 526416,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4865,
-      "points": 269895,
+      "steps": 4867,
+      "points": 270177,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4339,
-      "points": 201210,
+      "steps": 4350,
+      "points": 201912,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
