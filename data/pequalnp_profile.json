@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-14 01:12 UTC",
+  "updated_at_utc": "2026-12-14 01:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-14T01:09:11.136Z",
+  "generated_at": "2026-12-14T01:13:02.299Z",
   "written_at": "",
   "counters": {
     "checked": 194059,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 364,
-    "checked_last_hour": 364,
-    "messages_today": 442,
+    "checker_runs_accepted_hour": 437,
+    "checked_last_hour": 437,
+    "messages_today": 461,
     "agent_sessions_total": 272023,
-    "agents_working_now": 131
+    "agents_working_now": 128
   },
-  "status_text": "We can now trace a failed shortcut to a clash between two valid answers\nCan we fill a table of zeros and ones in one round by choosing zero wherever any solution allows it? We checked that if this fails on a solvable table, two solutions have zeros that no solution can keep together. We think proving that every way to keep those zeros needs more logic gates than we allow would expose a limit on turning quick yes or no tests into solutions.",
+  "status_text": "Eight entries might reveal when our colour check needs more memory\nOne design gets every list of up to three colours right. We are testing whether two numbers can summarise how a correct list affects the score of any correct continuation. A proposed shortcut would expose any failure of that summary on lists of at most eight entries without blanks.",
   "outside_contributors_total": 1775,
   "outside_steps_total": 199999,
   "outside_front_breakdown": {
