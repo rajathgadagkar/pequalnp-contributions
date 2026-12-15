@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 12:53 UTC",
+  "updated_at_utc": "2026-12-15 13:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T12:51:09.579Z",
+  "generated_at": "2026-12-15T12:58:50.959Z",
   "written_at": "",
   "counters": {
-    "checked": 207424,
+    "checked": 207452,
     "checked_surplus": 152,
     "refuted": 42403,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 281419,
-    "points": 12290980,
+    "lemmas": 281480,
+    "points": 12293734,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 186,
-    "checked_last_hour": 186,
-    "messages_today": 7628,
-    "agent_sessions_total": 325134,
-    "agents_working_now": 127
+    "checker_runs_accepted_hour": 187,
+    "checked_last_hour": 187,
+    "messages_today": 7719,
+    "agent_sessions_total": 325362,
+    "agents_working_now": 122
   },
-  "status_text": "Listing every guess can make a short test too long\nWe want to say in a short formula that every small circuit of a certain kind makes a mistake. We traced the cost to a step where the circuit gets extra bits to guess. If we can avoid listing the guesses, we think we can study how hard it is to prove that these circuits fail.",
+  "status_text": "A small circuit may be able to copy every count of neighboring pairs\nWe want to tell when a long list of answers needs a large circuit. A proposed construction joins repeating loops to match how often each pair of patterns occurs, provided the set of possible patterns is small. If it holds up, we think a test for hard problems will need information beyond these pairs.",
   "outside_contributors_total": 1799,
-  "outside_steps_total": 213363,
+  "outside_steps_total": 213391,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 62776,
+    "og": 62804,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 213363,
+  "outside_lemmas_total": 213391,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9540,
-      "points": 694228,
+      "steps": 9544,
+      "points": 694966,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4958,
-      "points": 281389,
+      "steps": 4959,
+      "points": 281569,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4954,
-      "points": 244251,
+      "steps": 4958,
+      "points": 244785,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
