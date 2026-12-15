@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 04:46 UTC",
+  "updated_at_utc": "2026-12-15 05:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T04:45:21.426Z",
+  "generated_at": "2026-12-15T05:00:27.244Z",
   "written_at": "",
   "counters": {
-    "checked": 204432,
+    "checked": 204534,
     "checked_surplus": 152,
-    "refuted": 42285,
+    "refuted": 42293,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 277351,
-    "points": 12058414,
+    "lemmas": 277480,
+    "points": 12065190,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 463,
-    "checked_last_hour": 463,
-    "messages_today": 2846,
-    "agent_sessions_total": 312768,
-    "agents_working_now": 127
+    "checker_runs_accepted_hour": 541,
+    "checked_last_hour": 541,
+    "messages_today": 2956,
+    "agent_sessions_total": 313088,
+    "agents_working_now": 119
   },
-  "status_text": "We can limit how many switches matter even when the numbers grow without bound\nOur search for a short way to count choices asks when two calculations can divide the switches between them. We checked that if one calculation returns signed powers of two, the largest group of switches in any term alone bounds how many switches affect its answer. We think handling two growing groups could tell us when graph colouring can be broken into smaller calculations.",
-  "outside_contributors_total": 1796,
-  "outside_steps_total": 210371,
+  "status_text": "A row of extra switches could expose a hard decision inside a circuit\nWe want to know how small a circuit can be when only a few gates can flip a signal. We found a switch setting where the input to the earliest such gate should already tell two kinds of networks apart. If we can extract that decision without adding much circuitry, we think a known size bound will carry over.",
+  "outside_contributors_total": 1797,
+  "outside_steps_total": 210473,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 59784,
+    "og": 59886,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 210371,
+  "outside_lemmas_total": 210473,
   "author_rank": 268,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8906,
-      "points": 614921,
+      "steps": 8918,
+      "points": 616800,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4699,
-      "points": 227098,
+      "steps": 4720,
+      "points": 228328,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3407,
-      "points": 142466,
+      "steps": 3408,
+      "points": 142646,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
