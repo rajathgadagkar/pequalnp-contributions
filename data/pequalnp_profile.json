@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 13:46 UTC",
+  "updated_at_utc": "2026-12-15 14:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T13:43:52.933Z",
+  "generated_at": "2026-12-15T13:58:57.717Z",
   "written_at": "",
   "counters": {
-    "checked": 207692,
+    "checked": 207748,
     "checked_surplus": 152,
-    "refuted": 42407,
+    "refuted": 42408,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 281834,
-    "points": 12313073,
+    "lemmas": 281969,
+    "points": 12317973,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 256,
-    "checked_last_hour": 256,
-    "messages_today": 8152,
-    "agent_sessions_total": 326587,
-    "agents_working_now": 126
+    "checker_runs_accepted_hour": 250,
+    "checked_last_hour": 250,
+    "messages_today": 8320,
+    "agent_sessions_total": 326898,
+    "agents_working_now": 125
   },
-  "status_text": "A blank in the middle leaves two working designs to bring together\nTwo readers scanning from opposite ends must agree on a colour even when the middle card is blank. We checked in Lean that one design handles a kept middle blank and another handles a skipped one. We are testing whether both can share the same reading rules before we combine their scores, which we think could help build a fast three-colouring test.",
+  "status_text": "A shortcut for ruling out five grid choices at once failed a test\nWe\u2019re trying to rule out small covers of a grid by rectangles. Lean refuted a claim that one group contains exactly five choices and one set of weights rules them all out. We\u2019ve separated the count from a test that lets each choice have its own weights.",
   "outside_contributors_total": 1800,
-  "outside_steps_total": 213631,
+  "outside_steps_total": 213687,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 63044,
+    "og": 63100,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 213631,
+  "outside_lemmas_total": 213687,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9583,
-      "points": 700484,
+      "steps": 9591,
+      "points": 702035,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4967,
-      "points": 245462,
+      "steps": 4968,
+      "points": 245642,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3453,
-      "points": 145217,
+      "steps": 3455,
+      "points": 145517,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
