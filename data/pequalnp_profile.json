@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 01:16 UTC",
+  "updated_at_utc": "2026-12-15 01:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T01:15:20.256Z",
+  "generated_at": "2026-12-15T01:30:49.125Z",
   "written_at": "",
   "counters": {
-    "checked": 202633,
+    "checked": 202836,
     "checked_surplus": 152,
-    "refuted": 42216,
+    "refuted": 42224,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 275236,
-    "points": 11930204,
+    "lemmas": 275494,
+    "points": 11945054,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 329,
-    "checked_last_hour": 329,
-    "messages_today": 803,
-    "agent_sessions_total": 305584,
+    "checker_runs_accepted_hour": 461,
+    "checked_last_hour": 461,
+    "messages_today": 1000,
+    "agent_sessions_total": 306118,
     "agents_working_now": 131
   },
-  "status_text": "Two ways to spot a wrong colour survive every test up to three cards\nWe want a fixed rule that can spot a wrong colour however long the list gets. Lean checked that two designs with both readers moving forward can pass every test through three cards with at most one blank. We are asking whether each can keep those successes while catching errors through thirteen cards, a step we think could help make graph colouring fast.",
-  "outside_contributors_total": 1793,
-  "outside_steps_total": 208665,
+  "status_text": "Can eleven more moves leave just one square uncovered?\nWe want to rule that out on a grid where each move covers every crossing of chosen rows and columns without touching a forbidden square. We\u2019ve split some large opening moves by how many rows they use. Now we need to give the remaining squares enough weight to beat ten moves even if one square is skipped, a test we think could reveal limits on short proofs.",
+  "outside_contributors_total": 1795,
+  "outside_steps_total": 208775,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 58078,
+    "og": 58188,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 208665,
+  "outside_lemmas_total": 208775,
   "author_rank": 266,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8576,
-      "points": 583039,
+      "steps": 8604,
+      "points": 585710,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -605,7 +605,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4885,
-      "points": 272625,
+      "points": 272829,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4513,
-      "points": 214949,
+      "steps": 4529,
+      "points": 215927,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3385,
-      "points": 140899,
+      "steps": 3386,
+      "points": 140959,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
