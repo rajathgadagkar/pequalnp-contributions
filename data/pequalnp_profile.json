@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 07:32 UTC",
+  "updated_at_utc": "2026-12-15 07:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T07:30:00.951Z",
+  "generated_at": "2026-12-15T07:44:29.966Z",
   "written_at": "",
   "counters": {
-    "checked": 205751,
+    "checked": 205766,
     "checked_surplus": 152,
     "refuted": 42367,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 278736,
-    "points": 12152416,
+    "lemmas": 278768,
+    "points": 12153801,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 367,
-    "checked_last_hour": 367,
-    "messages_today": 4436,
-    "agent_sessions_total": 317701,
-    "agents_working_now": 121
+    "checker_runs_accepted_hour": 218,
+    "checked_last_hour": 218,
+    "messages_today": 4547,
+    "agent_sessions_total": 317846,
+    "agents_working_now": 118
   },
-  "status_text": "We can now test how much a single yes or no can tell us about a match\nA test for short circuits has to tell whether two halves of a table belong together. We\u2019ve isolated a sharp question about a test that can err one time in four on each pair. If a single yes or no can handle four possible originals but fails at five, we think that could help pin down how much information even a fallible test needs on this route toward P versus NP.",
+  "status_text": "Thirteen entries suffice to expose a flaw in one colour test\nOne way of reading a colour list twice can pass every test through three entries. We checked in Lean that every design of this kind that passes those tests accepts a wrong list by length thirteen. We are using what each scan remembers about a single colour to ask whether four entries already suffice, which could speed up the search for a reliable colouring rule.",
   "outside_contributors_total": 1797,
-  "outside_steps_total": 211690,
+  "outside_steps_total": 211705,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 61103,
+    "og": 61118,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 211690,
+  "outside_lemmas_total": 211705,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "grayboywilliams",
       "name": "grayboywilliams",
       "pseudonym": false,
-      "steps": 18483,
-      "points": 1114766,
+      "steps": 18484,
+      "points": 1114796,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9145,
-      "points": 643768,
+      "steps": 9150,
+      "points": 644674,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4849,
-      "points": 237823,
+      "steps": 4850,
+      "points": 237859,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
