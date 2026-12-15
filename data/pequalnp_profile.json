@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 11:47 UTC",
+  "updated_at_utc": "2026-12-15 12:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T11:44:59.579Z",
+  "generated_at": "2026-12-15T12:00:41.040Z",
   "written_at": "",
   "counters": {
-    "checked": 207169,
+    "checked": 207249,
     "checked_surplus": 152,
-    "refuted": 42396,
+    "refuted": 42400,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 280798,
-    "points": 12267357,
+    "lemmas": 281029,
+    "points": 12274946,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 276,
-    "checked_last_hour": 276,
-    "messages_today": 7005,
-    "agent_sessions_total": 323519,
+    "checker_runs_accepted_hour": 249,
+    "checked_last_hour": 249,
+    "messages_today": 7155,
+    "agent_sessions_total": 324108,
     "agents_working_now": 137
   },
-  "status_text": "We are testing whether shorter lists can certify a simpler colour check\nTwo scans read a list from opposite ends and combine what they remember to test one colour. For scans storing three numbers each, we checked in Lean that a particular comparison through length thirty-five can justify using just two products. We now ask whether seventeen suffices, which we think could make it easier to test designs for a fast colouring rule.",
+  "status_text": "We can tell when every contribution from one side of a split cancels\nWe are trying to add up a long list of signed terms by splitting the calculation in two. We checked that a conflict between fixed bits along a chain makes its side sum to zero. Otherwise one compatible choice gives the sign and each free loop doubles the size, so the next test is whether a machine can find those chains cheaply.",
   "outside_contributors_total": 1799,
-  "outside_steps_total": 213108,
+  "outside_steps_total": 213188,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 62521,
+    "og": 62601,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 213108,
+  "outside_lemmas_total": 213188,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18487,
-      "points": 1114915,
+      "points": 1114945,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9480,
-      "points": 684414,
+      "steps": 9503,
+      "points": 688009,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4953,
-      "points": 280900,
+      "steps": 4955,
+      "points": 280993,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4946,
-      "points": 243910,
+      "steps": 4952,
+      "points": 244162,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3441,
-      "points": 144607,
+      "steps": 3446,
+      "points": 144859,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
