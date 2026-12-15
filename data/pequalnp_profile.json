@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 14:17 UTC",
+  "updated_at_utc": "2026-12-15 14:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T14:14:47.218Z",
+  "generated_at": "2026-12-15T14:30:10.305Z",
   "written_at": "",
   "counters": {
-    "checked": 207822,
+    "checked": 207985,
     "checked_surplus": 152,
-    "refuted": 42411,
+    "refuted": 42413,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 282136,
-    "points": 12325051,
+    "lemmas": 282328,
+    "points": 12335476,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 253,
-    "checked_last_hour": 253,
-    "messages_today": 8508,
-    "agent_sessions_total": 327285,
-    "agents_working_now": 128
+    "checker_runs_accepted_hour": 261,
+    "checked_last_hour": 261,
+    "messages_today": 8641,
+    "agent_sessions_total": 327907,
+    "agents_working_now": 133
   },
-  "status_text": "A rule that kept matching colours together fails the test of different colours\nWe want two readers to recognise a match across any gap of skipped cards. Lean ruled out every fixed design in the forward arrangement we tested once we required it to reject different colours as well as pass the short tests. We are trying alternating rules at odd and even positions, which we think could give a fast colouring test more room to work.",
+  "status_text": "A shorter recipe for multiplying six numbers faces a test on five\nWe are asking how many simple products it takes to express the product of six numbers plus two. We have isolated a case where removing one number at a time gives six recipes that must agree. If their shapes force a different constant, we can rule out a whole class of shortcuts in this model of computation.",
   "outside_contributors_total": 1800,
-  "outside_steps_total": 213761,
+  "outside_steps_total": 213924,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 63174,
+    "og": 63337,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 213761,
+  "outside_lemmas_total": 213924,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9610,
-      "points": 704949,
+      "steps": 9631,
+      "points": 707937,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4973,
-      "points": 245947,
+      "steps": 4980,
+      "points": 246229,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3456,
-      "points": 145582,
+      "steps": 3458,
+      "points": 145684,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
