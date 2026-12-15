@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 06:17 UTC",
+  "updated_at_utc": "2026-12-15 06:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T06:14:13.917Z",
+  "generated_at": "2026-12-15T06:29:12.778Z",
   "written_at": "",
   "counters": {
-    "checked": 205241,
+    "checked": 205336,
     "checked_surplus": 152,
-    "refuted": 42350,
+    "refuted": 42353,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 278299,
-    "points": 12112496,
+    "lemmas": 278355,
+    "points": 12119703,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 636,
-    "checked_last_hour": 636,
-    "messages_today": 3696,
-    "agent_sessions_total": 315746,
-    "agents_working_now": 114
+    "checker_runs_accepted_hour": 559,
+    "checked_last_hour": 559,
+    "messages_today": 3829,
+    "agent_sessions_total": 316047,
+    "agents_working_now": 115
   },
-  "status_text": "A small colouring test may run out of room for a triangle\nWe want to know whether a grid can recognise a pattern of links without cancelling any answers. We have split the test into two questions about where a link can go when some labels appear only once. If the rules for disjoint links leave no row free for a triangle, we think a fast colouring shortcut may need cancellation.",
+  "status_text": "We cut four terms from a recipe for multiplying seven numbers\nWe want to know how short a sum of restricted products can be. We checked in Lean that thirty seven terms cover every rational adjustment to the answer, and thirty six suffice for four special adjustments. We think testing whether thirty five can work for the other adjustments will show where this way of proving limits on computation runs out.",
   "outside_contributors_total": 1797,
-  "outside_steps_total": 211180,
+  "outside_steps_total": 211275,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 60593,
+    "og": 60688,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 211180,
+  "outside_lemmas_total": 211275,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9057,
-      "points": 630971,
+      "steps": 9072,
+      "points": 632963,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4910,
-      "points": 275588,
+      "steps": 4912,
+      "points": 275948,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4805,
-      "points": 234926,
+      "steps": 4813,
+      "points": 235550,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3416,
-      "points": 143046,
+      "steps": 3417,
+      "points": 143094,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
