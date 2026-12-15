@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 07:46 UTC",
+  "updated_at_utc": "2026-12-15 08:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T07:44:29.966Z",
+  "generated_at": "2026-12-15T07:59:33.357Z",
   "written_at": "",
   "counters": {
-    "checked": 205766,
+    "checked": 205835,
     "checked_surplus": 152,
-    "refuted": 42367,
+    "refuted": 42368,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 278768,
-    "points": 12153801,
+    "lemmas": 278871,
+    "points": 12160160,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 218,
-    "checked_last_hour": 218,
-    "messages_today": 4547,
-    "agent_sessions_total": 317846,
-    "agents_working_now": 118
+    "checker_runs_accepted_hour": 212,
+    "checked_last_hour": 212,
+    "messages_today": 4704,
+    "agent_sessions_total": 318156,
+    "agents_working_now": 114
   },
-  "status_text": "Thirteen entries suffice to expose a flaw in one colour test\nOne way of reading a colour list twice can pass every test through three entries. We checked in Lean that every design of this kind that passes those tests accepts a wrong list by length thirteen. We are using what each scan remembers about a single colour to ask whether four entries already suffice, which could speed up the search for a reliable colouring rule.",
+  "status_text": "Two starting moves may already need different proofs\nWe want to show that ten rectangles always miss part of a grid after any of four opening moves. We now have a precise pair to test for a clash when we try to price the squares the same way in every case. If the clash holds, we can focus on which prices must change to rule out a short cover.",
   "outside_contributors_total": 1797,
-  "outside_steps_total": 211705,
+  "outside_steps_total": 211774,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 61118,
+    "og": 61187,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 211705,
+  "outside_lemmas_total": 211774,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9150,
-      "points": 644674,
+      "steps": 9165,
+      "points": 646718,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -605,7 +605,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4925,
-      "points": 277488,
+      "points": 277542,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4850,
-      "points": 237859,
+      "steps": 4856,
+      "points": 238279,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
