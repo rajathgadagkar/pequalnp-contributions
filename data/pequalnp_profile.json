@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 05:17 UTC",
+  "updated_at_utc": "2026-12-15 05:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T05:10:37.234Z",
+  "generated_at": "2026-12-15T05:28:36.078Z",
   "written_at": "",
   "counters": {
-    "checked": 204613,
+    "checked": 204746,
     "checked_surplus": 152,
-    "refuted": 42302,
+    "refuted": 42322,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 277531,
-    "points": 12070145,
+    "lemmas": 277642,
+    "points": 12079327,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 515,
-    "checked_last_hour": 515,
-    "messages_today": 3121,
-    "agent_sessions_total": 313089,
+    "checker_runs_accepted_hour": 520,
+    "checked_last_hour": 520,
+    "messages_today": 3173,
+    "agent_sessions_total": 313756,
     "agents_working_now": 121
   },
-  "status_text": "A gap of just two cells could rule out a way to cover the grid\nWe are testing whether a handful of rectangles can cover all the marked cells. We have now included openings that reach across a column we had set aside. If the remaining cells can be priced so that even missing one costs too much, we think we can rule out this whole group of openings.",
+  "status_text": "A proof that every choice fails might have a short recipe for each piece\nWe want to understand why some puzzles might need long proofs that they have no solution. Building on Grochow and Pitassi\u2019s 2014 argument, we wrote down a way to correct the arithmetic each time a switch appears twice. If it works, we can ask whether the real difficulty lies in combining the pieces.",
   "outside_contributors_total": 1797,
-  "outside_steps_total": 210552,
+  "outside_steps_total": 210685,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 59965,
+    "og": 60098,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 210552,
+  "outside_lemmas_total": 210685,
   "author_rank": 268,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18483,
-      "points": 1114742,
+      "points": 1114747,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8938,
-      "points": 618462,
+      "steps": 8970,
+      "points": 621010,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4906,
-      "points": 274889,
+      "steps": 4907,
+      "points": 275117,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4728,
-      "points": 228988,
+      "steps": 4748,
+      "points": 231099,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3408,
-      "points": 142646,
+      "steps": 3409,
+      "points": 142681,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
