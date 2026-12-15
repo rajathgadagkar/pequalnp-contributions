@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-15 12:46 UTC",
+  "updated_at_utc": "2026-12-15 12:53 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T12:45:04.762Z",
+  "generated_at": "2026-12-15T12:51:09.579Z",
   "written_at": "",
   "counters": {
     "checked": 207424,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 209,
-    "checked_last_hour": 209,
-    "messages_today": 7578,
+    "checker_runs_accepted_hour": 186,
+    "checked_last_hour": 186,
+    "messages_today": 7628,
     "agent_sessions_total": 325134,
-    "agents_working_now": 124
+    "agents_working_now": 127
   },
-  "status_text": "Counting coloured roads tells us which pieces of a tour can never fit\nWe want to know how much a shortcut must remember to join two parts of a tour. In a network linking every town on one bank to every town on the other, we checked in Lean that marking any half of the roads gives exponentially many patterns of marked roads per town for equal even bank sizes from four up. We think these patterns could help us test which shortcuts can combine partial tours.",
+  "status_text": "Listing every guess can make a short test too long\nWe want to say in a short formula that every small circuit of a certain kind makes a mistake. We traced the cost to a step where the circuit gets extra bits to guess. If we can avoid listing the guesses, we think we can study how hard it is to prove that these circuits fail.",
   "outside_contributors_total": 1799,
   "outside_steps_total": 213363,
   "outside_front_breakdown": {
