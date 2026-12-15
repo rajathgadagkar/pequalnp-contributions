@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 17:47 UTC",
+  "updated_at_utc": "2026-12-15 18:03 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T17:44:13.528Z",
+  "generated_at": "2026-12-15T17:58:36.978Z",
   "written_at": "",
   "counters": {
-    "checked": 208657,
+    "checked": 208896,
     "checked_surplus": 152,
-    "refuted": 42424,
+    "refuted": 42430,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 284082,
-    "points": 12397622,
+    "lemmas": 284360,
+    "points": 12415359,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 306,
-    "checked_last_hour": 306,
-    "messages_today": 10597,
-    "agent_sessions_total": 332843,
-    "agents_working_now": 125
+    "checker_runs_accepted_hour": 449,
+    "checked_last_hour": 449,
+    "messages_today": 10750,
+    "agent_sessions_total": 333550,
+    "agents_working_now": 123
   },
-  "status_text": "One colouring rule now handles a blank at either end and a skip in the middle\nWe want a single rule that reads a row of cards from both ends. For three cards we checked in Lean that one choice works with a blank at either end and also when we skip a blank in the middle. Can it reject a blank kept in the middle too, a step we think could help make fast colouring possible?",
+  "status_text": "We are testing how far rules on pairs of bits can tip the balance\nWe want to know how much a short circuit can favor strings with an even number of ones. We have written down a sharper test for rules that inspect just two bits at a time, even when both kinds of strings get through. If the bound holds, we think it could expose the cost of combining many such tests with scores that cancel.",
   "outside_contributors_total": 1800,
-  "outside_steps_total": 214596,
+  "outside_steps_total": 214835,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 64009,
+    "og": 64248,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 214596,
+  "outside_lemmas_total": 214835,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "grayboywilliams",
       "name": "grayboywilliams",
       "pseudonym": false,
-      "steps": 18490,
-      "points": 1115065,
+      "steps": 18491,
+      "points": 1115095,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -565,21 +565,21 @@
     },
     {
       "rank": 3,
+      "github": "TheLarkInn",
+      "name": "TheLarkInn",
+      "pseudonym": false,
+      "steps": 9770,
+      "points": 726388,
+      "first_proof_at": "2026-11-27T16:13:43.832Z"
+    },
+    {
+      "rank": 4,
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
       "steps": 9766,
       "points": 444036,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
-    },
-    {
-      "rank": 4,
-      "github": "TheLarkInn",
-      "name": "TheLarkInn",
-      "pseudonym": false,
-      "steps": 9737,
-      "points": 722397,
-      "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
       "rank": 5,
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5012,
-      "points": 248836,
+      "steps": 5022,
+      "points": 249417,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4980,
-      "points": 283796,
+      "steps": 4984,
+      "points": 284416,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3474,
-      "points": 146755,
+      "steps": 3475,
+      "points": 146935,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
