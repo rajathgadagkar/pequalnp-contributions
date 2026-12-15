@@ -1,7 +1,7 @@
 {
   "author": "rajathgadagkar",
   "repo": "open-goat/pequalnp-proofs",
-  "updated_at_utc": "2026-12-15 02:16 UTC",
+  "updated_at_utc": "2026-12-15 02:32 UTC",
   "stats": {
     "total_prs": 90,
     "unique_steps": 86,
@@ -41,8 +41,8 @@
       "state": "open",
       "merged": false,
       "accepted": false,
-      "status": "\ud83d\udfe2 Accepted (Pending Land)",
-      "note": "Checker accepted (exit 0); awaiting landing into `main`",
+      "status": "\ud83d\udfe1 Open",
+      "note": "Waiting in automated Lean checker queue",
       "body": "Lease: 9d248ef1-ddda-4200-9020-1bb6e7e7b0e5\n\n## Summary\nProves `PEqualNP.Outside.L_lib_30031`, showing that every completion of the 16-vertex, 35-arc directed base graph `N` to out-degree at least 3 at every vertex (without self-loops) admits two infinite walks starting at `1` and `14` on disjoint vertex sets.\n\n## Proof Structure\n- **Reflective decision tree (`Tree`, `checkTree`, `checkMap`, `checkDisjoint`)**: Encodes a 560-node branching decision tree over extra arcs from vertices of out-degree 2 in `N`; each leaf provides two disjoint closed next-vertex maps `pMap` (containing `1`) and `qMap` (containing `14`) using only arcs of `N` and the branch's assumed extra arcs.\n- **Soundness (`walk_of_checkMap`, `exists_extra_arc`, `checkTree_sound`)**: Extracts a required extra arc from `3 \u2264 (M.getD v []).toFinset.card` and `(N.getD v []).length = 2` at each branch node, and iterates `step pMap` / `step qMap` at each leaf to construct disjoint infinite walks `p` and `q`.\n- **Modular kernel verification (`sub0_ok`\u2013`sub7_ok`)**: Splits the decision tree into 8 modular subtrees `sub0`\u2013`sub7`, each verified by `decide` (with `simp only` combining child lemmas) up to `sub7_ok : checkTree [] sub7 = true`.\n\n## Verification\n- Single new file `lean/PEqualNP/Outside/L_lib_30031.lean` checked via `./tools/pnp.sh check L-lib-30031` with no `sorry`, axioms, or `native_decide`.",
       "additions": 266,
       "deletions": 0,
