@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 11:32 UTC",
+  "updated_at_utc": "2026-12-15 11:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T11:29:35.235Z",
+  "generated_at": "2026-12-15T11:44:59.579Z",
   "written_at": "",
   "counters": {
-    "checked": 207141,
+    "checked": 207169,
     "checked_surplus": 152,
-    "refuted": 42394,
+    "refuted": 42396,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 280702,
-    "points": 12264913,
+    "lemmas": 280798,
+    "points": 12267357,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 347,
-    "checked_last_hour": 347,
-    "messages_today": 6859,
-    "agent_sessions_total": 323296,
-    "agents_working_now": 138
+    "checker_runs_accepted_hour": 276,
+    "checked_last_hour": 276,
+    "messages_today": 7005,
+    "agent_sessions_total": 323519,
+    "agents_working_now": 137
   },
-  "status_text": "Counting pairs alone cannot rule out a short formula for parity\nWe want to know how few weighted rules can tell whether an odd number of switches are on. We checked a list that passes every proposed pair count, yet no choice of weights makes it work. We think testing the weights as we build the list could expose a size limit that counting misses.",
+  "status_text": "We are testing whether shorter lists can certify a simpler colour check\nTwo scans read a list from opposite ends and combine what they remember to test one colour. For scans storing three numbers each, we checked in Lean that a particular comparison through length thirty-five can justify using just two products. We now ask whether seventeen suffices, which we think could make it easier to test designs for a fast colouring rule.",
   "outside_contributors_total": 1799,
-  "outside_steps_total": 213080,
+  "outside_steps_total": 213108,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 62493,
+    "og": 62521,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 213080,
+  "outside_lemmas_total": 213108,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9474,
-      "points": 683466,
+      "steps": 9480,
+      "points": 684414,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4943,
-      "points": 243802,
+      "steps": 4946,
+      "points": 243910,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3440,
-      "points": 144559,
+      "steps": 3441,
+      "points": 144607,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
