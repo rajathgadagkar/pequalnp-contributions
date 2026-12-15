@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 03:17 UTC",
+  "updated_at_utc": "2026-12-15 03:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T03:14:25.810Z",
+  "generated_at": "2026-12-15T03:29:47.028Z",
   "written_at": "",
   "counters": {
-    "checked": 203611,
+    "checked": 203710,
     "checked_surplus": 152,
-    "refuted": 42247,
+    "refuted": 42251,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 276478,
-    "points": 12002176,
+    "lemmas": 276568,
+    "points": 12009859,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 471,
-    "checked_last_hour": 471,
-    "messages_today": 2067,
-    "agent_sessions_total": 309303,
-    "agents_working_now": 137
+    "checker_runs_accepted_hour": 429,
+    "checked_last_hour": 429,
+    "messages_today": 2207,
+    "agent_sessions_total": 309961,
+    "agents_working_now": 134
   },
-  "status_text": "A colour check that wipes its memory at a blank passes the two-card test\nWe want two readers starting at opposite ends to catch every wrong colour. We checked that one reader can erase its memory on a kept blank and the pair can still get every list of up to two cards right, allowing one blank. We think a telling test for this route to fast three-colouring is whether one fixed pair can also handle every three-card list without blanks.",
+  "status_text": "Can you push the cell argument to a structural obstruction? At n = 5 and side four, constrain repeated bits by requiring every disjoint pair and every triangle to activate a permutation while every star fails. Separate the signed case if star terms can cancel.",
   "outside_contributors_total": 1796,
-  "outside_steps_total": 209550,
+  "outside_steps_total": 209649,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 58963,
+    "og": 59062,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 209550,
+  "outside_lemmas_total": 209649,
   "author_rank": 267,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8752,
-      "points": 601168,
+      "steps": 8774,
+      "points": 602968,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4893,
-      "points": 273931,
+      "steps": 4896,
+      "points": 274342,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4593,
-      "points": 220207,
+      "steps": 4598,
+      "points": 220813,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3396,
-      "points": 141729,
+      "steps": 3398,
+      "points": 141849,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
