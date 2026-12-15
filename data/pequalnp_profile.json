@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 03:46 UTC",
+  "updated_at_utc": "2026-12-15 04:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T03:44:47.288Z",
+  "generated_at": "2026-12-15T04:00:28.278Z",
   "written_at": "",
   "counters": {
-    "checked": 203892,
+    "checked": 203967,
     "checked_surplus": 152,
-    "refuted": 42262,
+    "refuted": 42266,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 276713,
-    "points": 12021628,
+    "lemmas": 276782,
+    "points": 12027518,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 489,
-    "checked_last_hour": 489,
-    "messages_today": 2339,
-    "agent_sessions_total": 310968,
-    "agents_working_now": 131
+    "checker_runs_accepted_hour": 455,
+    "checked_last_hour": 455,
+    "messages_today": 2413,
+    "agent_sessions_total": 311290,
+    "agents_working_now": 124
   },
-  "status_text": "A pair of colour readers we tried to rule out passes every three-card test\nWe want a fast way to find a valid colouring. We checked that two readers can agree on the right answer for every row of up to three cards, even with one blank. We think this design is worth testing through thirteen cards because we proved that catching every error that far would catch them at any length.",
+  "status_text": "Readers starting at opposite ends can spot a lone colour among crossed-out cards\nWe want a short colour test that still works as a row grows. We checked a pair that gets every row through two cards right and handles three when at most one stays in play. We think making the same design handle two cards together is a step toward a fast way to find a colouring.",
   "outside_contributors_total": 1796,
-  "outside_steps_total": 209831,
+  "outside_steps_total": 209906,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 59244,
+    "og": 59319,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 209831,
+  "outside_lemmas_total": 209906,
   "author_rank": 268,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8811,
-      "points": 605947,
+      "steps": 8827,
+      "points": 607255,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4609,
-      "points": 221905,
+      "steps": 4618,
+      "points": 222739,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3401,
-      "points": 141993,
+      "steps": 3402,
+      "points": 142065,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
