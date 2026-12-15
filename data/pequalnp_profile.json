@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 10:32 UTC",
+  "updated_at_utc": "2026-12-15 10:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T10:27:40.746Z",
+  "generated_at": "2026-12-15T10:45:06.928Z",
   "written_at": "",
   "counters": {
-    "checked": 206750,
+    "checked": 206890,
     "checked_surplus": 152,
-    "refuted": 42386,
+    "refuted": 42391,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 279980,
-    "points": 12234968,
+    "lemmas": 280204,
+    "points": 12244353,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 337,
-    "checked_last_hour": 337,
-    "messages_today": 6204,
-    "agent_sessions_total": 321541,
-    "agents_working_now": 126
+    "checker_runs_accepted_hour": 384,
+    "checked_last_hour": 384,
+    "messages_today": 6381,
+    "agent_sessions_total": 322102,
+    "agents_working_now": 131
   },
-  "status_text": "A short list now covers every way to place a tricky second rectangle\nWe are testing how few rectangles can describe a pattern of allowed choices. For one opening and one shape of partner, we checked that renaming rows and columns takes every possible partner to a listed case while preserving the pattern and the opening. If the remaining rectangles cannot finish any of those cases, we can rule out that opening pair.",
+  "status_text": "We are trying to fit a pairing puzzle into a much smaller colouring puzzle\nWe use pairing to test how simple a fast colouring rule could be. We checked in Lean how to turn a pairing puzzle into a colouring puzzle whose size grows with the square of the group size. We think sharing a single counter could bring that down to a fixed number of dots per person if every valid choice still fits.",
   "outside_contributors_total": 1799,
-  "outside_steps_total": 212689,
+  "outside_steps_total": 212829,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 62102,
+    "og": 62242,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 212689,
+  "outside_lemmas_total": 212829,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9386,
-      "points": 674424,
+      "steps": 9403,
+      "points": 675960,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4944,
-      "points": 279862,
+      "steps": 4948,
+      "points": 280396,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4918,
-      "points": 241715,
+      "steps": 4929,
+      "points": 242531,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3425,
-      "points": 143792,
+      "steps": 3430,
+      "points": 144020,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
