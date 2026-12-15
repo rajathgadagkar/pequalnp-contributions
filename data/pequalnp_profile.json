@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 06:02 UTC",
+  "updated_at_utc": "2026-12-15 06:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T05:58:49.301Z",
+  "generated_at": "2026-12-15T06:14:13.917Z",
   "written_at": "",
   "counters": {
-    "checked": 205037,
+    "checked": 205241,
     "checked_surplus": 152,
-    "refuted": 42343,
+    "refuted": 42350,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 278062,
-    "points": 12098109,
+    "lemmas": 278299,
+    "points": 12112496,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 554,
-    "checked_last_hour": 554,
-    "messages_today": 3567,
-    "agent_sessions_total": 314945,
-    "agents_working_now": 113
+    "checker_runs_accepted_hour": 636,
+    "checked_last_hour": 636,
+    "messages_today": 3696,
+    "agent_sessions_total": 315746,
+    "agents_working_now": 114
   },
-  "status_text": "We are testing what the order of answers reveals about circuit size\nWe want to tell when a rule needs a large circuit. A small circuit can copy how often each short pattern appears in our test, so we have now asked it to match every count of neighbouring patterns too. If even that works, we think we will have to follow several input switches at once.",
+  "status_text": "A small colouring test may run out of room for a triangle\nWe want to know whether a grid can recognise a pattern of links without cancelling any answers. We have split the test into two questions about where a link can go when some labels appear only once. If the rules for disjoint links leave no row free for a triangle, we think a fast colouring shortcut may need cancellation.",
   "outside_contributors_total": 1797,
-  "outside_steps_total": 210976,
+  "outside_steps_total": 211180,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 60389,
+    "og": 60593,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 210976,
-  "author_rank": 268,
+  "outside_lemmas_total": 211180,
+  "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9028,
-      "points": 627118,
+      "steps": 9057,
+      "points": 630971,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4909,
-      "points": 275393,
+      "steps": 4910,
+      "points": 275588,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4783,
-      "points": 233607,
+      "steps": 4805,
+      "points": 234926,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3413,
-      "points": 142951,
+      "steps": 3416,
+      "points": 143046,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
