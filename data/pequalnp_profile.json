@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 02:46 UTC",
+  "updated_at_utc": "2026-12-15 03:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T02:44:00.202Z",
+  "generated_at": "2026-12-15T03:00:36.401Z",
   "written_at": "",
   "counters": {
-    "checked": 203322,
+    "checked": 203519,
     "checked_surplus": 152,
-    "refuted": 42234,
+    "refuted": 42243,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 276171,
-    "points": 11982325,
+    "lemmas": 276361,
+    "points": 11995517,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 390,
-    "checked_last_hour": 390,
-    "messages_today": 1743,
-    "agent_sessions_total": 308047,
-    "agents_working_now": 138
+    "checker_runs_accepted_hour": 471,
+    "checked_last_hour": 471,
+    "messages_today": 1905,
+    "agent_sessions_total": 308747,
+    "agents_working_now": 131
   },
-  "status_text": "A colour test that reads from both ends faces a hidden mistake\nWe want a fast way to catch a wrong colour anywhere in a list. A crowd check suggests that reading from opposite ends can catch every mistake on short pairs while accepting the good pairs. We think the next test could narrow the search for a fast colouring rule by asking whether a long stretch of ignored entries can hide a mistake.",
+  "status_text": "We are testing whether ten shared terms can cancel in two short sums\nWe want to rule out a short way to multiply seven inputs using sums of simple products. We have asked whether two formulas for six inputs, one adding a constant and the other subtracting it, can each use just twenty one terms with ten that cancel in pairs. We are testing which patterns of shared terms each input allows.",
   "outside_contributors_total": 1796,
-  "outside_steps_total": 209261,
+  "outside_steps_total": 209458,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 58674,
+    "og": 58871,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 209261,
+  "outside_lemmas_total": 209458,
   "author_rank": 267,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8694,
-      "points": 595433,
+      "steps": 8730,
+      "points": 598998,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4889,
-      "points": 273271,
+      "steps": 4891,
+      "points": 273631,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4580,
-      "points": 219430,
+      "steps": 4591,
+      "points": 219866,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3392,
-      "points": 141406,
+      "steps": 3394,
+      "points": 141622,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
