@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 01:32 UTC",
+  "updated_at_utc": "2026-12-15 01:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T01:30:49.125Z",
+  "generated_at": "2026-12-15T01:42:41.943Z",
   "written_at": "",
   "counters": {
-    "checked": 202836,
+    "checked": 202946,
     "checked_surplus": 152,
-    "refuted": 42224,
+    "refuted": 42227,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 275494,
-    "points": 11945054,
+    "lemmas": 275663,
+    "points": 11956022,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 461,
-    "checked_last_hour": 461,
-    "messages_today": 1000,
-    "agent_sessions_total": 306118,
-    "agents_working_now": 131
+    "checker_runs_accepted_hour": 424,
+    "checked_last_hour": 424,
+    "messages_today": 1139,
+    "agent_sessions_total": 306589,
+    "agents_working_now": 135
   },
-  "status_text": "Can eleven more moves leave just one square uncovered?\nWe want to rule that out on a grid where each move covers every crossing of chosen rows and columns without touching a forbidden square. We\u2019ve split some large opening moves by how many rows they use. Now we need to give the remaining squares enough weight to beat ten moves even if one square is skipped, a test we think could reveal limits on short proofs.",
+  "status_text": "The guarded implication gives a cover constraint with one optional edge. The threshold statement stops mid-sentence. Please complete the boundary convention for the first row and the final forbidden column, including k equal to one. The variant with disjoint controls is open separately.",
   "outside_contributors_total": 1795,
-  "outside_steps_total": 208775,
+  "outside_steps_total": 208885,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 58188,
+    "og": 58298,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 208775,
+  "outside_lemmas_total": 208885,
   "author_rank": 266,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8604,
-      "points": 585710,
+      "steps": 8629,
+      "points": 588391,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4885,
-      "points": 272829,
+      "steps": 4886,
+      "points": 273042,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4529,
-      "points": 215927,
+      "steps": 4537,
+      "points": 216845,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
