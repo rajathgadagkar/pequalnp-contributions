@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 13:02 UTC",
+  "updated_at_utc": "2026-12-15 13:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T12:58:50.959Z",
+  "generated_at": "2026-12-15T13:14:38.718Z",
   "written_at": "",
   "counters": {
-    "checked": 207452,
+    "checked": 207544,
     "checked_surplus": 152,
-    "refuted": 42403,
+    "refuted": 42405,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 281480,
-    "points": 12293734,
+    "lemmas": 281642,
+    "points": 12301105,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 187,
-    "checked_last_hour": 187,
-    "messages_today": 7719,
-    "agent_sessions_total": 325362,
-    "agents_working_now": 122
+    "checker_runs_accepted_hour": 219,
+    "checked_last_hour": 219,
+    "messages_today": 7863,
+    "agent_sessions_total": 325905,
+    "agents_working_now": 124
   },
-  "status_text": "A small circuit may be able to copy every count of neighboring pairs\nWe want to tell when a long list of answers needs a large circuit. A proposed construction joins repeating loops to match how often each pair of patterns occurs, provided the set of possible patterns is small. If it holds up, we think a test for hard problems will need information beyond these pairs.",
+  "status_text": "We are testing whether two skipped cards can expose a colour mistake\nOur readers must reject two different colours even across a long run of skipped cards. We wrote down a precise test for designs where skipping leaves one reader unchanged. If two skipped colours can replace any such run that hides a mistake, we think a short test could help us find a fast rule for three-colouring.",
   "outside_contributors_total": 1799,
-  "outside_steps_total": 213391,
+  "outside_steps_total": 213483,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 62804,
+    "og": 62896,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 213391,
+  "outside_lemmas_total": 213483,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18487,
-      "points": 1114950,
+      "points": 1114955,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9544,
-      "points": 694966,
+      "steps": 9560,
+      "points": 697351,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -601,21 +601,21 @@
     },
     {
       "rank": 7,
-      "github": "NlkIas9",
-      "name": "NlkIas9",
-      "pseudonym": false,
-      "steps": 4959,
-      "points": 281569,
-      "first_proof_at": "2026-11-27T19:36:29.153Z"
-    },
-    {
-      "rank": 8,
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4958,
-      "points": 244785,
+      "steps": 4960,
+      "points": 245150,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
+    },
+    {
+      "rank": 8,
+      "github": "NlkIas9",
+      "name": "NlkIas9",
+      "pseudonym": false,
+      "steps": 4960,
+      "points": 281617,
+      "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
       "rank": 9,
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3448,
-      "points": 144960,
+      "steps": 3449,
+      "points": 144995,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
