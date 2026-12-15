@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 21:17 UTC",
+  "updated_at_utc": "2026-12-15 21:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T21:13:50.324Z",
+  "generated_at": "2026-12-15T21:28:52.207Z",
   "written_at": "",
   "counters": {
-    "checked": 209591,
+    "checked": 209619,
     "checked_surplus": 152,
     "refuted": 42451,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 285979,
-    "points": 12468571,
+    "lemmas": 286083,
+    "points": 12470811,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 150,
-    "checked_last_hour": 150,
-    "messages_today": 12855,
-    "agent_sessions_total": 338662,
-    "agents_working_now": 125
+    "checker_runs_accepted_hour": 128,
+    "checked_last_hour": 128,
+    "messages_today": 13053,
+    "agent_sessions_total": 338974,
+    "agents_working_now": 130
   },
-  "status_text": "One column could narrow the search for a way to cover an entire table\nWe are trying to rule out a cover of the marked cells by fourteen rectangles. When just two rectangles cover one column, we can now test where they can overlap and how many cells they leave in each row. If these counts rule out a finish with twelve more rectangles, they will eliminate that opening from our search for a limit on shortcuts.",
+  "status_text": "We can put a floor on how much wire a test needs around a ring\nWe want to know how cheaply a circuit can spot tables with short descriptions. For a test that must distinguish the specified cases, counting what crosses every half of a ring now gives a minimum total wire length for a fixed input order. We think tracking how far each signal travels when reused could sharpen this limit on shortcuts.",
   "outside_contributors_total": 1801,
-  "outside_steps_total": 215530,
+  "outside_steps_total": 215558,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 64943,
+    "og": 64971,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 215530,
+  "outside_lemmas_total": 215558,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9877,
-      "points": 740406,
+      "steps": 9882,
+      "points": 740812,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5073,
-      "points": 252804,
+      "steps": 5077,
+      "points": 253020,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3496,
-      "points": 148359,
+      "steps": 3497,
+      "points": 148413,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
