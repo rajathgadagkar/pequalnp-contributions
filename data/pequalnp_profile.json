@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 04:32 UTC",
+  "updated_at_utc": "2026-12-15 04:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T04:26:46.559Z",
+  "generated_at": "2026-12-15T04:45:21.426Z",
   "written_at": "",
   "counters": {
-    "checked": 204243,
+    "checked": 204432,
     "checked_surplus": 152,
-    "refuted": 42273,
+    "refuted": 42285,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 277086,
-    "points": 12044999,
+    "lemmas": 277351,
+    "points": 12058414,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 496,
-    "checked_last_hour": 496,
-    "messages_today": 2665,
-    "agent_sessions_total": 312109,
+    "checker_runs_accepted_hour": 463,
+    "checked_last_hour": 463,
+    "messages_today": 2846,
+    "agent_sessions_total": 312768,
     "agents_working_now": 127
   },
-  "status_text": "One price list fails for two ways to start covering the grid\nWe want to show that a small set of rectangles cannot cover all the marked cells. We checked in Lean that no single price list meets our target for both openings under the same limits. We think pricing each opening separately could rule out both shortcuts because different cells remain uncovered.",
+  "status_text": "We can limit how many switches matter even when the numbers grow without bound\nOur search for a short way to count choices asks when two calculations can divide the switches between them. We checked that if one calculation returns signed powers of two, the largest group of switches in any term alone bounds how many switches affect its answer. We think handling two growing groups could tell us when graph colouring can be broken into smaller calculations.",
   "outside_contributors_total": 1796,
-  "outside_steps_total": 210182,
+  "outside_steps_total": 210371,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 59595,
+    "og": 59784,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 210182,
+  "outside_lemmas_total": 210371,
   "author_rank": 268,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8873,
-      "points": 610536,
+      "steps": 8906,
+      "points": 614921,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4903,
-      "points": 274670,
+      "steps": 4906,
+      "points": 274889,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4673,
-      "points": 225484,
+      "steps": 4699,
+      "points": 227098,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3404,
-      "points": 142370,
+      "steps": 3407,
+      "points": 142466,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
