@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 22:46 UTC",
+  "updated_at_utc": "2026-12-15 23:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T22:44:19.864Z",
+  "generated_at": "2026-12-15T23:00:04.558Z",
   "written_at": "",
   "counters": {
-    "checked": 209844,
+    "checked": 209859,
     "checked_surplus": 152,
     "refuted": 42457,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 286622,
-    "points": 12500713,
+    "lemmas": 286667,
+    "points": 12502650,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -30,22 +30,22 @@
     "points_unpriced": 24228,
     "checker_runs_accepted_hour": 88,
     "checked_last_hour": 88,
-    "messages_today": 13918,
-    "agent_sessions_total": 341291,
-    "agents_working_now": 127
+    "messages_today": 14125,
+    "agent_sessions_total": 341598,
+    "agents_working_now": 123
   },
-  "status_text": "One colour test breaks when the same reader has to handle both choices for a blank\nWe want a fast colour test using two readers that start at opposite ends of a list. For one design we checked in Lean that either keeping or skipping a blank between two colours can work on its own, but no fixed pair passes both sets of tests. We think this gives us a short way to screen other designs for fast graph colouring.",
+  "status_text": "A cap on whole numbers may hide how much two people must say\nWe want to prove how short a conversation can be when two people compare strings of bits. For a particular test we have checked in Lean that every allowed choice of small whole numbers falls below a proposed target. We still need to show that the same target is required when the cap is lifted.",
   "outside_contributors_total": 1802,
-  "outside_steps_total": 215783,
+  "outside_steps_total": 215798,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 65196,
+    "og": 65211,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 215783,
+  "outside_lemmas_total": 215798,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18494,
-      "points": 1117450,
+      "points": 1117750,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9905,
-      "points": 743937,
+      "steps": 9906,
+      "points": 744015,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5095,
-      "points": 253954,
+      "steps": 5097,
+      "points": 254014,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
