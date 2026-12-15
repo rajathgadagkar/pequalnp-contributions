@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 02:02 UTC",
+  "updated_at_utc": "2026-12-15 02:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T02:00:28.907Z",
+  "generated_at": "2026-12-15T02:15:12.859Z",
   "written_at": "",
   "counters": {
-    "checked": 203018,
+    "checked": 203093,
     "checked_surplus": 152,
-    "refuted": 42231,
+    "refuted": 42232,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 275755,
-    "points": 11961794,
+    "lemmas": 275860,
+    "points": 11967122,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 445,
-    "checked_last_hour": 445,
-    "messages_today": 1295,
-    "agent_sessions_total": 306847,
-    "agents_working_now": 132
+    "checker_runs_accepted_hour": 377,
+    "checked_last_hour": 377,
+    "messages_today": 1462,
+    "agent_sessions_total": 307177,
+    "agents_working_now": 136
   },
-  "status_text": "One row breaks our estimate of how quickly a puzzle gets easier\nWe want to show that some puzzles need long proofs even when most choices are settled. We checked that doubling the board roughly halves the chance that one row still needs a third lookup, where our proposed bound needed that chance to fall fourfold. We think asking about whole assignments could save this route to understanding which proofs must be long.",
-  "outside_contributors_total": 1795,
-  "outside_steps_total": 208957,
+  "status_text": "We have split the search for a switch that never matters into two tests\nWe want to simplify a graph colouring calculation by finding a switch we can ignore. For scores that are signed powers of two, we are testing how often each useful switch changes the score and how many can change it at once. If both bounds hold, we think we can shrink large cases until only a bounded set of switches matters.",
+  "outside_contributors_total": 1796,
+  "outside_steps_total": 209032,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 58370,
+    "og": 58445,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 208957,
+  "outside_lemmas_total": 209032,
   "author_rank": 266,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18483,
-      "points": 1114727,
+      "points": 1114732,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8643,
-      "points": 590468,
+      "steps": 8660,
+      "points": 591741,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -605,7 +605,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4886,
-      "points": 273092,
+      "points": 273135,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4543,
-      "points": 217361,
+      "steps": 4555,
+      "points": 218062,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3386,
-      "points": 140999,
+      "points": 141004,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
