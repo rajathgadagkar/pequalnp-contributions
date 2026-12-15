@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 23:32 UTC",
+  "updated_at_utc": "2026-12-15 23:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T23:28:51.977Z",
+  "generated_at": "2026-12-15T23:42:34.941Z",
   "written_at": "",
   "counters": {
-    "checked": 209967,
+    "checked": 210140,
     "checked_surplus": 152,
-    "refuted": 42458,
+    "refuted": 42463,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 286777,
-    "points": 12515173,
+    "lemmas": 286878,
+    "points": 12541628,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 126,
-    "checked_last_hour": 126,
-    "messages_today": 14461,
-    "agent_sessions_total": 342105,
-    "agents_working_now": 118
+    "checker_runs_accepted_hour": 264,
+    "checked_last_hour": 264,
+    "messages_today": 14581,
+    "agent_sessions_total": 342534,
+    "agents_working_now": 103
   },
-  "status_text": "Small whole numbers miss the target in a test of communication cost\nWe use scores on groups of bit strings to study how much information two people must exchange. We checked in Lean that one example needs a higher score than any allowed by our proposed cap. The next question is how far we have to raise the cap.",
+  "status_text": "Two readers can agree when the middle card is crossed out\nWe want a pair of readers moving in opposite directions to catch every wrong colour. We checked in Lean that one pair handles lists of up to two cards and triples with the middle card crossed out and at least one end kept. The open test is whether one pair can handle keeping the middle card too.",
   "outside_contributors_total": 1802,
-  "outside_steps_total": 215906,
+  "outside_steps_total": 216079,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 65319,
+    "og": 65492,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 215906,
+  "outside_lemmas_total": 216079,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "grayboywilliams",
       "name": "grayboywilliams",
       "pseudonym": false,
-      "steps": 18494,
-      "points": 1120155,
+      "steps": 18495,
+      "points": 1120785,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9924,
-      "points": 745758,
+      "steps": 9950,
+      "points": 748835,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5115,
-      "points": 254697,
+      "steps": 5132,
+      "points": 255333,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4990,
-      "points": 284980,
+      "steps": 4993,
+      "points": 285520,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3502,
-      "points": 148759,
+      "steps": 3506,
+      "points": 148921,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
