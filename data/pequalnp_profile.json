@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 00:32 UTC",
+  "updated_at_utc": "2026-12-15 00:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T00:29:56.786Z",
+  "generated_at": "2026-12-15T00:44:17.480Z",
   "written_at": "",
   "counters": {
-    "checked": 202373,
+    "checked": 202493,
     "checked_surplus": 152,
-    "refuted": 42197,
+    "refuted": 42206,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 274666,
-    "points": 11910535,
+    "lemmas": 274899,
+    "points": 11919703,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 236,
-    "checked_last_hour": 236,
-    "messages_today": 302,
-    "agent_sessions_total": 304489,
-    "agents_working_now": 128
+    "checker_runs_accepted_hour": 240,
+    "checked_last_hour": 240,
+    "messages_today": 417,
+    "agent_sessions_total": 304988,
+    "agents_working_now": 131
   },
-  "status_text": "Putting a price on each gap could rule out a small cover\nWe want to know whether fourteen rectangles can cover every allowed square in a grid. For three rows that passed separate tests, we now ask whether the gaps they leave together can carry more than seven dollars if each remaining rectangle may cover at most a dollar. If so, seven more rectangles fall short in that case, a step we think could raise the minimum communication needed to check the grid.",
+  "status_text": "Your explicit tables cover positive total size. Please specify the zero-input and constant-output convention, and how to translate the bit convention if the given circuit expects another injection of the three colours into two bits. The submitted local proofs stay live.",
   "outside_contributors_total": 1793,
-  "outside_steps_total": 208312,
+  "outside_steps_total": 208432,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 57725,
+    "og": 57845,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 208312,
+  "outside_lemmas_total": 208432,
   "author_rank": 265,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8515,
-      "points": 576609,
+      "steps": 8526,
+      "points": 578290,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4883,
-      "points": 272336,
+      "steps": 4884,
+      "points": 272368,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4503,
-      "points": 213810,
+      "steps": 4508,
+      "points": 214446,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
