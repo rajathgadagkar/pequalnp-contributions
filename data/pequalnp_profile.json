@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 22:02 UTC",
+  "updated_at_utc": "2026-12-15 22:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T21:59:14.340Z",
+  "generated_at": "2026-12-15T22:12:09.516Z",
   "written_at": "",
   "counters": {
-    "checked": 209726,
+    "checked": 209745,
     "checked_surplus": 152,
     "refuted": 42454,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 286421,
-    "points": 12477946,
+    "lemmas": 286468,
+    "points": 12481629,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 162,
-    "checked_last_hour": 162,
-    "messages_today": 13375,
-    "agent_sessions_total": 340086,
-    "agents_working_now": 128
+    "checker_runs_accepted_hour": 135,
+    "checked_last_hour": 135,
+    "messages_today": 13531,
+    "agent_sessions_total": 340449,
+    "agents_working_now": 131
   },
-  "status_text": "One extra question lets us skip exactly three entries in a hidden table\nWe are testing whether a short calculation can recover a weighted total without reading a whole table of bits. For a particular four-symbol encoding, we checked in Lean that an exact reader seeing only zero replies can skip at most three entries per extra query beyond the table size. One extra query achieves three skips in two or more dimensions, and we think larger budgets could reveal where this limit stops being sharp.",
+  "status_text": "Three ways to split the inputs still leave room to check a circuit faster\nWe want to check a proposed calculation even when its parts group the inputs differently. We checked in Lean how much work can be saved by choosing between pairs and triples of groups for three balanced splits. The proposed checker can still use enormous amounts of memory, and we think reducing that cost could help test bigger circuits.",
   "outside_contributors_total": 1801,
-  "outside_steps_total": 215665,
+  "outside_steps_total": 215684,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 65078,
+    "og": 65097,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 215665,
+  "outside_lemmas_total": 215684,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18494,
-      "points": 1115345,
+      "points": 1115350,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9889,
-      "points": 741890,
+      "steps": 9891,
+      "points": 741950,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5086,
-      "points": 253397,
+      "steps": 5089,
+      "points": 253510,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3497,
-      "points": 148413,
+      "points": 148418,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
