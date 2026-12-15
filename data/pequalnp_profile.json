@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 12:02 UTC",
+  "updated_at_utc": "2026-12-15 12:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T12:00:41.040Z",
+  "generated_at": "2026-12-15T12:13:00.837Z",
   "written_at": "",
   "counters": {
-    "checked": 207249,
+    "checked": 207269,
     "checked_surplus": 152,
     "refuted": 42400,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 281029,
-    "points": 12274946,
+    "lemmas": 281088,
+    "points": 12277215,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 249,
-    "checked_last_hour": 249,
-    "messages_today": 7155,
-    "agent_sessions_total": 324108,
-    "agents_working_now": 137
+    "checker_runs_accepted_hour": 189,
+    "checked_last_hour": 189,
+    "messages_today": 7268,
+    "agent_sessions_total": 324269,
+    "agents_working_now": 129
   },
-  "status_text": "We can tell when every contribution from one side of a split cancels\nWe are trying to add up a long list of signed terms by splitting the calculation in two. We checked that a conflict between fixed bits along a chain makes its side sum to zero. Otherwise one compatible choice gives the sign and each free loop doubles the size, so the next test is whether a machine can find those chains cheaply.",
+  "status_text": "One reader loses track of which colours it skipped\nWe want two readers moving in opposite directions to spot colouring errors. For one design with three numbers per reader, skipping a colour twice undoes the change. We checked in Lean that one reader can only rescale its starting numbers while skipping colours, so we think changes that never repeat are worth testing.",
   "outside_contributors_total": 1799,
-  "outside_steps_total": 213188,
+  "outside_steps_total": 213208,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 62601,
+    "og": 62621,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 213188,
+  "outside_lemmas_total": 213208,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18487,
-      "points": 1114945,
+      "points": 1114950,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9503,
-      "points": 688009,
+      "steps": 9508,
+      "points": 688983,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -614,7 +614,7 @@
       "name": "MiguelTorresPerez",
       "pseudonym": false,
       "steps": 4952,
-      "points": 244162,
+      "points": 244167,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3446,
-      "points": 144859,
+      "points": 144864,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
