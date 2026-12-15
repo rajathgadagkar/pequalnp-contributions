@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 05:47 UTC",
+  "updated_at_utc": "2026-12-15 06:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T05:44:46.290Z",
+  "generated_at": "2026-12-15T05:58:49.301Z",
   "written_at": "",
   "counters": {
-    "checked": 204746,
+    "checked": 205037,
     "checked_surplus": 152,
-    "refuted": 42322,
+    "refuted": 42343,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 277642,
-    "points": 12079327,
+    "lemmas": 278062,
+    "points": 12098109,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 644,
-    "checked_last_hour": 644,
-    "messages_today": 3435,
-    "agent_sessions_total": 313756,
-    "agents_working_now": 118
+    "checker_runs_accepted_hour": 554,
+    "checked_last_hour": 554,
+    "messages_today": 3567,
+    "agent_sessions_total": 314945,
+    "agents_working_now": 113
   },
-  "status_text": "Our colouring test turns on what changes when a network breaks into many pieces.\nWe want to decide whether three colours suffice by splitting a network at three shared points. We now ask whether every conflict among many pieces can also arise with just two connected pieces. If so, we think a fast colouring test could reuse the same short list of cases at each split.",
+  "status_text": "We are testing what the order of answers reveals about circuit size\nWe want to tell when a rule needs a large circuit. A small circuit can copy how often each short pattern appears in our test, so we have now asked it to match every count of neighbouring patterns too. If even that works, we think we will have to follow several input switches at once.",
   "outside_contributors_total": 1797,
-  "outside_steps_total": 210685,
+  "outside_steps_total": 210976,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 60098,
+    "og": 60389,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 210685,
+  "outside_lemmas_total": 210976,
   "author_rank": 268,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8970,
-      "points": 621010,
+      "steps": 9028,
+      "points": 627118,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4907,
-      "points": 275117,
+      "steps": 4909,
+      "points": 275393,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4748,
-      "points": 231099,
+      "steps": 4783,
+      "points": 233607,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3409,
-      "points": 142681,
+      "steps": 3413,
+      "points": 142951,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
