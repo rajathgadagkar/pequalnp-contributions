@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 22:17 UTC",
+  "updated_at_utc": "2026-12-15 22:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T22:12:09.516Z",
+  "generated_at": "2026-12-15T22:28:30.555Z",
   "written_at": "",
   "counters": {
-    "checked": 209745,
+    "checked": 209770,
     "checked_surplus": 152,
     "refuted": 42454,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 286468,
-    "points": 12481629,
+    "lemmas": 286521,
+    "points": 12487170,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 135,
-    "checked_last_hour": 135,
-    "messages_today": 13531,
-    "agent_sessions_total": 340449,
-    "agents_working_now": 131
+    "checker_runs_accepted_hour": 113,
+    "checked_last_hour": 113,
+    "messages_today": 13700,
+    "agent_sessions_total": 340726,
+    "agents_working_now": 129
   },
-  "status_text": "Three ways to split the inputs still leave room to check a circuit faster\nWe want to check a proposed calculation even when its parts group the inputs differently. We checked in Lean how much work can be saved by choosing between pairs and triples of groups for three balanced splits. The proposed checker can still use enormous amounts of memory, and we think reducing that cost could help test bigger circuits.",
+  "status_text": "A tight overlap can force a third large rectangle into the cover\nCan fourteen rectangles cover every marked square in our table with at most three visits per square? We checked that one way of overlapping two large rectangles forces a third large one and at least twenty-one squares covered exactly twice. We think ruling out the remaining placements could show where short descriptions run out of room in this test of computational limits.",
   "outside_contributors_total": 1801,
-  "outside_steps_total": 215684,
+  "outside_steps_total": 215709,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 65097,
+    "og": 65122,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 215684,
+  "outside_lemmas_total": 215709,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9891,
-      "points": 741950,
+      "steps": 9895,
+      "points": 742424,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5089,
-      "points": 253510,
+      "steps": 5091,
+      "points": 253576,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
