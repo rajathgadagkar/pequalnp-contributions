@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 07:16 UTC",
+  "updated_at_utc": "2026-12-15 07:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T07:15:13.958Z",
+  "generated_at": "2026-12-15T07:30:00.951Z",
   "written_at": "",
   "counters": {
-    "checked": 205714,
+    "checked": 205751,
     "checked_surplus": 152,
     "refuted": 42367,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 278674,
-    "points": 12149005,
+    "lemmas": 278736,
+    "points": 12152416,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 533,
-    "checked_last_hour": 533,
-    "messages_today": 4264,
-    "agent_sessions_total": 317339,
-    "agents_working_now": 119
+    "checker_runs_accepted_hour": 367,
+    "checked_last_hour": 367,
+    "messages_today": 4436,
+    "agent_sessions_total": 317701,
+    "agents_working_now": 121
   },
-  "status_text": "We can now test a colouring shortcut across every counting cycle longer than two\nWe want a way to spot different colours at the ends of a line using numbers that wrap around. For a cycle of four, we checked in Lean that any code passing our test must keep the three colours distinct even when we keep only odd and even entries. We have now asked whether any cycle above two allows a code that also fits the extra rules of a fast calculation.",
+  "status_text": "We can now test how much a single yes or no can tell us about a match\nA test for short circuits has to tell whether two halves of a table belong together. We\u2019ve isolated a sharp question about a test that can err one time in four on each pair. If a single yes or no can handle four possible originals but fails at five, we think that could help pin down how much information even a fallible test needs on this route toward P versus NP.",
   "outside_contributors_total": 1797,
-  "outside_steps_total": 211653,
+  "outside_steps_total": 211690,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 61066,
+    "og": 61103,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 211653,
+  "outside_lemmas_total": 211690,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9139,
-      "points": 642664,
+      "steps": 9145,
+      "points": 643768,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4923,
-      "points": 277278,
+      "steps": 4925,
+      "points": 277488,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4842,
-      "points": 237583,
+      "steps": 4849,
+      "points": 237823,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
