@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 10:02 UTC",
+  "updated_at_utc": "2026-12-15 10:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T09:58:19.846Z",
+  "generated_at": "2026-12-15T10:12:56.700Z",
   "written_at": "",
   "counters": {
-    "checked": 206591,
+    "checked": 206711,
     "checked_surplus": 152,
-    "refuted": 42383,
+    "refuted": 42385,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 279646,
-    "points": 12222058,
+    "lemmas": 279857,
+    "points": 12232298,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 363,
-    "checked_last_hour": 363,
-    "messages_today": 5904,
-    "agent_sessions_total": 320831,
-    "agents_working_now": 120
+    "checker_runs_accepted_hour": 400,
+    "checked_last_hour": 400,
+    "messages_today": 6048,
+    "agent_sessions_total": 321327,
+    "agents_working_now": 121
   },
-  "status_text": "Filling the gaps in two lists can force more than one extra change\nWe want to know how much work a machine must keep unfinished when it reads a grid in two orders. A counterexample checked in Lean broke our shortcut for arbitrary lists, leaving the grid case open. We are testing whether two extra changes always suffice, which we think could sharpen the memory costs in our attack on P versus NP.",
+  "status_text": "A short list rules out one way of reading colours from opposite ends\nWe tried a colouring test in which each reader updates one of two places in its memory. Lean checked that no choice of numbers for this design gives the right answer on every one of sixteen short lists, even with a separate scoring table for each colour. We think changing which colours share memory is worth trying next.",
   "outside_contributors_total": 1799,
-  "outside_steps_total": 212530,
+  "outside_steps_total": 212650,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 61943,
+    "og": 62063,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 212530,
+  "outside_lemmas_total": 212650,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "grayboywilliams",
       "name": "grayboywilliams",
       "pseudonym": false,
-      "steps": 18486,
-      "points": 1114875,
+      "steps": 18487,
+      "points": 1114910,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9343,
-      "points": 669762,
+      "steps": 9379,
+      "points": 673805,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4910,
-      "points": 241104,
+      "steps": 4917,
+      "points": 241680,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3425,
-      "points": 143787,
+      "points": 143792,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
