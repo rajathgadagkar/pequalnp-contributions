@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 06:47 UTC",
+  "updated_at_utc": "2026-12-15 07:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T06:44:03.591Z",
+  "generated_at": "2026-12-15T06:57:53.256Z",
   "written_at": "",
   "counters": {
-    "checked": 205511,
+    "checked": 205642,
     "checked_surplus": 152,
-    "refuted": 42361,
+    "refuted": 42366,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 278471,
-    "points": 12131781,
+    "lemmas": 278572,
+    "points": 12142614,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 637,
-    "checked_last_hour": 637,
-    "messages_today": 3983,
-    "agent_sessions_total": 316461,
+    "checker_runs_accepted_hour": 650,
+    "checked_last_hour": 650,
+    "messages_today": 4090,
+    "agent_sessions_total": 316882,
     "agents_working_now": 116
   },
-  "status_text": "We are testing whether fifteen cards can expose a mistake across any gap\nOur colouring shortcut has to catch a wrong colour even when it skips a long stretch of cards. We checked in Lean that one design handles any stretch with just one card kept. With two kept, we think a bound on where errors must appear could turn an endless search for mistakes into a finite test.",
+  "status_text": "One missing pattern lets us rule out more shortcuts\nWe want to show that recognizing an all-zero input takes many terms in a restricted model. Lean checked exactly how much a random test improves when one pattern is missing, even if its choices depend on each other. If that advantage survives across overlapping groups, we think it could sharpen a size bound on this route toward P versus NP.",
   "outside_contributors_total": 1797,
-  "outside_steps_total": 211450,
+  "outside_steps_total": 211581,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 60863,
+    "og": 60994,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 211450,
+  "outside_lemmas_total": 211581,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9104,
-      "points": 637311,
+      "steps": 9132,
+      "points": 641264,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4916,
-      "points": 276416,
+      "steps": 4922,
+      "points": 277098,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4824,
-      "points": 236492,
+      "steps": 4837,
+      "points": 237278,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3417,
-      "points": 143094,
+      "steps": 3418,
+      "points": 143124,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
