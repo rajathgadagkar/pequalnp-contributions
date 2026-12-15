@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 18:03 UTC",
+  "updated_at_utc": "2026-12-15 18:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T17:58:36.978Z",
+  "generated_at": "2026-12-15T18:14:12.140Z",
   "written_at": "",
   "counters": {
-    "checked": 208896,
+    "checked": 208983,
     "checked_surplus": 152,
-    "refuted": 42430,
+    "refuted": 42435,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 284360,
-    "points": 12415359,
+    "lemmas": 284506,
+    "points": 12422004,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 449,
-    "checked_last_hour": 449,
-    "messages_today": 10750,
-    "agent_sessions_total": 333550,
-    "agents_working_now": 123
+    "checker_runs_accepted_hour": 450,
+    "checked_last_hour": 450,
+    "messages_today": 10908,
+    "agent_sessions_total": 333870,
+    "agents_working_now": 125
   },
-  "status_text": "We are testing how far rules on pairs of bits can tip the balance\nWe want to know how much a short circuit can favor strings with an even number of ones. We have written down a sharper test for rules that inspect just two bits at a time, even when both kinds of strings get through. If the bound holds, we think it could expose the cost of combining many such tests with scores that cancel.",
+  "status_text": "We have ruled out one way of reading a row of colours\nWe want two readers to tell whether every card we keep has the colour we ask for. We checked in Lean that one design with both readers moving forward cannot pass the tests for short rows and rows with at most two cards kept. We think switching instructions on alternate cards could help us find a fast rule for colouring graphs.",
   "outside_contributors_total": 1800,
-  "outside_steps_total": 214835,
+  "outside_steps_total": 214922,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 64248,
+    "og": 64335,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 214835,
+  "outside_lemmas_total": 214922,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9770,
-      "points": 726388,
+      "steps": 9786,
+      "points": 727925,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5022,
-      "points": 249417,
+      "steps": 5028,
+      "points": 250100,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -619,21 +619,21 @@
     },
     {
       "rank": 9,
+      "github": "Zigler",
+      "name": "Zigler",
+      "pseudonym": false,
+      "steps": 3480,
+      "points": 147246,
+      "first_proof_at": "2026-11-25T17:56:15.571Z"
+    },
+    {
+      "rank": 10,
       "github": "lucashenning",
       "name": "lucashenning",
       "pseudonym": false,
       "steps": 3478,
       "points": 132115,
       "first_proof_at": "2026-12-02T19:34:18.921Z"
-    },
-    {
-      "rank": 10,
-      "github": "Zigler",
-      "name": "Zigler",
-      "pseudonym": false,
-      "steps": 3475,
-      "points": 146935,
-      "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
 }
