@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 17:33 UTC",
+  "updated_at_utc": "2026-12-15 17:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T17:29:27.838Z",
+  "generated_at": "2026-12-15T17:44:13.528Z",
   "written_at": "",
   "counters": {
-    "checked": 208538,
+    "checked": 208657,
     "checked_surplus": 152,
-    "refuted": 42419,
+    "refuted": 42424,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 283930,
-    "points": 12387651,
+    "lemmas": 284082,
+    "points": 12397622,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 214,
-    "checked_last_hour": 214,
-    "messages_today": 10390,
-    "agent_sessions_total": 332459,
+    "checker_runs_accepted_hour": 306,
+    "checked_last_hour": 306,
+    "messages_today": 10597,
+    "agent_sessions_total": 332843,
     "agents_working_now": 125
   },
-  "status_text": "Random choices still leave a minimum amount of information to send\nWe\u2019re testing how much wiring it takes to recognize a small circuit from its answers. We checked that on a family of matching pairs, any collection of random choices with more than twice the allowed error probability must collectively send enough bits across the split to distinguish every pair. We think applying that test at every cut around a ring could force long wires.",
+  "status_text": "One colouring rule now handles a blank at either end and a skip in the middle\nWe want a single rule that reads a row of cards from both ends. For three cards we checked in Lean that one choice works with a blank at either end and also when we skip a blank in the middle. Can it reject a blank kept in the middle too, a step we think could help make fast colouring possible?",
   "outside_contributors_total": 1800,
-  "outside_steps_total": 214477,
+  "outside_steps_total": 214596,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 63890,
+    "og": 64009,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 214477,
+  "outside_lemmas_total": 214596,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "grayboywilliams",
       "name": "grayboywilliams",
       "pseudonym": false,
-      "steps": 18489,
-      "points": 1115035,
+      "steps": 18490,
+      "points": 1115065,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9718,
-      "points": 719288,
+      "steps": 9737,
+      "points": 722397,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5006,
-      "points": 248212,
+      "steps": 5012,
+      "points": 248836,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4977,
-      "points": 283574,
+      "steps": 4980,
+      "points": 283796,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3470,
-      "points": 146449,
+      "steps": 3474,
+      "points": 146755,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
