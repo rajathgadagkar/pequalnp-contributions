@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 08:32 UTC",
+  "updated_at_utc": "2026-12-15 08:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T08:29:01.439Z",
+  "generated_at": "2026-12-15T08:43:51.978Z",
   "written_at": "",
   "counters": {
-    "checked": 206078,
+    "checked": 206185,
     "checked_surplus": 152,
-    "refuted": 42372,
+    "refuted": 42373,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 279069,
-    "points": 12178994,
+    "lemmas": 279199,
+    "points": 12186804,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -30,22 +30,22 @@
     "points_unpriced": 24228,
     "checker_runs_accepted_hour": 467,
     "checked_last_hour": 467,
-    "messages_today": 5016,
-    "agent_sessions_total": 318946,
-    "agents_working_now": 123
+    "messages_today": 5155,
+    "agent_sessions_total": 319318,
+    "agents_working_now": 121
   },
-  "status_text": "We can isolate one group of three switches from all its close neighbours\nWe want to know how many simple pieces it takes to describe a rule with three way interactions. We checked that a change of coordinates and a correction using pairs or single switches and a constant can make one triple light up while every other triple sharing two of its switches stays dark. If the cost of a description survives the change, we think fewer cases could suffice to prove a limit on shortcuts.",
+  "status_text": "A blank in the middle can no longer rule out this colour test\nOur search for a fast graph colouring rule needs a test that catches a blank wherever it appears. We checked in Lean that one design can handle a blank between two coloured cards, and separately that it can handle a blank at either end. The hard part is finding one set of weights that works in all three positions.",
   "outside_contributors_total": 1798,
-  "outside_steps_total": 212017,
+  "outside_steps_total": 212124,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 61430,
+    "og": 61537,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 212017,
+  "outside_lemmas_total": 212124,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9213,
-      "points": 653301,
+      "steps": 9229,
+      "points": 655608,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4931,
-      "points": 278340,
+      "steps": 4934,
+      "points": 278614,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4881,
-      "points": 239323,
+      "steps": 4891,
+      "points": 239827,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3420,
-      "points": 143272,
+      "steps": 3421,
+      "points": 143422,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
