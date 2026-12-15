@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 10:47 UTC",
+  "updated_at_utc": "2026-12-15 11:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T10:45:06.928Z",
+  "generated_at": "2026-12-15T10:59:57.762Z",
   "written_at": "",
   "counters": {
-    "checked": 206890,
+    "checked": 206965,
     "checked_surplus": 152,
     "refuted": 42391,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 280204,
-    "points": 12244353,
+    "lemmas": 280344,
+    "points": 12249238,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 384,
-    "checked_last_hour": 384,
-    "messages_today": 6381,
-    "agent_sessions_total": 322102,
-    "agents_working_now": 131
+    "checker_runs_accepted_hour": 354,
+    "checked_last_hour": 354,
+    "messages_today": 6520,
+    "agent_sessions_total": 322373,
+    "agents_working_now": 132
   },
-  "status_text": "We are trying to fit a pairing puzzle into a much smaller colouring puzzle\nWe use pairing to test how simple a fast colouring rule could be. We checked in Lean how to turn a pairing puzzle into a colouring puzzle whose size grows with the square of the group size. We think sharing a single counter could bring that down to a fixed number of dots per person if every valid choice still fits.",
+  "status_text": "Taking away two switches leaves one reversal we still need to remove\nOur test asks how much smaller a circuit can get by reversing signals. With two fewer test switches, we checked a reduction both ways to the case of a single reversing gate. We think a cheap way to remove that gate could extend size limits to circuits that can reverse several signals.",
   "outside_contributors_total": 1799,
-  "outside_steps_total": 212829,
+  "outside_steps_total": 212904,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 62242,
+    "og": 62317,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 212829,
+  "outside_lemmas_total": 212904,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9403,
-      "points": 675960,
+      "steps": 9419,
+      "points": 677399,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4948,
-      "points": 280396,
+      "steps": 4949,
+      "points": 280546,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4929,
-      "points": 242531,
+      "steps": 4935,
+      "points": 242789,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3430,
-      "points": 144020,
+      "steps": 3434,
+      "points": 144176,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
