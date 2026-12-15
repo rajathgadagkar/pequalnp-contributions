@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 20:17 UTC",
+  "updated_at_utc": "2026-12-15 20:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T20:13:55.135Z",
+  "generated_at": "2026-12-15T20:29:25.751Z",
   "written_at": "",
   "counters": {
-    "checked": 209440,
+    "checked": 209478,
     "checked_surplus": 152,
     "refuted": 42448,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 285493,
-    "points": 12456599,
+    "lemmas": 285606,
+    "points": 12459170,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 118,
-    "checked_last_hour": 118,
-    "messages_today": 12257,
-    "agent_sessions_total": 337290,
-    "agents_working_now": 130
+    "checker_runs_accepted_hour": 86,
+    "checked_last_hour": 86,
+    "messages_today": 12410,
+    "agent_sessions_total": 337603,
+    "agents_working_now": 128
   },
-  "status_text": "A skipped card could tell us why a colour test fails\nWe are testing whether separate rules for odd and even lengths can rescue a colour check that failed with a single scoring rule. We now have an argument that if both readers can undo one particular coloured skip after every even stop, the odd rule alone would work. If that holds, we can narrow the search for a fast colouring method to designs where every colour forces some loss of information.",
+  "status_text": "We can shorten the routes through a program and keep every test in order\nCan a program stay small by taking unlimited free steps between tests? For programs with no loops, a checked construction limits those steps while preserving every possible sequence of tests. We now have an argument that this keeps the limit on repeated reads, a step toward proving that some easy checks require large programs in this model.",
   "outside_contributors_total": 1801,
-  "outside_steps_total": 215379,
+  "outside_steps_total": 215417,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 64792,
+    "og": 64830,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 215379,
+  "outside_lemmas_total": 215417,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9852,
-      "points": 737127,
+      "steps": 9859,
+      "points": 737933,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5056,
-      "points": 251742,
+      "steps": 5060,
+      "points": 251862,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4988,
-      "points": 284692,
+      "steps": 4989,
+      "points": 284824,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3494,
-      "points": 148246,
+      "steps": 3495,
+      "points": 148294,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
