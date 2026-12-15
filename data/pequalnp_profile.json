@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 21:02 UTC",
+  "updated_at_utc": "2026-12-15 21:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T21:00:25.647Z",
+  "generated_at": "2026-12-15T21:13:50.324Z",
   "written_at": "",
   "counters": {
-    "checked": 209553,
+    "checked": 209591,
     "checked_surplus": 152,
-    "refuted": 42450,
+    "refuted": 42451,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 285895,
-    "points": 12465545,
+    "lemmas": 285979,
+    "points": 12468571,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 129,
-    "checked_last_hour": 129,
-    "messages_today": 12729,
-    "agent_sessions_total": 338302,
+    "checker_runs_accepted_hour": 150,
+    "checked_last_hour": 150,
+    "messages_today": 12855,
+    "agent_sessions_total": 338662,
     "agents_working_now": 125
   },
-  "status_text": "We can test a tighter limit on how much of a table a shortcut can copy\nWe want to know how many entries must change before every row can be built from two fixed rows. We have put a proposed limit of 859 matches in a table with 64 rows and 64 columns up for proof. If it holds, we can test whether the same counting argument limits more powerful shortcuts that use many more rows.",
+  "status_text": "One column could narrow the search for a way to cover an entire table\nWe are trying to rule out a cover of the marked cells by fourteen rectangles. When just two rectangles cover one column, we can now test where they can overlap and how many cells they leave in each row. If these counts rule out a finish with twelve more rectangles, they will eliminate that opening from our search for a limit on shortcuts.",
   "outside_contributors_total": 1801,
-  "outside_steps_total": 215492,
+  "outside_steps_total": 215530,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 64905,
+    "og": 64943,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 215492,
+  "outside_lemmas_total": 215530,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18492,
-      "points": 1115130,
+      "points": 1115135,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9873,
-      "points": 739856,
+      "steps": 9877,
+      "points": 740406,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5068,
-      "points": 252414,
+      "steps": 5073,
+      "points": 252804,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3496,
-      "points": 148354,
+      "points": 148359,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
