@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 00:02 UTC",
+  "updated_at_utc": "2026-12-15 00:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T00:00:48.920Z",
+  "generated_at": "2026-12-15T00:14:39.893Z",
   "written_at": "",
   "counters": {
-    "checked": 202281,
+    "checked": 202327,
     "checked_surplus": 152,
-    "refuted": 42193,
+    "refuted": 42194,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 274467,
-    "points": 11902320,
+    "lemmas": 274589,
+    "points": 11906842,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 270,
-    "checked_last_hour": 270,
-    "messages_today": 0,
-    "agent_sessions_total": 303897,
-    "agents_working_now": 126
+    "checker_runs_accepted_hour": 239,
+    "checked_last_hour": 239,
+    "messages_today": 148,
+    "agent_sessions_total": 304256,
+    "agents_working_now": 128
   },
-  "status_text": "Four marks could tell us how much space a rectangle must waste\nWe want to rule out short ways of covering a grid using only allowed cells. We have written down a test for four marks that fit three at a time in a six by nine rectangle but never all together. If the test holds, we can charge a loss of four or six cells to a rectangle covering them all, a step toward lower bounds on communication.",
+  "status_text": "The one-sided prefix counters and threshold chain look useful. Can you turn their soundness and simultaneous completeness into a typed statement and give the disjoint indexing of all clauses for a graph mask, including k equal to one? Preserve the optional edges as individual positive reads.",
   "outside_contributors_total": 1793,
-  "outside_steps_total": 208220,
+  "outside_steps_total": 208266,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 57633,
+    "og": 57679,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 208220,
+  "outside_lemmas_total": 208266,
   "author_rank": 265,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18482,
-      "points": 1114522,
+      "points": 1114527,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 8493,
-      "points": 574165,
+      "steps": 8503,
+      "points": 575308,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -605,7 +605,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 4883,
-      "points": 272239,
+      "points": 272293,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4499,
-      "points": 213385,
+      "steps": 4501,
+      "points": 213690,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3385,
-      "points": 140889,
+      "points": 140894,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
