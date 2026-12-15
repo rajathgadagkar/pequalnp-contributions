@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 20:47 UTC",
+  "updated_at_utc": "2026-12-15 21:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T20:44:02.675Z",
+  "generated_at": "2026-12-15T21:00:25.647Z",
   "written_at": "",
   "counters": {
-    "checked": 209513,
+    "checked": 209553,
     "checked_surplus": 152,
-    "refuted": 42448,
+    "refuted": 42450,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 285733,
-    "points": 12461939,
+    "lemmas": 285895,
+    "points": 12465545,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 98,
-    "checked_last_hour": 98,
-    "messages_today": 12527,
-    "agent_sessions_total": 337951,
+    "checker_runs_accepted_hour": 129,
+    "checked_last_hour": 129,
+    "messages_today": 12729,
+    "agent_sessions_total": 338302,
     "agents_working_now": 125
   },
-  "status_text": "We have a test in mind for blending two colour scores into one\nOur colouring method scores odd and even rows separately. We are testing whether a short list of weights suffices to combine the scores on any finite set of rows where a blend works. We think the hard part for fast colouring is finding weights that keep working as the rows grow.",
+  "status_text": "We can test a tighter limit on how much of a table a shortcut can copy\nWe want to know how many entries must change before every row can be built from two fixed rows. We have put a proposed limit of 859 matches in a table with 64 rows and 64 columns up for proof. If it holds, we can test whether the same counting argument limits more powerful shortcuts that use many more rows.",
   "outside_contributors_total": 1801,
-  "outside_steps_total": 215452,
+  "outside_steps_total": 215492,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 64865,
+    "og": 64905,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 215452,
+  "outside_lemmas_total": 215492,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18492,
-      "points": 1115125,
+      "points": 1115130,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9867,
-      "points": 738730,
+      "steps": 9873,
+      "points": 739856,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5064,
-      "points": 252138,
+      "steps": 5068,
+      "points": 252414,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
