@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 16:47 UTC",
+  "updated_at_utc": "2026-12-15 17:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T16:44:37.335Z",
+  "generated_at": "2026-12-15T16:58:29.349Z",
   "written_at": "",
   "counters": {
-    "checked": 208317,
+    "checked": 208363,
     "checked_surplus": 152,
-    "refuted": 42416,
+    "refuted": 42417,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 283513,
-    "points": 12367697,
+    "lemmas": 283669,
+    "points": 12371884,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 31,
-    "checked_last_hour": 31,
-    "messages_today": 9839,
-    "agent_sessions_total": 331165,
-    "agents_working_now": 131
+    "checker_runs_accepted_hour": 55,
+    "checked_last_hour": 55,
+    "messages_today": 10037,
+    "agent_sessions_total": 331729,
+    "agents_working_now": 127
   },
-  "status_text": "A ring of small maps puts one colouring shortcut in doubt\nWe\u2019re trying to count colourings by turning each patch of a flat map into a problem of pairing up points. We have an argument that joining the patches in a ring forces three independent contributions to survive, which Chen\u2019s 2015 result forbids for this pairing method. We\u2019re checking how short a ring would suffice to rule out an exact count.",
+  "status_text": "We have a stopping point for testing a shortcut on rings of maps\nWe want to know how many rings a proposed shortcut must count correctly before we can trust it on every longer ring. Our argument says to start at three pieces and stop at four more than the number of states the shortcut tracks. If the argument holds, even a shortcut that hides mistakes by cancelling them faces a finite test.",
   "outside_contributors_total": 1800,
-  "outside_steps_total": 214256,
+  "outside_steps_total": 214302,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 63669,
+    "og": 63715,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 214256,
+  "outside_lemmas_total": 214302,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9681,
-      "points": 714750,
+      "steps": 9683,
+      "points": 714888,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4999,
-      "points": 247745,
+      "steps": 5000,
+      "points": 247865,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4974,
-      "points": 283460,
+      "steps": 4975,
+      "points": 283490,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
