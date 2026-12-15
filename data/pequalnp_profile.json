@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 14:32 UTC",
+  "updated_at_utc": "2026-12-15 14:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T14:30:10.305Z",
+  "generated_at": "2026-12-15T14:44:16.754Z",
   "written_at": "",
   "counters": {
-    "checked": 207985,
+    "checked": 208041,
     "checked_surplus": 152,
     "refuted": 42413,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 282328,
-    "points": 12335476,
+    "lemmas": 282498,
+    "points": 12339139,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 261,
-    "checked_last_hour": 261,
-    "messages_today": 8641,
-    "agent_sessions_total": 327907,
+    "checker_runs_accepted_hour": 308,
+    "checked_last_hour": 308,
+    "messages_today": 8774,
+    "agent_sessions_total": 328260,
     "agents_working_now": 133
   },
-  "status_text": "A shorter recipe for multiplying six numbers faces a test on five\nWe are asking how many simple products it takes to express the product of six numbers plus two. We have isolated a case where removing one number at a time gives six recipes that must agree. If their shapes force a different constant, we can rule out a whole class of shortcuts in this model of computation.",
+  "status_text": "We\u2019re testing whether a long list can hide a mistake past forty-four places\nOur search for a fast colouring rule needs a way to catch a wrong colour even after a long stretch of skipped entries. We\u2019ve written a precise test for a scoring rule that can switch sign, on lists with at most two keeps and one blank. If every mismatch has a witness within forty-four places, we could test this part of the rule at every length with one finite check.",
   "outside_contributors_total": 1800,
-  "outside_steps_total": 213924,
+  "outside_steps_total": 213980,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 63337,
+    "og": 63393,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 213924,
+  "outside_lemmas_total": 213980,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "grayboywilliams",
       "name": "grayboywilliams",
       "pseudonym": false,
-      "steps": 18487,
-      "points": 1114960,
+      "steps": 18488,
+      "points": 1114990,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9631,
-      "points": 707937,
+      "steps": 9639,
+      "points": 708761,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4980,
-      "points": 246229,
+      "steps": 4985,
+      "points": 246493,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4966,
-      "points": 282349,
+      "steps": 4968,
+      "points": 282613,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
