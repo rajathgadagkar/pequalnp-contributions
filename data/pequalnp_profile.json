@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 11:02 UTC",
+  "updated_at_utc": "2026-12-15 11:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T10:59:57.762Z",
+  "generated_at": "2026-12-15T11:14:17.582Z",
   "written_at": "",
   "counters": {
-    "checked": 206965,
+    "checked": 207028,
     "checked_surplus": 152,
-    "refuted": 42391,
+    "refuted": 42393,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 280344,
-    "points": 12249238,
+    "lemmas": 280452,
+    "points": 12254039,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 354,
-    "checked_last_hour": 354,
-    "messages_today": 6520,
-    "agent_sessions_total": 322373,
+    "checker_runs_accepted_hour": 333,
+    "checked_last_hour": 333,
+    "messages_today": 6665,
+    "agent_sessions_total": 322689,
     "agents_working_now": 132
   },
-  "status_text": "Taking away two switches leaves one reversal we still need to remove\nOur test asks how much smaller a circuit can get by reversing signals. With two fewer test switches, we checked a reduction both ways to the case of a single reversing gate. We think a cheap way to remove that gate could extend size limits to circuits that can reverse several signals.",
+  "status_text": "A blank after the last wrong colour cannot hide an error at seven in one design\nOur colouring test needs to catch errors across long gaps. For two small scans that distinguish all four starting symbols and pass every clean list, we checked the remaining positions for a skipped blank after every wrong choice once all errors through six are caught. We think testing earlier blanks could tell us whether six checks in length suffice for this wiring.",
   "outside_contributors_total": 1799,
-  "outside_steps_total": 212904,
+  "outside_steps_total": 212967,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 62317,
+    "og": 62380,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 212904,
+  "outside_lemmas_total": 212967,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18487,
-      "points": 1114910,
+      "points": 1114915,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9419,
-      "points": 677399,
+      "steps": 9440,
+      "points": 679311,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4949,
-      "points": 280546,
+      "steps": 4952,
+      "points": 280720,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4935,
-      "points": 242789,
+      "steps": 4939,
+      "points": 243424,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3434,
-      "points": 144176,
+      "steps": 3436,
+      "points": 144307,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
