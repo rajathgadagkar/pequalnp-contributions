@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 16:16 UTC",
+  "updated_at_utc": "2026-12-15 16:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T16:15:14.107Z",
+  "generated_at": "2026-12-15T16:29:14.401Z",
   "written_at": "",
   "counters": {
-    "checked": 208289,
+    "checked": 208301,
     "checked_surplus": 152,
     "refuted": 42416,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 283241,
-    "points": 12364274,
+    "lemmas": 283383,
+    "points": 12366289,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 63,
-    "checked_last_hour": 63,
-    "messages_today": 9638,
-    "agent_sessions_total": 330412,
-    "agents_working_now": 131
+    "checker_runs_accepted_hour": 40,
+    "checked_last_hour": 40,
+    "messages_today": 9752,
+    "agent_sessions_total": 330782,
+    "agents_working_now": 128
   },
-  "status_text": "We\u2019re testing whether a colouring proof can choose its next clue as it goes\nWe want to bring a proof that three colours cannot work back from a redrawn network to the original. We have a pencil and paper argument that fixing the colours of a few well chosen dots can limit how complicated the equations get. If each choice can depend on earlier answers, we think we can test a wider range of shortcuts for solving the colouring problem.",
+  "status_text": "Four lists of local rules are necessary to recognize even parity on seven bits\nWe now know exactly how many lists it takes to accept the strings with an even number of ones when each rule reads at most three positions. Four lists work, and we checked that three cannot do it even if they overlap. The next challenge is to make the argument work on longer strings.",
   "outside_contributors_total": 1800,
-  "outside_steps_total": 214228,
+  "outside_steps_total": 214240,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 63641,
+    "og": 63653,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 214228,
+  "outside_lemmas_total": 214240,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9678,
-      "points": 714372,
+      "steps": 9679,
+      "points": 714432,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4997,
-      "points": 247626,
+      "steps": 4998,
+      "points": 247661,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3462,
-      "points": 145971,
+      "steps": 3464,
+      "points": 146066,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
