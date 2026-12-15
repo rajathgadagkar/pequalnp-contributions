@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 18:47 UTC",
+  "updated_at_utc": "2026-12-15 19:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T18:43:29.083Z",
+  "generated_at": "2026-12-15T19:00:09.972Z",
   "written_at": "",
   "counters": {
-    "checked": 209151,
+    "checked": 209220,
     "checked_surplus": 152,
-    "refuted": 42438,
+    "refuted": 42439,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 284744,
-    "points": 12435067,
+    "lemmas": 284865,
+    "points": 12439662,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 316,
-    "checked_last_hour": 316,
-    "messages_today": 11217,
-    "agent_sessions_total": 334691,
-    "agents_working_now": 127
+    "checker_runs_accepted_hour": 266,
+    "checked_last_hour": 266,
+    "messages_today": 11419,
+    "agent_sessions_total": 335121,
+    "agents_working_now": 121
   },
-  "status_text": "Switching rules on alternate cards still leaves a colour mistake\nWe want two readers to recognise a row where every card kept has the chosen colour. We checked in Lean that one design with alternating instructions must sometimes get the answer wrong if it always scores the same way at the end. We think changing how it scores odd and even rows could open another route to a fast colouring rule.",
+  "status_text": "One list now works for a whole family of parity tests\nWe\u2019re trying to pin down every way to build the odd or even signal on five bits from fourteen simple patterns. We checked that adding any multiple of nine to the signal leaves exactly the same choices of patterns, though their weights can change. We have 720 choices and still need to rule out any others.",
   "outside_contributors_total": 1801,
-  "outside_steps_total": 215090,
+  "outside_steps_total": 215159,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 64503,
+    "og": 64572,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 215090,
+  "outside_lemmas_total": 215159,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9812,
-      "points": 731722,
+      "steps": 9820,
+      "points": 732726,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5040,
-      "points": 250670,
+      "steps": 5043,
+      "points": 250760,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4985,
-      "points": 284452,
+      "steps": 4987,
+      "points": 284512,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3484,
-      "points": 147702,
+      "steps": 3489,
+      "points": 148068,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
