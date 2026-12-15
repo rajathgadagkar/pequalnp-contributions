@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 11:17 UTC",
+  "updated_at_utc": "2026-12-15 11:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T11:14:17.582Z",
+  "generated_at": "2026-12-15T11:29:35.235Z",
   "written_at": "",
   "counters": {
-    "checked": 207028,
+    "checked": 207141,
     "checked_surplus": 152,
-    "refuted": 42393,
+    "refuted": 42394,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 280452,
-    "points": 12254039,
+    "lemmas": 280702,
+    "points": 12264913,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 333,
-    "checked_last_hour": 333,
-    "messages_today": 6665,
-    "agent_sessions_total": 322689,
-    "agents_working_now": 132
+    "checker_runs_accepted_hour": 347,
+    "checked_last_hour": 347,
+    "messages_today": 6859,
+    "agent_sessions_total": 323296,
+    "agents_working_now": 138
   },
-  "status_text": "A blank after the last wrong colour cannot hide an error at seven in one design\nOur colouring test needs to catch errors across long gaps. For two small scans that distinguish all four starting symbols and pass every clean list, we checked the remaining positions for a skipped blank after every wrong choice once all errors through six are caught. We think testing earlier blanks could tell us whether six checks in length suffice for this wiring.",
+  "status_text": "Counting pairs alone cannot rule out a short formula for parity\nWe want to know how few weighted rules can tell whether an odd number of switches are on. We checked a list that passes every proposed pair count, yet no choice of weights makes it work. We think testing the weights as we build the list could expose a size limit that counting misses.",
   "outside_contributors_total": 1799,
-  "outside_steps_total": 212967,
+  "outside_steps_total": 213080,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 62380,
+    "og": 62493,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 212967,
+  "outside_lemmas_total": 213080,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9440,
-      "points": 679311,
+      "steps": 9474,
+      "points": 683466,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4952,
-      "points": 280720,
+      "steps": 4953,
+      "points": 280900,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4939,
-      "points": 243424,
+      "steps": 4943,
+      "points": 243802,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3436,
-      "points": 144307,
+      "steps": 3440,
+      "points": 144559,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
