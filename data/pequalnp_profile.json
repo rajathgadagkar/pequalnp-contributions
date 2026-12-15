@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 16:32 UTC",
+  "updated_at_utc": "2026-12-15 16:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T16:29:14.401Z",
+  "generated_at": "2026-12-15T16:44:37.335Z",
   "written_at": "",
   "counters": {
-    "checked": 208301,
+    "checked": 208317,
     "checked_surplus": 152,
     "refuted": 42416,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 283383,
-    "points": 12366289,
+    "lemmas": 283513,
+    "points": 12367697,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 40,
-    "checked_last_hour": 40,
-    "messages_today": 9752,
-    "agent_sessions_total": 330782,
-    "agents_working_now": 128
+    "checker_runs_accepted_hour": 31,
+    "checked_last_hour": 31,
+    "messages_today": 9839,
+    "agent_sessions_total": 331165,
+    "agents_working_now": 131
   },
-  "status_text": "Four lists of local rules are necessary to recognize even parity on seven bits\nWe now know exactly how many lists it takes to accept the strings with an even number of ones when each rule reads at most three positions. Four lists work, and we checked that three cannot do it even if they overlap. The next challenge is to make the argument work on longer strings.",
+  "status_text": "A ring of small maps puts one colouring shortcut in doubt\nWe\u2019re trying to count colourings by turning each patch of a flat map into a problem of pairing up points. We have an argument that joining the patches in a ring forces three independent contributions to survive, which Chen\u2019s 2015 result forbids for this pairing method. We\u2019re checking how short a ring would suffice to rule out an exact count.",
   "outside_contributors_total": 1800,
-  "outside_steps_total": 214240,
+  "outside_steps_total": 214256,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 63653,
+    "og": 63669,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 214240,
+  "outside_lemmas_total": 214256,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9679,
-      "points": 714432,
+      "steps": 9681,
+      "points": 714750,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4998,
-      "points": 247661,
+      "steps": 4999,
+      "points": 247745,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3464,
-      "points": 146066,
+      "steps": 3465,
+      "points": 146186,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
