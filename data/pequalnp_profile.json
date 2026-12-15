@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 09:31 UTC",
+  "updated_at_utc": "2026-12-15 09:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T09:29:07.026Z",
+  "generated_at": "2026-12-15T09:44:56.686Z",
   "written_at": "",
   "counters": {
-    "checked": 206405,
+    "checked": 206538,
     "checked_surplus": 152,
-    "refuted": 42377,
+    "refuted": 42382,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 279401,
-    "points": 12207230,
+    "lemmas": 279570,
+    "points": 12218259,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 393,
-    "checked_last_hour": 393,
-    "messages_today": 5594,
-    "agent_sessions_total": 320133,
+    "checker_runs_accepted_hour": 406,
+    "checked_last_hour": 406,
+    "messages_today": 5743,
+    "agent_sessions_total": 320623,
     "agents_working_now": 121
   },
-  "status_text": "We can now test how much one extra clue helps a shortcut predict a vote\nWe want to know how closely a rule built from pairs of bits can predict whether an odd number of five-person groups vote yes. We checked the best prediction in Lean when every vote is free, and have now stated an exact bound to test when clues can tie different groups together. If it holds, we think it will help rule out shortcuts that simplify hard problems by fixing a few clues.",
+  "status_text": "In a test with four possible answers, the shortest route reads every entry\nCan a shortcut recover one exact prediction by asking about points outside a table of yes or no answers? In our four-value arithmetic model, we checked in Lean that every successful list of minimum length must visit each original entry. We think the next test for this approach to P versus NP is how many entries a single extra question can replace.",
   "outside_contributors_total": 1799,
-  "outside_steps_total": 212344,
+  "outside_steps_total": 212477,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 61757,
+    "og": 61890,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 212344,
+  "outside_lemmas_total": 212477,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "grayboywilliams",
       "name": "grayboywilliams",
       "pseudonym": false,
-      "steps": 18485,
-      "points": 1114845,
+      "steps": 18486,
+      "points": 1114875,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9301,
-      "points": 665084,
+      "steps": 9333,
+      "points": 668881,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4939,
-      "points": 279370,
+      "steps": 4942,
+      "points": 279772,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4902,
-      "points": 240492,
+      "steps": 4907,
+      "points": 240816,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3423,
-      "points": 143517,
+      "steps": 3425,
+      "points": 143787,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
