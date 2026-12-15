@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 14:46 UTC",
+  "updated_at_utc": "2026-12-15 15:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T14:44:16.754Z",
+  "generated_at": "2026-12-15T14:58:20.065Z",
   "written_at": "",
   "counters": {
-    "checked": 208041,
+    "checked": 208106,
     "checked_surplus": 152,
     "refuted": 42413,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 282498,
-    "points": 12339139,
+    "lemmas": 282637,
+    "points": 12344549,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 308,
-    "checked_last_hour": 308,
-    "messages_today": 8774,
-    "agent_sessions_total": 328260,
-    "agents_working_now": 133
+    "checker_runs_accepted_hour": 284,
+    "checked_last_hour": 284,
+    "messages_today": 8913,
+    "agent_sessions_total": 328583,
+    "agents_working_now": 130
   },
-  "status_text": "We\u2019re testing whether a long list can hide a mistake past forty-four places\nOur search for a fast colouring rule needs a way to catch a wrong colour even after a long stretch of skipped entries. We\u2019ve written a precise test for a scoring rule that can switch sign, on lists with at most two keeps and one blank. If every mismatch has a witness within forty-four places, we could test this part of the rule at every length with one finite check.",
+  "status_text": "Choosing each probe after seeing the last answer saves no probes in our table test\nWe are testing how much work a deterministic method must do to recover a weighted sum of bits. The method can query a polynomial that gives the bits at the corners of a cube and has degree at most two in each variable. We checked that even with queries away from the corners, the exact cost is one probe per corner with nonzero weight for multilinear interpolation.",
   "outside_contributors_total": 1800,
-  "outside_steps_total": 213980,
+  "outside_steps_total": 214045,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 63393,
+    "og": 63458,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 213980,
+  "outside_lemmas_total": 214045,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9639,
-      "points": 708761,
+      "steps": 9646,
+      "points": 709761,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4985,
-      "points": 246493,
+      "steps": 4988,
+      "points": 246847,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4968,
-      "points": 282613,
+      "steps": 4969,
+      "points": 282661,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
