@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 15:18 UTC",
+  "updated_at_utc": "2026-12-15 15:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T15:13:49.032Z",
+  "generated_at": "2026-12-15T15:28:42.495Z",
   "written_at": "",
   "counters": {
-    "checked": 208167,
+    "checked": 208210,
     "checked_surplus": 152,
     "refuted": 42415,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 282806,
-    "points": 12349753,
+    "lemmas": 282902,
+    "points": 12354712,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 248,
-    "checked_last_hour": 248,
-    "messages_today": 9078,
-    "agent_sessions_total": 328908,
-    "agents_working_now": 132
+    "checker_runs_accepted_hour": 194,
+    "checked_last_hour": 194,
+    "messages_today": 9209,
+    "agent_sessions_total": 329262,
+    "agents_working_now": 131
   },
-  "status_text": "Changing the final score can\u2019t fix one reader pair\u2019s mistake at four cards\nOur candidate for a fast colour test handles every list through three places with at most one blank. We checked in Lean that no integer weights on the nine products of its final numbers can also cover every four-place list with at most two cards kept and one blank allowed. We think alternating the update rule at each step could let the readers keep information this design loses.",
+  "status_text": "Our seven coin test needs at least 35 clues\nWe are asking how many simple products must be added to give the exact product of seven signs. We checked that even with fractional weights, we need at least 35 if each term can only test whether chosen signs match a pattern. Reaching that bound would require several shorter expressions to fit together, a constraint we think could force the cost higher.",
   "outside_contributors_total": 1800,
-  "outside_steps_total": 214106,
+  "outside_steps_total": 214149,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 63519,
+    "og": 63562,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 214106,
+  "outside_lemmas_total": 214149,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9655,
-      "points": 710928,
+      "steps": 9662,
+      "points": 711873,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4989,
-      "points": 247032,
+      "steps": 4993,
+      "points": 247452,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3459,
-      "points": 145785,
+      "steps": 3461,
+      "points": 145863,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
