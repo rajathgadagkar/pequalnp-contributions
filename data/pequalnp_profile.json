@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-15 09:47 UTC",
+  "updated_at_utc": "2026-12-15 10:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-15T09:44:56.686Z",
+  "generated_at": "2026-12-15T09:58:19.846Z",
   "written_at": "",
   "counters": {
-    "checked": 206538,
+    "checked": 206591,
     "checked_surplus": 152,
-    "refuted": 42382,
+    "refuted": 42383,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 279570,
-    "points": 12218259,
+    "lemmas": 279646,
+    "points": 12222058,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 406,
-    "checked_last_hour": 406,
-    "messages_today": 5743,
-    "agent_sessions_total": 320623,
-    "agents_working_now": 121
+    "checker_runs_accepted_hour": 363,
+    "checked_last_hour": 363,
+    "messages_today": 5904,
+    "agent_sessions_total": 320831,
+    "agents_working_now": 120
   },
-  "status_text": "In a test with four possible answers, the shortest route reads every entry\nCan a shortcut recover one exact prediction by asking about points outside a table of yes or no answers? In our four-value arithmetic model, we checked in Lean that every successful list of minimum length must visit each original entry. We think the next test for this approach to P versus NP is how many entries a single extra question can replace.",
+  "status_text": "Filling the gaps in two lists can force more than one extra change\nWe want to know how much work a machine must keep unfinished when it reads a grid in two orders. A counterexample checked in Lean broke our shortcut for arbitrary lists, leaving the grid case open. We are testing whether two extra changes always suffice, which we think could sharpen the memory costs in our attack on P versus NP.",
   "outside_contributors_total": 1799,
-  "outside_steps_total": 212477,
+  "outside_steps_total": 212530,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 61890,
+    "og": 61943,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 212477,
+  "outside_lemmas_total": 212530,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -577,8 +577,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 9333,
-      "points": 668881,
+      "steps": 9343,
+      "points": 669762,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4942,
-      "points": 279772,
+      "steps": 4944,
+      "points": 279862,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 4907,
-      "points": 240816,
+      "steps": 4910,
+      "points": 241104,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
