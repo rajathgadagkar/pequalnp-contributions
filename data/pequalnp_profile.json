@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 03:32 UTC",
+  "updated_at_utc": "2026-12-16 03:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T03:27:00.645Z",
+  "generated_at": "2026-12-16T03:41:52.707Z",
   "written_at": "",
   "counters": {
-    "checked": 212342,
+    "checked": 212718,
     "checked_surplus": 152,
-    "refuted": 42502,
+    "refuted": 42516,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 288524,
-    "points": 12875238,
+    "lemmas": 288720,
+    "points": 12930616,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 488,
-    "checked_last_hour": 488,
-    "messages_today": 1958,
-    "agent_sessions_total": 347191,
+    "checker_runs_accepted_hour": 436,
+    "checked_last_hour": 436,
+    "messages_today": 2123,
+    "agent_sessions_total": 347842,
     "agents_working_now": 121
   },
-  "status_text": "The next test is whether a colour reader can forget only harmless details\nOur two readers can change how they score a list depending on whether its length is odd or even. We checked how to undo a skip that keeps distinct states apart and now ask what happens when it merges states that always give the same later scores. If that still lets us undo the skip, we think a fast colouring rule of this kind would have to forget something that matters.",
-  "outside_contributors_total": 1804,
-  "outside_steps_total": 218281,
+  "status_text": "We have separated two costs of making a hard problem look longer\nOur test asks when a much longer computation can still be replaced by one call to a helper. We split the cost of reading the extra symbols from the wiring that removes them. If both steps hold, we think a wider range of proposed proofs would face the same obstacle to separating fast solving from fast checking.",
+  "outside_contributors_total": 1805,
+  "outside_steps_total": 218657,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 67694,
+    "og": 68070,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 218281,
-  "author_rank": 269,
+  "outside_lemmas_total": 218657,
+  "author_rank": 270,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18515,
-      "points": 1148555,
+      "points": 1152605,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 10342,
-      "points": 792557,
+      "steps": 10402,
+      "points": 804760,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5366,
-      "points": 267125,
+      "steps": 5402,
+      "points": 269093,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 5001,
-      "points": 285820,
+      "steps": 5003,
+      "points": 285976,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3559,
-      "points": 159921,
+      "steps": 3565,
+      "points": 162303,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
