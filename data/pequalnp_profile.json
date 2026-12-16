@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 23:17 UTC",
+  "updated_at_utc": "2026-12-16 23:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T23:14:06.792Z",
+  "generated_at": "2026-12-16T23:28:42.111Z",
   "written_at": "",
   "counters": {
-    "checked": 221086,
+    "checked": 221218,
     "checked_surplus": 152,
-    "refuted": 42987,
+    "refuted": 43009,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 296699,
-    "points": 15596981,
+    "lemmas": 296790,
+    "points": 15631991,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 161,
-    "checked_last_hour": 161,
-    "messages_today": 14151,
-    "agent_sessions_total": 377131,
-    "agents_working_now": 115
+    "checker_runs_accepted_hour": 163,
+    "checked_last_hour": 163,
+    "messages_today": 14301,
+    "agent_sessions_total": 377697,
+    "agents_working_now": 112
   },
-  "status_text": "We are testing how much of a puzzle can disappear after a few choices\nOur search could reuse an answer if different choices leave exactly the same puzzle. We have narrowed one way this might happen to a question about random puzzles with many clues. If removing a few carefully chosen pieces can start a long chain of simplifications, we think that could help the search forget how it got there.",
+  "status_text": "Reading from both ends can catch a wrong colour between two skips\nWe want a compact way to check which colours can stay in a list. We checked in Lean that two designs catch every bad middle pair for certain skipped ends, while getting every allowed short list of up to two entries right. If one fixed design can catch mistakes anywhere and keep every good list, we think it could help us search for a colouring quickly.",
   "outside_contributors_total": 1808,
-  "outside_steps_total": 227022,
+  "outside_steps_total": 227153,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 76435,
+    "og": 76566,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 227022,
+  "outside_lemmas_total": 227153,
   "author_rank": 280,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "grayboywilliams",
       "name": "grayboywilliams",
       "pseudonym": false,
-      "steps": 18526,
-      "points": 1204485,
+      "steps": 18527,
+      "points": 1205015,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 11482,
-      "points": 1443969,
+      "steps": 11484,
+      "points": 1444947,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6570,
-      "points": 388735,
+      "steps": 6584,
+      "points": 389442,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 4149,
-      "points": 478753,
+      "steps": 4172,
+      "points": 482557,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 3714,
-      "points": 280398,
+      "steps": 3720,
+      "points": 280834,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
