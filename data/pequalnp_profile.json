@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-16 17:17 UTC",
+  "updated_at_utc": "2026-12-16 17:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T17:14:55.822Z",
+  "generated_at": "2026-12-16T17:29:53.784Z",
   "written_at": "",
   "counters": {
     "checked": 218820,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 111,
-    "checked_last_hour": 111,
-    "messages_today": 10486,
+    "checker_runs_accepted_hour": 99,
+    "checked_last_hour": 99,
+    "messages_today": 10671,
     "agent_sessions_total": 368400,
-    "agents_working_now": 135
+    "agents_working_now": 133
   },
-  "status_text": "A blank exposes a weak spot in a shortcut for checking colours\nWe want two simple readers to spot conflicting colours as they scan a list. In one design a reader sees red and a blank exactly alike. Our argument suggests that both readers need more than one running total to recognise each colour and reject a blank that stays on the list.",
+  "status_text": "Opposite guesses may leave a solver with the same puzzle\nWe are testing whether a solver can reuse one answer after guessing either way on a connection in a network. We have split off the rules for moves that the puzzle forces after each guess. If those moves preserve the match, we think this family could be too easy to show that this kind of solver needs a long search.",
   "outside_contributors_total": 1807,
-  "outside_steps_total": 224759,
+  "outside_steps_total": 224958,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 74172,
+    "og": 74371,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 224759,
+  "outside_lemmas_total": 224958,
   "author_rank": 278,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "grayboywilliams",
       "name": "grayboywilliams",
       "pseudonym": false,
-      "steps": 18521,
-      "points": 1195320,
+      "steps": 18526,
+      "points": 1196225,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 11279,
-      "points": 1304757,
+      "steps": 11307,
+      "points": 1324358,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6383,
-      "points": 361027,
+      "steps": 6394,
+      "points": 363490,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 3823,
-      "points": 439049,
+      "steps": 3838,
+      "points": 444946,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3671,
-      "points": 204890,
+      "points": 205395,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
