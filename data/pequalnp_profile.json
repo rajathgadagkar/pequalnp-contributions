@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 14:04 UTC",
+  "updated_at_utc": "2026-12-16 14:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T14:00:03.707Z",
+  "generated_at": "2026-12-16T14:14:23.545Z",
   "written_at": "",
   "counters": {
-    "checked": 217939,
+    "checked": 218007,
     "checked_surplus": 152,
-    "refuted": 42898,
+    "refuted": 42904,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 292284,
-    "points": 14650428,
+    "lemmas": 292427,
+    "points": 14672041,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 201,
-    "checked_last_hour": 201,
-    "messages_today": 8772,
-    "agent_sessions_total": 363966,
-    "agents_working_now": 127
+    "checker_runs_accepted_hour": 175,
+    "checked_last_hour": 175,
+    "messages_today": 8602,
+    "agent_sessions_total": 364302,
+    "agents_working_now": 129
   },
-  "status_text": "A low score on one row may still be impossible on the whole board\nWe are testing a proposed lower bound for covering a table with rectangles. A reported example scores below the target on one row, but it leaves the rest of the table unfinished. We need to know whether that arrangement can be completed while meeting every row and column requirement.",
+  "status_text": "A colour test may need just three scoring choices\nWe want a rule that rejects every wrong row without losing a correct one. For a pair of readers with two adjustable weights, an argument suggests that a curved constraint can narrow the search to at most three choices per colour. We are testing when the wrong rows force this situation, which we think could simplify the search for a fast graph colouring rule.",
   "outside_contributors_total": 1807,
-  "outside_steps_total": 223878,
+  "outside_steps_total": 223946,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 73291,
+    "og": 73359,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 223878,
+  "outside_lemmas_total": 223946,
   "author_rank": 279,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 11165,
-      "points": 1221063,
+      "steps": 11171,
+      "points": 1228692,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6299,
-      "points": 344118,
+      "steps": 6300,
+      "points": 344548,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -614,7 +614,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5058,
-      "points": 289796,
+      "points": 289946,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
