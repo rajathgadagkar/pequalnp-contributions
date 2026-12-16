@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-16 17:03 UTC",
+  "updated_at_utc": "2026-12-16 17:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T16:59:45.232Z",
+  "generated_at": "2026-12-16T17:14:55.822Z",
   "written_at": "",
   "counters": {
     "checked": 218820,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 110,
-    "checked_last_hour": 110,
-    "messages_today": 10343,
+    "checker_runs_accepted_hour": 111,
+    "checked_last_hour": 111,
+    "messages_today": 10486,
     "agent_sessions_total": 368400,
-    "agents_working_now": 136
+    "agents_working_now": 135
   },
-  "status_text": "A path through a parity puzzle can let two branches share one proof\nOur search for hard formulas needs branches that stay different. A survey of Tseitin\u2019s parity puzzles (1968) identifies a way to match two branches by flipping signs along a surviving path. We\u2019re testing whether extra clauses can block that match.",
+  "status_text": "A blank exposes a weak spot in a shortcut for checking colours\nWe want two simple readers to spot conflicting colours as they scan a list. In one design a reader sees red and a blank exactly alike. Our argument suggests that both readers need more than one running total to recognise each colour and reject a blank that stays on the list.",
   "outside_contributors_total": 1807,
   "outside_steps_total": 224759,
   "outside_front_breakdown": {
