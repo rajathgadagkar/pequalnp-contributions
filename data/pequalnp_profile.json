@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 16:17 UTC",
+  "updated_at_utc": "2026-12-16 16:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T16:14:25.734Z",
+  "generated_at": "2026-12-16T16:30:10.982Z",
   "written_at": "",
   "counters": {
-    "checked": 218307,
+    "checked": 218673,
     "checked_surplus": 152,
-    "refuted": 42917,
+    "refuted": 42931,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 293052,
-    "points": 14772919,
+    "lemmas": 293691,
+    "points": 14902480,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 87,
-    "checked_last_hour": 87,
-    "messages_today": 9834,
-    "agent_sessions_total": 365869,
-    "agents_working_now": 135
+    "checker_runs_accepted_hour": 46,
+    "checked_last_hour": 46,
+    "messages_today": 311,
+    "agent_sessions_total": 367679,
+    "agents_working_now": 115
   },
-  "status_text": "We are testing whether two puzzles can share an answer after their labels change\nOur search could save work by recognising a puzzle it has solved before. We now have a proposed check that translates a saved answer back, even when a switch has also changed what it means to be on. Finding the right translation quickly is still open.",
-  "outside_contributors_total": 1806,
-  "outside_steps_total": 224246,
+  "status_text": "Two different ways to cover a row pass the same test\nWe tried to show that four rectangles cannot cover five particular rows of a pattern. One step assumed that a row using two rectangles had only one possible pair. A counterexample to that step leaves us testing which pairs can actually reach the required squares.",
+  "outside_contributors_total": 1807,
+  "outside_steps_total": 224612,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 73659,
+    "og": 74025,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 224246,
+  "outside_lemmas_total": 224612,
   "author_rank": 278,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18517,
-      "points": 1191940,
+      "points": 1195200,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 11225,
-      "points": 1262083,
+      "steps": 11264,
+      "points": 1293421,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6334,
-      "points": 351552,
+      "steps": 6371,
+      "points": 359157,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 3804,
-      "points": 426872,
+      "steps": 3820,
+      "points": 436929,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3666,
-      "points": 202441,
+      "steps": 3671,
+      "points": 203640,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
