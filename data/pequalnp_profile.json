@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 13:18 UTC",
+  "updated_at_utc": "2026-12-16 13:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T13:13:45.082Z",
+  "generated_at": "2026-12-16T13:27:45.647Z",
   "written_at": "",
   "counters": {
-    "checked": 217745,
+    "checked": 217796,
     "checked_surplus": 152,
-    "refuted": 42894,
+    "refuted": 42896,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 291997,
-    "points": 14600815,
+    "lemmas": 292053,
+    "points": 14616459,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 226,
-    "checked_last_hour": 226,
-    "messages_today": 8488,
-    "agent_sessions_total": 363077,
+    "checker_runs_accepted_hour": 138,
+    "checked_last_hour": 138,
+    "messages_today": 8586,
+    "agent_sessions_total": 363302,
     "agents_working_now": 118
   },
-  "status_text": "The same colour test must catch a blank and a wrong card\nWe want a rule that can ignore a crossed-out blank and reject one left in place. Preliminary results suggest two designs can make that distinction on short rows, even with two matching cards on each side of a blank that stays. We are testing whether either design can also catch a wrong colour without changing its settings, a step we think could help with three-colouring a graph.",
+  "status_text": "Pricing single cells and triples falls short in one rectangle cover test\nWe are testing how many rectangles it takes to cover a table with forbidden squares. Two independent calculations agree that pricing single squares and groups of three cannot prove our target in one case. We will test groups of five next, while the formal check remains open.",
   "outside_contributors_total": 1806,
-  "outside_steps_total": 223684,
+  "outside_steps_total": 223735,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 73097,
+    "og": 73148,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 223684,
+  "outside_lemmas_total": 223735,
   "author_rank": 279,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 11130,
-      "points": 1202291,
+      "steps": 11134,
+      "points": 1208184,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6274,
-      "points": 339227,
+      "steps": 6277,
+      "points": 340128,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -614,7 +614,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5057,
-      "points": 289634,
+      "points": 289688,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
