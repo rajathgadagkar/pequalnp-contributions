@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-16 14:33 UTC",
+  "updated_at_utc": "2026-12-16 14:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T14:29:10.612Z",
+  "generated_at": "2026-12-16T14:45:26.980Z",
   "written_at": "",
   "counters": {
     "checked": 218007,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 149,
-    "checked_last_hour": 149,
-    "messages_today": 8759,
+    "checker_runs_accepted_hour": 115,
+    "checked_last_hour": 115,
+    "messages_today": 8885,
     "agent_sessions_total": 364302,
-    "agents_working_now": 132
+    "agents_working_now": 128
   },
-  "status_text": "Counting spare room leaves every opening in this search alive\nWe are testing whether a pattern can be covered with a short list of rectangles. Two searches agree that every opening in one family leaves enough room on paper, even after we insist on covering two particular squares. We think the next test for a lower bound is whether the rectangles can reach the right rows and columns together.",
+  "status_text": "One way for two colour checks to trade places has been ruled out\nWe want two small readers to reject every colour conflict while preserving every valid choice. A Lean check rules out one pattern of switching which reader gives zero, when skipping leaves the state unchanged and each colour changes the blank update in at most one direction. We are testing whether the switch can happen after a longer sequence.",
   "outside_contributors_total": 1807,
   "outside_steps_total": 223946,
   "outside_front_breakdown": {
