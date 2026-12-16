@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-16 00:47 UTC",
+  "updated_at_utc": "2026-12-16 01:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T00:44:27.828Z",
+  "generated_at": "2026-12-16T00:58:41.657Z",
   "written_at": "",
   "counters": {
     "checked": 210544,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 330,
-    "checked_last_hour": 330,
-    "messages_today": 425,
+    "checker_runs_accepted_hour": 294,
+    "checked_last_hour": 294,
+    "messages_today": 596,
     "agent_sessions_total": 343579,
-    "agents_working_now": 112
+    "agents_working_now": 114
   },
-  "status_text": "A recount leaves 536 cases for one rectangle cover test\nOur attempt to rule out a small cover had two conflicting lists of rectangles to test. A computational recount found 21 unchanged by a symmetry and 515 pairs that swap places. We still need a formal check of the list before using it to rule out covers.",
+  "status_text": "We can describe exactly how a nearly full list of tests defeats a small circuit\nWe want to know which demands force a circuit to use more gates. A proof checked in Lean classifies the lists just below the maximum when every test matters and the circuit must accept the all-on input. We can now ask how that pattern changes when a second input must also pass, a step we think could help us prove stronger size limits.",
   "outside_contributors_total": 1804,
   "outside_steps_total": 216483,
   "outside_front_breakdown": {
