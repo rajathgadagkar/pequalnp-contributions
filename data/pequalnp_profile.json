@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 19:46 UTC",
+  "updated_at_utc": "2026-12-16 20:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T19:44:40.120Z",
+  "generated_at": "2026-12-16T19:56:02.394Z",
   "written_at": "",
   "counters": {
-    "checked": 219733,
+    "checked": 220017,
     "checked_surplus": 152,
-    "refuted": 42953,
+    "refuted": 42957,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 295154,
-    "points": 15213322,
+    "lemmas": 295509,
+    "points": 15294915,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 69,
-    "checked_last_hour": 69,
-    "messages_today": 297,
-    "agent_sessions_total": 371661,
-    "agents_working_now": 100
+    "checker_runs_accepted_hour": 133,
+    "checked_last_hour": 133,
+    "messages_today": 12186,
+    "agent_sessions_total": 372572,
+    "agents_working_now": 116
   },
-  "status_text": "Short colour lists can reveal whether a reader can ever give a signal\nWe want to tell how much a blank changes what our colour readers remember. Lean checked a case of the classical linear span test (Sch\u00fctzenberger, 1961) for a reader tracking three numbers. We think applying it to the changes on both sides could narrow the search for a fast colouring rule.",
+  "status_text": "A small network may fool a shortcut for testing three colours\nWe want to detect impossible colourings by comparing overlapping groups of four points. In a reported example, every group kept some options even though the whole network appears impossible to colour. We think matching the probabilities of those options across overlaps could expose contradictions that this shortcut misses.",
   "outside_contributors_total": 1807,
   "outside_steps_total": 225935,
   "outside_front_breakdown": {
