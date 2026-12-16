@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 02:31 UTC",
+  "updated_at_utc": "2026-12-16 02:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T02:27:33.250Z",
+  "generated_at": "2026-12-16T02:42:44.150Z",
   "written_at": "",
   "counters": {
-    "checked": 211683,
+    "checked": 211861,
     "checked_surplus": 152,
-    "refuted": 42494,
+    "refuted": 42496,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 288141,
-    "points": 12788153,
+    "lemmas": 288286,
+    "points": 12814049,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 498,
-    "checked_last_hour": 498,
-    "messages_today": 1410,
-    "agent_sessions_total": 346091,
-    "agents_working_now": 120
+    "checker_runs_accepted_hour": 501,
+    "checked_last_hour": 501,
+    "messages_today": 1548,
+    "agent_sessions_total": 346423,
+    "agents_working_now": 121
   },
-  "status_text": "One square gives us a way to sort possible covers of a grid\nWe\u2019re testing whether fourteen rectangles can cover all the required squares under a particular set of restrictions. In one case a fixed six-by-nine rectangle covers a square that must appear exactly twice. We\u2019ve asked which rectangles can cover it again and which choices are equivalent by symmetry.",
+  "status_text": "We have a short test that could protect every correct colour match\nA colouring rule can lose a good answer when two numbers cancel. Our argument uses two lists of safe patterns, one before a skipped blank and one after, and tests whether each allowed step keeps their total score positive. We think finding patterns that pass for an actual rule would settle the risk of losing good answers at any length.",
   "outside_contributors_total": 1804,
-  "outside_steps_total": 217622,
+  "outside_steps_total": 217800,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 67035,
+    "og": 67213,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 217622,
+  "outside_lemmas_total": 217800,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "grayboywilliams",
       "name": "grayboywilliams",
       "pseudonym": false,
-      "steps": 18513,
-      "points": 1142340,
+      "steps": 18515,
+      "points": 1143750,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 10233,
-      "points": 779999,
+      "steps": 10260,
+      "points": 783289,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5310,
-      "points": 264192,
+      "steps": 5322,
+      "points": 264678,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3542,
-      "points": 156310,
+      "steps": 3548,
+      "points": 157708,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
