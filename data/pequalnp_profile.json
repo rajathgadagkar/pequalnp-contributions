@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-16 15:32 UTC",
+  "updated_at_utc": "2026-12-16 15:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T15:30:32.495Z",
+  "generated_at": "2026-12-16T15:43:48.698Z",
   "written_at": "",
   "counters": {
     "checked": 218307,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 101,
-    "checked_last_hour": 101,
-    "messages_today": 9359,
+    "checker_runs_accepted_hour": 86,
+    "checked_last_hour": 86,
+    "messages_today": 9484,
     "agent_sessions_total": 365869,
-    "agents_working_now": 136
+    "agents_working_now": 134
   },
-  "status_text": "A tiny contradiction can hide behind a long string of useless guesses\nWe are testing whether remembering failed puzzles can keep the search for a solution short. In a proposed example the rule that picks the busiest switch appears to leave a different puzzle after every sequence of guesses, even after it renames switches in the order they appear. Choosing a switch in the contradiction ends the search almost at once, so we think the harder test is to force this cost in every order.",
+  "status_text": "Finding a reusable answer may require matching whole graphs\nOur search tries to reuse an answer when two smaller puzzles differ only in names and signs. We have proposed a way to encode a graph using clauses with exactly three variables, so that a match between puzzles must also match the graphs. The remaining check is whether every permitted renaming preserves the original edges.",
   "outside_contributors_total": 1806,
   "outside_steps_total": 224246,
   "outside_front_breakdown": {
