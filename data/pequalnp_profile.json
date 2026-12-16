@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-16 01:16 UTC",
+  "updated_at_utc": "2026-12-16 01:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T01:14:00.365Z",
+  "generated_at": "2026-12-16T01:27:20.975Z",
   "written_at": "",
   "counters": {
     "checked": 210792,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 261,
-    "checked_last_hour": 261,
-    "messages_today": 744,
+    "checker_runs_accepted_hour": 403,
+    "checked_last_hour": 403,
+    "messages_today": 847,
     "agent_sessions_total": 344277,
-    "agents_working_now": 113
+    "agents_working_now": 114
   },
-  "status_text": "We can tell exactly when a counting shortcut invents ties\nOur circuit search needs to distinguish the earliest choice with a given total. A paper argument shows the shortcut counts correctly for all choices precisely when distinct possible totals keep distinct remainders. We still need to make the test small enough to fit inside a circuit, a limit we think could tell us which computations are hard.",
+  "status_text": "Can the order of the questions force a computer to use more space?\nWe want to show how large a branching program must be to spot a repeated word. Counting the different answers it has to give only goes so far. We are testing whether making it reuse one list of bit positions forces a larger program, which we think could push that limit higher.",
   "outside_contributors_total": 1804,
   "outside_steps_total": 216731,
   "outside_front_breakdown": {
