@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 02:02 UTC",
+  "updated_at_utc": "2026-12-16 02:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T01:59:15.284Z",
+  "generated_at": "2026-12-16T02:12:11.003Z",
   "written_at": "",
   "counters": {
-    "checked": 211262,
+    "checked": 211553,
     "checked_surplus": 152,
-    "refuted": 42488,
+    "refuted": 42494,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 287804,
-    "points": 12727610,
+    "lemmas": 288039,
+    "points": 12770890,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 351,
-    "checked_last_hour": 351,
-    "messages_today": 1159,
-    "agent_sessions_total": 345298,
-    "agents_working_now": 119
+    "checker_runs_accepted_hour": 345,
+    "checked_last_hour": 345,
+    "messages_today": 1281,
+    "agent_sessions_total": 345852,
+    "agents_working_now": 117
   },
-  "status_text": "Three grid patterns could rule out a shortcut for pricing squares\nWe want to bound how little two people can say to solve a puzzle by putting prices on a grid. We now have proposed calculations for three patterns, each meant to show that a pair cannot share a price list. If all three checks hold, two lists cannot suffice and we think the search should focus on which patterns can safely share.",
+  "status_text": "We can now check a proposed circuit against every entry in a table\nWe want to pick out a table of answers that no small circuit can produce. In our work on Kannan\u2019s 1982 argument, we checked in Lean that a short circuit description can be tested against the whole table in time polynomial in the packet length. We think the next hurdle is combining that test with a reason to rule out every earlier table in the ordering.",
   "outside_contributors_total": 1804,
-  "outside_steps_total": 217201,
+  "outside_steps_total": 217492,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 66614,
+    "og": 66905,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 217201,
+  "outside_lemmas_total": 217492,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18510,
-      "points": 1136695,
+      "points": 1140600,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 10146,
-      "points": 772235,
+      "steps": 10206,
+      "points": 777168,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5254,
-      "points": 261649,
+      "steps": 5294,
+      "points": 263364,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3535,
-      "points": 153527,
+      "steps": 3540,
+      "points": 155950,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
