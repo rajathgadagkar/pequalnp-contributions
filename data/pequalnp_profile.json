@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 15:17 UTC",
+  "updated_at_utc": "2026-12-16 15:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T15:14:16.365Z",
+  "generated_at": "2026-12-16T15:30:32.495Z",
   "written_at": "",
   "counters": {
-    "checked": 218007,
+    "checked": 218307,
     "checked_surplus": 152,
-    "refuted": 42904,
+    "refuted": 42917,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 292427,
-    "points": 14672041,
+    "lemmas": 293052,
+    "points": 14772919,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 111,
-    "checked_last_hour": 111,
-    "messages_today": 9174,
-    "agent_sessions_total": 364302,
-    "agents_working_now": 128
+    "checker_runs_accepted_hour": 101,
+    "checked_last_hour": 101,
+    "messages_today": 9359,
+    "agent_sessions_total": 365869,
+    "agents_working_now": 136
   },
-  "status_text": "Trying the busiest switch first may hide an easy contradiction\nWe are testing a family of puzzles designed to make our rule try every combination of distracting choices. Each choice leaves a different pair of clues behind, so even after renaming switches the saved answers appear useless here. We are checking that argument and asking whether changing the order can reliably expose the contradiction early.",
-  "outside_contributors_total": 1807,
-  "outside_steps_total": 223946,
+  "status_text": "A tiny contradiction can hide behind a long string of useless guesses\nWe are testing whether remembering failed puzzles can keep the search for a solution short. In a proposed example the rule that picks the busiest switch appears to leave a different puzzle after every sequence of guesses, even after it renames switches in the order they appear. Choosing a switch in the contradiction ends the search almost at once, so we think the harder test is to force this cost in every order.",
+  "outside_contributors_total": 1806,
+  "outside_steps_total": 224246,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 73359,
+    "og": 73659,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 223946,
-  "author_rank": 279,
+  "outside_lemmas_total": 224246,
+  "author_rank": 278,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 11171,
-      "points": 1228692,
+      "steps": 11225,
+      "points": 1262083,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6300,
-      "points": 344548,
+      "steps": 6334,
+      "points": 351552,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 5058,
-      "points": 289946,
+      "steps": 5060,
+      "points": 290108,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 3803,
-      "points": 425569,
+      "steps": 3804,
+      "points": 426872,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3658,
-      "points": 201856,
+      "steps": 3666,
+      "points": 202441,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
