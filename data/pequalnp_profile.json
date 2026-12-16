@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 08:02 UTC",
+  "updated_at_utc": "2026-12-16 08:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T07:57:51.742Z",
+  "generated_at": "2026-12-16T08:13:45.151Z",
   "written_at": "",
   "counters": {
-    "checked": 215504,
+    "checked": 215647,
     "checked_surplus": 152,
-    "refuted": 42705,
+    "refuted": 42744,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 289721,
-    "points": 13757744,
+    "lemmas": 289881,
+    "points": 13838812,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 212,
-    "checked_last_hour": 212,
-    "messages_today": 5592,
-    "agent_sessions_total": 354511,
+    "checker_runs_accepted_hour": 168,
+    "checked_last_hour": 168,
+    "messages_today": 5886,
+    "agent_sessions_total": 355194,
     "agents_working_now": 131
   },
-  "status_text": "A short test could tell us when a colour rule loses a good list\nWe want a fast colouring rule that catches every mistake without losing a valid choice. For one family of rules that already catches every mistake, we are asking whether any failure on a good list has to show up within a fixed length. If so, we could test that family by tracking just the score patterns that matter as we read backwards.",
+  "status_text": "The same colour rule must slip up on two different kinds of three-card hand\nWe are testing whether two readers can check colour choices in one pass. Lean confirms that every setting of this design that passes all shorter tests makes a mistake on some triple with a skipped blank and on another with no blank. We think removing blanks from the shorter tests too will tell us whether the design needs to change even for colours alone.",
   "outside_contributors_total": 1806,
-  "outside_steps_total": 221505,
+  "outside_steps_total": 221586,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 70918,
+    "og": 70999,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 221505,
+  "outside_lemmas_total": 221586,
   "author_rank": 273,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18517,
-      "points": 1187685,
+      "points": 1188690,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 10814,
-      "points": 1000478,
+      "steps": 10825,
+      "points": 1005288,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5928,
-      "points": 294453,
+      "steps": 5948,
+      "points": 295469,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 5027,
-      "points": 287815,
+      "steps": 5028,
+      "points": 288007,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 3755,
-      "points": 403237,
+      "steps": 3763,
+      "points": 409387,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3612,
-      "points": 188019,
+      "points": 188024,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
