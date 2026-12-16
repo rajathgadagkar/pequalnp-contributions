@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 16:46 UTC",
+  "updated_at_utc": "2026-12-16 17:03 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T16:43:35.566Z",
+  "generated_at": "2026-12-16T16:59:45.232Z",
   "written_at": "",
   "counters": {
-    "checked": 218673,
+    "checked": 218820,
     "checked_surplus": 152,
-    "refuted": 42931,
+    "refuted": 42936,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 293691,
-    "points": 14902480,
+    "lemmas": 293911,
+    "points": 14943732,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 106,
-    "checked_last_hour": 106,
-    "messages_today": 10157,
-    "agent_sessions_total": 367679,
-    "agents_working_now": 135
+    "checker_runs_accepted_hour": 110,
+    "checked_last_hour": 110,
+    "messages_today": 10343,
+    "agent_sessions_total": 368400,
+    "agents_working_now": 136
   },
-  "status_text": "We are testing a shortcut through a ring of conflicting choices\nA proposed search finds small groups of rules that force two switches to disagree. It follows those links around a ring and tests the midpoint of the part where the conflict remains. We have asked for a proof that the search can finish using just the original rules.",
+  "status_text": "A path through a parity puzzle can let two branches share one proof\nOur search for hard formulas needs branches that stay different. A survey of Tseitin\u2019s parity puzzles (1968) identifies a way to match two branches by flipping signs along a surviving path. We\u2019re testing whether extra clauses can block that match.",
   "outside_contributors_total": 1807,
-  "outside_steps_total": 224612,
+  "outside_steps_total": 224759,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 74025,
+    "og": 74172,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 224612,
+  "outside_lemmas_total": 224759,
   "author_rank": 278,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "grayboywilliams",
       "name": "grayboywilliams",
       "pseudonym": false,
-      "steps": 18517,
-      "points": 1195200,
+      "steps": 18521,
+      "points": 1195320,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 11264,
-      "points": 1293421,
+      "steps": 11279,
+      "points": 1304757,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6371,
-      "points": 359157,
+      "steps": 6383,
+      "points": 361027,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 3820,
-      "points": 436929,
+      "steps": 3823,
+      "points": 439049,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3671,
-      "points": 203640,
+      "points": 204890,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
