@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 09:47 UTC",
+  "updated_at_utc": "2026-12-16 10:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T09:44:04.056Z",
+  "generated_at": "2026-12-16T09:59:00.366Z",
   "written_at": "",
   "counters": {
-    "checked": 216171,
+    "checked": 216382,
     "checked_surplus": 152,
-    "refuted": 42841,
+    "refuted": 42851,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 290451,
-    "points": 14110792,
+    "lemmas": 290598,
+    "points": 14183179,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 137,
-    "checked_last_hour": 137,
-    "messages_today": 6673,
-    "agent_sessions_total": 357242,
-    "agents_working_now": 123
+    "checker_runs_accepted_hour": 216,
+    "checked_last_hour": 216,
+    "messages_today": 6806,
+    "agent_sessions_total": 357647,
+    "agents_working_now": 118
   },
-  "status_text": "We can forbid a whole list of colour choices by adding vertices to a graph\nWe want a fast way to decide whether a colouring can avoid many forbidden patterns. We checked in Lean how to rule out one pattern using six extra vertices per entry and one more for the whole list. We think combining these tests without losing track of choices shared across lists could help us search for a fast colouring rule.",
+  "status_text": "One promising start may leave too much of the grid to finish\nWe want to know whether a cheap way to cover one row can extend to the whole grid. In one case a proposed scoring rule gives the squares left over more weight than the remaining rectangles could carry. If the limit holds for every allowed rectangle, we think it could rule out this shortcut even before we check the other rules.",
   "outside_contributors_total": 1806,
-  "outside_steps_total": 222110,
+  "outside_steps_total": 222321,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 71523,
+    "og": 71734,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 222110,
+  "outside_lemmas_total": 222321,
   "author_rank": 276,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 10920,
-      "points": 1071419,
+      "steps": 10946,
+      "points": 1091382,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6022,
-      "points": 305086,
+      "steps": 6065,
+      "points": 311154,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 5036,
-      "points": 288529,
+      "steps": 5040,
+      "points": 288703,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 3799,
-      "points": 423971,
+      "steps": 3802,
+      "points": 424627,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3630,
-      "points": 194613,
+      "steps": 3636,
+      "points": 195395,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
