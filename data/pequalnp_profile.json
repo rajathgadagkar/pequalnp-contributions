@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 12:02 UTC",
+  "updated_at_utc": "2026-12-16 12:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T12:00:01.683Z",
+  "generated_at": "2026-12-16T12:12:45.790Z",
   "written_at": "",
   "counters": {
-    "checked": 217320,
+    "checked": 217393,
     "checked_surplus": 152,
-    "refuted": 42882,
+    "refuted": 42885,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 291424,
-    "points": 14468706,
+    "lemmas": 291564,
+    "points": 14497223,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 152,
-    "checked_last_hour": 152,
-    "messages_today": 7981,
-    "agent_sessions_total": 361350,
-    "agents_working_now": 119
+    "checker_runs_accepted_hour": 120,
+    "checked_last_hour": 120,
+    "messages_today": 8059,
+    "agent_sessions_total": 361733,
+    "agents_working_now": 122
   },
-  "status_text": "Four small tests catch a cost that a single test misses\nWe are testing how many rows of numbers a program needs to recognize when exactly one of two switches is on. In this model a single comparison using G\u00e1l\u2019s 2001 method can demand at most two rows. Four comparisons together demand four, and we think larger puzzles could reveal how far this gap grows.",
+  "status_text": "A shortcut for shrinking our list of grid puzzles leaves every case in play\nWe want to show that too few rectangles will always leave gaps in a particular grid. We checked that no pattern on our list fits entirely inside another, so we cannot cross any off that way. We think finding one argument for many patterns could help expose the limits of small circuits.",
   "outside_contributors_total": 1806,
-  "outside_steps_total": 223259,
+  "outside_steps_total": 223332,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 72672,
+    "og": 72745,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 223259,
+  "outside_lemmas_total": 223332,
   "author_rank": 279,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 11067,
-      "points": 1172894,
+      "steps": 11086,
+      "points": 1180169,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6214,
-      "points": 329664,
+      "steps": 6219,
+      "points": 330343,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3657,
-      "points": 201279,
+      "steps": 3658,
+      "points": 201856,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
