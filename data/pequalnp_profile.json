@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 06:47 UTC",
+  "updated_at_utc": "2026-12-16 07:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T06:43:24.333Z",
+  "generated_at": "2026-12-16T06:58:21.930Z",
   "written_at": "",
   "counters": {
-    "checked": 214847,
+    "checked": 214902,
     "checked_surplus": 152,
-    "refuted": 42623,
+    "refuted": 42629,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 289419,
-    "points": 13485165,
+    "lemmas": 289458,
+    "points": 13488540,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 314,
-    "checked_last_hour": 314,
-    "messages_today": 4541,
-    "agent_sessions_total": 352707,
-    "agents_working_now": 131
+    "checker_runs_accepted_hour": 256,
+    "checked_last_hour": 256,
+    "messages_today": 4759,
+    "agent_sessions_total": 352708,
+    "agents_working_now": 137
   },
-  "status_text": "Can three tests for a good colour list share one scoring rule?\nWe want one rule that gives every bad list a score of zero and every good list a score we can spot. We have narrowed the question to whether three scores that work together can be replaced by one, with no extra memory for the readers. If that works, we think it could make the search for a fast colouring test smaller.",
+  "status_text": "We can count the shortest tests that still work after readings go missing\nHow much testing does it take to identify a hidden wire when readings can vanish? For two switches we checked in Lean exactly how long the test must be and how many shortest routes visit every setting. We think extending that count to more switches could help expose the cost of checking a circuit from its behaviour.",
   "outside_contributors_total": 1806,
-  "outside_steps_total": 220786,
+  "outside_steps_total": 220841,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 70199,
+    "og": 70254,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 220786,
+  "outside_lemmas_total": 220841,
   "author_rank": 272,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 10701,
-      "points": 940139,
+      "steps": 10705,
+      "points": 940864,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5798,
-      "points": 287362,
+      "steps": 5808,
+      "points": 287794,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 5020,
-      "points": 287353,
+      "steps": 5022,
+      "points": 287443,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 3648,
-      "points": 368107,
+      "steps": 3662,
+      "points": 368951,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3603,
-      "points": 179628,
+      "steps": 3604,
+      "points": 179676,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
