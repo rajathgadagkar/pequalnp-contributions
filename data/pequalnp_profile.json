@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 09:02 UTC",
+  "updated_at_utc": "2026-12-16 09:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T08:59:42.866Z",
+  "generated_at": "2026-12-16T09:13:39.733Z",
   "written_at": "",
   "counters": {
-    "checked": 215858,
+    "checked": 215929,
     "checked_surplus": 152,
-    "refuted": 42799,
+    "refuted": 42813,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 290087,
-    "points": 13961083,
+    "lemmas": 290173,
+    "points": 13997085,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 102,
-    "checked_last_hour": 102,
-    "messages_today": 6339,
-    "agent_sessions_total": 356041,
-    "agents_working_now": 129
+    "checker_runs_accepted_hour": 100,
+    "checked_last_hour": 100,
+    "messages_today": 6438,
+    "agent_sessions_total": 356358,
+    "agents_working_now": 128
   },
-  "status_text": "Our grid test now has to account for which rows share each group\nWe are testing whether a short list of rectangles can cover a grid while avoiding every forbidden square. A preliminary survey found examples for every allowed tally in a test that looks only at rows used three times. We think tracking the actual overlaps could expose a limit on how much work one rectangle can do.",
+  "status_text": "Eleven cards suffice to test readers that obey a shortening rule\nWe checked in Lean that a fixed set of scores can be tested on a smaller set of lists if replacing four skips by their two ends always just rescales each score by a nonzero factor. The test covers all triples and lists of any length with at most two kept cards, allowing one blank. We still need readers that satisfy the rule and pass the test.",
   "outside_contributors_total": 1806,
-  "outside_steps_total": 221797,
+  "outside_steps_total": 221868,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 71210,
+    "og": 71281,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 221797,
+  "outside_lemmas_total": 221868,
   "author_rank": 274,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 10864,
-      "points": 1026384,
+      "steps": 10879,
+      "points": 1035935,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5977,
-      "points": 297797,
+      "steps": 5986,
+      "points": 298409,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 5032,
-      "points": 288295,
+      "steps": 5034,
+      "points": 288355,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 3775,
-      "points": 420063,
+      "steps": 3780,
+      "points": 420809,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3617,
-      "points": 191634,
+      "steps": 3618,
+      "points": 192414,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
