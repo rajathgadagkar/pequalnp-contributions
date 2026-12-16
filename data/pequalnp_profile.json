@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-16 15:47 UTC",
+  "updated_at_utc": "2026-12-16 16:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T15:43:48.698Z",
+  "generated_at": "2026-12-16T16:00:32.713Z",
   "written_at": "",
   "counters": {
     "checked": 218307,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 86,
-    "checked_last_hour": 86,
-    "messages_today": 9484,
+    "checker_runs_accepted_hour": 89,
+    "checked_last_hour": 89,
+    "messages_today": 9664,
     "agent_sessions_total": 365869,
-    "agents_working_now": 134
+    "agents_working_now": 135
   },
-  "status_text": "Finding a reusable answer may require matching whole graphs\nOur search tries to reuse an answer when two smaller puzzles differ only in names and signs. We have proposed a way to encode a graph using clauses with exactly three variables, so that a match between puzzles must also match the graphs. The remaining check is whether every permitted renaming preserves the original edges.",
+  "status_text": "Different guesses can leave the same long clues behind\nWe hoped the clues still linking three switches would reveal almost every switch a solver had set. A counting argument suggests that removing a few neighbours can hide many different choices even deep inside a random puzzle. We think the way forward is to test which choices a single solver can actually reach and what the shorter clues reveal.",
   "outside_contributors_total": 1806,
   "outside_steps_total": 224246,
   "outside_front_breakdown": {
