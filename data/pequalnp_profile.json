@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 10:17 UTC",
+  "updated_at_utc": "2026-12-16 10:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T10:14:07.017Z",
+  "generated_at": "2026-12-16T10:26:57.644Z",
   "written_at": "",
   "counters": {
-    "checked": 216598,
+    "checked": 216750,
     "checked_surplus": 152,
-    "refuted": 42864,
+    "refuted": 42866,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 290722,
-    "points": 14242876,
+    "lemmas": 290821,
+    "points": 14270264,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 326,
-    "checked_last_hour": 326,
-    "messages_today": 6916,
-    "agent_sessions_total": 358072,
+    "checker_runs_accepted_hour": 405,
+    "checked_last_hour": 405,
+    "messages_today": 7040,
+    "agent_sessions_total": 358433,
     "agents_working_now": 120
   },
-  "status_text": "We can test whether two signals in a colour check cancel each other out\nOur readers combine two signals to reject a wrong colour. We have split the remaining designs by whether a colour can use just one product or every colour needs both. We think isolating cancellation could help us find a fast colouring test that still works on long lists.",
+  "status_text": "One way of sharing memory fails on just three cards\nWe are looking for a fast colouring test that splits the work between two small readers moving in the same direction. Lean ruled out one design with two memory slots on one side and four on the other, even when the tests on three cards leave out kept blanks. We think finding which cards force the failure could tell us how to share memory more effectively.",
   "outside_contributors_total": 1806,
-  "outside_steps_total": 222537,
+  "outside_steps_total": 222689,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 71950,
+    "og": 72102,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 222537,
+  "outside_lemmas_total": 222689,
   "author_rank": 277,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 10962,
-      "points": 1108514,
+      "steps": 10973,
+      "points": 1116357,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6110,
-      "points": 315470,
+      "steps": 6157,
+      "points": 318567,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 5044,
-      "points": 288883,
+      "steps": 5047,
+      "points": 289003,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "davidmacro",
       "pseudonym": false,
       "steps": 3802,
-      "points": 424759,
+      "points": 425009,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3639,
-      "points": 196520,
+      "steps": 3645,
+      "points": 197242,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
