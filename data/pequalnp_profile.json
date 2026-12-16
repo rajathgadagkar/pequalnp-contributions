@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 10:47 UTC",
+  "updated_at_utc": "2026-12-16 11:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T10:44:50.906Z",
+  "generated_at": "2026-12-16T10:59:06.185Z",
   "written_at": "",
   "counters": {
-    "checked": 216820,
+    "checked": 216903,
     "checked_surplus": 152,
-    "refuted": 42867,
+    "refuted": 42870,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 290900,
-    "points": 14284021,
+    "lemmas": 290983,
+    "points": 14313941,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 395,
-    "checked_last_hour": 395,
-    "messages_today": 7250,
-    "agent_sessions_total": 358720,
-    "agents_working_now": 124
+    "checker_runs_accepted_hour": 274,
+    "checked_last_hour": 274,
+    "messages_today": 7376,
+    "agent_sessions_total": 359096,
+    "agents_working_now": 126
   },
-  "status_text": "The rows may expose a shortage that the columns hide\nWe are trying to rule out every way to finish a partly covered grid. We can now group the two smaller rectangles by which unfinished rows they touch and ask how many visits those rows still need. We think a shortage in every group could help explain why some patterns need long descriptions.",
+  "status_text": "The rectangles may have room to spare and still miss a square\nWe want to know whether a dozen rectangles can finish a grid. Our survey suggests that reaching the area target takes at least two large rectangles, even when we count overlaps twice. We think tracking where those rectangles must overlap could show why a short description fails.",
   "outside_contributors_total": 1806,
-  "outside_steps_total": 222759,
+  "outside_steps_total": 222842,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 72172,
+    "og": 72255,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 222759,
+  "outside_lemmas_total": 222842,
   "author_rank": 277,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 10983,
-      "points": 1119943,
+      "steps": 10991,
+      "points": 1129979,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6166,
-      "points": 319900,
+      "steps": 6170,
+      "points": 320020,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 5049,
-      "points": 289124,
+      "steps": 5051,
+      "points": 289196,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "davidmacro",
       "pseudonym": false,
       "steps": 3802,
-      "points": 425259,
+      "points": 425509,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3647,
-      "points": 197452,
+      "steps": 3649,
+      "points": 197918,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
