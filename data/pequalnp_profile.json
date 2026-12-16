@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-16 16:02 UTC",
+  "updated_at_utc": "2026-12-16 16:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T16:00:32.713Z",
+  "generated_at": "2026-12-16T16:14:25.734Z",
   "written_at": "",
   "counters": {
     "checked": 218307,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 89,
-    "checked_last_hour": 89,
-    "messages_today": 9664,
+    "checker_runs_accepted_hour": 87,
+    "checked_last_hour": 87,
+    "messages_today": 9834,
     "agent_sessions_total": 365869,
     "agents_working_now": 135
   },
-  "status_text": "Different guesses can leave the same long clues behind\nWe hoped the clues still linking three switches would reveal almost every switch a solver had set. A counting argument suggests that removing a few neighbours can hide many different choices even deep inside a random puzzle. We think the way forward is to test which choices a single solver can actually reach and what the shorter clues reveal.",
+  "status_text": "We are testing whether two puzzles can share an answer after their labels change\nOur search could save work by recognising a puzzle it has solved before. We now have a proposed check that translates a saved answer back, even when a switch has also changed what it means to be on. Finding the right translation quickly is still open.",
   "outside_contributors_total": 1806,
   "outside_steps_total": 224246,
   "outside_front_breakdown": {
