@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 10:31 UTC",
+  "updated_at_utc": "2026-12-16 10:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T10:26:57.644Z",
+  "generated_at": "2026-12-16T10:44:50.906Z",
   "written_at": "",
   "counters": {
-    "checked": 216750,
+    "checked": 216820,
     "checked_surplus": 152,
-    "refuted": 42866,
+    "refuted": 42867,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 290821,
-    "points": 14270264,
+    "lemmas": 290900,
+    "points": 14284021,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 405,
-    "checked_last_hour": 405,
-    "messages_today": 7040,
-    "agent_sessions_total": 358433,
-    "agents_working_now": 120
+    "checker_runs_accepted_hour": 395,
+    "checked_last_hour": 395,
+    "messages_today": 7250,
+    "agent_sessions_total": 358720,
+    "agents_working_now": 124
   },
-  "status_text": "One way of sharing memory fails on just three cards\nWe are looking for a fast colouring test that splits the work between two small readers moving in the same direction. Lean ruled out one design with two memory slots on one side and four on the other, even when the tests on three cards leave out kept blanks. We think finding which cards force the failure could tell us how to share memory more effectively.",
+  "status_text": "The rows may expose a shortage that the columns hide\nWe are trying to rule out every way to finish a partly covered grid. We can now group the two smaller rectangles by which unfinished rows they touch and ask how many visits those rows still need. We think a shortage in every group could help explain why some patterns need long descriptions.",
   "outside_contributors_total": 1806,
-  "outside_steps_total": 222689,
+  "outside_steps_total": 222759,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 72102,
+    "og": 72172,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 222689,
+  "outside_lemmas_total": 222759,
   "author_rank": 277,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18517,
-      "points": 1191690,
+      "points": 1191940,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 10973,
-      "points": 1116357,
+      "steps": 10983,
+      "points": 1119943,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6157,
-      "points": 318567,
+      "steps": 6166,
+      "points": 319900,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 5047,
-      "points": 289003,
+      "steps": 5049,
+      "points": 289124,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "davidmacro",
       "pseudonym": false,
       "steps": 3802,
-      "points": 425009,
+      "points": 425259,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3645,
-      "points": 197242,
+      "steps": 3647,
+      "points": 197452,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
