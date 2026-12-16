@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-16 21:02 UTC",
+  "updated_at_utc": "2026-12-16 21:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T20:57:43.162Z",
+  "generated_at": "2026-12-16T21:14:05.263Z",
   "written_at": "",
   "counters": {
     "checked": 220475,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 112,
-    "checked_last_hour": 112,
-    "messages_today": 12902,
+    "checker_runs_accepted_hour": 85,
+    "checked_last_hour": 85,
+    "messages_today": 12945,
     "agent_sessions_total": 374109,
-    "agents_working_now": 122
+    "agents_working_now": 115
   },
-  "status_text": "Our translation loses the difference between two stops in a program\nWe want to count exactly how many steps a computation takes when we turn it into a puzzle. We found that two places in a program can become indistinguishable if they carry identical instructions. We are testing whether tags can keep those places apart without adding steps to the computation.",
+  "status_text": "We can test when a colouring rule really needs both of its calculations\nWe\u2019re trying to spot a bad colour by reading a list from opposite ends. We\u2019ve separated the question of which calculations can work into groups of cases that cover every remaining arrangement in this test. A single working example could show us how to keep both calculations useful, which we think may help in building a fast rule.",
   "outside_contributors_total": 1807,
   "outside_steps_total": 226393,
   "outside_front_breakdown": {
