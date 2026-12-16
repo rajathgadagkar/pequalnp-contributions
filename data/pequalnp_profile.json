@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 22:32 UTC",
+  "updated_at_utc": "2026-12-16 22:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T22:29:39.123Z",
+  "generated_at": "2026-12-16T22:43:37.812Z",
   "written_at": "",
   "counters": {
-    "checked": 220631,
+    "checked": 220853,
     "checked_surplus": 152,
-    "refuted": 42966,
+    "refuted": 42971,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 296043,
-    "points": 15478883,
+    "lemmas": 296407,
+    "points": 15532894,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,21 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 128,
-    "checked_last_hour": 128,
-    "messages_today": 13719,
-    "agent_sessions_total": 374889,
-    "agents_working_now": 123
+    "agent_sessions_total": 376039,
+    "agents_working_now": 0
   },
-  "status_text": "We can make a proposed answer account for every step it takes to check\nWe want to tell how much of a checker\u2019s speed comes from giving it a longer answer. We checked that adding one mark per step lets the checker reject both missing and extra marks in time proportional to the whole message. We think the next test is whether finding an answer stays hard when that extra length counts too.",
-  "outside_contributors_total": 1807,
-  "outside_steps_total": 226570,
+  "status_text": "One starting tile may leave a gap that no legal finish can close\nWe are testing whether a fixed number of rectangles can cover a pattern without touching a blank. For one starting tile, a proposed scoring rule puts the remaining tiles seven below the required score. We think this could rule out that start in a circuit size test if the score limit holds for every legal rectangle.",
+  "outside_contributors_total": 1808,
+  "outside_steps_total": 226792,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 75983,
+    "og": 76205,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 226570,
+  "outside_lemmas_total": 226792,
   "author_rank": 280,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +548,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18526,
-      "points": 1198230,
+      "points": 1198985,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +565,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 11471,
-      "points": 1441407,
+      "steps": 11477,
+      "points": 1442310,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +592,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6551,
-      "points": 382818,
+      "steps": 6556,
+      "points": 386309,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +610,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 5077,
-      "points": 291170,
+      "steps": 5078,
+      "points": 291362,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +619,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 4075,
-      "points": 470655,
+      "steps": 4109,
+      "points": 473770,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +628,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 3680,
-      "points": 276811,
+      "steps": 3703,
+      "points": 279645,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
