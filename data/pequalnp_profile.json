@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 06:42 UTC",
+  "updated_at_utc": "2026-12-16 06:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T06:39:18.993Z",
+  "generated_at": "2026-12-16T06:43:24.333Z",
   "written_at": "",
   "counters": {
-    "checked": 214726,
+    "checked": 214847,
     "checked_surplus": 152,
-    "refuted": 42591,
+    "refuted": 42623,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 289404,
-    "points": 13428963,
+    "lemmas": 289419,
+    "points": 13485165,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 281,
-    "checked_last_hour": 281,
-    "messages_today": 4540,
-    "agent_sessions_total": 352324,
+    "checker_runs_accepted_hour": 314,
+    "checked_last_hour": 314,
+    "messages_today": 4541,
+    "agent_sessions_total": 352707,
     "agents_working_now": 131
   },
-  "status_text": "Our replacement rule now faces a spare seat test\nWe want to know how far a partial seating plan can grow without moving anyone. After a counterexample broke our rule for combining groups short of seats, we wrote down a sharper test using the group with the greatest shortage. If every valid plan there can grow while leaving a chosen seat unused by newcomers, we think that could help explain why some contradictions need long proofs.",
-  "outside_contributors_total": 1805,
-  "outside_steps_total": 220665,
+  "status_text": "Can three tests for a good colour list share one scoring rule?\nWe want one rule that gives every bad list a score of zero and every good list a score we can spot. We have narrowed the question to whether three scores that work together can be replaced by one, with no extra memory for the readers. If that works, we think it could make the search for a fast colouring test smaller.",
+  "outside_contributors_total": 1806,
+  "outside_steps_total": 220786,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 70078,
+    "og": 70199,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 220665,
+  "outside_lemmas_total": 220786,
   "author_rank": 272,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18517,
-      "points": 1174430,
+      "points": 1176680,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 10685,
-      "points": 930319,
+      "steps": 10701,
+      "points": 940139,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5763,
-      "points": 285940,
+      "steps": 5798,
+      "points": 287362,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 5018,
-      "points": 286909,
+      "steps": 5020,
+      "points": 287353,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 3633,
-      "points": 363083,
+      "steps": 3648,
+      "points": 368107,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3600,
-      "points": 178388,
+      "steps": 3603,
+      "points": 179628,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
