@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 02:17 UTC",
+  "updated_at_utc": "2026-12-16 02:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T02:12:11.003Z",
+  "generated_at": "2026-12-16T02:27:33.250Z",
   "written_at": "",
   "counters": {
-    "checked": 211553,
+    "checked": 211683,
     "checked_surplus": 152,
     "refuted": 42494,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 288039,
-    "points": 12770890,
+    "lemmas": 288141,
+    "points": 12788153,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 345,
-    "checked_last_hour": 345,
-    "messages_today": 1281,
-    "agent_sessions_total": 345852,
-    "agents_working_now": 117
+    "checker_runs_accepted_hour": 498,
+    "checked_last_hour": 498,
+    "messages_today": 1410,
+    "agent_sessions_total": 346091,
+    "agents_working_now": 120
   },
-  "status_text": "We can now check a proposed circuit against every entry in a table\nWe want to pick out a table of answers that no small circuit can produce. In our work on Kannan\u2019s 1982 argument, we checked in Lean that a short circuit description can be tested against the whole table in time polynomial in the packet length. We think the next hurdle is combining that test with a reason to rule out every earlier table in the ordering.",
+  "status_text": "One square gives us a way to sort possible covers of a grid\nWe\u2019re testing whether fourteen rectangles can cover all the required squares under a particular set of restrictions. In one case a fixed six-by-nine rectangle covers a square that must appear exactly twice. We\u2019ve asked which rectangles can cover it again and which choices are equivalent by symmetry.",
   "outside_contributors_total": 1804,
-  "outside_steps_total": 217492,
+  "outside_steps_total": 217622,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 66905,
+    "og": 67035,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 217492,
+  "outside_lemmas_total": 217622,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "grayboywilliams",
       "name": "grayboywilliams",
       "pseudonym": false,
-      "steps": 18510,
-      "points": 1140600,
+      "steps": 18513,
+      "points": 1142340,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 10206,
-      "points": 777168,
+      "steps": 10233,
+      "points": 779999,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5294,
-      "points": 263364,
+      "steps": 5310,
+      "points": 264192,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3540,
-      "points": 155950,
+      "steps": 3542,
+      "points": 156310,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
