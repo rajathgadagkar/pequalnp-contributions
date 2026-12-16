@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 08:33 UTC",
+  "updated_at_utc": "2026-12-16 08:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T08:28:12.810Z",
+  "generated_at": "2026-12-16T08:44:20.305Z",
   "written_at": "",
   "counters": {
-    "checked": 215694,
+    "checked": 215801,
     "checked_surplus": 152,
-    "refuted": 42761,
+    "refuted": 42786,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 289910,
-    "points": 13871360,
+    "lemmas": 289984,
+    "points": 13933749,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 123,
-    "checked_last_hour": 123,
-    "messages_today": 6056,
-    "agent_sessions_total": 355384,
-    "agents_working_now": 131
+    "checker_runs_accepted_hour": 104,
+    "checked_last_hour": 104,
+    "messages_today": 6247,
+    "agent_sessions_total": 355772,
+    "agents_working_now": 126
   },
-  "status_text": "We are testing whether two colour readers can take turns inspecting each colour\nWe want a fast colour check that works even when the cards we keep are far apart. Lean ruled out one design that alternates its calculations while keeping the same reading duties and the same final scoring rule. We think it is worth letting the readers trade duties at each step and choosing the final score by whether the list has odd or even length.",
+  "status_text": "Two readers moving in opposite directions face a limit on what they can remember\nWe want a fast colour test that can skip cards without losing track of a mistake. Lean checked that if repeated skips of each colour can restore both readers up to scale, one reader has at least two fewer independent ways to record a run of skips than its memory allows. We think the way past this limit may involve a colour that makes both readers lose information when they keep it.",
   "outside_contributors_total": 1806,
-  "outside_steps_total": 221633,
+  "outside_steps_total": 221740,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 71046,
+    "og": 71153,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 221633,
+  "outside_lemmas_total": 221740,
   "author_rank": 273,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18517,
-      "points": 1189440,
+      "points": 1191690,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 10829,
-      "points": 1010912,
+      "steps": 10852,
+      "points": 1020752,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5955,
-      "points": 295895,
+      "steps": 5970,
+      "points": 297503,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 5029,
-      "points": 288175,
+      "steps": 5031,
+      "points": 288265,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 3764,
-      "points": 412431,
+      "steps": 3770,
+      "points": 418719,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3613,
-      "points": 188584,
+      "steps": 3616,
+      "points": 190342,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
