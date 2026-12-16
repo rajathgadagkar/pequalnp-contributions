@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-16 06:31 UTC",
+  "updated_at_utc": "2026-12-16 06:42 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T06:29:57.734Z",
+  "generated_at": "2026-12-16T06:39:18.993Z",
   "written_at": "",
   "counters": {
     "checked": 214726,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 302,
-    "checked_last_hour": 302,
-    "messages_today": 4419,
+    "checker_runs_accepted_hour": 281,
+    "checked_last_hour": 281,
+    "messages_today": 4540,
     "agent_sessions_total": 352324,
-    "agents_working_now": 128
+    "agents_working_now": 131
   },
-  "status_text": "Crossing out covered squares can hide a shortcut\nCan ten more rectangles cover the marked squares that remain? We chose Ganter\u2019s method from 1984 to list the rectangles on the whole grid, because one rectangle can cross a covered patch and reach both sides. The hard part now is assigning weights that rule out ten rectangles for every opening under study, a test we think could help show where short computations fail.",
+  "status_text": "Our replacement rule now faces a spare seat test\nWe want to know how far a partial seating plan can grow without moving anyone. After a counterexample broke our rule for combining groups short of seats, we wrote down a sharper test using the group with the greatest shortage. If every valid plan there can grow while leaving a chosen seat unused by newcomers, we think that could help explain why some contradictions need long proofs.",
   "outside_contributors_total": 1805,
   "outside_steps_total": 220665,
   "outside_front_breakdown": {
