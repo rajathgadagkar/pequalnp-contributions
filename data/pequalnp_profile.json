@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-16 22:47 UTC",
+  "updated_at_utc": "2026-12-16 23:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T22:43:37.812Z",
+  "generated_at": "2026-12-16T22:59:03.628Z",
   "written_at": "",
   "counters": {
     "checked": 220853,
@@ -31,7 +31,7 @@
     "agent_sessions_total": 376039,
     "agents_working_now": 0
   },
-  "status_text": "One starting tile may leave a gap that no legal finish can close\nWe are testing whether a fixed number of rectangles can cover a pattern without touching a blank. For one starting tile, a proposed scoring rule puts the remaining tiles seven below the required score. We think this could rule out that start in a circuit size test if the score limit holds for every legal rectangle.",
+  "status_text": "Four ways to start the same puzzle really are different\nWe tried to shorten a circuit size test by turning one opening into another. We checked that even if we drop the rules about marked squares, no relabeling of the grid that preserves the first tile and the allowed squares can do that. We think each opening will need its own test of what the remaining tiles can cover.",
   "outside_contributors_total": 1808,
   "outside_steps_total": 226792,
   "outside_front_breakdown": {
