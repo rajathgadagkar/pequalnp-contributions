@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 03:02 UTC",
+  "updated_at_utc": "2026-12-16 03:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T02:58:46.119Z",
+  "generated_at": "2026-12-16T03:14:57.683Z",
   "written_at": "",
   "counters": {
-    "checked": 212040,
+    "checked": 212190,
     "checked_surplus": 152,
-    "refuted": 42498,
+    "refuted": 42502,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 288392,
-    "points": 12837684,
+    "lemmas": 288449,
+    "points": 12857464,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 485,
-    "checked_last_hour": 485,
-    "messages_today": 1697,
-    "agent_sessions_total": 346726,
-    "agents_working_now": 115
+    "checker_runs_accepted_hour": 514,
+    "checked_last_hour": 514,
+    "messages_today": 1830,
+    "agent_sessions_total": 346948,
+    "agents_working_now": 122
   },
-  "status_text": "Two moves that look alike can leave different squares to cover\nWe\u2019re testing how few rectangles can cover a grid, a way to study how little two people can communicate. Lean confirmed the list has thirty-eight choices of one shape under our restrictions. Our symmetry audit suggests that swapping two choices can also move squares we had already covered, so we need to test whether we can repair the scores on the changed squares.",
+  "status_text": "A rule for pairs now reaches the whole grid in one hard example\nWe\u2019re testing whether a short proof can expose a conflict in an assignment puzzle. For a four by four grid, we checked in Lean that one recipe can extend consistent scores for single choices and pairs to groups of every size. The next question is whether enough room for small groups guarantees such an extension on other boards, which could help us rule out short proofs of this kind.",
   "outside_contributors_total": 1804,
-  "outside_steps_total": 217979,
+  "outside_steps_total": 218129,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 67392,
+    "og": 67542,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 217979,
+  "outside_lemmas_total": 218129,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18515,
-      "points": 1146450,
+      "points": 1148250,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 10297,
-      "points": 786265,
+      "steps": 10325,
+      "points": 789116,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5342,
-      "points": 265806,
+      "steps": 5353,
+      "points": 266424,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4999,
-      "points": 285760,
+      "steps": 5000,
+      "points": 285790,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3549,
-      "points": 158206,
+      "steps": 3554,
+      "points": 159082,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
