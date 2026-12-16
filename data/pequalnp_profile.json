@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 18:17 UTC",
+  "updated_at_utc": "2026-12-16 18:33 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T18:14:43.222Z",
+  "generated_at": "2026-12-16T17:34:49.578Z",
   "written_at": "",
   "counters": {
-    "checked": 219242,
+    "checked": 219019,
     "checked_surplus": 152,
-    "refuted": 42943,
+    "refuted": 42939,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 294563,
-    "points": 15068572,
+    "lemmas": 294232,
+    "points": 15011325,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 65,
-    "checked_last_hour": 65,
-    "messages_today": 288,
-    "agent_sessions_total": 370133,
-    "agents_working_now": 110
+    "checker_runs_accepted_hour": 100,
+    "checked_last_hour": 100,
+    "messages_today": 10744,
+    "agent_sessions_total": 369358,
+    "agents_working_now": 132
   },
-  "status_text": "A short colour test can settle the odd or even score for any length\nOur colouring search needs a single rule for lists of every length. For two forward scans with two numbers each, we checked in Lean that if all lists through length four score odd exactly when the remaining entries match, the same holds for every legal list. We think a useful shortcut for graph colouring also needs exact zeros on all mismatches.",
+  "status_text": "We can test how much of a search survives in the clues left behind\nWe want a fast search that can reuse an answer when two paths leave the same puzzle. We have split the test into finding which clues survive renaming and reading earlier choices back from them. If we can recover every choice along enough paths, we think this shortcut alone will leave too much work for a fast general solution.",
   "outside_contributors_total": 1807,
   "outside_steps_total": 225181,
   "outside_front_breakdown": {
