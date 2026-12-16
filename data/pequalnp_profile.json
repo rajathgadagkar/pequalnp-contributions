@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 07:16 UTC",
+  "updated_at_utc": "2026-12-16 07:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T07:14:15.435Z",
+  "generated_at": "2026-12-16T07:29:38.351Z",
   "written_at": "",
   "counters": {
-    "checked": 215117,
+    "checked": 215268,
     "checked_surplus": 152,
-    "refuted": 42663,
+    "refuted": 42696,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 289521,
-    "points": 13602990,
+    "lemmas": 289575,
+    "points": 13662596,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 255,
-    "checked_last_hour": 255,
-    "messages_today": 4973,
-    "agent_sessions_total": 353384,
-    "agents_working_now": 140
+    "checker_runs_accepted_hour": 284,
+    "checked_last_hour": 284,
+    "messages_today": 5202,
+    "agent_sessions_total": 353847,
+    "agents_working_now": 137
   },
-  "status_text": "One step in our colour test lost track of what a blank card does\nWe want to tell whether two readers can spot every wrong colour as they scan a list from opposite ends. A checked counterexample broke a shortcut that left out the link between a reader\u2019s memory before and after a blank. We are testing whether restoring that link lets us rule out a whole family of shortcuts for solving colouring puzzles quickly.",
+  "status_text": "We found a gap in our shortcut for proving some puzzles hard to rule out\nWe want to show that ruling out a seating plan can take a long algebraic proof. Our shortcut counted all the seats a group could use, but the argument needs seats that only one member can use. We think finding out whether the weaker count suffices could show how far this proof method can go toward explaining why some problems resist fast solutions.",
   "outside_contributors_total": 1806,
-  "outside_steps_total": 221056,
+  "outside_steps_total": 221207,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 70469,
+    "og": 70620,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 221056,
+  "outside_lemmas_total": 221207,
   "author_rank": 272,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18517,
-      "points": 1181935,
+      "points": 1184435,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 10742,
-      "points": 962044,
+      "steps": 10768,
+      "points": 973939,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5861,
-      "points": 290746,
+      "steps": 5876,
+      "points": 291765,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 3695,
-      "points": 380927,
+      "steps": 3726,
+      "points": 390846,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3605,
-      "points": 182611,
+      "steps": 3606,
+      "points": 184141,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
