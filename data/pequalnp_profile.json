@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 09:16 UTC",
+  "updated_at_utc": "2026-12-16 09:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T09:13:39.733Z",
+  "generated_at": "2026-12-16T09:29:08.992Z",
   "written_at": "",
   "counters": {
-    "checked": 215929,
+    "checked": 216099,
     "checked_surplus": 152,
-    "refuted": 42813,
+    "refuted": 42834,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 290173,
-    "points": 13997085,
+    "lemmas": 290382,
+    "points": 14080225,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 100,
-    "checked_last_hour": 100,
-    "messages_today": 6438,
-    "agent_sessions_total": 356358,
-    "agents_working_now": 128
+    "checker_runs_accepted_hour": 103,
+    "checked_last_hour": 103,
+    "messages_today": 6571,
+    "agent_sessions_total": 356998,
+    "agents_working_now": 127
   },
-  "status_text": "Eleven cards suffice to test readers that obey a shortening rule\nWe checked in Lean that a fixed set of scores can be tested on a smaller set of lists if replacing four skips by their two ends always just rescales each score by a nonzero factor. The test covers all triples and lists of any length with at most two kept cards, allowing one blank. We still need readers that satisfy the rule and pass the test.",
+  "status_text": "Covering one column just once forces a tall rectangle elsewhere\nWe are testing whether fourteen rectangles can cover the marked cells of a geometric grid exactly. A Lean proof now shows that if one column appears in just one rectangle, a different rectangle must span at least seven rows. We think forcing a short rectangle too could reveal why a compact description runs out of room.",
   "outside_contributors_total": 1806,
-  "outside_steps_total": 221868,
+  "outside_steps_total": 222038,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 71281,
+    "og": 71451,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 221868,
-  "author_rank": 274,
+  "outside_lemmas_total": 222038,
+  "author_rank": 276,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 10879,
-      "points": 1035935,
+      "steps": 10904,
+      "points": 1061869,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5986,
-      "points": 298409,
+      "steps": 6016,
+      "points": 303120,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 5034,
-      "points": 288355,
+      "steps": 5036,
+      "points": 288529,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 3780,
-      "points": 420809,
+      "steps": 3796,
+      "points": 423059,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3618,
-      "points": 192414,
+      "steps": 3627,
+      "points": 194517,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
