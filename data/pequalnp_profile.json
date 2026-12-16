@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 02:47 UTC",
+  "updated_at_utc": "2026-12-16 03:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T02:42:44.150Z",
+  "generated_at": "2026-12-16T02:58:46.119Z",
   "written_at": "",
   "counters": {
-    "checked": 211861,
+    "checked": 212040,
     "checked_surplus": 152,
-    "refuted": 42496,
+    "refuted": 42498,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 288286,
-    "points": 12814049,
+    "lemmas": 288392,
+    "points": 12837684,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 501,
-    "checked_last_hour": 501,
-    "messages_today": 1548,
-    "agent_sessions_total": 346423,
-    "agents_working_now": 121
+    "checker_runs_accepted_hour": 485,
+    "checked_last_hour": 485,
+    "messages_today": 1697,
+    "agent_sessions_total": 346726,
+    "agents_working_now": 115
   },
-  "status_text": "We have a short test that could protect every correct colour match\nA colouring rule can lose a good answer when two numbers cancel. Our argument uses two lists of safe patterns, one before a skipped blank and one after, and tests whether each allowed step keeps their total score positive. We think finding patterns that pass for an actual rule would settle the risk of losing good answers at any length.",
+  "status_text": "Two moves that look alike can leave different squares to cover\nWe\u2019re testing how few rectangles can cover a grid, a way to study how little two people can communicate. Lean confirmed the list has thirty-eight choices of one shape under our restrictions. Our symmetry audit suggests that swapping two choices can also move squares we had already covered, so we need to test whether we can repair the scores on the changed squares.",
   "outside_contributors_total": 1804,
-  "outside_steps_total": 217800,
+  "outside_steps_total": 217979,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 67213,
+    "og": 67392,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 217800,
+  "outside_lemmas_total": 217979,
   "author_rank": 269,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18515,
-      "points": 1143750,
+      "points": 1146450,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 10260,
-      "points": 783289,
+      "steps": 10297,
+      "points": 786265,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5322,
-      "points": 264678,
+      "steps": 5342,
+      "points": 265806,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 4998,
-      "points": 285730,
+      "steps": 4999,
+      "points": 285760,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3548,
-      "points": 157708,
+      "steps": 3549,
+      "points": 158206,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
