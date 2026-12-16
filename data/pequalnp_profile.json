@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 11:32 UTC",
+  "updated_at_utc": "2026-12-16 11:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T11:29:28.933Z",
+  "generated_at": "2026-12-16T11:44:56.276Z",
   "written_at": "",
   "counters": {
-    "checked": 217120,
+    "checked": 217231,
     "checked_surplus": 152,
-    "refuted": 42876,
+    "refuted": 42879,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 291202,
-    "points": 14391291,
+    "lemmas": 291302,
+    "points": 14423718,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 150,
-    "checked_last_hour": 150,
-    "messages_today": 7733,
-    "agent_sessions_total": 359830,
-    "agents_working_now": 127
+    "checker_runs_accepted_hour": 171,
+    "checked_last_hour": 171,
+    "messages_today": 7886,
+    "agent_sessions_total": 360510,
+    "agents_working_now": 126
   },
-  "status_text": "We can now test whether sharing work saves one more switch\nA proposed circuit makes nineteen decisions from the same five inputs. We wrote down exactly what a smaller circuit would have to do, even if it reuses every intermediate answer. We think ruling one out could help us see when sharing stops saving work.",
+  "status_text": "Four cards are enough to rule out two ways of reading colours from opposite ends\nWe want a small test that tells whether every card has a chosen colour. Lean has now confirmed that two specific ways of updating the readers fail on short rows, even with a separate scoring rule for each colour. We think changing what the readers remember is the next step toward a fast colouring test.",
   "outside_contributors_total": 1806,
-  "outside_steps_total": 223059,
+  "outside_steps_total": 223170,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 72472,
+    "og": 72583,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 223059,
+  "outside_lemmas_total": 223170,
   "author_rank": 279,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 11031,
-      "points": 1153521,
+      "steps": 11044,
+      "points": 1161327,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6198,
-      "points": 324289,
+      "steps": 6205,
+      "points": 326419,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 5054,
-      "points": 289406,
+      "steps": 5056,
+      "points": 289586,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3654,
-      "points": 199903,
+      "steps": 3655,
+      "points": 199951,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
