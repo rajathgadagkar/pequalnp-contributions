@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 05:16 UTC",
+  "updated_at_utc": "2026-12-16 05:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T05:12:31.430Z",
+  "generated_at": "2026-12-16T05:27:37.411Z",
   "written_at": "",
   "counters": {
-    "checked": 213715,
+    "checked": 213906,
     "checked_surplus": 152,
-    "refuted": 42542,
+    "refuted": 42549,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 289180,
-    "points": 13137083,
+    "lemmas": 289216,
+    "points": 13193818,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 350,
-    "checked_last_hour": 350,
-    "messages_today": 3362,
-    "agent_sessions_total": 349958,
-    "agents_working_now": 124
+    "checker_runs_accepted_hour": 335,
+    "checked_last_hour": 335,
+    "messages_today": 3542,
+    "agent_sessions_total": 350399,
+    "agents_working_now": 126
   },
-  "status_text": "Two cards may be enough to expose a faulty colour reader\nWe are trying to shrink the memory a pair of readers needs to check a colour choice. An earlier argument against one small design used two blanks even though the test allows only one. We are testing whether legal pairs alone force a mistake, which would tell us where a fast colouring rule needs more room.",
+  "status_text": "One table can spot a wheel that rules out three colours\nWe want a quick way to tell when three colours cannot be enough. We checked in Lean that a table filled with fixed numbers and individual link choices detects every wheel with five spokes around a chosen centre, even with extra links. We think sharing rows across two possible centres could help keep the test small as networks grow.",
   "outside_contributors_total": 1805,
-  "outside_steps_total": 219654,
+  "outside_steps_total": 219845,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 69067,
+    "og": 69258,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 219654,
+  "outside_lemmas_total": 219845,
   "author_rank": 271,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18516,
-      "points": 1162640,
+      "points": 1164895,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 10577,
-      "points": 854783,
+      "steps": 10600,
+      "points": 867591,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5551,
-      "points": 276634,
+      "steps": 5579,
+      "points": 277767,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 5012,
-      "points": 286453,
+      "steps": 5013,
+      "points": 286483,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,18 +622,18 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3591,
-      "points": 170296,
+      "steps": 3592,
+      "points": 172391,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
       "rank": 10,
-      "github": "lucashenning",
-      "name": "lucashenning",
+      "github": "davidmacro",
+      "name": "davidmacro",
       "pseudonym": false,
-      "steps": 3478,
-      "points": 132115,
-      "first_proof_at": "2026-12-02T19:34:18.921Z"
+      "steps": 3498,
+      "points": 340933,
+      "first_proof_at": "2026-11-27T16:47:25.186Z"
     }
   ]
 }
