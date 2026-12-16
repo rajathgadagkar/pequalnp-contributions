@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-16 18:47 UTC",
+  "updated_at_utc": "2026-12-16 19:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T18:43:42.694Z",
+  "generated_at": "2026-12-16T18:58:03.792Z",
   "written_at": "",
   "counters": {
     "checked": 219577,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 141,
-    "checked_last_hour": 141,
-    "messages_today": 11446,
+    "checker_runs_accepted_hour": 142,
+    "checked_last_hour": 142,
+    "messages_today": 11616,
     "agent_sessions_total": 371129,
-    "agents_working_now": 120
+    "agents_working_now": 121
   },
-  "status_text": "A puzzle can forget many choices before the search even starts\nWe wanted to count past decisions by looking at the rules left behind. In our random puzzles some variables never appear in a rule, and deleting different sets of them can leave exactly the same puzzle after renaming. We think a useful lower bound for search will need to count choices that leave a visible trace.",
+  "status_text": "A checked counterexample rules out our shortcut for counting covered squares\nWe tried to rule out a small cover by putting a ceiling on how much its large pieces could cover together. A counterexample checked in Lean shows they can reach past that ceiling. We think the location of the gaps could still force a circuit to use more pieces in this model.",
   "outside_contributors_total": 1807,
   "outside_steps_total": 225516,
   "outside_front_breakdown": {
