@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 07:02 UTC",
+  "updated_at_utc": "2026-12-16 07:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T06:58:21.930Z",
+  "generated_at": "2026-12-16T07:14:15.435Z",
   "written_at": "",
   "counters": {
-    "checked": 214902,
+    "checked": 215117,
     "checked_surplus": 152,
-    "refuted": 42629,
+    "refuted": 42663,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 289458,
-    "points": 13488540,
+    "lemmas": 289521,
+    "points": 13602990,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 256,
-    "checked_last_hour": 256,
-    "messages_today": 4759,
-    "agent_sessions_total": 352708,
-    "agents_working_now": 137
+    "checker_runs_accepted_hour": 255,
+    "checked_last_hour": 255,
+    "messages_today": 4973,
+    "agent_sessions_total": 353384,
+    "agents_working_now": 140
   },
-  "status_text": "We can count the shortest tests that still work after readings go missing\nHow much testing does it take to identify a hidden wire when readings can vanish? For two switches we checked in Lean exactly how long the test must be and how many shortest routes visit every setting. We think extending that count to more switches could help expose the cost of checking a circuit from its behaviour.",
+  "status_text": "One step in our colour test lost track of what a blank card does\nWe want to tell whether two readers can spot every wrong colour as they scan a list from opposite ends. A checked counterexample broke a shortcut that left out the link between a reader\u2019s memory before and after a blank. We are testing whether restoring that link lets us rule out a whole family of shortcuts for solving colouring puzzles quickly.",
   "outside_contributors_total": 1806,
-  "outside_steps_total": 220841,
+  "outside_steps_total": 221056,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 70254,
+    "og": 70469,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 220841,
+  "outside_lemmas_total": 221056,
   "author_rank": 272,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18517,
-      "points": 1176680,
+      "points": 1181935,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 10705,
-      "points": 940864,
+      "steps": 10742,
+      "points": 962044,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5808,
-      "points": 287794,
+      "steps": 5861,
+      "points": 290746,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 5022,
-      "points": 287443,
+      "steps": 5025,
+      "points": 287743,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 3662,
-      "points": 368951,
+      "steps": 3695,
+      "points": 380927,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3604,
-      "points": 179676,
+      "steps": 3605,
+      "points": 182611,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
