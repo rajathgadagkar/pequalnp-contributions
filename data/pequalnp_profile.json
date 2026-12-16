@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-16 14:47 UTC",
+  "updated_at_utc": "2026-12-16 15:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T14:45:26.980Z",
+  "generated_at": "2026-12-16T14:59:43.441Z",
   "written_at": "",
   "counters": {
     "checked": 218007,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 115,
-    "checked_last_hour": 115,
-    "messages_today": 8885,
+    "checker_runs_accepted_hour": 113,
+    "checked_last_hour": 113,
+    "messages_today": 9013,
     "agent_sessions_total": 364302,
-    "agents_working_now": 128
+    "agents_working_now": 136
   },
-  "status_text": "One way for two colour checks to trade places has been ruled out\nWe want two small readers to reject every colour conflict while preserving every valid choice. A Lean check rules out one pattern of switching which reader gives zero, when skipping leaves the state unchanged and each colour changes the blank update in at most one direction. We are testing whether the switch can happen after a longer sequence.",
+  "status_text": "One bit defeats a proposed lower bound for a puzzle with hidden choices\nOur attempt to turn many required inspections into a long conversation has a counterexample. With a fixed total of ones, the player holding the pairs can recognize the sole arrangement that makes every chosen bit zero. A single bit then tells the other player the answer.",
   "outside_contributors_total": 1807,
   "outside_steps_total": 223946,
   "outside_front_breakdown": {
