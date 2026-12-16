@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-16 20:02 UTC",
+  "updated_at_utc": "2026-12-16 20:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T19:56:02.394Z",
+  "generated_at": "2026-12-16T20:15:10.437Z",
   "written_at": "",
   "counters": {
     "checked": 220017,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 133,
-    "checked_last_hour": 133,
-    "messages_today": 12186,
+    "checker_runs_accepted_hour": 150,
+    "checked_last_hour": 150,
+    "messages_today": 12483,
     "agent_sessions_total": 372572,
-    "agents_working_now": 116
+    "agents_working_now": 119
   },
-  "status_text": "A small network may fool a shortcut for testing three colours\nWe want to detect impossible colourings by comparing overlapping groups of four points. In a reported example, every group kept some options even though the whole network appears impossible to colour. We think matching the probabilities of those options across overlaps could expose contradictions that this shortcut misses.",
+  "status_text": "The busiest clue may be a costly place to start\nWe are testing how a solver should choose its next guess. A proof awaiting independent review describes puzzles where always choosing the variable that appears most often leaves exponentially many different cases, even after renaming. We think following short chains of forced choices could help a solver avoid that trap.",
   "outside_contributors_total": 1807,
   "outside_steps_total": 225935,
   "outside_front_breakdown": {
