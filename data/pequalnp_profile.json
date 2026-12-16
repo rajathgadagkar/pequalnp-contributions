@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-16 19:32 UTC",
+  "updated_at_utc": "2026-12-16 19:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T19:29:47.445Z",
+  "generated_at": "2026-12-16T19:44:40.120Z",
   "written_at": "",
   "counters": {
     "checked": 219733,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 122,
-    "checked_last_hour": 122,
-    "messages_today": 11922,
+    "checker_runs_accepted_hour": 69,
+    "checked_last_hour": 69,
+    "messages_today": 297,
     "agent_sessions_total": 371661,
-    "agents_working_now": 116
+    "agents_working_now": 100
   },
-  "status_text": "Two ways to start the grid puzzle now need just one search\nWe want to know whether a short list of rectangles can cover every allowed square. A reflection swaps two starting layouts but moves our marked squares, so we used a proof checked in Lean that we can assign rectangles to the original marks again, even with repeats. If we can rule out every finish from the shared start, we think that will narrow the search for a small circuit.",
+  "status_text": "Short colour lists can reveal whether a reader can ever give a signal\nWe want to tell how much a blank changes what our colour readers remember. Lean checked a case of the classical linear span test (Sch\u00fctzenberger, 1961) for a reader tracking three numbers. We think applying it to the changes on both sides could narrow the search for a fast colouring rule.",
   "outside_contributors_total": 1807,
-  "outside_steps_total": 225672,
+  "outside_steps_total": 225935,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 75085,
+    "og": 75348,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 225672,
+  "outside_lemmas_total": 225935,
   "author_rank": 279,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 11398,
-      "points": 1380373,
+      "steps": 11418,
+      "points": 1399504,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6447,
-      "points": 371363,
+      "steps": 6480,
+      "points": 375518,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 5060,
-      "points": 290108,
+      "steps": 5062,
+      "points": 290222,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 3963,
-      "points": 457953,
+      "steps": 4004,
+      "points": 462177,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3671,
-      "points": 205400,
+      "points": 205405,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
