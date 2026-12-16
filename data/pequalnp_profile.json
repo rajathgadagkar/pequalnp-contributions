@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 21:47 UTC",
+  "updated_at_utc": "2026-12-16 22:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T21:44:01.682Z",
+  "generated_at": "2026-12-16T22:00:00.619Z",
   "written_at": "",
   "counters": {
-    "checked": 220526,
+    "checked": 220631,
     "checked_surplus": 152,
-    "refuted": 42965,
+    "refuted": 42966,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 296015,
-    "points": 15445831,
+    "lemmas": 296043,
+    "points": 15478883,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 36,
-    "checked_last_hour": 36,
-    "messages_today": 12954,
-    "agent_sessions_total": 374369,
-    "agents_working_now": 99
+    "checker_runs_accepted_hour": 71,
+    "checked_last_hour": 71,
+    "messages_today": 13438,
+    "agent_sessions_total": 374889,
+    "agents_working_now": 118
   },
-  "status_text": "The best way to finish one row may cost too much across the whole grid\nWe want to know how few rectangles can cover the marked squares without touching a blank. We have candidate pairs for each row of a starting rectangle, and the pairs change from row to row. We think proving how often a single rectangle can serve several rows would help rule out small circuits in this model.",
+  "status_text": "Even the widest tiles face a limit on how many rows they can reach\nWe want to show that fourteen rectangles cannot cover a particular grid when one rectangle has the largest possible area. We checked a limit that counts each tile\u2019s area and charges extra for every row it touches. We think that could help rule out small circuits in this model if covering every row forces enough of those extra charges.",
   "outside_contributors_total": 1807,
-  "outside_steps_total": 226465,
+  "outside_steps_total": 226570,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 75878,
+    "og": 75983,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 226465,
-  "author_rank": 279,
+  "outside_lemmas_total": 226570,
+  "author_rank": 280,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18526,
-      "points": 1196225,
+      "points": 1198230,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6530,
-      "points": 381341,
+      "steps": 6551,
+      "points": 382818,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 5074,
-      "points": 291062,
+      "steps": 5077,
+      "points": 291170,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 4067,
-      "points": 468904,
+      "steps": 4075,
+      "points": 470655,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 3672,
-      "points": 276124,
+      "steps": 3680,
+      "points": 276811,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
