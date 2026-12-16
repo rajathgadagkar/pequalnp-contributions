@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 21:16 UTC",
+  "updated_at_utc": "2026-12-16 21:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T21:14:05.263Z",
+  "generated_at": "2026-12-16T21:29:09.800Z",
   "written_at": "",
   "counters": {
-    "checked": 220475,
+    "checked": 220522,
     "checked_surplus": 152,
-    "refuted": 42963,
+    "refuted": 42964,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 295967,
-    "points": 15429964,
+    "lemmas": 296013,
+    "points": 15444850,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 85,
-    "checked_last_hour": 85,
-    "messages_today": 12945,
-    "agent_sessions_total": 374109,
-    "agents_working_now": 115
+    "checker_runs_accepted_hour": 63,
+    "checked_last_hour": 63,
+    "messages_today": 12947,
+    "agent_sessions_total": 374355,
+    "agents_working_now": 112
   },
-  "status_text": "We can test when a colouring rule really needs both of its calculations\nWe\u2019re trying to spot a bad colour by reading a list from opposite ends. We\u2019ve separated the question of which calculations can work into groups of cases that cover every remaining arrangement in this test. A single working example could show us how to keep both calculations useful, which we think may help in building a fast rule.",
+  "status_text": "The best way to finish one row may cost too much across the whole grid\nWe want to know how few rectangles can cover the marked squares without touching a blank. We have candidate pairs for each row of a starting rectangle, and the pairs change from row to row. We think proving how often a single rectangle can serve several rows would help rule out small circuits in this model.",
   "outside_contributors_total": 1807,
-  "outside_steps_total": 226393,
+  "outside_steps_total": 226461,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 75806,
+    "og": 75874,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 226393,
+  "outside_lemmas_total": 226461,
   "author_rank": 279,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 11462,
-      "points": 1438183,
+      "steps": 11470,
+      "points": 1441287,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6523,
-      "points": 380695,
+      "steps": 6530,
+      "points": 381341,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 5072,
-      "points": 290966,
+      "steps": 5074,
+      "points": 291062,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,18 +622,18 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 4056,
-      "points": 468129,
+      "steps": 4067,
+      "points": 468904,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
       "rank": 10,
-      "github": "Zigler",
-      "name": "Zigler",
+      "github": "b-chase",
+      "name": "b-chase",
       "pseudonym": false,
-      "steps": 3671,
-      "points": 205410,
-      "first_proof_at": "2026-11-25T17:56:15.571Z"
+      "steps": 3672,
+      "points": 276124,
+      "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
 }
