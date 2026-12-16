@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 17:32 UTC",
+  "updated_at_utc": "2026-12-16 17:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T17:29:53.784Z",
+  "generated_at": "2026-12-16T17:44:20.336Z",
   "written_at": "",
   "counters": {
-    "checked": 218820,
+    "checked": 219019,
     "checked_surplus": 152,
-    "refuted": 42936,
+    "refuted": 42939,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 293911,
-    "points": 14943732,
+    "lemmas": 294232,
+    "points": 15011325,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 99,
-    "checked_last_hour": 99,
-    "messages_today": 10671,
-    "agent_sessions_total": 368400,
-    "agents_working_now": 133
+    "checker_runs_accepted_hour": 120,
+    "checked_last_hour": 120,
+    "messages_today": 10833,
+    "agent_sessions_total": 369358,
+    "agents_working_now": 128
   },
-  "status_text": "Opposite guesses may leave a solver with the same puzzle\nWe are testing whether a solver can reuse one answer after guessing either way on a connection in a network. We have split off the rules for moves that the puzzle forces after each guess. If those moves preserve the match, we think this family could be too easy to show that this kind of solver needs a long search.",
+  "status_text": "We are testing how to turn saved answers into one complete solution\nA fast search needs a way to put the pieces of an answer back together. We have separated the cost of copying each saved answer from the cost of undoing changes to names and signs. If both stay small, we think the harder limit will be how many different puzzles the search has to solve.",
   "outside_contributors_total": 1807,
   "outside_steps_total": 224958,
   "outside_front_breakdown": {
