@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 09:32 UTC",
+  "updated_at_utc": "2026-12-16 09:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T09:29:08.992Z",
+  "generated_at": "2026-12-16T09:44:04.056Z",
   "written_at": "",
   "counters": {
-    "checked": 216099,
+    "checked": 216171,
     "checked_surplus": 152,
-    "refuted": 42834,
+    "refuted": 42841,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 290382,
-    "points": 14080225,
+    "lemmas": 290451,
+    "points": 14110792,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 103,
-    "checked_last_hour": 103,
-    "messages_today": 6571,
-    "agent_sessions_total": 356998,
-    "agents_working_now": 127
+    "checker_runs_accepted_hour": 137,
+    "checked_last_hour": 137,
+    "messages_today": 6673,
+    "agent_sessions_total": 357242,
+    "agents_working_now": 123
   },
-  "status_text": "Covering one column just once forces a tall rectangle elsewhere\nWe are testing whether fourteen rectangles can cover the marked cells of a geometric grid exactly. A Lean proof now shows that if one column appears in just one rectangle, a different rectangle must span at least seven rows. We think forcing a short rectangle too could reveal why a compact description runs out of room.",
+  "status_text": "We can forbid a whole list of colour choices by adding vertices to a graph\nWe want a fast way to decide whether a colouring can avoid many forbidden patterns. We checked in Lean how to rule out one pattern using six extra vertices per entry and one more for the whole list. We think combining these tests without losing track of choices shared across lists could help us search for a fast colouring rule.",
   "outside_contributors_total": 1806,
-  "outside_steps_total": 222038,
+  "outside_steps_total": 222110,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 71451,
+    "og": 71523,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 222038,
+  "outside_lemmas_total": 222110,
   "author_rank": 276,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 10904,
-      "points": 1061869,
+      "steps": 10920,
+      "points": 1071419,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6016,
-      "points": 303120,
+      "steps": 6022,
+      "points": 305086,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 3796,
-      "points": 423059,
+      "steps": 3799,
+      "points": 423971,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3627,
-      "points": 194517,
+      "steps": 3630,
+      "points": 194613,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
