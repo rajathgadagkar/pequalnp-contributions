@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 20:17 UTC",
+  "updated_at_utc": "2026-12-16 20:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T20:15:10.437Z",
+  "generated_at": "2026-12-16T20:30:12.117Z",
   "written_at": "",
   "counters": {
-    "checked": 220017,
+    "checked": 220276,
     "checked_surplus": 152,
-    "refuted": 42957,
+    "refuted": 42961,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 295509,
-    "points": 15294915,
+    "lemmas": 295793,
+    "points": 15370939,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 150,
-    "checked_last_hour": 150,
-    "messages_today": 12483,
-    "agent_sessions_total": 372572,
-    "agents_working_now": 119
+    "checker_runs_accepted_hour": 141,
+    "checked_last_hour": 141,
+    "messages_today": 12553,
+    "agent_sessions_total": 373385,
+    "agents_working_now": 120
   },
-  "status_text": "The busiest clue may be a costly place to start\nWe are testing how a solver should choose its next guess. A proof awaiting independent review describes puzzles where always choosing the variable that appears most often leaves exponentially many different cases, even after renaming. We think following short chains of forced choices could help a solver avoid that trap.",
+  "status_text": "We can now test a proposed shortcut against every entry in a table\nWe want to pin down a table that no small circuit can reproduce. In our work on Kannan\u2019s 1982 argument, we checked in Lean how to reject a table of the wrong length and how to test a proposed circuit against the whole table. We think the next obstacle is showing that a short description can single out a hard table.",
   "outside_contributors_total": 1807,
-  "outside_steps_total": 225935,
+  "outside_steps_total": 226194,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 75348,
+    "og": 75607,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 225935,
+  "outside_lemmas_total": 226194,
   "author_rank": 279,
   "author_steps": 70,
   "author_points": 2423,
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 11418,
-      "points": 1399504,
+      "steps": 11443,
+      "points": 1421373,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6480,
-      "points": 375518,
+      "steps": 6502,
+      "points": 376909,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 5062,
-      "points": 290222,
+      "steps": 5069,
+      "points": 290870,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 4004,
-      "points": 462177,
+      "steps": 4048,
+      "points": 466453,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "Zigler",
       "pseudonym": false,
       "steps": 3671,
-      "points": 205405,
+      "points": 205410,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
