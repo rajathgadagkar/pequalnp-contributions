@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 04:02 UTC",
+  "updated_at_utc": "2026-12-16 04:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T03:58:39.383Z",
+  "generated_at": "2026-12-16T04:12:55.907Z",
   "written_at": "",
   "counters": {
-    "checked": 212817,
+    "checked": 213002,
     "checked_surplus": 152,
-    "refuted": 42518,
+    "refuted": 42523,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 288828,
-    "points": 12948091,
+    "lemmas": 288926,
+    "points": 12985641,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 483,
-    "checked_last_hour": 483,
-    "messages_today": 2368,
-    "agent_sessions_total": 348173,
-    "agents_working_now": 121
+    "checker_runs_accepted_hour": 438,
+    "checked_last_hour": 438,
+    "messages_today": 2510,
+    "agent_sessions_total": 348502,
+    "agents_working_now": 119
   },
-  "status_text": "We can bound the space a search needs to keep its next choices\nWe\u2019re testing a search in which each partial answer gets a label made from a single repeated symbol. Our audit of the search behind Berman\u2019s 1978 result found how to keep the empty label separate from invalid ones and bound the length of the whole list. We still need to show that merging equal labels stays fast at every round, which would help us trace when a shortcut for checking answers also speeds up finding them.",
+  "status_text": "Seven ways to cover the grid leave the same square exposed\nWe\u2019re trying to show that even a flexible budget for covering a grid falls short. We checked in Lean that each of seven candidate rectangles leaves exactly the same gap in one row after the opening moves. We can now start all seven searches at that square and ask how much of the budget it must consume, a test we think could rule out short conversations in this grid problem.",
   "outside_contributors_total": 1805,
-  "outside_steps_total": 218756,
+  "outside_steps_total": 218941,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 68169,
+    "og": 68354,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 218756,
-  "author_rank": 270,
+  "outside_lemmas_total": 218941,
+  "author_rank": 271,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18515,
-      "points": 1153505,
+      "points": 1155760,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 10417,
-      "points": 807807,
+      "steps": 10455,
+      "points": 819779,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 5405,
-      "points": 269213,
+      "steps": 5433,
+      "points": 270497,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 5003,
-      "points": 285976,
+      "steps": 5004,
+      "points": 286006,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3568,
-      "points": 163209,
+      "steps": 3570,
+      "points": 164654,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     },
     {
