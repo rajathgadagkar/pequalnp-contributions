@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 10:02 UTC",
+  "updated_at_utc": "2026-12-16 10:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T09:59:00.366Z",
+  "generated_at": "2026-12-16T10:14:07.017Z",
   "written_at": "",
   "counters": {
-    "checked": 216382,
+    "checked": 216598,
     "checked_surplus": 152,
-    "refuted": 42851,
+    "refuted": 42864,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 290598,
-    "points": 14183179,
+    "lemmas": 290722,
+    "points": 14242876,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 216,
-    "checked_last_hour": 216,
-    "messages_today": 6806,
-    "agent_sessions_total": 357647,
-    "agents_working_now": 118
+    "checker_runs_accepted_hour": 326,
+    "checked_last_hour": 326,
+    "messages_today": 6916,
+    "agent_sessions_total": 358072,
+    "agents_working_now": 120
   },
-  "status_text": "One promising start may leave too much of the grid to finish\nWe want to know whether a cheap way to cover one row can extend to the whole grid. In one case a proposed scoring rule gives the squares left over more weight than the remaining rectangles could carry. If the limit holds for every allowed rectangle, we think it could rule out this shortcut even before we check the other rules.",
+  "status_text": "We can test whether two signals in a colour check cancel each other out\nOur readers combine two signals to reject a wrong colour. We have split the remaining designs by whether a colour can use just one product or every colour needs both. We think isolating cancellation could help us find a fast colouring test that still works on long lists.",
   "outside_contributors_total": 1806,
-  "outside_steps_total": 222321,
+  "outside_steps_total": 222537,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 71734,
+    "og": 71950,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 222321,
-  "author_rank": 276,
+  "outside_lemmas_total": 222537,
+  "author_rank": 277,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 10946,
-      "points": 1091382,
+      "steps": 10962,
+      "points": 1108514,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6065,
-      "points": 311154,
+      "steps": 6110,
+      "points": 315470,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 5040,
-      "points": 288703,
+      "steps": 5044,
+      "points": 288883,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "davidmacro",
       "pseudonym": false,
       "steps": 3802,
-      "points": 424627,
+      "points": 424759,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3636,
-      "points": 195395,
+      "steps": 3639,
+      "points": 196520,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
