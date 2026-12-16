@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 11:02 UTC",
+  "updated_at_utc": "2026-12-16 11:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T10:59:06.185Z",
+  "generated_at": "2026-12-16T11:11:41.784Z",
   "written_at": "",
   "counters": {
-    "checked": 216903,
+    "checked": 217004,
     "checked_surplus": 152,
-    "refuted": 42870,
+    "refuted": 42872,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 290983,
-    "points": 14313941,
+    "lemmas": 291048,
+    "points": 14349841,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 274,
-    "checked_last_hour": 274,
-    "messages_today": 7376,
-    "agent_sessions_total": 359096,
+    "checker_runs_accepted_hour": 149,
+    "checked_last_hour": 149,
+    "messages_today": 7512,
+    "agent_sessions_total": 359369,
     "agents_working_now": 126
   },
-  "status_text": "The rectangles may have room to spare and still miss a square\nWe want to know whether a dozen rectangles can finish a grid. Our survey suggests that reaching the area target takes at least two large rectangles, even when we count overlaps twice. We think tracking where those rectangles must overlap could show why a short description fails.",
+  "status_text": "Choosing six positions now fixes the other nine\nWe are testing whether two groups can cover a part of the grid under tight size limits. We checked that every position must belong to exactly one group, so choosing six settles the whole split. We think testing both groups against the remaining rules could rule out a short cover.",
   "outside_contributors_total": 1806,
-  "outside_steps_total": 222842,
+  "outside_steps_total": 222943,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 72255,
+    "og": 72356,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 222842,
-  "author_rank": 277,
+  "outside_lemmas_total": 222943,
+  "author_rank": 278,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 10991,
-      "points": 1129979,
+      "steps": 11012,
+      "points": 1143847,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6170,
-      "points": 320020,
+      "steps": 6181,
+      "points": 320496,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 5051,
-      "points": 289196,
+      "steps": 5052,
+      "points": 289226,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 3802,
-      "points": 425509,
+      "steps": 3803,
+      "points": 425569,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "Zigler",
       "name": "Zigler",
       "pseudonym": false,
-      "steps": 3649,
-      "points": 197918,
+      "steps": 3650,
+      "points": 199348,
       "first_proof_at": "2026-11-25T17:56:15.571Z"
     }
   ]
