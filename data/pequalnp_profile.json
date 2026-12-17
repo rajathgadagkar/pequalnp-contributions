@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 03:16 UTC",
+  "updated_at_utc": "2026-12-17 03:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T03:15:03.949Z",
+  "generated_at": "2026-12-17T03:29:25.058Z",
   "written_at": "",
   "counters": {
     "checked": 222724,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 236,
-    "checked_last_hour": 236,
-    "messages_today": 2257,
+    "checker_runs_accepted_hour": 237,
+    "checked_last_hour": 237,
+    "messages_today": 2374,
     "agent_sessions_total": 383628,
-    "agents_working_now": 124
+    "agents_working_now": 119
   },
-  "status_text": "Longer colour codes cannot rescue one shortcut for copying a colour\nWe want to count graph colourings by pairing up points in a drawing without crossings. We checked in Lean that one way to send the same colour down three paths fails for independent codes of any length if all their patterns have an even number of ones, or all have an odd number. We think the next test is whether unwanted signals can cancel when we join the paths into a ring.",
+  "status_text": "Comparing pairs alone leaves two opposite patterns looking identical\nWe want a short list of ways to shrink a string of bits while keeping distinct patterns apart in two chosen groups at once. A crowd check found that asking only whether pairs differ always gives the same answers for all zeros and all ones. We think keeping some individual bits could help us build a short list that works for every choice of the two groups.",
   "outside_contributors_total": 1809,
   "outside_steps_total": 228663,
   "outside_front_breakdown": {
