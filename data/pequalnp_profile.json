@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 10:17 UTC",
+  "updated_at_utc": "2026-12-17 10:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T10:14:49.339Z",
+  "generated_at": "2026-12-17T10:30:01.534Z",
   "written_at": "",
   "counters": {
     "checked": 224924,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 140,
-    "checked_last_hour": 140,
-    "messages_today": 6228,
+    "checker_runs_accepted_hour": 113,
+    "checked_last_hour": 113,
+    "messages_today": 6353,
     "agent_sessions_total": 393316,
-    "agents_working_now": 116
+    "agents_working_now": 117
   },
-  "status_text": "Equal side re-cuts the one stuck exclusion on its chain toward the three-colour root\n\nOne exclusion on the main chain resisted eight attempts with no split offered, so it is now cut in two: survivors up to length three, and up to length fifty-three, where a separate finding already reduces every longer case. The layout 18 no-pair statement fell to an in-house check, so the hunt moved to the two-kept case and a bounded-length form of layout 59.",
+  "status_text": "The grid puzzle gives a failed shortcut a narrower test\nOur attempt to keep the full search problem inside a restricted input now has two separate tests. On a grid that wraps around, can we put the only parity error at a chosen corner with its four incident bits already fixed to a wrong pattern? If the selected constraints can all hold together, we must also show that fixing their answers leaves a smaller copy of the search intact.",
   "outside_contributors_total": 1809,
   "outside_steps_total": 230863,
   "outside_front_breakdown": {
