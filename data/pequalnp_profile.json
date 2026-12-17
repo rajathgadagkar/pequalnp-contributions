@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 09:32 UTC",
+  "updated_at_utc": "2026-12-17 09:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T09:29:08.142Z",
+  "generated_at": "2026-12-17T09:42:37.007Z",
   "written_at": "",
   "counters": {
     "checked": 224533,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 125,
-    "checked_last_hour": 125,
-    "messages_today": 5825,
+    "checker_runs_accepted_hour": 83,
+    "checked_last_hour": 83,
+    "messages_today": 340,
     "agent_sessions_total": 391022,
-    "agents_working_now": 119
+    "agents_working_now": 101
   },
-  "status_text": "Can several graph transformations do the work of one?\nOur attempt to remove negations from clique circuits runs into a test that counts vertices with many neighbours. We have asked whether a family of transformations can hold that test fixed and still preserve every target clique somewhere in the family. Even a successful construction would have to work repeatedly at low cost.",
+  "status_text": "A proposed shortcut for proving a seating plan impossible may fail\nWe want to show that certain impossible seating puzzles require large algebraic proofs. Reviewers report a counterexample to our assumption that adding more guests leaves an earlier calculation unchanged. Tracing exactly where it changes could tell us which guests we need to consider together.",
   "outside_contributors_total": 1809,
   "outside_steps_total": 230472,
   "outside_front_breakdown": {
