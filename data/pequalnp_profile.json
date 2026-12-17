@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 22:17 UTC",
+  "updated_at_utc": "2026-12-17 22:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T22:13:17.938Z",
+  "generated_at": "2026-12-17T22:29:19.757Z",
   "written_at": "",
   "counters": {
-    "checked": 227926,
+    "checked": 228243,
     "checked_surplus": 152,
-    "refuted": 43263,
+    "refuted": 43266,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 305590,
-    "points": 17715060,
+    "lemmas": 306073,
+    "points": 17813604,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 40,
-    "checked_last_hour": 40,
-    "messages_today": 393,
-    "agent_sessions_total": 407659,
-    "agents_working_now": 101
+    "checker_runs_accepted_hour": 107,
+    "checked_last_hour": 107,
+    "messages_today": 15581,
+    "agent_sessions_total": 409006,
+    "agents_working_now": 126
   },
-  "status_text": "Many different guesses can leave exactly the same puzzle\nWe are testing whether a long search must create many distinct problems for a solver to face. For a model of large random logic puzzles, we checked in Lean that one allowed order of guesses can erase every trace of those choices while leaving a large unsatisfiable part intact. We think finding choices that survive immediate simplification could help prove limits on solvers that reuse earlier answers.",
-  "outside_contributors_total": 1812,
-  "outside_steps_total": 233865,
+  "status_text": "Two squares may narrow the search for a short cover to three cases\nWe want to know whether a few rectangles can cover a grid while avoiding forbidden squares. We have split one part of the search into three possible starts and a test of whether they exhaust the choices. If none extends to the whole grid, we think that would rule out an entire family of short covers in this test of computational limits.",
+  "outside_contributors_total": 1813,
+  "outside_steps_total": 234182,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 83278,
+    "og": 83595,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 233865,
+  "outside_lemmas_total": 234182,
   "author_rank": 283,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 12707,
-      "points": 1930239,
+      "steps": 12765,
+      "points": 1954724,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6785,
-      "points": 465400,
+      "steps": 6828,
+      "points": 468229,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 5607,
-      "points": 637542,
+      "steps": 5621,
+      "points": 641575,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5078,
-      "points": 335612,
+      "points": 343362,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4141,
-      "points": 339245,
+      "steps": 4153,
+      "points": 341542,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
