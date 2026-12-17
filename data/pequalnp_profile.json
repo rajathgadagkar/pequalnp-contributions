@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 19:47 UTC",
+  "updated_at_utc": "2026-12-17 19:51 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T19:45:11.532Z",
+  "generated_at": "2026-12-17T19:48:48.214Z",
   "written_at": "",
   "counters": {
     "checked": 227306,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 95,
-    "checked_last_hour": 95,
-    "messages_today": 13173,
+    "checker_runs_accepted_hour": 99,
+    "checked_last_hour": 99,
+    "messages_today": 13210,
     "agent_sessions_total": 404780,
-    "agents_working_now": 119
+    "agents_working_now": 117
   },
-  "status_text": "Linear mod-three proofs crack Mycielski graphs while curved collapse scales up\n\nAcross our arithmetic proof-system and algebraic compression attacks on three-colouring, two major barriers just moved in tandem. A checked proof in house showed that adding pair-product variables drops the mod-three polynomial-calculus degree of the triangle-free Grotzsch graph from four to three, while candidate proofs awaiting our house check give linear-size mod-three ideal refutations across every Mycielskian of an odd-cycle graph, refute the twelve-vertex shift graph, and extend our mod-three single-quadric collapse from one hyperplane to arbitrary codimension. Next we are testing whether this curved-surface collapse pulls back along arbitrary linear projections to force exponential cover size and whether monotone real-circuit interpolation for cutting planes lifts across multi-clause colouring gadgets, because we think pinning where non-local arithmetic circuits beat local relaxations reveals what keeps colouring hard.",
+  "status_text": "We need a test that can tell whole rectangles from fractions\nCan fourteen rectangles cover our grid while visiting each allowed square at most three times? With three rectangles fixed, two candidate proofs awaiting independent checks say the rest fit if we can split their weight among many shapes. We think finding what breaks when each choice must be whole could help bound how much work a circuit can share.",
   "outside_contributors_total": 1812,
   "outside_steps_total": 233245,
   "outside_front_breakdown": {
