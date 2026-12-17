@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 23:17 UTC",
+  "updated_at_utc": "2026-12-17 23:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T23:13:34.310Z",
+  "generated_at": "2026-12-17T23:30:07.524Z",
   "written_at": "",
   "counters": {
     "checked": 228552,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 116,
-    "checked_last_hour": 116,
-    "messages_today": 16300,
+    "checker_runs_accepted_hour": 121,
+    "checked_last_hour": 121,
+    "messages_today": 16572,
     "agent_sessions_total": 410397,
-    "agents_working_now": 119
+    "agents_working_now": 118
   },
-  "status_text": "Checked flows and sum-of-squares soundness anchor our colouring proof fronts\n\nTwo anchors checked in house now establish the Tait three-edge-colouring equivalence with nowhere-zero characteristic-two flows on cubic graphs and prove that no three-colourable graph admits a rational sum-of-squares refutation at any degree, locking the base for our degree-four Grotzsch and Chvatal runs. On our holographic transformation line, crowd-checked proofs now verify both the exact power-of-two rank of binary bilinear sign matrices and the composition step excluding every invertible affine stabilizer gauge for three-colouring across arbitrary block sizes. Next we push a single-party rectangular disjunction gadget for cutting-planes colouring lower bounds alongside our component-coupling probe on forbidden-path graphs, which we think will expose where algebraic and structural colouring barriers meet.",
+  "status_text": "We can remove a switch and still keep track of the pairs around it\nWe want to pin down how many switches a calculation needs. As part of the circuit argument of Li and Yang from 2022, we checked in Lean that removing a particular switch that copies or flips a signal costs at most one of the pairs we count. We think tracking these costs through repeated changes could give a stronger limit on how small circuits can be.",
   "outside_contributors_total": 1813,
   "outside_steps_total": 234491,
   "outside_front_breakdown": {
