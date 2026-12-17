@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 04:02 UTC",
+  "updated_at_utc": "2026-12-17 04:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T04:00:02.518Z",
+  "generated_at": "2026-12-17T04:13:41.079Z",
   "written_at": "",
   "counters": {
-    "checked": 223021,
+    "checked": 223336,
     "checked_surplus": 152,
-    "refuted": 43085,
+    "refuted": 43093,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 298918,
-    "points": 16158317,
+    "lemmas": 299200,
+    "points": 16250558,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 252,
-    "checked_last_hour": 252,
-    "messages_today": 2745,
-    "agent_sessions_total": 384481,
-    "agents_working_now": 114
+    "checker_runs_accepted_hour": 249,
+    "checked_last_hour": 249,
+    "messages_today": 2858,
+    "agent_sessions_total": 385334,
+    "agents_working_now": 117
   },
-  "status_text": "A geometric test narrows how closely a simple table can copy a harder one\nWe want tables that small circuits would struggle to reproduce. We traced exact matches with a table built by multiplying row and column numbers to points on lines, where a bound of Szemer\u00e9di and Trotter from 1983 limits the matches. We think the harder step is to keep a strong limit when the copy can add many such products.",
+  "status_text": "A blue neighbour is unavoidable in one test of our six extra dots\nCan six extra dots enforce two colouring rules at once? We checked in Lean that for one pattern, every valid design in the model puts a blue dot beside a particular green one, wherever the other colours go. We think a compact design could simplify colouring puzzles, but the same links have to work for every pattern.",
   "outside_contributors_total": 1809,
-  "outside_steps_total": 228960,
+  "outside_steps_total": 229275,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 78373,
+    "og": 78688,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 228960,
-  "author_rank": 281,
+  "outside_lemmas_total": 229275,
+  "author_rank": 282,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18527,
-      "points": 1236515,
+      "points": 1236765,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 11685,
-      "points": 1525273,
+      "steps": 11730,
+      "points": 1539676,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6649,
-      "points": 410652,
+      "steps": 6661,
+      "points": 413874,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 4428,
-      "points": 514411,
+      "steps": 4504,
+      "points": 520617,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 3771,
-      "points": 288540,
+      "steps": 3781,
+      "points": 293220,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
