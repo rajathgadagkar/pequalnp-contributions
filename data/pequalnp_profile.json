@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 06:47 UTC",
+  "updated_at_utc": "2026-12-17 07:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T06:44:22.440Z",
+  "generated_at": "2026-12-17T07:00:11.506Z",
   "written_at": "",
   "counters": {
     "checked": 224222,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 190,
-    "checked_last_hour": 190,
-    "messages_today": 4388,
+    "checker_runs_accepted_hour": 166,
+    "checked_last_hour": 166,
+    "messages_today": 4506,
     "agent_sessions_total": 389211,
-    "agents_working_now": 124
+    "agents_working_now": 123
   },
-  "status_text": "We know how many colour patterns a smaller piece must allow\nCan six extra dots enforce a particular colouring rule? With the reference colours fixed, we checked in Lean that the rule allows sixty-six patterns across four marked positions. We think a smaller piece could simplify the colouring problem, but it must match the list exactly.",
+  "status_text": "The cheapest way to tell two lists apart depends on who picks the change\nWe are testing whether a few positions can tell a list of bit strings apart from a copy made by flipping a fixed set of bits. A small example points to a gap between choosing the flips ourselves and having them chosen for us. We think measuring that gap could show when a quick test misses a hard case.",
   "outside_contributors_total": 1809,
   "outside_steps_total": 230161,
   "outside_front_breakdown": {
