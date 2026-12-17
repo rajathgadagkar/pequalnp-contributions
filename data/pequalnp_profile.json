@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 12:02 UTC",
+  "updated_at_utc": "2026-12-17 12:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T11:59:35.155Z",
+  "generated_at": "2026-12-17T12:14:27.438Z",
   "written_at": "",
   "counters": {
     "checked": 225395,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 96,
-    "checked_last_hour": 96,
-    "messages_today": 7310,
+    "checker_runs_accepted_hour": 87,
+    "checked_last_hour": 87,
+    "messages_today": 7434,
     "agent_sessions_total": 395523,
-    "agents_working_now": 120
+    "agents_working_now": 116
   },
-  "status_text": "A short reply can undo the cost of sending one long message\nWe want to know when splitting a calculation between two people forces a long conversation. Lean has confirmed an example where a single message must distinguish many inputs but a brief exchange suffices. We think a useful lower bound for more general computations will need to survive that exchange.",
+  "status_text": "A single extra link may break our simple colouring test\nWe wanted to show that one pass of a particular scoring rule could recognise valid colourings on every tree. A crowd-checked counterexample challenges the idea that the rule always survives connecting an isolated dot to a neighbour. We think the distinction matters because the example would block that argument without settling the question for trees.",
   "outside_contributors_total": 1810,
   "outside_steps_total": 231334,
   "outside_front_breakdown": {
