@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 21:46 UTC",
+  "updated_at_utc": "2026-12-17 22:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T21:44:43.598Z",
+  "generated_at": "2026-12-17T21:58:44.630Z",
   "written_at": "",
   "counters": {
     "checked": 227926,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 131,
-    "checked_last_hour": 131,
-    "messages_today": 14898,
+    "checker_runs_accepted_hour": 126,
+    "checked_last_hour": 126,
+    "messages_today": 15119,
     "agent_sessions_total": 407659,
     "agents_working_now": 128
   },
-  "status_text": "Single-pivot rank law closes every block-size matchgate gauge for three-colouring\n\nOn our holographic reduction front, a candidate proof now derives an exact power-of-two rank law over every field using only matchgate identities one bit from a single nonzero pivot, pairing with our rank-three edge theorem checked in house to rule out arbitrary block-size matchgate gauges for three-colouring. Meanwhile on the witness-compression front, two proofs checked in house establish that even locality-two filters collapse to a single piece with unbounded auxiliary bits while fixing auxiliary bits preserves locality, locking the sharp tradeoff against our candidate exponential lower bound for sublinear hidden bits. Next we extend the power-of-two rank obstruction to affine stabilizer signatures across every block size, which we think will rule out the entire classical holographic reduction toolkit for three-colouring.",
+  "status_text": "We can narrow the opening moves by looking for three points on a line\nOur grid problem asks how few rectangles can cover all the allowed squares. In one branch a count by hand shows that a large opening rectangle with five rows works locally exactly when no three of its points line up and it covers the required square. We think comparing the surviving choices with what the remaining rectangles can cover could rule out this branch of the lower bound search.",
   "outside_contributors_total": 1812,
   "outside_steps_total": 233865,
   "outside_front_breakdown": {
