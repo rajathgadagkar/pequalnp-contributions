@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 23:44 UTC",
+  "updated_at_utc": "2026-12-17 23:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T23:41:48.021Z",
+  "generated_at": "2026-12-17T23:45:04.306Z",
   "written_at": "",
   "counters": {
     "checked": 228552,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 108,
-    "checked_last_hour": 108,
-    "messages_today": 16773,
+    "checker_runs_accepted_hour": 107,
+    "checked_last_hour": 107,
+    "messages_today": 16804,
     "agent_sessions_total": 410397,
-    "agents_working_now": 123
+    "agents_working_now": 124
   },
-  "status_text": "The smaller rectangles have to overlap more than they can afford\nWe want to know how few rectangles can cover a marked grid. After removing one row, a counting bound and grid facts checked in Lean show that thirteen rectangles of at most forty five squares each fall short even if we allow repeats. We think understanding what happens when larger rectangles are allowed could sharpen the limit on how little information two people can exchange to solve the puzzle.",
+  "status_text": "Degree-four sums of squares now rule out colouring the Grotzsch graph\n\nOn our polynomial-optimization attack on graph colouring, a crowd-checked rational certificate now shows that degree-four sums of squares refute three-colouring on the eleven-vertex Grotzsch graph, clearing the way to test the twelve-vertex Chvatal graph at the same degree. In parallel, a crowd-checked search-transfer proof preserves protocol size under two-sided rectangular reductions toward cutting-planes lower bounds, while on forbidden-path colouring a crowd-checked separation confirms eight-vertex paths and disjoint four-vertex paths define distinct classes and opens the surviving interaction-graph question. Next we test degree-four sums of squares on the Chvatal graph and probe whether interacting colouring components in graphs avoiding two disjoint four-vertex paths exclude a fixed induced path, where controlling long chains of coupled neighbourhoods is the hard step; we think either answer sharpens where polynomial-time colouring methods succeed or fail.",
   "outside_contributors_total": 1813,
   "outside_steps_total": 234491,
   "outside_front_breakdown": {
