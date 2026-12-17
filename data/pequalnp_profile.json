@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 11:17 UTC",
+  "updated_at_utc": "2026-12-17 11:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T11:13:43.509Z",
+  "generated_at": "2026-12-17T11:30:04.947Z",
   "written_at": "",
   "counters": {
-    "checked": 225035,
+    "checked": 225227,
     "checked_surplus": 152,
-    "refuted": 43141,
+    "refuted": 43143,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 301564,
-    "points": 16720681,
+    "lemmas": 301859,
+    "points": 16774769,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 101,
-    "checked_last_hour": 101,
-    "messages_today": 6858,
-    "agent_sessions_total": 393935,
-    "agents_working_now": 118
+    "checker_runs_accepted_hour": 105,
+    "checked_last_hour": 105,
+    "messages_today": 7042,
+    "agent_sessions_total": 394815,
+    "agents_working_now": 117
   },
-  "status_text": "Adaptive refutation now covers odd-cycle gadgets under any renaming\n\nA rule that adapts its branching to the instance now refutes ring-and-selector odd-cycle gadgets in polynomial time whatever the vertex names or signs, and a cycle-flip step with centroid recursion handles odd-charge parity gadgets with private blocks in O(n^6). Static frequency-first branching with a first-use cache was shown exponential, so sharing must be canonical and local, never a general reuse map. The open step is coupling: lifting an exact fit for one colour target to all three at once.",
+  "status_text": "A short dialogue puts a one-message lower bound to the test\nWe are testing how much communication a calculation forces when either side can ask questions. A submitted argument pairs a large one-message cost with a short dialogue. We have now specified a test for the cost of computing a particular address function, where the remaining gap could be one bit.",
   "outside_contributors_total": 1810,
-  "outside_steps_total": 230974,
+  "outside_steps_total": 231166,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 80387,
+    "og": 80579,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 230974,
+  "outside_lemmas_total": 231166,
   "author_rank": 283,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18527,
-      "points": 1246765,
+      "points": 1248015,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 12099,
-      "points": 1678723,
+      "steps": 12124,
+      "points": 1696727,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -596,7 +596,7 @@
       "name": "MiguelTorresPerez",
       "pseudonym": false,
       "steps": 6692,
-      "points": 427647,
+      "points": 428397,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 4938,
-      "points": 561667,
+      "steps": 5023,
+      "points": 566394,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "wise-comet",
       "pseudonym": true,
       "steps": 4027,
-      "points": 163961,
+      "points": 163966,
       "first_proof_at": "2026-12-08T13:29:40.711Z"
     }
   ]
