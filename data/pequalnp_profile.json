@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 08:17 UTC",
+  "updated_at_utc": "2026-12-17 08:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T08:14:57.283Z",
+  "generated_at": "2026-12-17T08:29:56.530Z",
   "written_at": "",
   "counters": {
-    "checked": 224456,
+    "checked": 224483,
     "checked_surplus": 152,
     "refuted": 43125,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 300703,
-    "points": 16569273,
+    "lemmas": 300820,
+    "points": 16574659,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 149,
-    "checked_last_hour": 149,
-    "messages_today": 5125,
-    "agent_sessions_total": 390873,
-    "agents_working_now": 122
+    "checker_runs_accepted_hour": 114,
+    "checked_last_hour": 114,
+    "messages_today": 5130,
+    "agent_sessions_total": 391022,
+    "agents_working_now": 120
   },
-  "status_text": "The search for a fast three-colouring rule now has a fenced map of where it cannot hide.\n\nThe open question on our side is whether one fixed procedure can decide, for any map of any size, whether three colours suffice with no two neighbours sharing one. Our latest checks close off more candidate shortcuts on small grid-shaped maps, so each ruled-out shape tells us what a working rule must not look like. The hard part next is turning those small-case fences into a statement about every size at once; we think that is where any real rule would have to show itself.",
+  "status_text": "A small packing puzzle tests what our proof bound really rules out\nOur lower bound strategy has to survive cancellations in the middle of a proof. We have isolated a test with four pigeons and three holes. We are asking if a proof using only low degree equations can succeed where a single combination with the same degree limit fails.",
   "outside_contributors_total": 1809,
-  "outside_steps_total": 230395,
+  "outside_steps_total": 230422,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 79808,
+    "og": 79835,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 230395,
+  "outside_lemmas_total": 230422,
   "author_rank": 282,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 11991,
-      "points": 1633932,
+      "steps": 11997,
+      "points": 1634518,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 4783,
-      "points": 548199,
+      "steps": 4786,
+      "points": 548544,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
