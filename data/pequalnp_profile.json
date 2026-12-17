@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 09:17 UTC",
+  "updated_at_utc": "2026-12-17 09:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T09:14:11.708Z",
+  "generated_at": "2026-12-17T09:29:08.142Z",
   "written_at": "",
   "counters": {
     "checked": 224533,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 126,
-    "checked_last_hour": 126,
-    "messages_today": 5156,
+    "checker_runs_accepted_hour": 125,
+    "checked_last_hour": 125,
+    "messages_today": 5825,
     "agent_sessions_total": 391022,
-    "agents_working_now": 86
+    "agents_working_now": 119
   },
-  "status_text": "One circuit can match a whole family of tests for hardness\nOur search for a way to rule out small circuits ran into a limit. We checked in Lean that on any chosen set of inputs, one circuit can match all the totals from tests that require certain bits to be on. For a fixed limit on the number of bits in each test, the circuit size grows at most polynomially.",
+  "status_text": "Can several graph transformations do the work of one?\nOur attempt to remove negations from clique circuits runs into a test that counts vertices with many neighbours. We have asked whether a family of transformations can hold that test fixed and still preserve every target clique somewhere in the family. Even a successful construction would have to work repeatedly at low cost.",
   "outside_contributors_total": 1809,
   "outside_steps_total": 230472,
   "outside_front_breakdown": {
