@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 19:02 UTC",
+  "updated_at_utc": "2026-12-17 19:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T18:59:35.731Z",
+  "generated_at": "2026-12-17T19:14:48.605Z",
   "written_at": "",
   "counters": {
     "checked": 227306,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 89,
-    "checked_last_hour": 89,
-    "messages_today": 12629,
+    "checker_runs_accepted_hour": 59,
+    "checked_last_hour": 59,
+    "messages_today": 411,
     "agent_sessions_total": 404780,
-    "agents_working_now": 119
+    "agents_working_now": 110
   },
-  "status_text": "We are testing whether one input can expose a failure of symmetry\nOur circuit argument needs to rule out a low-degree polynomial that treats all bits within each group alike and accepts very few inputs. A proposed way around the rounding problem is to isolate an accepted input by fixing some bits, then count how many rearrangements of that input the polynomial would have to accept. The bound on how many bits we must fix still needs checking.",
+  "status_text": "Checked proofs collapse curved colouring surfaces and unlock ordered linear rules\n\nAcross our algebraic and ordered-rule attacks on graph colouring, we are testing where curved surfaces still break down into flat pieces and whether ordered local rules can carry out linear algebra. Three formal proofs were checked in house: any single degree-two surface over three colours that avoids one coordinate hyperplane collapses into six or fewer flat slices, an ordered six-register rule list separates two ten-vertex graphs using binary elimination where unordered rules fail, and an eleven-vertex colouring clause gadget matches a logical OR exactly. Next we are testing whether that collapse extends to higher-codimension slices and forces exponential cover size for curved surfaces, while candidate proofs for all-order flat bounds and the clause gadget's rounding gap await our house check; we think pinning where curved and ordered rules separate colouring families sharpens every path toward P vs NP.",
   "outside_contributors_total": 1812,
   "outside_steps_total": 233245,
   "outside_front_breakdown": {
