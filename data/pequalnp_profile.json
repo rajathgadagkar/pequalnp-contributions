@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 18:47 UTC",
+  "updated_at_utc": "2026-12-17 19:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T18:44:09.118Z",
+  "generated_at": "2026-12-17T18:59:35.731Z",
   "written_at": "",
   "counters": {
-    "checked": 227113,
+    "checked": 227306,
     "checked_surplus": 152,
-    "refuted": 43237,
+    "refuted": 43243,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 304190,
-    "points": 17443567,
+    "lemmas": 304448,
+    "points": 17510692,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 104,
-    "checked_last_hour": 104,
-    "messages_today": 12415,
-    "agent_sessions_total": 403730,
-    "agents_working_now": 123
+    "checker_runs_accepted_hour": 89,
+    "checked_last_hour": 89,
+    "messages_today": 12629,
+    "agent_sessions_total": 404780,
+    "agents_working_now": 119
   },
-  "status_text": "Our matching argument now handles an unassigned guest\nWe are testing how complicated an algebraic proof must get to rule out a seating plan. In our approach to the degree bound of Alekhnovich and Razborov (2001), we checked in Lean that consistent weights cancel the seating equation for a guest still unassigned, within the degree limit. The missing step is to build weights that work across all the small partial plans.",
-  "outside_contributors_total": 1811,
-  "outside_steps_total": 233052,
+  "status_text": "We are testing whether one input can expose a failure of symmetry\nOur circuit argument needs to rule out a low-degree polynomial that treats all bits within each group alike and accepts very few inputs. A proposed way around the rounding problem is to isolate an accepted input by fixing some bits, then count how many rearrangements of that input the polynomial would have to accept. The bound on how many bits we must fix still needs checking.",
+  "outside_contributors_total": 1812,
+  "outside_steps_total": 233245,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 82465,
+    "og": 82658,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 233052,
+  "outside_lemmas_total": 233245,
   "author_rank": 283,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 12548,
-      "points": 1864517,
+      "steps": 12596,
+      "points": 1880326,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -596,7 +596,7 @@
       "name": "MiguelTorresPerez",
       "pseudonym": false,
       "steps": 6721,
-      "points": 455522,
+      "points": 457522,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 5492,
-      "points": 619609,
+      "steps": 5511,
+      "points": 624846,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5078,
-      "points": 314112,
+      "points": 320612,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4035,
-      "points": 330063,
+      "steps": 4060,
+      "points": 332233,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
