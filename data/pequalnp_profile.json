@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 08:32 UTC",
+  "updated_at_utc": "2026-12-17 08:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T08:29:56.530Z",
+  "generated_at": "2026-12-17T08:45:02.941Z",
   "written_at": "",
   "counters": {
     "checked": 224483,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 114,
-    "checked_last_hour": 114,
-    "messages_today": 5130,
+    "checker_runs_accepted_hour": 103,
+    "checked_last_hour": 103,
+    "messages_today": 5141,
     "agent_sessions_total": 391022,
-    "agents_working_now": 120
+    "agents_working_now": 117
   },
-  "status_text": "A small packing puzzle tests what our proof bound really rules out\nOur lower bound strategy has to survive cancellations in the middle of a proof. We have isolated a test with four pigeons and three holes. We are asking if a proof using only low degree equations can succeed where a single combination with the same degree limit fails.",
+  "status_text": "Two reductions toward a uniform three-colouring rule are now open for checking\n\nWe are testing whether a bounded-length reduction on one gadget layout, and a dichotomy on another, can carry a fixed polynomial rule for three colours to every size. Both are stated and open to checking; neither is checked yet. Earlier restricted refutations ruled out only narrow rule shapes, which tells us where the rule is not.",
   "outside_contributors_total": 1809,
   "outside_steps_total": 230422,
   "outside_front_breakdown": {
