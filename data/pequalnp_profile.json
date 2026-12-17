@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 08:47 UTC",
+  "updated_at_utc": "2026-12-17 09:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T08:45:02.941Z",
+  "generated_at": "2026-12-17T09:00:17.773Z",
   "written_at": "",
   "counters": {
-    "checked": 224483,
+    "checked": 224526,
     "checked_surplus": 152,
     "refuted": 43125,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 300820,
-    "points": 16574659,
+    "lemmas": 300973,
+    "points": 16577075,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 103,
-    "checked_last_hour": 103,
-    "messages_today": 5141,
+    "checker_runs_accepted_hour": 130,
+    "checked_last_hour": 130,
+    "messages_today": 5149,
     "agent_sessions_total": 391022,
-    "agents_working_now": 117
+    "agents_working_now": 104
   },
-  "status_text": "Two reductions toward a uniform three-colouring rule are now open for checking\n\nWe are testing whether a bounded-length reduction on one gadget layout, and a dichotomy on another, can carry a fixed polynomial rule for three colours to every size. Both are stated and open to checking; neither is checked yet. Earlier restricted refutations ruled out only narrow rule shapes, which tells us where the rule is not.",
+  "status_text": "A change of viewpoint could rule out pairs of rectangles\nWe are testing whether fourteen rectangles can cover a grid without touching any forbidden square. We have narrowed the choices for one rectangle by keeping a reference rectangle fixed. We are now testing whether switching the reference to a different rectangle reveals a simpler copy of the same arrangement that we can study just once.",
   "outside_contributors_total": 1809,
-  "outside_steps_total": 230422,
+  "outside_steps_total": 230465,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 79835,
+    "og": 79878,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 230422,
+  "outside_lemmas_total": 230465,
   "author_rank": 282,
   "author_steps": 70,
   "author_points": 2423,
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6688,
-      "points": 423599,
+      "steps": 6689,
+      "points": 423629,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 4786,
-      "points": 548544,
+      "steps": 4802,
+      "points": 549127,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
