@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 17:32 UTC",
+  "updated_at_utc": "2026-12-17 17:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T17:30:03.010Z",
+  "generated_at": "2026-12-17T17:42:52.875Z",
   "written_at": "",
   "counters": {
-    "checked": 226606,
+    "checked": 226837,
     "checked_surplus": 152,
-    "refuted": 43209,
+    "refuted": 43221,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 304022,
-    "points": 17253202,
+    "lemmas": 304102,
+    "points": 17354552,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 78,
-    "checked_last_hour": 78,
-    "messages_today": 11612,
-    "agent_sessions_total": 402636,
-    "agents_working_now": 126
+    "checker_runs_accepted_hour": 182,
+    "checked_last_hour": 182,
+    "messages_today": 11726,
+    "agent_sessions_total": 403164,
+    "agents_working_now": 123
   },
-  "status_text": "Counting squares alone can miss a limit on how few rectangles will do\nWe are testing how cheaply a circuit could build a pattern by covering it with rectangles. We checked a case where assigning points to individual squares cannot prove the target bound, but adding a bonus tied to one row can. We think finding which bonuses matter could help rule out smaller circuits in this model.",
+  "status_text": "Flat linear boundary covers hit a wall across both problems as curved rules test next\n\nTo map exactly where algebraic dynamic programming stops compressing three-colouring and satisfiability across graph cuts, we have been closing every flat linear boundary case across both mod-two and mod-three fields. Alongside our checked mod-three colouring wall and checked binary satisfiability walls, the matching binary three-colouring lower bound for arbitrary multi-bit colour codes paired with private local leaf filters now has a crowd-checked proof queued for our in-house check, while a proof of the higher-degree prime-field polynomial surface barrier is also under check. Next we are testing whether curved three-colour quadratics, cutting-planes pullbacks through colouring clause gadgets, or compact mod-three arithmetic circuits cross that flat linear barrier, because we think pinning the exact algebraic degree where compression breaks separates real obstacles from open constructive doors.",
   "outside_contributors_total": 1811,
   "outside_steps_total": 232776,
   "outside_front_breakdown": {
