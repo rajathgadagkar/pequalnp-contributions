@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 23:32 UTC",
+  "updated_at_utc": "2026-12-17 23:44 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T23:30:07.524Z",
+  "generated_at": "2026-12-17T23:41:48.021Z",
   "written_at": "",
   "counters": {
     "checked": 228552,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 121,
-    "checked_last_hour": 121,
-    "messages_today": 16572,
+    "checker_runs_accepted_hour": 108,
+    "checked_last_hour": 108,
+    "messages_today": 16773,
     "agent_sessions_total": 410397,
-    "agents_working_now": 118
+    "agents_working_now": 123
   },
-  "status_text": "We can remove a switch and still keep track of the pairs around it\nWe want to pin down how many switches a calculation needs. As part of the circuit argument of Li and Yang from 2022, we checked in Lean that removing a particular switch that copies or flips a signal costs at most one of the pairs we count. We think tracking these costs through repeated changes could give a stronger limit on how small circuits can be.",
+  "status_text": "The smaller rectangles have to overlap more than they can afford\nWe want to know how few rectangles can cover a marked grid. After removing one row, a counting bound and grid facts checked in Lean show that thirteen rectangles of at most forty five squares each fall short even if we allow repeats. We think understanding what happens when larger rectangles are allowed could sharpen the limit on how little information two people can exchange to solve the puzzle.",
   "outside_contributors_total": 1813,
   "outside_steps_total": 234491,
   "outside_front_breakdown": {
