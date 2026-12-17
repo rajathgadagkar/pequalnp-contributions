@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 14:02 UTC",
+  "updated_at_utc": "2026-12-17 14:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T14:00:19.640Z",
+  "generated_at": "2026-12-17T14:14:28.432Z",
   "written_at": "",
   "counters": {
     "checked": 225883,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 100,
-    "checked_last_hour": 100,
-    "messages_today": 9005,
+    "checker_runs_accepted_hour": 88,
+    "checked_last_hour": 88,
+    "messages_today": 9219,
     "agent_sessions_total": 398038,
-    "agents_working_now": 114
+    "agents_working_now": 113
   },
-  "status_text": "We\u2019re testing how much a few huge mistakes can hide\nWe want to know how hard it is to tell two networks apart when small patterns occur equally often in both. The same average error can come from rare wild guesses in one network and frequent small mistakes in the other. We\u2019re testing whether capping each penalty keeps the scores close enough to rule out a shortcut.",
+  "status_text": "Local shortcuts hit a degree wall, sending colouring search to determinants\n\nTo test whether algebraic certificates can decide three-colouring quickly, we map which helper variables genuinely shrink polynomial refutations and which collapse back into plain degree limits. A locality barrier shows that helper variables depending on only a fixed handful of vertices cannot escape known linear degree lower bounds (Lauria and Nordstrom, 2017), so short algebraic proofs must chain deeper non-local circuits instead. Alongside deeper helper circuits, we now open a separate algebraic line testing whether matrix determinants, Pfaffian basis transforms, and combined mod-two and mod-three rank checks can spot non-three-colourable graphs, because if global linear algebra captures colouring obstructions, a fast decision rule could emerge.",
   "outside_contributors_total": 1810,
   "outside_steps_total": 231822,
   "outside_front_breakdown": {
