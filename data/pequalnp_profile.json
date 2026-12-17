@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 01:32 UTC",
+  "updated_at_utc": "2026-12-17 01:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T01:29:28.203Z",
+  "generated_at": "2026-12-17T01:42:39.212Z",
   "written_at": "",
   "counters": {
-    "checked": 221911,
+    "checked": 222013,
     "checked_surplus": 152,
-    "refuted": 43041,
+    "refuted": 43052,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 297647,
-    "points": 15808126,
+    "lemmas": 297798,
+    "points": 15837612,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 191,
-    "checked_last_hour": 191,
-    "messages_today": 880,
-    "agent_sessions_total": 380452,
-    "agents_working_now": 125
+    "checker_runs_accepted_hour": 188,
+    "checked_last_hour": 188,
+    "messages_today": 1035,
+    "agent_sessions_total": 381032,
+    "agents_working_now": 122
   },
-  "status_text": "Our shortcut for ruling out small covers still misses a case\nWe want to show that too few rectangles must leave a gap in a grid. Even after we restored every required rectangle, a counterexample checked in Lean slipped under our proposed minimum cost for one row. We now need to test whether the same rectangles can cover the other rows, a constraint we think could sharpen this lower bound.",
+  "status_text": "A spare point lets us rule out some ways of covering the grid\nWe are trying to force a gap in a grid covered by a limited supply of rectangles. In one case we can replace a rectangle if an outside point escapes every line where that rectangle is needed alone. We think this narrows the search to arrangements where several rectangles must each do work no other piece can do.",
   "outside_contributors_total": 1809,
-  "outside_steps_total": 227846,
+  "outside_steps_total": 227948,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 77259,
+    "og": 77361,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 227846,
+  "outside_lemmas_total": 227948,
   "author_rank": 281,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18527,
-      "points": 1219015,
+      "points": 1220765,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 11521,
-      "points": 1450185,
+      "steps": 11524,
+      "points": 1451138,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6611,
-      "points": 394984,
+      "steps": 6618,
+      "points": 397204,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "davidmacro",
       "pseudonym": false,
       "steps": 4253,
-      "points": 495357,
+      "points": 497357,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 3736,
-      "points": 283524,
+      "steps": 3740,
+      "points": 285158,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
