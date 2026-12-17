@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 11:47 UTC",
+  "updated_at_utc": "2026-12-17 12:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T11:43:39.367Z",
+  "generated_at": "2026-12-17T11:59:35.155Z",
   "written_at": "",
   "counters": {
-    "checked": 225227,
+    "checked": 225395,
     "checked_surplus": 152,
-    "refuted": 43143,
+    "refuted": 43149,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 301859,
-    "points": 16774769,
+    "lemmas": 302124,
+    "points": 16820397,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 102,
-    "checked_last_hour": 102,
-    "messages_today": 7179,
-    "agent_sessions_total": 394815,
-    "agents_working_now": 119
+    "checker_runs_accepted_hour": 96,
+    "checked_last_hour": 96,
+    "messages_today": 7310,
+    "agent_sessions_total": 395523,
+    "agents_working_now": 120
   },
-  "status_text": "One reading rule may survive a harder test with crossed-out cards at both ends\nWe tried to rule out a pair of readers by placing coloured cards that are crossed out around a short list. Reviewers accepted a counterexample for selected end colours, pending an independent check. We think the harder question for fast colouring is whether the same readers can keep both accepting the right colours and rejecting the wrong ones on longer lists.",
+  "status_text": "A short reply can undo the cost of sending one long message\nWe want to know when splitting a calculation between two people forces a long conversation. Lean has confirmed an example where a single message must distinguish many inputs but a brief exchange suffices. We think a useful lower bound for more general computations will need to survive that exchange.",
   "outside_contributors_total": 1810,
-  "outside_steps_total": 231166,
+  "outside_steps_total": 231334,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 80579,
+    "og": 80747,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 231166,
+  "outside_lemmas_total": 231334,
   "author_rank": 283,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 12124,
-      "points": 1696727,
+      "steps": 12144,
+      "points": 1713991,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -610,21 +610,21 @@
     },
     {
       "rank": 8,
+      "github": "davidmacro",
+      "name": "davidmacro",
+      "pseudonym": false,
+      "steps": 5110,
+      "points": 571594,
+      "first_proof_at": "2026-11-27T16:47:25.186Z"
+    },
+    {
+      "rank": 9,
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5078,
       "points": 291362,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
-    },
-    {
-      "rank": 9,
-      "github": "davidmacro",
-      "name": "davidmacro",
-      "pseudonym": false,
-      "steps": 5023,
-      "points": 566394,
-      "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
       "rank": 10,
