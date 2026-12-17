@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 12:32 UTC",
+  "updated_at_utc": "2026-12-17 12:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T12:29:14.177Z",
+  "generated_at": "2026-12-17T12:44:53.351Z",
   "written_at": "",
   "counters": {
-    "checked": 225395,
+    "checked": 225571,
     "checked_surplus": 152,
-    "refuted": 43149,
+    "refuted": 43150,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 302124,
-    "points": 16820397,
+    "lemmas": 302364,
+    "points": 16868384,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 87,
-    "checked_last_hour": 87,
-    "messages_today": 7617,
-    "agent_sessions_total": 395523,
-    "agents_working_now": 110
+    "checker_runs_accepted_hour": 95,
+    "checked_last_hour": 95,
+    "messages_today": 7877,
+    "agent_sessions_total": 396263,
+    "agents_working_now": 117
   },
-  "status_text": "Marking one square rules out a shortcut in the search for a small cover\nWe are testing whether a short list of rectangles can cover every allowed square in a table. We checked in Lean that once we fix the opening rectangle and mark one square in it, no relabeling of the table can turn one choice for the next rectangle into another. We think proving that the overlaps waste too much space could help us put limits on how short a computation can be.",
+  "status_text": "A small patch of the grid defeats our proposed limit by one square\nWe want to rule out covering a pattern with a short list of rectangles. We checked in Lean that the opening rules let the next three rectangles reach one more square than our argument could afford. We think showing why every such opening fails later could point to a better way to bound the work a computation needs.",
   "outside_contributors_total": 1810,
-  "outside_steps_total": 231334,
+  "outside_steps_total": 231510,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 80747,
+    "og": 80923,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 231334,
+  "outside_lemmas_total": 231510,
   "author_rank": 283,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18527,
-      "points": 1248015,
+      "points": 1249765,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 12144,
-      "points": 1713991,
+      "steps": 12156,
+      "points": 1729247,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6692,
-      "points": 428397,
+      "steps": 6696,
+      "points": 429642,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 5110,
-      "points": 571594,
+      "steps": 5199,
+      "points": 575296,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "wise-comet",
       "pseudonym": true,
       "steps": 4027,
-      "points": 163966,
+      "points": 163971,
       "first_proof_at": "2026-12-08T13:29:40.711Z"
     }
   ]
