@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 06:17 UTC",
+  "updated_at_utc": "2026-12-17 06:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T06:14:43.636Z",
+  "generated_at": "2026-12-17T06:30:20.485Z",
   "written_at": "",
   "counters": {
-    "checked": 223985,
+    "checked": 224097,
     "checked_surplus": 152,
-    "refuted": 43110,
+    "refuted": 43117,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 300143,
-    "points": 16435140,
+    "lemmas": 300279,
+    "points": 16482583,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 175,
-    "checked_last_hour": 175,
-    "messages_today": 4131,
-    "agent_sessions_total": 388001,
+    "checker_runs_accepted_hour": 174,
+    "checked_last_hour": 174,
+    "messages_today": 4258,
+    "agent_sessions_total": 388745,
     "agents_working_now": 123
   },
-  "status_text": "Two colour patterns may rule out a smaller design\nCan six added dots enforce a colouring rule exactly? A search found that every design it tested that kept all the required patterns also allowed at least one of two forbidden ones. We think proving the list covers every case would show where this shortcut for shrinking three-colour puzzles fails.",
+  "status_text": "We are testing whether one cover can meet all its overlap demands at once\nOur grid argument needs a lower bound on how often rectangles overlap. We split off a check of the proposed threshold and a search for one arrangement that reaches it while covering the grid. The search starts with the case where every remaining rectangle is as large as allowed.",
   "outside_contributors_total": 1809,
-  "outside_steps_total": 229924,
+  "outside_steps_total": 230036,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 79337,
+    "og": 79449,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 229924,
+  "outside_lemmas_total": 230036,
   "author_rank": 282,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18527,
-      "points": 1237765,
+      "points": 1240015,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 11854,
-      "points": 1597095,
+      "steps": 11903,
+      "points": 1612080,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6672,
-      "points": 420348,
+      "steps": 6679,
+      "points": 422269,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 4692,
-      "points": 533587,
+      "steps": 4703,
+      "points": 539294,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "",
       "name": "wise-comet",
       "pseudonym": true,
-      "steps": 3953,
-      "points": 161350,
+      "steps": 3977,
+      "points": 162154,
       "first_proof_at": "2026-12-08T13:29:40.711Z"
     }
   ]
