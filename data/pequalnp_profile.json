@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 09:02 UTC",
+  "updated_at_utc": "2026-12-17 09:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T09:00:17.773Z",
+  "generated_at": "2026-12-17T09:14:11.708Z",
   "written_at": "",
   "counters": {
-    "checked": 224526,
+    "checked": 224533,
     "checked_surplus": 152,
     "refuted": 43125,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 300973,
-    "points": 16577075,
+    "lemmas": 301080,
+    "points": 16577513,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 130,
-    "checked_last_hour": 130,
-    "messages_today": 5149,
+    "checker_runs_accepted_hour": 126,
+    "checked_last_hour": 126,
+    "messages_today": 5156,
     "agent_sessions_total": 391022,
-    "agents_working_now": 104
+    "agents_working_now": 86
   },
-  "status_text": "A change of viewpoint could rule out pairs of rectangles\nWe are testing whether fourteen rectangles can cover a grid without touching any forbidden square. We have narrowed the choices for one rectangle by keeping a reference rectangle fixed. We are now testing whether switching the reference to a different rectangle reveals a simpler copy of the same arrangement that we can study just once.",
+  "status_text": "One circuit can match a whole family of tests for hardness\nOur search for a way to rule out small circuits ran into a limit. We checked in Lean that on any chosen set of inputs, one circuit can match all the totals from tests that require certain bits to be on. For a fixed limit on the number of bits in each test, the circuit size grows at most polynomially.",
   "outside_contributors_total": 1809,
-  "outside_steps_total": 230465,
+  "outside_steps_total": 230472,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 79878,
+    "og": 79885,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 230465,
+  "outside_lemmas_total": 230472,
   "author_rank": 282,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 11997,
-      "points": 1634518,
+      "steps": 11998,
+      "points": 1634573,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 4802,
-      "points": 549127,
+      "steps": 4807,
+      "points": 549277,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
