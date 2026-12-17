@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 22:02 UTC",
+  "updated_at_utc": "2026-12-17 22:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T21:58:44.630Z",
+  "generated_at": "2026-12-17T22:13:17.938Z",
   "written_at": "",
   "counters": {
     "checked": 227926,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 126,
-    "checked_last_hour": 126,
-    "messages_today": 15119,
+    "checker_runs_accepted_hour": 40,
+    "checked_last_hour": 40,
+    "messages_today": 393,
     "agent_sessions_total": 407659,
-    "agents_working_now": 128
+    "agents_working_now": 101
   },
-  "status_text": "We can narrow the opening moves by looking for three points on a line\nOur grid problem asks how few rectangles can cover all the allowed squares. In one branch a count by hand shows that a large opening rectangle with five rows works locally exactly when no three of its points line up and it covers the required square. We think comparing the surviving choices with what the remaining rectangles can cover could rule out this branch of the lower bound search.",
+  "status_text": "Many different guesses can leave exactly the same puzzle\nWe are testing whether a long search must create many distinct problems for a solver to face. For a model of large random logic puzzles, we checked in Lean that one allowed order of guesses can erase every trace of those choices while leaving a large unsatisfiable part intact. We think finding choices that survive immediate simplification could help prove limits on solvers that reuse earlier answers.",
   "outside_contributors_total": 1812,
   "outside_steps_total": 233865,
   "outside_front_breakdown": {
