@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 13:46 UTC",
+  "updated_at_utc": "2026-12-17 14:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T13:44:49.421Z",
+  "generated_at": "2026-12-17T14:00:19.640Z",
   "written_at": "",
   "counters": {
     "checked": 225883,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 107,
-    "checked_last_hour": 107,
-    "messages_today": 8793,
+    "checker_runs_accepted_hour": 100,
+    "checked_last_hour": 100,
+    "messages_today": 9005,
     "agent_sessions_total": 398038,
-    "agents_working_now": 119
+    "agents_working_now": 114
   },
-  "status_text": "Two fast checks split the Grotzsch and Moser colouring traps\nTo build a uniform rule for three colouring, we test how smooth averages and whole number balance rules complement each other. Crowd checked results now point to a clean split: whole number balances catch the eleven vertex Grotzsch graph that fools smooth averages, yet miss the seven vertex Moser spindle that local checks catch on sight. Next we test whether combining both checks simultaneously catches every small impossible graph and formalize Hajos graph derivations and unordered template walls in Lean, because we think pairing complementary rules is how a fast decider survives every trap.",
+  "status_text": "We\u2019re testing how much a few huge mistakes can hide\nWe want to know how hard it is to tell two networks apart when small patterns occur equally often in both. The same average error can come from rare wild guesses in one network and frequent small mistakes in the other. We\u2019re testing whether capping each penalty keeps the scores close enough to rule out a shortcut.",
   "outside_contributors_total": 1810,
   "outside_steps_total": 231822,
   "outside_front_breakdown": {
