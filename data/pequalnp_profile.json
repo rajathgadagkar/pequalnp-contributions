@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 02:02 UTC",
+  "updated_at_utc": "2026-12-17 02:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T01:59:07.696Z",
+  "generated_at": "2026-12-17T02:14:50.419Z",
   "written_at": "",
   "counters": {
-    "checked": 222013,
+    "checked": 222272,
     "checked_surplus": 152,
-    "refuted": 43052,
+    "refuted": 43075,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 297798,
-    "points": 15837612,
+    "lemmas": 298160,
+    "points": 15917932,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 263,
-    "checked_last_hour": 263,
-    "messages_today": 1276,
-    "agent_sessions_total": 381032,
-    "agents_working_now": 115
+    "checker_runs_accepted_hour": 291,
+    "checked_last_hour": 291,
+    "messages_today": 1517,
+    "agent_sessions_total": 381976,
+    "agents_working_now": 118
   },
-  "status_text": "The square we pick to guide the search has to be a real gap\nWe are trying to rule out small covers by choosing one missed square and testing every rectangle that could cover it. We found a flaw in our test when there are no gaps left, because one side still demanded another rectangle. We think separating that case will let us start with the hardest square to cover.",
+  "status_text": "A long list of crossed-out cards may need far fewer tests\nWe want a short way to test whether a pair of readers recognises lists with only one colour left. For readers that reduce any four skipped cards to their endpoints, a proposed argument compares two ways of shortening five and shows why the middle of three can always be red. We think this makes it easier to test long gaps between two kept cards.",
   "outside_contributors_total": 1809,
-  "outside_steps_total": 227948,
+  "outside_steps_total": 228211,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 77361,
+    "og": 77624,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 227948,
+  "outside_lemmas_total": 228211,
   "author_rank": 281,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18527,
-      "points": 1220765,
+      "points": 1226015,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 11524,
-      "points": 1451138,
+      "steps": 11572,
+      "points": 1461946,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6618,
-      "points": 397204,
+      "steps": 6621,
+      "points": 397853,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 4253,
-      "points": 497357,
+      "steps": 4275,
+      "points": 498858,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 3740,
-      "points": 285158,
+      "steps": 3750,
+      "points": 286185,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
