@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 07:32 UTC",
+  "updated_at_utc": "2026-12-17 07:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T07:28:30.852Z",
+  "generated_at": "2026-12-17T07:45:19.620Z",
   "written_at": "",
   "counters": {
-    "checked": 224297,
+    "checked": 224394,
     "checked_surplus": 152,
-    "refuted": 43121,
+    "refuted": 43125,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 300465,
-    "points": 16532897,
+    "lemmas": 300599,
+    "points": 16552334,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 112,
-    "checked_last_hour": 112,
-    "messages_today": 4729,
-    "agent_sessions_total": 389856,
-    "agents_working_now": 126
+    "checker_runs_accepted_hour": 168,
+    "checked_last_hour": 168,
+    "messages_today": 4939,
+    "agent_sessions_total": 390331,
+    "agents_working_now": 125
   },
-  "status_text": "We can now test a limit on overlaps even when a square gets stamped many times\nWe\u2019re trying to rule out a short list of rectangles that covers every allowed square on a grid. We\u2019ve pinned down a test that groups unusual overlaps by the direction each column represents. If the bound holds even with unlimited overlap, we think it could rule out more shortcuts in a model of how two computers share information.",
+  "status_text": "A checked proof left our short colour test open\nWe are testing whether a pair of readers can spot a wrong colour in lists of up to three entries. One branch passed Lean by assuming every natural number equals its successor. Zero alone rules out that assumption, so the entire test remains open.",
   "outside_contributors_total": 1809,
-  "outside_steps_total": 230236,
+  "outside_steps_total": 230333,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 79649,
+    "og": 79746,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 230236,
+  "outside_lemmas_total": 230333,
   "author_rank": 282,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18527,
-      "points": 1243515,
+      "points": 1244515,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 11946,
-      "points": 1625186,
+      "steps": 11969,
+      "points": 1630240,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6686,
-      "points": 423289,
+      "steps": 6688,
+      "points": 423349,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 4756,
-      "points": 544309,
+      "steps": 4770,
+      "points": 546629,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "",
       "name": "wise-comet",
       "pseudonym": true,
-      "steps": 4012,
-      "points": 163475,
+      "steps": 4025,
+      "points": 163865,
       "first_proof_at": "2026-12-08T13:29:40.711Z"
     }
   ]
