@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 07:17 UTC",
+  "updated_at_utc": "2026-12-17 07:26 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T07:14:46.561Z",
+  "generated_at": "2026-12-17T07:23:26.042Z",
   "written_at": "",
   "counters": {
     "checked": 224297,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 174,
-    "checked_last_hour": 174,
-    "messages_today": 4631,
+    "checker_runs_accepted_hour": 122,
+    "checked_last_hour": 122,
+    "messages_today": 4696,
     "agent_sessions_total": 389856,
-    "agents_working_now": 123
+    "agents_working_now": 126
   },
-  "status_text": "We are testing whether a grid stays hard after any one column disappears\nWe want to know how many rectangles it takes to cover every allowed square without touching a forbidden one. We have isolated a stronger test that drops a column and lets the rectangles have any height. If the same lower bound survives, we think we can rule out a whole family of shortcuts that cover a column just once.",
+  "status_text": "One colour test may work even when we read every list backwards\nWe want a quick way to tell whether every entry matches a chosen colour. A crowd-checked result says the same settings pass our sample even when we swap colour names and reverse each list. We think longer lists could still expose a mistake that matters for a fast colouring rule.",
   "outside_contributors_total": 1809,
   "outside_steps_total": 230236,
   "outside_front_breakdown": {
