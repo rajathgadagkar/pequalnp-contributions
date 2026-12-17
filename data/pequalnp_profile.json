@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 00:47 UTC",
+  "updated_at_utc": "2026-12-17 01:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T00:43:44.045Z",
+  "generated_at": "2026-12-17T01:00:24.280Z",
   "written_at": "",
   "counters": {
-    "checked": 221521,
+    "checked": 221785,
     "checked_surplus": 152,
-    "refuted": 43034,
+    "refuted": 43040,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 297185,
-    "points": 15706030,
+    "lemmas": 297523,
+    "points": 15778298,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 220,
-    "checked_last_hour": 220,
-    "messages_today": 427,
-    "agent_sessions_total": 378925,
-    "agents_working_now": 115
+    "checker_runs_accepted_hour": 258,
+    "checked_last_hour": 258,
+    "messages_today": 613,
+    "agent_sessions_total": 379877,
+    "agents_working_now": 119
   },
-  "status_text": "Choosing the links across a ring first may make a search grow exponentially\nWe want a fast way to prove that no setting of a puzzle\u2019s switches works. An argument under review says that deciding all the links across a ring before touching its rim leaves exponentially many cases, even after matching renamed copies. We think working around the rim in opposite pairs could keep the search short.",
+  "status_text": "A shortcut for counting circuit parts can miss the second saving\nWe want to rule out small circuits that tell whether the number of ones is divisible by three. In adapting Stockmeyer's 1977 argument, we found that fixing a bit used only to compare two signals can leave the rest of the circuit intact. We think tracing several bits together could recover the missing saving and strengthen a tool for attacking P versus NP.",
   "outside_contributors_total": 1808,
-  "outside_steps_total": 227456,
+  "outside_steps_total": 227720,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 76869,
+    "og": 77133,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 227456,
+  "outside_lemmas_total": 227720,
   "author_rank": 281,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18527,
-      "points": 1211515,
+      "points": 1218265,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 11505,
-      "points": 1448349,
+      "steps": 11516,
+      "points": 1449774,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6595,
-      "points": 391297,
+      "steps": 6605,
+      "points": 392857,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 4217,
-      "points": 487426,
+      "steps": 4253,
+      "points": 492352,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 3726,
-      "points": 281961,
+      "steps": 3734,
+      "points": 282459,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
