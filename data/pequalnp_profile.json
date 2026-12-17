@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 20:47 UTC",
+  "updated_at_utc": "2026-12-17 21:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T20:43:59.211Z",
+  "generated_at": "2026-12-17T20:58:55.940Z",
   "written_at": "",
   "counters": {
-    "checked": 227524,
+    "checked": 227702,
     "checked_surplus": 152,
-    "refuted": 43248,
+    "refuted": 43254,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 304905,
-    "points": 17582895,
+    "lemmas": 305232,
+    "points": 17642146,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 100,
-    "checked_last_hour": 100,
-    "messages_today": 13963,
-    "agent_sessions_total": 405911,
+    "checker_runs_accepted_hour": 106,
+    "checked_last_hour": 106,
+    "messages_today": 14175,
+    "agent_sessions_total": 406755,
     "agents_working_now": 116
   },
-  "status_text": "The missing step is counting which rearrangements still work\nWe want to know when a formula that succeeds very rarely must combine almost all its inputs in one term. A pair of crowd-checked results pinpoints the gap. The argument finds a success in a large group, but counting the whole group requires knowing that rearranging bits within each block preserves success.",
+  "status_text": "Our search for a rare signal needs a way to tell switches apart\nWe want an algebraic test with a limit on how many bits each term uses that accepts every input near zero but very few others. A crowd-checked result rules out a shortcut on the input sizes we are studying, where we divide the bits into two, four or another fixed power of two equal groups and count only the ones in each. We think testing how small the groups must get could tell us when simple formulas run out of room.",
   "outside_contributors_total": 1812,
-  "outside_steps_total": 233463,
+  "outside_steps_total": 233641,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 82876,
+    "og": 83054,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 233463,
+  "outside_lemmas_total": 233641,
   "author_rank": 283,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 12631,
-      "points": 1898532,
+      "steps": 12674,
+      "points": 1912566,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6721,
-      "points": 458022,
+      "steps": 6734,
+      "points": 460169,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 5588,
-      "points": 630987,
+      "steps": 5597,
+      "points": 633593,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5078,
-      "points": 324112,
+      "points": 328612,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4085,
-      "points": 335887,
+      "steps": 4112,
+      "points": 337742,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
