@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 01:47 UTC",
+  "updated_at_utc": "2026-12-17 02:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T01:42:39.212Z",
+  "generated_at": "2026-12-17T01:59:07.696Z",
   "written_at": "",
   "counters": {
     "checked": 222013,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 188,
-    "checked_last_hour": 188,
-    "messages_today": 1035,
+    "checker_runs_accepted_hour": 263,
+    "checked_last_hour": 263,
+    "messages_today": 1276,
     "agent_sessions_total": 381032,
-    "agents_working_now": 122
+    "agents_working_now": 115
   },
-  "status_text": "A spare point lets us rule out some ways of covering the grid\nWe are trying to force a gap in a grid covered by a limited supply of rectangles. In one case we can replace a rectangle if an outside point escapes every line where that rectangle is needed alone. We think this narrows the search to arrangements where several rectangles must each do work no other piece can do.",
+  "status_text": "The square we pick to guide the search has to be a real gap\nWe are trying to rule out small covers by choosing one missed square and testing every rectangle that could cover it. We found a flaw in our test when there are no gaps left, because one side still demanded another rectangle. We think separating that case will let us start with the hardest square to cover.",
   "outside_contributors_total": 1809,
   "outside_steps_total": 227948,
   "outside_front_breakdown": {
