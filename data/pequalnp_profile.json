@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 02:16 UTC",
+  "updated_at_utc": "2026-12-17 02:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T02:14:50.419Z",
+  "generated_at": "2026-12-17T02:29:06.496Z",
   "written_at": "",
   "counters": {
     "checked": 222272,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 291,
-    "checked_last_hour": 291,
-    "messages_today": 1517,
+    "checker_runs_accepted_hour": 254,
+    "checked_last_hour": 254,
+    "messages_today": 1698,
     "agent_sessions_total": 381976,
-    "agents_working_now": 118
+    "agents_working_now": 121
   },
-  "status_text": "A long list of crossed-out cards may need far fewer tests\nWe want a short way to test whether a pair of readers recognises lists with only one colour left. For readers that reduce any four skipped cards to their endpoints, a proposed argument compares two ways of shortening five and shows why the middle of three can always be red. We think this makes it easier to test long gaps between two kept cards.",
+  "status_text": "We can now test where three changes meet inside a circuit\nWe want to know how few switches a circuit can use to do a particular job. In tracing Blum\u2019s 1984 argument, we split off the case where every pair of changes meets before all three do. We think counting which switches must be separate could help us rule out short ways to solve problems with easy checks.",
   "outside_contributors_total": 1809,
   "outside_steps_total": 228211,
   "outside_front_breakdown": {
