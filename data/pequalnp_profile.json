@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 10:47 UTC",
+  "updated_at_utc": "2026-12-17 11:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T10:44:48.125Z",
+  "generated_at": "2026-12-17T10:59:54.121Z",
   "written_at": "",
   "counters": {
     "checked": 225035,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 99,
-    "checked_last_hour": 99,
-    "messages_today": 6495,
+    "checker_runs_accepted_hour": 95,
+    "checked_last_hour": 95,
+    "messages_today": 6629,
     "agent_sessions_total": 393935,
-    "agents_working_now": 118
+    "agents_working_now": 119
   },
-  "status_text": "One reader can already tell exactly when a triangle is properly three-coloured\nWe are hunting a short, fixed rule that reads a graph piece by piece and keeps only a small memory, yet always knows whether three colours suffice. Since the last item the smallest case closed: for the triangle, a single reader with one score exactly marks the proper colourings, checked in house. The hard part is growth: our open claim that one alignment of the reader's memory settles two exclusion questions at every length is cut into five pieces now being checked, and if it holds we think the same reader stretches past the triangle to longer chains.",
+  "status_text": "We can now test how much a single reply can save\nWe want to know when a hard calculation also forces two people holding different parts of the input to exchange many bits. We have written down a candidate where a single message needs many possible values, yet letting the receiver ask a question could make the conversation short. If the example works, we think it will help identify which communication limits survive back-and-forth questions.",
   "outside_contributors_total": 1810,
   "outside_steps_total": 230974,
   "outside_front_breakdown": {
