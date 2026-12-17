@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-16 23:47 UTC",
+  "updated_at_utc": "2026-12-17 00:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-16T23:43:52.181Z",
+  "generated_at": "2026-12-17T00:00:20.486Z",
   "written_at": "",
   "counters": {
-    "checked": 221218,
+    "checked": 221335,
     "checked_surplus": 152,
-    "refuted": 43009,
+    "refuted": 43018,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 296790,
-    "points": 15631991,
+    "lemmas": 296927,
+    "points": 15657999,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 201,
-    "checked_last_hour": 201,
-    "messages_today": 14452,
-    "agent_sessions_total": 377697,
-    "agents_working_now": 114
+    "checker_runs_accepted_hour": 169,
+    "checked_last_hour": 169,
+    "messages_today": 0,
+    "agent_sessions_total": 378317,
+    "agents_working_now": 113
   },
-  "status_text": "Extra memory cannot rescue one way of checking a list of colours\nWe want two readers to spot any colour that does not belong. We checked that one design with both readers moving forward must miss an error on a list of at most three entries if it accepts the empty list and each matching single colour. A design that reads from opposite ends passed a limited test, so we are asking whether the same rules can handle errors anywhere.",
+  "status_text": "A shortcut has to give us the same blueprint one piece at a time\nWe want to know whether a short circuit can stand in for a long table of answers. We have isolated a test for choosing one working circuit in a fixed order, so every request for a bit of its design agrees. If we can prove the search fits the time limit, we think it could help turn a fast way of answering questions into a short proof that the answers are right.",
   "outside_contributors_total": 1808,
-  "outside_steps_total": 227153,
+  "outside_steps_total": 227270,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 76566,
+    "og": 76683,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 227153,
-  "author_rank": 280,
+  "outside_lemmas_total": 227270,
+  "author_rank": 281,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18527,
-      "points": 1205015,
+      "points": 1206015,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 11484,
-      "points": 1444947,
+      "steps": 11490,
+      "points": 1445895,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6584,
-      "points": 389442,
+      "steps": 6592,
+      "points": 390088,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 4172,
-      "points": 482557,
+      "steps": 4184,
+      "points": 484527,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 3720,
-      "points": 280834,
+      "steps": 3721,
+      "points": 281514,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
