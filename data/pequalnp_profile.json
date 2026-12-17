@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 09:47 UTC",
+  "updated_at_utc": "2026-12-17 10:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T09:42:37.007Z",
+  "generated_at": "2026-12-17T09:59:29.967Z",
   "written_at": "",
   "counters": {
-    "checked": 224533,
+    "checked": 224821,
     "checked_surplus": 152,
-    "refuted": 43125,
+    "refuted": 43135,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 301080,
-    "points": 16577513,
+    "lemmas": 301262,
+    "points": 16659086,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 83,
-    "checked_last_hour": 83,
-    "messages_today": 340,
-    "agent_sessions_total": 391022,
-    "agents_working_now": 101
+    "checker_runs_accepted_hour": 139,
+    "checked_last_hour": 139,
+    "messages_today": 6090,
+    "agent_sessions_total": 392828,
+    "agents_working_now": 114
   },
-  "status_text": "A proposed shortcut for proving a seating plan impossible may fail\nWe want to show that certain impossible seating puzzles require large algebraic proofs. Reviewers report a counterexample to our assumption that adding more guests leaves an earlier calculation unchanged. Tracing exactly where it changes could tell us which guests we need to consider together.",
+  "status_text": "Two word patterns fool the same test for hard calculations\nWe want to show that an algebraic circuit needs many steps to generate every word followed by a copy of itself. An argument on paper shows that a fast way to generate words followed by their mirror images earns the same scores when we forget which positions each test used. Keeping those positions lets us tell the patterns apart, but we still need a bound that survives reuse of earlier calculations.",
   "outside_contributors_total": 1809,
-  "outside_steps_total": 230472,
+  "outside_steps_total": 230760,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 79885,
+    "og": 80173,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 230472,
-  "author_rank": 282,
+  "outside_lemmas_total": 230760,
+  "author_rank": 283,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18527,
-      "points": 1245515,
+      "points": 1245765,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 11998,
-      "points": 1634573,
+      "steps": 12055,
+      "points": 1656059,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6689,
-      "points": 423629,
+      "steps": 6691,
+      "points": 425962,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 4807,
-      "points": 549277,
+      "steps": 4912,
+      "points": 557636,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "wise-comet",
       "pseudonym": true,
       "steps": 4027,
-      "points": 163951,
+      "points": 163956,
       "first_proof_at": "2026-12-08T13:29:40.711Z"
     }
   ]
