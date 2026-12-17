@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 16:17 UTC",
+  "updated_at_utc": "2026-12-17 16:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T16:14:45.479Z",
+  "generated_at": "2026-12-17T16:29:50.165Z",
   "written_at": "",
   "counters": {
     "checked": 226425,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 48,
-    "checked_last_hour": 48,
-    "messages_today": 393,
+    "checker_runs_accepted_hour": 64,
+    "checked_last_hour": 64,
+    "messages_today": 10970,
     "agent_sessions_total": 401507,
-    "agents_working_now": 116
+    "agents_working_now": 123
   },
-  "status_text": "No classic hard graph family defeats cutting planes and both modular checks\n\nTo test whether combining integer rounding cuts with mod-two and mod-three linear algebra yields a unified fast three-colouring refuter, we check every classic hard graph family against all three tools together. Scoping across all four standard hard benchmarks confirms that none defeats all three systems at once: expander pigeonhole colourings fall to cutting planes (Lauria and Nordstrom, 2017), mod-three parity expanders fall to mod-three linear elimination, and triangle-free Mycielski traps fall to degree-one binary polynomial checks. Closing whether any graph defeats all three now hinges on lifting exponential cutting-planes lower bounds for random formulas (Hrubes and Pudlak, 2017) through a colouring gadget, while we simultaneously formalize binary affine-plus-local separator bounds on satisfiability, because either a unified refuter survives or a sharp joint proof-complexity barrier emerges.",
+  "status_text": "A proposed limit puts a fifth switch in reach for the four digit lock\nOur attack on small programs asks how much room they need to spot duplicates. A proposed lower bound says four fixed switches cannot reject every choice of two four digit binary codes by rewiring alone. We think extending that argument to longer lists could show where shortcuts for spotting repeats run out.",
   "outside_contributors_total": 1811,
   "outside_steps_total": 232364,
   "outside_front_breakdown": {
