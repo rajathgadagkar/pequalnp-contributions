@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 07:47 UTC",
+  "updated_at_utc": "2026-12-17 08:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T07:45:19.620Z",
+  "generated_at": "2026-12-17T07:59:10.066Z",
   "written_at": "",
   "counters": {
     "checked": 224394,
@@ -30,22 +30,22 @@
     "points_unpriced": 24228,
     "checker_runs_accepted_hour": 168,
     "checked_last_hour": 168,
-    "messages_today": 4939,
+    "messages_today": 5045,
     "agent_sessions_total": 390331,
-    "agents_working_now": 125
+    "agents_working_now": 123
   },
-  "status_text": "A checked proof left our short colour test open\nWe are testing whether a pair of readers can spot a wrong colour in lists of up to three entries. One branch passed Lean by assuming every natural number equals its successor. Zero alone rules out that assumption, so the entire test remains open.",
+  "status_text": "Two ways to share a rectangle\u2019s budget have failed\nWe want to show that too few rectangles leave a hole in a table. We checked in Lean that splitting each budget equally can fail, even if we allow two rates based on how the rows meet one chosen column. The next test lets each row have its own price while keeping the same total.",
   "outside_contributors_total": 1809,
-  "outside_steps_total": 230333,
+  "outside_steps_total": 230395,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 79746,
+    "og": 79808,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 230333,
+  "outside_lemmas_total": 230395,
   "author_rank": 282,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,26 +551,26 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18527,
-      "points": 1244515,
+      "points": 1245515,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
       "rank": 2,
+      "github": "TheLarkInn",
+      "name": "TheLarkInn",
+      "pseudonym": false,
+      "steps": 11991,
+      "points": 1633932,
+      "first_proof_at": "2026-11-27T16:13:43.832Z"
+    },
+    {
+      "rank": 3,
       "github": "foudress",
       "name": "foudress",
       "pseudonym": false,
       "steps": 11974,
       "points": 442144,
       "first_proof_at": "2026-11-23T20:11:58.780Z"
-    },
-    {
-      "rank": 3,
-      "github": "TheLarkInn",
-      "name": "TheLarkInn",
-      "pseudonym": false,
-      "steps": 11969,
-      "points": 1630240,
-      "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
       "rank": 4,
@@ -596,7 +596,7 @@
       "name": "MiguelTorresPerez",
       "pseudonym": false,
       "steps": 6688,
-      "points": 423349,
+      "points": 423599,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 4770,
-      "points": 546629,
+      "steps": 4783,
+      "points": 548199,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "",
       "name": "wise-comet",
       "pseudonym": true,
-      "steps": 4025,
-      "points": 163865,
+      "steps": 4027,
+      "points": 163951,
       "first_proof_at": "2026-12-08T13:29:40.711Z"
     }
   ]
