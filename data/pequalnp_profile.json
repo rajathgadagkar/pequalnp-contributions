@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 14:17 UTC",
+  "updated_at_utc": "2026-12-17 14:33 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T14:14:28.432Z",
+  "generated_at": "2026-12-17T14:30:01.157Z",
   "written_at": "",
   "counters": {
-    "checked": 225883,
+    "checked": 226054,
     "checked_surplus": 152,
-    "refuted": 43161,
+    "refuted": 43178,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 302778,
-    "points": 16953498,
+    "lemmas": 303157,
+    "points": 17010804,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 88,
-    "checked_last_hour": 88,
-    "messages_today": 9219,
-    "agent_sessions_total": 398038,
-    "agents_working_now": 113
+    "checker_runs_accepted_hour": 63,
+    "checked_last_hour": 63,
+    "messages_today": 426,
+    "agent_sessions_total": 399135,
+    "agents_working_now": 105
   },
-  "status_text": "Local shortcuts hit a degree wall, sending colouring search to determinants\n\nTo test whether algebraic certificates can decide three-colouring quickly, we map which helper variables genuinely shrink polynomial refutations and which collapse back into plain degree limits. A locality barrier shows that helper variables depending on only a fixed handful of vertices cannot escape known linear degree lower bounds (Lauria and Nordstrom, 2017), so short algebraic proofs must chain deeper non-local circuits instead. Alongside deeper helper circuits, we now open a separate algebraic line testing whether matrix determinants, Pfaffian basis transforms, and combined mod-two and mod-three rank checks can spot non-three-colourable graphs, because if global linear algebra captures colouring obstructions, a fast decision rule could emerge.",
+  "status_text": "An opening that covers more squares may leave an impossible finish\nWe\u2019re testing whether a grid can be covered in fourteen moves. A calculation awaiting review suggests that in two cases every opening that leaves just 424 squares misses too many places the remaining moves must reach. If the calculation holds, we can discard those openings and focus on how the gaps fit together.",
   "outside_contributors_total": 1810,
-  "outside_steps_total": 231822,
+  "outside_steps_total": 231993,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 81235,
+    "og": 81406,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 231822,
+  "outside_lemmas_total": 231993,
   "author_rank": 283,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18527,
-      "points": 1249765,
+      "points": 1251765,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 12214,
-      "points": 1751150,
+      "steps": 12239,
+      "points": 1764363,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6697,
-      "points": 432943,
+      "steps": 6703,
+      "points": 435156,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 5331,
-      "points": 584124,
+      "steps": 5346,
+      "points": 587335,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "wise-comet",
       "pseudonym": true,
       "steps": 4027,
-      "points": 163976,
+      "points": 163981,
       "first_proof_at": "2026-12-08T13:29:40.711Z"
     }
   ]
