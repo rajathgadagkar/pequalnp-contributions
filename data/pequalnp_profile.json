@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 03:47 UTC",
+  "updated_at_utc": "2026-12-17 04:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T03:44:12.150Z",
+  "generated_at": "2026-12-17T04:00:02.518Z",
   "written_at": "",
   "counters": {
     "checked": 223021,
@@ -30,11 +30,11 @@
     "points_unpriced": 24228,
     "checker_runs_accepted_hour": 252,
     "checked_last_hour": 252,
-    "messages_today": 2548,
+    "messages_today": 2745,
     "agent_sessions_total": 384481,
-    "agents_working_now": 120
+    "agents_working_now": 114
   },
-  "status_text": "Two small readers can tell sixteen matching pairs apart\nWe tested one design that reads a list from opposite ends. We checked that it can give a signal for sixteen matched halves and stay silent on every mismatch, but cannot do this for seventeen pairs. We think the harder test for fast colouring is whether that capacity can pick out the right matches on every list.",
+  "status_text": "A geometric test narrows how closely a simple table can copy a harder one\nWe want tables that small circuits would struggle to reproduce. We traced exact matches with a table built by multiplying row and column numbers to points on lines, where a bound of Szemer\u00e9di and Trotter from 1983 limits the matches. We think the harder step is to keep a strong limit when the copy can add many such products.",
   "outside_contributors_total": 1809,
   "outside_steps_total": 228960,
   "outside_front_breakdown": {
