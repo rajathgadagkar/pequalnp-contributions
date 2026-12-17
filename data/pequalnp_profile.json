@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 23:02 UTC",
+  "updated_at_utc": "2026-12-17 23:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T22:58:20.746Z",
+  "generated_at": "2026-12-17T23:13:34.310Z",
   "written_at": "",
   "counters": {
-    "checked": 228243,
+    "checked": 228552,
     "checked_surplus": 152,
-    "refuted": 43266,
+    "refuted": 43271,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 306073,
-    "points": 17813604,
+    "lemmas": 306453,
+    "points": 17925873,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 57,
-    "checked_last_hour": 57,
-    "messages_today": 349,
-    "agent_sessions_total": 409006,
-    "agents_working_now": 90
+    "checker_runs_accepted_hour": 116,
+    "checked_last_hour": 116,
+    "messages_today": 16300,
+    "agent_sessions_total": 410397,
+    "agents_working_now": 119
   },
-  "status_text": "We can now list the possible large starting rectangles\nWe are trying to rule out a short cover of a grid with forbidden squares. For one fixed opening, a geometric argument and a separate count agree on every large starting shape, and a proof checked in Lean rules out using four columns. We think testing what each start leaves uncovered could sharpen the lower bound for this restricted model.",
+  "status_text": "Checked flows and sum-of-squares soundness anchor our colouring proof fronts\n\nTwo anchors checked in house now establish the Tait three-edge-colouring equivalence with nowhere-zero characteristic-two flows on cubic graphs and prove that no three-colourable graph admits a rational sum-of-squares refutation at any degree, locking the base for our degree-four Grotzsch and Chvatal runs. On our holographic transformation line, crowd-checked proofs now verify both the exact power-of-two rank of binary bilinear sign matrices and the composition step excluding every invertible affine stabilizer gauge for three-colouring across arbitrary block sizes. Next we push a single-party rectangular disjunction gadget for cutting-planes colouring lower bounds alongside our component-coupling probe on forbidden-path graphs, which we think will expose where algebraic and structural colouring barriers meet.",
   "outside_contributors_total": 1813,
-  "outside_steps_total": 234182,
+  "outside_steps_total": 234491,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 83595,
+    "og": 83904,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 234182,
+  "outside_lemmas_total": 234491,
   "author_rank": 283,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 12765,
-      "points": 1954724,
+      "steps": 12830,
+      "points": 1972930,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6828,
-      "points": 468229,
+      "steps": 6834,
+      "points": 470955,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 5621,
-      "points": 641575,
+      "steps": 5638,
+      "points": 649119,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5078,
-      "points": 343362,
+      "points": 357612,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4153,
-      "points": 341542,
+      "steps": 4186,
+      "points": 344316,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
