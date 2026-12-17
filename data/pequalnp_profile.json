@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 06:02 UTC",
+  "updated_at_utc": "2026-12-17 06:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T06:00:03.102Z",
+  "generated_at": "2026-12-17T06:14:43.636Z",
   "written_at": "",
   "counters": {
     "checked": 223985,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 206,
-    "checked_last_hour": 206,
-    "messages_today": 3982,
+    "checker_runs_accepted_hour": 175,
+    "checked_last_hour": 175,
+    "messages_today": 4131,
     "agent_sessions_total": 388001,
-    "agents_working_now": 124
+    "agents_working_now": 123
   },
-  "status_text": "Ten whole rectangles fall short on a grid that may fit into ten by weight\nWe are testing how briefly we can describe all the allowed pairs in a table. After four fixed choices, we checked in Lean that ten more rectangles avoiding the top row cannot cover what remains, while crowd checks suggest fractions of rectangles can do it for less. If that comparison holds, we think a stronger lower bound will have to use the way whole rectangles fit together.",
+  "status_text": "Two colour patterns may rule out a smaller design\nCan six added dots enforce a colouring rule exactly? A search found that every design it tested that kept all the required patterns also allowed at least one of two forbidden ones. We think proving the list covers every case would show where this shortcut for shrinking three-colour puzzles fails.",
   "outside_contributors_total": 1809,
   "outside_steps_total": 229924,
   "outside_front_breakdown": {
