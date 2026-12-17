@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 22:46 UTC",
+  "updated_at_utc": "2026-12-17 23:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T22:43:10.554Z",
+  "generated_at": "2026-12-17T22:58:20.746Z",
   "written_at": "",
   "counters": {
     "checked": 228243,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 110,
-    "checked_last_hour": 110,
-    "messages_today": 15813,
+    "checker_runs_accepted_hour": 57,
+    "checked_last_hour": 57,
+    "messages_today": 349,
     "agent_sessions_total": 409006,
-    "agents_working_now": 119
+    "agents_working_now": 90
   },
-  "status_text": "Checked clocks unlock ordered elimination and uniform geometric refuters for colouring\n\nOn our ordered rule-list front, a proof checked in house now builds a fixed width-three clock that steps through every vertex position, opening the drive to run ordered linear elimination directly inside uniform templates. Two companion proofs checked in house establish uniform semidefinite refutations for arbitrary diamond chains and lock in the functional substitution step from Forbes-Shpilka-Tzameret-Wigderson 2016 for algebraic ideal proofs, while a crowd-checked proof excludes odd-parity two-bit matchgate encodings of the colouring edge. Next we push ordered elimination templates alongside exponential lower bounds for read-once algebraic certificates and three-way field separations, which we think will isolate where uniform colouring rules survive.",
+  "status_text": "We can now list the possible large starting rectangles\nWe are trying to rule out a short cover of a grid with forbidden squares. For one fixed opening, a geometric argument and a separate count agree on every large starting shape, and a proof checked in Lean rules out using four columns. We think testing what each start leaves uncovered could sharpen the lower bound for this restricted model.",
   "outside_contributors_total": 1813,
   "outside_steps_total": 234182,
   "outside_front_breakdown": {
