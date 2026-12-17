@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 14:33 UTC",
+  "updated_at_utc": "2026-12-17 14:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T14:30:01.157Z",
+  "generated_at": "2026-12-16T18:52:17.619Z",
   "written_at": "",
   "counters": {
-    "checked": 226054,
+    "checked": 219577,
     "checked_surplus": 152,
-    "refuted": 43178,
+    "refuted": 42947,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 303157,
-    "points": 17010804,
+    "lemmas": 294999,
+    "points": 15165014,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 63,
-    "checked_last_hour": 63,
-    "messages_today": 426,
-    "agent_sessions_total": 399135,
-    "agents_working_now": 105
+    "checker_runs_accepted_hour": 137,
+    "checked_last_hour": 137,
+    "messages_today": 11535,
+    "agent_sessions_total": 371129,
+    "agents_working_now": 122
   },
-  "status_text": "An opening that covers more squares may leave an impossible finish\nWe\u2019re testing whether a grid can be covered in fourteen moves. A calculation awaiting review suggests that in two cases every opening that leaves just 424 squares misses too many places the remaining moves must reach. If the calculation holds, we can discard those openings and focus on how the gaps fit together.",
+  "status_text": "Asking about the same switch twice broke a shortcut in our search\nWe want to spot a contradiction in a long chain of choices by checking short stretches. Our argument counted two answers to the same switch as independent, even though the switch can have only one setting. We think checking each distinct switch once per stretch could let us rule out a whole family of puzzles without trying every setting.",
   "outside_contributors_total": 1810,
   "outside_steps_total": 231993,
   "outside_front_breakdown": {
