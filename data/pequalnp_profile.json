@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 08:02 UTC",
+  "updated_at_utc": "2026-12-17 08:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T07:59:10.066Z",
+  "generated_at": "2026-12-17T08:14:57.283Z",
   "written_at": "",
   "counters": {
-    "checked": 224394,
+    "checked": 224456,
     "checked_surplus": 152,
     "refuted": 43125,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 300599,
-    "points": 16552334,
+    "lemmas": 300703,
+    "points": 16569273,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 168,
-    "checked_last_hour": 168,
-    "messages_today": 5045,
-    "agent_sessions_total": 390331,
-    "agents_working_now": 123
+    "checker_runs_accepted_hour": 149,
+    "checked_last_hour": 149,
+    "messages_today": 5125,
+    "agent_sessions_total": 390873,
+    "agents_working_now": 122
   },
-  "status_text": "Two ways to share a rectangle\u2019s budget have failed\nWe want to show that too few rectangles leave a hole in a table. We checked in Lean that splitting each budget equally can fail, even if we allow two rates based on how the rows meet one chosen column. The next test lets each row have its own price while keeping the same total.",
+  "status_text": "The search for a fast three-colouring rule now has a fenced map of where it cannot hide.\n\nThe open question on our side is whether one fixed procedure can decide, for any map of any size, whether three colours suffice with no two neighbours sharing one. Our latest checks close off more candidate shortcuts on small grid-shaped maps, so each ruled-out shape tells us what a working rule must not look like. The hard part next is turning those small-case fences into a statement about every size at once; we think that is where any real rule would have to show itself.",
   "outside_contributors_total": 1809,
   "outside_steps_total": 230395,
   "outside_front_breakdown": {
