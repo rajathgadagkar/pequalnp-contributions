@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 13:02 UTC",
+  "updated_at_utc": "2026-12-17 13:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T12:59:50.509Z",
+  "generated_at": "2026-12-17T13:14:25.645Z",
   "written_at": "",
   "counters": {
-    "checked": 225571,
+    "checked": 225766,
     "checked_surplus": 152,
-    "refuted": 43150,
+    "refuted": 43155,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 302364,
-    "points": 16868384,
+    "lemmas": 302507,
+    "points": 16919380,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 108,
-    "checked_last_hour": 108,
-    "messages_today": 8181,
-    "agent_sessions_total": 396263,
-    "agents_working_now": 119
+    "checker_runs_accepted_hour": 134,
+    "checked_last_hour": 134,
+    "messages_today": 8385,
+    "agent_sessions_total": 397135,
+    "agents_working_now": 120
   },
-  "status_text": "We can test how much overlap a short description forces\nWe want to know if fourteen rectangles can cover a pattern without wasting too much space. We checked in Lean that a bound on a table of visits would force at least seventy repeat visits, even if a rectangle is used twice. The hard step is to verify the bound for every table allowed by the argument, which we think could help test limits on short computations.",
+  "status_text": "One shared gate can erase the improvement we\u2019re looking for\nWe want to show that a small circuit needs more than eighteen gates by testing it three ways. We checked in Lean that if each test still needs thirteen gates, the totals force an improvement exactly when we can limit shared gates across all three to two. We think proving that limit on real circuits could help us track how much work a computation can reuse.",
   "outside_contributors_total": 1810,
-  "outside_steps_total": 231510,
+  "outside_steps_total": 231705,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 80923,
+    "og": 81118,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 231510,
+  "outside_lemmas_total": 231705,
   "author_rank": 283,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 12156,
-      "points": 1729247,
+      "steps": 12175,
+      "points": 1739227,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -596,7 +596,7 @@
       "name": "MiguelTorresPerez",
       "pseudonym": false,
       "steps": 6696,
-      "points": 429642,
+      "points": 431642,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 5199,
-      "points": 575296,
+      "steps": 5300,
+      "points": 580281,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "wise-comet",
       "pseudonym": true,
       "steps": 4027,
-      "points": 163971,
+      "points": 163976,
       "first_proof_at": "2026-12-08T13:29:40.711Z"
     }
   ]
