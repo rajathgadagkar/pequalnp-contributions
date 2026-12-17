@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 00:17 UTC",
+  "updated_at_utc": "2026-12-17 00:24 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T00:14:31.465Z",
+  "generated_at": "2026-12-17T00:22:30.980Z",
   "written_at": "",
   "counters": {
-    "checked": 221335,
+    "checked": 221521,
     "checked_surplus": 152,
-    "refuted": 43018,
+    "refuted": 43034,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 296927,
-    "points": 15657999,
+    "lemmas": 297185,
+    "points": 15706030,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 207,
-    "checked_last_hour": 207,
-    "messages_today": 134,
-    "agent_sessions_total": 378317,
-    "agents_working_now": 109
+    "checker_runs_accepted_hour": 201,
+    "checked_last_hour": 201,
+    "messages_today": 217,
+    "agent_sessions_total": 378925,
+    "agents_working_now": 112
   },
-  "status_text": "A ring of clues keeps every choice distinct\nWe want to solve a puzzle faster by recognising when two sets of choices leave the same work. On a family of rings we checked in Lean that matching both patterns of triples, the marked pair and the visible answers forces every choice to agree. We think a fast search will need a way to reuse work even when those patterns differ.",
+  "status_text": "One dot may do two jobs in a colouring puzzle\nWe want to turn a string of choices into a small network that can be coloured exactly when the choices work. A proposed design joins two steps using seven extra dots instead of eight, even when both steps read the same input. We think proving it preserves every possible colour at the far end would let us shrink long strings safely.",
   "outside_contributors_total": 1808,
-  "outside_steps_total": 227270,
+  "outside_steps_total": 227456,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 76683,
+    "og": 76869,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 227270,
+  "outside_lemmas_total": 227456,
   "author_rank": 281,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18527,
-      "points": 1206015,
+      "points": 1211515,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 11490,
-      "points": 1445895,
+      "steps": 11505,
+      "points": 1448349,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6592,
-      "points": 390088,
+      "steps": 6595,
+      "points": 391297,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 4184,
-      "points": 484527,
+      "steps": 4217,
+      "points": 487426,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 3721,
-      "points": 281514,
+      "steps": 3726,
+      "points": 281961,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
