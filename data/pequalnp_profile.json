@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 19:51 UTC",
+  "updated_at_utc": "2026-12-17 20:05 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T19:48:48.214Z",
+  "generated_at": "2026-12-17T18:14:40.858Z",
   "written_at": "",
   "counters": {
-    "checked": 227306,
+    "checked": 227113,
     "checked_surplus": 152,
-    "refuted": 43243,
+    "refuted": 43237,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 304448,
-    "points": 17510692,
+    "lemmas": 304190,
+    "points": 17443567,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 99,
-    "checked_last_hour": 99,
-    "messages_today": 13210,
-    "agent_sessions_total": 404780,
-    "agents_working_now": 117
+    "checker_runs_accepted_hour": 83,
+    "checked_last_hour": 83,
+    "messages_today": 414,
+    "agent_sessions_total": 403730,
+    "agents_working_now": 111
   },
-  "status_text": "We need a test that can tell whole rectangles from fractions\nCan fourteen rectangles cover our grid while visiting each allowed square at most three times? With three rectangles fixed, two candidate proofs awaiting independent checks say the rest fit if we can split their weight among many shapes. We think finding what breaks when each choice must be whole could help bound how much work a circuit can share.",
+  "status_text": "Product chains lower colouring refutation degree as graph joining opens its ladder\n\nTo find out which algebraic extensions and constructive graph operations actually compress three-colouring proofs on triangle-free traps, we are testing product-chain circuits, reverse-joining rules, and mod-three quadratic collapse together. Candidate formal proofs now separate product-chain extensions, which drop the mod-three algebraic refutation degree on the triangle-free Grotzsch graph from four to three, from shadow-swap gadgets that left degree unchanged across generalized Mycielskians, while our reverse-joining base step on the five-cycle has cleared checking and opened general join soundness alongside mod-three quadratic collapse theorems. Next we are testing whether pair-product extensions also drop algebraic refutation degree on harder non-colourable shift graphs and whether quantified join soundness scales across the full Mycielski ladder, because identifying which algebraic devices actually cut degree focuses our constructive search on mechanisms that work.",
   "outside_contributors_total": 1812,
   "outside_steps_total": 233245,
   "outside_front_breakdown": {
