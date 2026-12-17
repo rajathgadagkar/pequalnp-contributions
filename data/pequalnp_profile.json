@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 01:02 UTC",
+  "updated_at_utc": "2026-12-17 01:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T01:00:24.280Z",
+  "generated_at": "2026-12-17T01:12:23.560Z",
   "written_at": "",
   "counters": {
     "checked": 221785,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 258,
-    "checked_last_hour": 258,
-    "messages_today": 613,
+    "checker_runs_accepted_hour": 207,
+    "checked_last_hour": 207,
+    "messages_today": 743,
     "agent_sessions_total": 379877,
-    "agents_working_now": 119
+    "agents_working_now": 118
   },
-  "status_text": "A shortcut for counting circuit parts can miss the second saving\nWe want to rule out small circuits that tell whether the number of ones is divisible by three. In adapting Stockmeyer's 1977 argument, we found that fixing a bit used only to compare two signals can leave the rest of the circuit intact. We think tracing several bits together could recover the missing saving and strengthen a tool for attacking P versus NP.",
+  "status_text": "We can time each guess in a search down to the last step\nWe want to know how much time it takes to build an answer one bit at a time. We checked in Lean how long each choice takes in one format and found that a second format leaves the end of the search unspecified. We think a translation that preserves the time limit could let us count the cost of a whole search path.",
   "outside_contributors_total": 1808,
   "outside_steps_total": 227720,
   "outside_front_breakdown": {
