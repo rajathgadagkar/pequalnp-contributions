@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 20:32 UTC",
+  "updated_at_utc": "2026-12-17 20:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T20:29:19.973Z",
+  "generated_at": "2026-12-17T20:43:59.211Z",
   "written_at": "",
   "counters": {
     "checked": 227524,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 106,
-    "checked_last_hour": 106,
-    "messages_today": 13729,
+    "checker_runs_accepted_hour": 100,
+    "checked_last_hour": 100,
+    "messages_today": 13963,
     "agent_sessions_total": 405911,
     "agents_working_now": 116
   },
-  "status_text": "The next test is whether we can leave few enough squares uncovered\nIn one part of our grid puzzle we wanted to rule out arrangements that leave many gaps. The examples reported so far leave so many that the remaining rectangles cannot possibly fill them. We are now testing whether any arrangement lands in the narrow range where a finish is possible, which we think could help explain when sharing work in a circuit stops paying off.",
+  "status_text": "The missing step is counting which rearrangements still work\nWe want to know when a formula that succeeds very rarely must combine almost all its inputs in one term. A pair of crowd-checked results pinpoints the gap. The argument finds a success in a large group, but counting the whole group requires knowing that rearranging bits within each block preserves success.",
   "outside_contributors_total": 1812,
   "outside_steps_total": 233463,
   "outside_front_breakdown": {
