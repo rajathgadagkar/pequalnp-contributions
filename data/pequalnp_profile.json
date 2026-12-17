@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 13:32 UTC",
+  "updated_at_utc": "2026-12-17 13:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T13:29:59.933Z",
+  "generated_at": "2026-12-17T13:44:49.421Z",
   "written_at": "",
   "counters": {
-    "checked": 225766,
+    "checked": 225883,
     "checked_surplus": 152,
-    "refuted": 43155,
+    "refuted": 43161,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 302507,
-    "points": 16919380,
+    "lemmas": 302778,
+    "points": 16953498,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 128,
-    "checked_last_hour": 128,
-    "messages_today": 8563,
-    "agent_sessions_total": 397135,
-    "agents_working_now": 118
+    "checker_runs_accepted_hour": 107,
+    "checked_last_hour": 107,
+    "messages_today": 8793,
+    "agent_sessions_total": 398038,
+    "agents_working_now": 119
   },
-  "status_text": "We\u2019re testing whether a loop can be removed without losing a step\nWe want to know how much space a short computation needs, even when it can revisit an earlier instruction. We\u2019ve isolated a precise test for replacing a loop with a sequence that only moves forward, including what happens on the last allowed step. If the replacement keeps the same time limit, we think it could carry a space bound over to programs with loops.",
+  "status_text": "Two fast checks split the Grotzsch and Moser colouring traps\nTo build a uniform rule for three colouring, we test how smooth averages and whole number balance rules complement each other. Crowd checked results now point to a clean split: whole number balances catch the eleven vertex Grotzsch graph that fools smooth averages, yet miss the seven vertex Moser spindle that local checks catch on sight. Next we test whether combining both checks simultaneously catches every small impossible graph and formalize Hajos graph derivations and unordered template walls in Lean, because we think pairing complementary rules is how a fast decider survives every trap.",
   "outside_contributors_total": 1810,
-  "outside_steps_total": 231705,
+  "outside_steps_total": 231822,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 81118,
+    "og": 81235,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 231705,
+  "outside_lemmas_total": 231822,
   "author_rank": 283,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 12175,
-      "points": 1739227,
+      "steps": 12214,
+      "points": 1751150,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6696,
-      "points": 431642,
+      "steps": 6697,
+      "points": 432943,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 5300,
-      "points": 580281,
+      "steps": 5331,
+      "points": 584124,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
