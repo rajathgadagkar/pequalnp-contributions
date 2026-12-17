@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 15:02 UTC",
+  "updated_at_utc": "2026-12-17 15:20 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T15:00:07.912Z",
+  "generated_at": "2026-12-17T14:45:04.276Z",
   "written_at": "",
   "counters": {
     "checked": 226054,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 103,
-    "checked_last_hour": 103,
-    "messages_today": 9860,
+    "checker_runs_accepted_hour": 89,
+    "checked_last_hour": 89,
+    "messages_today": 405,
     "agent_sessions_total": 399135,
-    "agents_working_now": 113
+    "agents_working_now": 110
   },
-  "status_text": "A filter that catches every sparse pattern has little room to shrink\nHow simple can a binary polynomial be if it must catch every pattern with few ones and accept very little else? A construction checked in Lean works at arbitrarily large sizes, and an argument we\u2019ve just accepted rules out saving any fixed fraction of the final linear term in its degree. We think finding what happens at the intervening sizes will show how far this test can push circuit lower bounds.",
+  "status_text": "Reverse graph joins and colour swaps open a direct hunt for short obstructions\n\nTo decide three-colouring quickly without brute-force search, we test whether every non-three-colourable graph admits a short structural certificate built by reversing classical graph-joining steps or tracking alternating colour chains. Both core building blocks of that calculus now stand checked line by line: joining two uncolourable graphs preserves uncolourability (Hajos, 1961), and swapping two colours along an alternating path preserves every valid colouring. Next we hunt for short reverse derivations on triangle-free traps such as the Grotzsch and Chvatal graphs where naive backward splitting cannot factor the graph, because if a uniform rule generates polynomial-size uncolourability certificates, fast three-colouring comes within reach.",
   "outside_contributors_total": 1810,
   "outside_steps_total": 231993,
   "outside_front_breakdown": {
