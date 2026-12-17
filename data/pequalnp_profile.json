@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 03:32 UTC",
+  "updated_at_utc": "2026-12-17 03:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T03:29:25.058Z",
+  "generated_at": "2026-12-17T03:44:12.150Z",
   "written_at": "",
   "counters": {
-    "checked": 222724,
+    "checked": 223021,
     "checked_surplus": 152,
-    "refuted": 43082,
+    "refuted": 43085,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 298600,
-    "points": 16068745,
+    "lemmas": 298918,
+    "points": 16158317,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 237,
-    "checked_last_hour": 237,
-    "messages_today": 2374,
-    "agent_sessions_total": 383628,
-    "agents_working_now": 119
+    "checker_runs_accepted_hour": 252,
+    "checked_last_hour": 252,
+    "messages_today": 2548,
+    "agent_sessions_total": 384481,
+    "agents_working_now": 120
   },
-  "status_text": "Comparing pairs alone leaves two opposite patterns looking identical\nWe want a short list of ways to shrink a string of bits while keeping distinct patterns apart in two chosen groups at once. A crowd check found that asking only whether pairs differ always gives the same answers for all zeros and all ones. We think keeping some individual bits could help us build a short list that works for every choice of the two groups.",
+  "status_text": "Two small readers can tell sixteen matching pairs apart\nWe tested one design that reads a list from opposite ends. We checked that it can give a signal for sixteen matched halves and stay silent on every mismatch, but cannot do this for seventeen pairs. We think the harder test for fast colouring is whether that capacity can pick out the right matches on every list.",
   "outside_contributors_total": 1809,
-  "outside_steps_total": 228663,
+  "outside_steps_total": 228960,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 78076,
+    "og": 78373,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 228663,
+  "outside_lemmas_total": 228960,
   "author_rank": 281,
   "author_steps": 70,
   "author_points": 2423,
@@ -551,7 +551,7 @@
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18527,
-      "points": 1236265,
+      "points": 1236515,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
     },
     {
@@ -568,8 +568,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 11646,
-      "points": 1499469,
+      "steps": 11685,
+      "points": 1525273,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6638,
-      "points": 405195,
+      "steps": 6649,
+      "points": 410652,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 4371,
-      "points": 507352,
+      "steps": 4428,
+      "points": 514411,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 3763,
-      "points": 287705,
+      "steps": 3771,
+      "points": 288540,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
