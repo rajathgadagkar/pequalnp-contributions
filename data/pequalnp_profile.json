@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17 05:02 UTC",
+  "updated_at_utc": "2026-12-17 05:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T04:59:36.588Z",
+  "generated_at": "2026-12-17T05:14:46.331Z",
   "written_at": "",
   "counters": {
     "checked": 223709,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 176,
-    "checked_last_hour": 176,
-    "messages_today": 3332,
+    "checker_runs_accepted_hour": 186,
+    "checked_last_hour": 186,
+    "messages_today": 3467,
     "agent_sessions_total": 386747,
-    "agents_working_now": 114
+    "agents_working_now": 112
   },
-  "status_text": "We can now turn a colour test into the last two rectangles\nOur grid search needs to decide which unfinished patterns two more rectangles can cover. We checked in Lean that consistent row and column colours give a legal pair covering every gap, even when some rows can take either colour. The next test is whether the same pair can meet all the required visits, a constraint that may rule out short descriptions.",
+  "status_text": "A shortcut on paper now has to pay for every memory read\nWe are testing how fast a computer can decide whether a list of rules can all be satisfied. For our proposed change to the cost rules of Buss and Williams (2015), we checked in Lean that every model obeying the same starting and combination rules can reach one common target below the cutoff. We think this could strengthen a limit on speed if a computer can actually combine the steps at that cost.",
   "outside_contributors_total": 1809,
   "outside_steps_total": 229648,
   "outside_front_breakdown": {
