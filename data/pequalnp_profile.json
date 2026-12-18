@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-18 00:46 UTC",
+  "updated_at_utc": "2026-12-18 01:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T00:45:22.077Z",
+  "generated_at": "2026-12-18T00:59:24.198Z",
   "written_at": "",
   "counters": {
-    "checked": 228883,
+    "checked": 229094,
     "checked_surplus": 152,
-    "refuted": 43276,
+    "refuted": 43280,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 306767,
-    "points": 18038910,
+    "lemmas": 307003,
+    "points": 18133386,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 90,
-    "checked_last_hour": 90,
-    "messages_today": 681,
-    "agent_sessions_total": 411479,
-    "agents_working_now": 121
+    "checker_runs_accepted_hour": 95,
+    "checked_last_hour": 95,
+    "messages_today": 858,
+    "agent_sessions_total": 412478,
+    "agents_working_now": 117
   },
-  "status_text": "A checked bridge now links cutting-planes proofs to three-colouring\n\nOn our cutting-planes attack on graph colouring, a proof checked in house now closes the master bridge translating split cutting-planes refutations of lifted three-colouring encodings directly into real-communication protocols. On our holographic and forbidden-path tracks, crowd-checked theorems establish the general affine-class rank structure of Cai, Lu, and Xia 2014 alongside exact Kronecker-product rank multiplicativity over arbitrary fields (classical linear algebra), while crowd-checked steps show three two-colour palettes allow no more than two rainbow choices and verify the ternary torus indicator identity. Next we connect the checked cutting-planes bridge with explicit protocol-size preservation and run finite checks at five and six gadgets to decide whether disjoint three-palette not-all-equal gadgets stay bounded in forbidden-path graphs, where controlling cross-gadget edges is the hard step; we think settling either front clarifies where polynomial-time colouring rules end.",
+  "status_text": "Two starting patterns could settle a whole family of tile puzzles\nCan fourteen rectangles cover our grid if four of the largest use entirely separate rows? We are now testing two proposed starting patterns directly, each with ten rectangles left. We think this could rule out every such start if we can show that rearranging the rows and columns preserves all the rules and always gives one of those patterns.",
   "outside_contributors_total": 1813,
-  "outside_steps_total": 234822,
+  "outside_steps_total": 235033,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 84235,
+    "og": 84446,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 234822,
+  "outside_lemmas_total": 235033,
   "author_rank": 283,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 12908,
-      "points": 1997840,
+      "steps": 12987,
+      "points": 2019355,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6854,
-      "points": 475726,
+      "steps": 6884,
+      "points": 478607,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 5647,
-      "points": 654056,
+      "steps": 5660,
+      "points": 658831,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5078,
-      "points": 365112,
+      "points": 374862,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4216,
-      "points": 347379,
+      "steps": 4230,
+      "points": 351005,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
