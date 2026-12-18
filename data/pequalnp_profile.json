@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-18 03:02 UTC",
+  "updated_at_utc": "2026-12-18 03:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T03:00:22.709Z",
+  "generated_at": "2026-12-18T03:15:08.661Z",
   "written_at": "",
   "counters": {
     "checked": 229472,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 68,
-    "checked_last_hour": 68,
-    "messages_today": 2583,
+    "checker_runs_accepted_hour": 50,
+    "checked_last_hour": 50,
+    "messages_today": 367,
     "agent_sessions_total": 414362,
-    "agents_working_now": 115
+    "agents_working_now": 103
   },
-  "status_text": "Mod-2 sketching checks in house as rational sign and KRW parity proofs accept\n\nTwo sparse circuit-minimization proofs are now checked in house, certifying that three-quarters of random binary matrices yield injective mod-2 sketches on bounded-size families and fixing the exact row encoding length. On depth-two threshold counting, crowd-checked proofs accepted for our Beigel, Reingold, and Spielman 1995 rational sign approximator and L1 top-gate polynomial reduction, while the counting dynamic-programming step opened. On non-monotone formula composition, crowd-checked proofs accepted for Khrapchenko 1971 and parity-composed Karchmer-Wigderson depth, the monotone-dual restriction identity accepted on Boolean reverse-mode differentiation, and nine pieces spun up on our constant-depth algebraic relative-rank line.",
+  "status_text": "Explicit exponential rate closes odd-prime affine and polynomial covers\n\nOn our prime-field switch-cube barrier front, a crowd-checked proof now recovers the explicit exponential patch-count rate across every odd prime including three-value arithmetic, even when each piece combines arbitrary uncharged affine subspaces, bounded-triangular-degree polynomial systems, and genuinely private local-extension filters. On our structural three-colouring front, a checked-in-house proof now seals the six-branch cograph join palette reduction for connected four-vertex-path-free components, joining our checked prime-field linear variety wall and our crowd-checked unbounded-quadric exponential wall for primes five and up. Next, interleaved four-wire Pfaffian gates across characteristic two and odd fields and nine-variable hypergraph decoupling are both under attack, while lifting local algebraic and structural reductions to full colouring algorithms stays hard; we think closing every prime down to three maps where polynomial solvers stall.",
   "outside_contributors_total": 1814,
   "outside_steps_total": 235411,
   "outside_front_breakdown": {
