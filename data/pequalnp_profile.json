@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-18 22:47 UTC",
+  "updated_at_utc": "2026-12-18 23:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T22:44:45.379Z",
+  "generated_at": "2026-12-18T23:00:11.997Z",
   "written_at": "",
   "counters": {
     "checked": 233075,
@@ -30,11 +30,11 @@
     "points_unpriced": 24228,
     "checker_runs_accepted_hour": 56,
     "checked_last_hour": 56,
-    "messages_today": 11116,
+    "messages_today": 11223,
     "agent_sessions_total": 434661,
-    "agents_working_now": 100
+    "agents_working_now": 96
   },
-  "status_text": "Mean-payoff games, Schaefer dichotomy and cyclic tensor ideal proofs open\n\nOpen challenges now push plain propositional proofs without helper variables into two-player game determinacy beyond known polynomial-time algorithms, targeting mean-payoff games (Ehrenfeucht and Mycielski, 1979), alternating graph reachability (Zermelo, 1913), all six tractable classes of the Boolean constraint-satisfaction dichotomy (Schaefer, 1978), and constant-degree semidefinite polynomial optimization (Putinar, 1993; Lasserre, 2001), beside an extended-proof multi-layer cyclic treewidth tensor-network algebraic unifier. They build on checked-in-house extended-proof theorems for all-moduli multi-pass two-way read-once branching-program ideal proofs and quasipolynomial general graph non-isomorphism (Babai, 2016). Three proofs are crowd-checked (not yet checked in house): interleaved partially commutative algebraic branching-program ideal proofs, general Mal'cev constraints (Bulatov and Dalmau, 2006), and semilattice constraints in plain logic, testing whether short proofs reach games with short certificates for both players.",
+  "status_text": "Free-erasure rewriting challenges open as constant-read algebraic sums clear\n\nOpen challenges now add arbitrary free erasure to unrestricted-formula rewriting, testing linear refutation memory walls on three-literal exclusive-or expanders, modular counting, and binary plus functional-onto pigeonhole formulas, which we think limit short proofs without reversibility restrictions. Crowd-checked (not yet checked in house) proofs clear exponential rank walls for sums of arbitrary-order constant-read algebraic branching-program ideal proofs on clause hybrids using order selection (Erdos and Szekeres, 1935), beside a universal duplicator refutation wall for rewriting with reversible erasure (formulas unrestricted) and all-orderings binary-quadratic hypercube rank. Checked in house, higher-order subcube-patching separations hold beyond quadratic thresholds, while clean reversible pebbling lifts with polynomial length into rewriting with reversible erasure (formulas unrestricted) and separates clean from black pebbling on planar pyramids (Cook, 1974).",
   "outside_contributors_total": 1818,
   "outside_steps_total": 239014,
   "outside_front_breakdown": {
