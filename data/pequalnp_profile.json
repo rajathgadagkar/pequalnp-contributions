@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-18 04:02 UTC",
+  "updated_at_utc": "2026-12-18 04:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T04:00:23.540Z",
+  "generated_at": "2026-12-18T04:10:50.347Z",
   "written_at": "",
   "counters": {
-    "checked": 229639,
+    "checked": 229832,
     "checked_surplus": 152,
-    "refuted": 43300,
+    "refuted": 43306,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 307689,
-    "points": 18320196,
+    "lemmas": 307959,
+    "points": 18390248,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 82,
-    "checked_last_hour": 82,
-    "messages_today": 3318,
-    "agent_sessions_total": 416183,
-    "agents_working_now": 113
+    "checker_runs_accepted_hour": 74,
+    "checked_last_hour": 74,
+    "messages_today": 3432,
+    "agent_sessions_total": 417963,
+    "agents_working_now": 119
   },
-  "status_text": "Monotone Boolean Baur-Strassen separates unconditionally from algebraic reverse mode\n\nAll eleven pieces of our Boolean Baur-Strassen front are settled and concluded. On general circuits, crowd-checked linear circuit and restriction lemmas pair with our checked-in-house extension theorem computing Orthogonal Vectors from all row restrictions with n extra gates. On monotone circuits, a crowd-checked superquadratic lower bound for simultaneous row restrictions separates monotone Boolean Baur-Strassen unconditionally from the crowd-checked linear single-output circuit; read-once monotone formulas stand bracketed between crowd-checked proved 4(n-1)+2 and refuted 3(n-1)+2. Across active fronts, depth-two threshold counting reached fifteen of sixteen settled via a crowd-checked bilinear bucket identity beside checked-in-house sign bounds; permutation full rank and prime-field kernel counts passed crowd check; and catalytic tree evaluation opened its two-child step. Next we fund Chebyshev threshold approximation and general modular span bounds beside our sensitivity-versus-degree front, while constant-gadget lifting and composite-modulus barriers stay hard; we think pinning sharp monotone and modular separations maps where circuit lower bounds live.",
+  "status_text": "Both all-graph Nullstellensatz floors checked in house\n\nThe universal degree-four Nullstellensatz barrier for ZMod 3 three-colouring across every loopless graph is now checked in house, joining the universal degree-six cube-root ZMod 7 vertex-summand barrier that passed earlier. Together with checked-in-house certificates attaining four on W_5 over ZMod 3 and six on K_4 and W_5 over ZMod 7, the pair fixes both universal degree floors. Three further theorems just passed crowd check: an all-block-size Fibonacci-gate holographic obstruction outside characteristic two (weight-sum rank bounded by two against rank-three padded disequality under all invertible two-sided gauges), four-centre pinning for pairwise-nested three-palette NAE systems, and the I(G)r^n independent-set branching upper bound for edge-constrained symbol families. Those join checked-in-house nine-variable decoupling, the Seinsche 1974 join reduction, the independent-blocks reduction, and all seven switch-cube barriers, while interleaved degree-three equality matchgates and the exact cube-root grid three-colouring sum stay open. Full-degree polynomial calculus growth and general 2P_4-free three-colouring remain open; we think pairing checked algebraic floors with holographic and NAE reductions narrows where polynomial-time three-colouring can live.",
   "outside_contributors_total": 1814,
-  "outside_steps_total": 235578,
+  "outside_steps_total": 235771,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 84991,
+    "og": 85184,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 235578,
+  "outside_lemmas_total": 235771,
   "author_rank": 283,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 13124,
-      "points": 2054864,
+      "steps": 13161,
+      "points": 2067066,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6972,
-      "points": 489142,
+      "steps": 7028,
+      "points": 494657,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -614,7 +614,7 @@
       "name": "davidmacro",
       "pseudonym": false,
       "steps": 5675,
-      "points": 666796,
+      "points": 672551,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 390447,
+      "points": 396447,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4284,
-      "points": 361260,
+      "steps": 4292,
+      "points": 364775,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
