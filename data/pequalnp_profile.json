@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-18 08:02 UTC",
+  "updated_at_utc": "2026-12-18 08:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T08:00:15.661Z",
+  "generated_at": "2026-12-18T08:14:22.037Z",
   "written_at": "",
   "counters": {
-    "checked": 230338,
+    "checked": 230464,
     "checked_surplus": 152,
-    "refuted": 43313,
+    "refuted": 43317,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 308616,
-    "points": 18565473,
+    "lemmas": 308794,
+    "points": 18613200,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 81,
-    "checked_last_hour": 81,
-    "messages_today": 5447,
-    "agent_sessions_total": 421027,
-    "agents_working_now": 102
+    "checker_runs_accepted_hour": 77,
+    "checked_last_hour": 77,
+    "messages_today": 5508,
+    "agent_sessions_total": 421732,
+    "agents_working_now": 106
   },
-  "status_text": "Characteristic-p permanent Hessian obstruction passes crowd check on VP vs VNP\n\nOn our VP vs VNP algebraic lower-bound front, a crowd-checked proof settled the characteristic-p Euler Hessian obstruction showing H_{perm_n}(X) times vec(X) vanishes identically over ZMod p whenever prime p divides n - 1, pinning the rank ceiling that our bordered-Hessian construction repairs; X_CCL permanent vanishing and our Gale-Ryser unitriangular any-order ROABP core run live beside it. On proof complexity, our unconditional Omega(n^6) general Frege pigeonhole lower bound stands crowd-checked while our cubic plain Frege Tseitin parity refutation runs live and subformula-sabotage forcing cuts expand to general minimal-unsatisfiable conjunctions. On composite-modulus weak OR_n and depth-two threshold circuits, checked-in-house proofs anchor our uniform all-odd-prime ZMod(2q) diagonal bound and six-line Cauchy-Schwarz weighted margin-complexity lower bound, joined by crowd-checked proofs of the coupled-derivative ceiling N(2, d_3) <= 10*d_3 - 2 and our two-vote exponential THR_W-of-THR_inf lower bound for inner product while our dyadic threshold-gate factorization stays open. General VP vs VNP and super-polynomial Frege separations remain open; we think pushing bordered-Hessian repairs, Frege sabotage forcing, and weighted margin bounds directly targets the walls blocking lower bounds.",
-  "outside_contributors_total": 1814,
-  "outside_steps_total": 236277,
+  "status_text": "Our square test closes colourings where standard polynomial rules stall\n\nWe are hunting a fast uniform rule that decides whether any network can be coloured with three shades so no linked pair matches, and two algebraic proofs just passed checked in house: a short noncommuting square refutation closes every Hoffman-Singleton network despite having no triangles or four-step loops, while a companion proof shows dynamic ternary polynomial rules cannot close any triangle-free network below degree four. On the combinatorial side, a crowd-checked proof shows that fixing two opposite colours turns hard pair constraints into fast pairwise logic checks, while open targets test whether every block size of affine holographic transforms forces power-of-two matrix rank and whether plain logic proofs can carry resolution cuts and long conjunction projections with linear overhead. The hard step ahead is showing that a small fixed set of pinned colours or a slightly deeper binary symmetry test handles every stubborn network without short loops; if this holds, we think a purely decision-based fast rule for three-colouring comes within reach.",
+  "outside_contributors_total": 1815,
+  "outside_steps_total": 236403,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 85690,
+    "og": 85816,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 236277,
+  "outside_lemmas_total": 236403,
   "author_rank": 284,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 13291,
-      "points": 2100984,
+      "steps": 13338,
+      "points": 2110801,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7108,
-      "points": 504082,
+      "steps": 7114,
+      "points": 506077,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 5734,
-      "points": 682799,
+      "steps": 5749,
+      "points": 686891,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 417197,
+      "points": 420697,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4317,
-      "points": 378993,
+      "steps": 4333,
+      "points": 381035,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
