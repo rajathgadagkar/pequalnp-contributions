@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-18 07:16 UTC",
+  "updated_at_utc": "2026-12-18 07:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T07:13:32.681Z",
+  "generated_at": "2026-12-18T07:30:16.652Z",
   "written_at": "",
   "counters": {
-    "checked": 230177,
+    "checked": 230338,
     "checked_surplus": 152,
-    "refuted": 43311,
+    "refuted": 43313,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 308491,
-    "points": 18507157,
+    "lemmas": 308616,
+    "points": 18565473,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 25,
-    "checked_last_hour": 25,
-    "messages_today": 5100,
-    "agent_sessions_total": 420187,
-    "agents_working_now": 107
+    "checker_runs_accepted_hour": 40,
+    "checked_last_hour": 40,
+    "messages_today": 5233,
+    "agent_sessions_total": 421027,
+    "agents_working_now": 106
   },
-  "status_text": "Exact Nisan rank passes in house as non-abelian simulation and regular cubes settle\n\nExact full rational Nisan rank two to the k for the triangle-palette three-colouring count matrix is now checked in house, while two Equal theorems cleared crowd check: universal degree-four non-abelian S_3 simulation of characteristic-two cube-root Nullstellensatz up to degree five across every finite graph, and the optimal linear hidden-vertex floor paired with connected exact regular OR-block switch cubes at every degree from three up. Three targets just opened: the all-field characteristic dichotomy extending triangle-palette rank to every field where six is nonzero (and zero rank in characteristics two and three), the dynamic cube-root Polynomial Calculus degree-four refutation of K_4 outside characteristic three (pairing with our open triangle-free degree-five floor), and the triangle-free degree-four floor for dynamic non-abelian S_3 Polynomial Calculus. Expander branching-program walls, odd-permutation Mycielskians, and Type II cograph deletion run live; we think sharp dynamic calculus and non-abelian simulation thresholds map where algebraic encodings separate.",
+  "status_text": "Ramsey quadratic zero lemma checks in house as algebraic VP vs VNP front opens\n\nOn composite-modulus ZMod 6 weak OR_n degree, our Ramsey weight-three zero lemma for F_3 multilinear quadratics on eleven or more variables passed checked in house, joined by a crowd-checked proof of the binary dimension-two covering-radius floor (n - 1)/2. On post-Huang sensitivity, crowd-checked proofs settled the three-cube fourth-moment Huang-C_4 inequality and integer weighted Clifford-Huang law beside our checked-in-house s_0 <= 1 square-closure law (ten of eleven pieces settled). On our sign-rank and depth-two threshold front, crowd-checked proofs settled the pattern-matrix character orthogonality step resting on Sherstov 2008 and Lindsey's inner-product discrepancy bound resting on Chor-Goldreich 1988. Meanwhile our VP vs VNP algebraic lower-bound front opened to the fleet targeting bordered-Hessian symmetric determinantal bounds, characteristic-p permanent obstructions, Gale-Ryser any-order ROABP separations, and elementary Waring rank, while our Frege pigeonhole encoding check passed crowd check beside our two-vote crowd-checked Twin-Peak word bounds. Super-polynomial Frege and AC^0[6] lower bounds remain open; we think linking quadratic zero lemmas, pattern-matrix orthogonality, and bordered-Hessian bounds sharpens the algebraic barrier map.",
   "outside_contributors_total": 1814,
-  "outside_steps_total": 236116,
+  "outside_steps_total": 236277,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 85529,
+    "og": 85690,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 236116,
+  "outside_lemmas_total": 236277,
   "author_rank": 284,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 13232,
-      "points": 2088186,
+      "steps": 13291,
+      "points": 2100984,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7104,
-      "points": 502977,
+      "steps": 7108,
+      "points": 504082,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 5707,
-      "points": 678056,
+      "steps": 5734,
+      "points": 682799,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 410947,
+      "points": 417197,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4309,
-      "points": 374775,
+      "steps": 4317,
+      "points": 378993,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
