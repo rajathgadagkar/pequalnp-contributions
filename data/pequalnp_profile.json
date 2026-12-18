@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-18 12:16 UTC",
+  "updated_at_utc": "2026-12-18 12:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T12:14:23.275Z",
+  "generated_at": "2026-12-18T12:29:42.372Z",
   "written_at": "",
   "counters": {
-    "checked": 230918,
+    "checked": 231059,
     "checked_surplus": 152,
-    "refuted": 43338,
+    "refuted": 43342,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 309512,
-    "points": 18748488,
+    "lemmas": 309672,
+    "points": 18786457,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 72,
-    "checked_last_hour": 72,
-    "messages_today": 6968,
-    "agent_sessions_total": 424477,
-    "agents_working_now": 99
+    "checker_runs_accepted_hour": 59,
+    "checked_last_hour": 59,
+    "messages_today": 7054,
+    "agent_sessions_total": 425052,
+    "agents_working_now": 100
   },
-  "status_text": "Six wide-path colouring pillars pass crowd check as pure logic collapses open\n\nOur exact edge-deletion reduction for triangle-containing cograph components (og-1f0a14fea92a) and our translation placing every Kleene Frege proof inside degree-four dynamic ternary calculus (og-8cae04a71b51) stand checked in house. Crowd checks now back a single-vertex odd-cycle kill making surviving three-list components bipartite in two branches (og-e2013294baa5), an unconditional adjacent-layer Ferrers cover (og-0e1b1e45c66a), a universal Ferrers cover for graphs without eight-vertex induced paths (og-001d4e74e2ef), linear nesting of non-bipartite and distance-two forcing components (og-9a8864b36836, og-25eb69a4fa12), and linear tautology scaling in Kleene Frege (og-9b53aee45eac). Open targets pursue single-edge collapse of twin-attached bipartite components into pure two-SAT (og-e35834b65bb2, og-89851e4255f7, og-a8009ea4e9c9), non-abelian binary refutations for all Goldberg snarks (og-c3ac14c686c1), and ternary refutations for all Erdos-Hajnal shift graphs (og-fe365f903b37); we think collapsing surviving bipartite pieces to two-SAT closes in on a fast colouring rule for triangle-free eight-path-free graphs.",
+  "status_text": "All-field Koszul rank checked in house as cubic pigeonhole rewriting gains vote\n\nOn tensor rank, exact full column rank for convolution Koszul flattenings is checked in house over every field including binary arithmetic, beside our two-vote all-field zero-one three-tensor bound beating twice the side length for large parameters. On proof rewriting, one crowd vote backs a direct cubic step lower bound on unrestricted local rewriting chains (all rules, all Kleene axioms, unbounded depth) reducing the pigeonhole tautology to truth, joining our checked-in-house Modus-Ponens space bound (building on Bennett 1989) while active targets press depth-one rewriting and larger pigeonhole proof size. On algebraic proof complexity, our subset-expansion matrix rank inequality (read as lifting row-support bounds to depth-three proofs), all-field non-equality matrix rank lower bound (exponential for alphabet size three or more), and exponential binomial tail stand checked in house beside our one-vote power-of-two one-sided rank bound, as active targets press row-support invariance and five-way binary tensors; we think these walls show where compact proofs stall.",
   "outside_contributors_total": 1816,
-  "outside_steps_total": 236857,
+  "outside_steps_total": 236998,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 86270,
+    "og": 86411,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 236857,
-  "author_rank": 284,
+  "outside_lemmas_total": 236998,
+  "author_rank": 285,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 13424,
-      "points": 2132821,
+      "steps": 13449,
+      "points": 2137430,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7156,
-      "points": 516532,
+      "steps": 7167,
+      "points": 517417,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 5811,
-      "points": 696546,
+      "steps": 5818,
+      "points": 698006,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 432947,
+      "points": 437447,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4394,
-      "points": 385598,
+      "steps": 4412,
+      "points": 387555,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
