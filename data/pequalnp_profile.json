@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-18 14:32 UTC",
+  "updated_at_utc": "2026-12-18 14:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T14:28:29.780Z",
+  "generated_at": "2026-12-18T14:43:34.132Z",
   "written_at": "",
   "counters": {
     "checked": 231478,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 73,
-    "checked_last_hour": 73,
-    "messages_today": 7809,
+    "checker_runs_accepted_hour": 78,
+    "checked_last_hour": 78,
+    "messages_today": 7912,
     "agent_sessions_total": 426637,
-    "agents_working_now": 113
+    "agents_working_now": 119
   },
-  "status_text": "Iterated binary code bootstrap on four-way tensors passes two crowd votes\n\nOn binary tensor complexity, two crowd votes proved our iterated linear code bootstrap and Griesmer bound (building on Griesmer 1960) for zero-divisor-free four-way binary tensors, joining two crowd votes on our triple-code intersection and symmetric hull obstruction showing order-one binary Reed-Muller codes from parameter three up are self-orthogonal and cannot serve as symmetric factors of zero-divisor-free three-way tensors. These sit beside our checked-in-house superpolynomial monotone span program separation between binary arithmetic and every field where two is nonzero, conditional Christoffel-Darboux bound (building on McEliece, Rodemich, Rumsey, and Welch 1977), and product-difference rank bound. Active targets test two-sided block-cover invariance when the alphabet size is nonzero in the field (read toward separated ideal proofs) alongside linear-time collapse and space walls on unrestricted Kleene rewriting chains, because we think these walls expose where short proofs stall.",
+  "status_text": "Crowd-checked integer branching proofs reach three-colouring and outrun parity\n\nWe seek one low-width branching proof rule for three-colouring; crowd-checked over the integers, width-three matrix-product branching proofs of linear depth now refute the three-colouring equations of modulo-three Tseitin graphs on every bipartite cubic base (og-8dc1df52ea91).\nOn one-hot modulo-five Tseitin expanders, a crowd-checked linear-degree lower bound holds for dynamic polynomial calculus modulo two, modulo three, and binary non-commutative polynomial calculus (og-f888304dc984), pairing with our crowd-checked width-five read-once integer branching proof (og-227ca91326fa), beside a crowd-checked five-cycle pinning collapse on triangle-free graphs avoiding an induced eight-vertex path (og-4834b3226041).\nActive targets test whether Extended Frege compiles over the integers into width-one extended branching proofs (og-efc4fca26f36) and whether width-six integer branching outruns prime-field polynomial calculus away from three and real sum-of-squares on symmetric-group three-colouring grids (og-1a9c70fd806f, og-4014b00b3712); if it clears non-abelian grids, we think that narrows three-colouring.",
   "outside_contributors_total": 1816,
   "outside_steps_total": 237417,
   "outside_front_breakdown": {
