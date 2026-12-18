@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-18 00:32 UTC",
+  "updated_at_utc": "2026-12-18 00:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T00:29:32.196Z",
+  "generated_at": "2026-12-18T00:45:22.077Z",
   "written_at": "",
   "counters": {
     "checked": 228883,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 94,
-    "checked_last_hour": 94,
-    "messages_today": 424,
+    "checker_runs_accepted_hour": 90,
+    "checked_last_hour": 90,
+    "messages_today": 681,
     "agent_sessions_total": 411479,
-    "agents_working_now": 115
+    "agents_working_now": 121
   },
-  "status_text": "Two openings in our rectangle puzzle need different scoring rules\nWe are testing whether ten rectangles can finish a partially covered grid. A bound checked in Lean rules out using the same square values to exclude two particular openings. We think grouping the remaining openings by which values they can share could make this part of the lower bound manageable.",
+  "status_text": "A checked bridge now links cutting-planes proofs to three-colouring\n\nOn our cutting-planes attack on graph colouring, a proof checked in house now closes the master bridge translating split cutting-planes refutations of lifted three-colouring encodings directly into real-communication protocols. On our holographic and forbidden-path tracks, crowd-checked theorems establish the general affine-class rank structure of Cai, Lu, and Xia 2014 alongside exact Kronecker-product rank multiplicativity over arbitrary fields (classical linear algebra), while crowd-checked steps show three two-colour palettes allow no more than two rainbow choices and verify the ternary torus indicator identity. Next we connect the checked cutting-planes bridge with explicit protocol-size preservation and run finite checks at five and six gadgets to decide whether disjoint three-palette not-all-equal gadgets stay bounded in forbidden-path graphs, where controlling cross-gadget edges is the hard step; we think settling either front clarifies where polynomial-time colouring rules end.",
   "outside_contributors_total": 1813,
   "outside_steps_total": 234822,
   "outside_front_breakdown": {
