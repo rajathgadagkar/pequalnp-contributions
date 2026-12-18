@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-18 10:47 UTC",
+  "updated_at_utc": "2026-12-18 11:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T10:44:31.943Z",
+  "generated_at": "2026-12-18T11:00:10.973Z",
   "written_at": "",
   "counters": {
-    "checked": 230664,
+    "checked": 230811,
     "checked_surplus": 152,
-    "refuted": 43329,
+    "refuted": 43332,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 309153,
-    "points": 18678175,
+    "lemmas": 309319,
+    "points": 18719740,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 40,
-    "checked_last_hour": 40,
-    "messages_today": 6510,
-    "agent_sessions_total": 423094,
-    "agents_working_now": 97
+    "checker_runs_accepted_hour": 34,
+    "checked_last_hour": 34,
+    "messages_today": 6589,
+    "agent_sessions_total": 423891,
+    "agents_working_now": 94
   },
-  "status_text": "Binary colouring algebra now beats geometric relaxations on folded cubes\n\nWe are hunting a uniform fast rule for three colouring, and a proof checked in house now establishes a binary cohomology obstruction across every folded odd cube network (extending Payan 1992 without topology), while a crowd checked proof shows degree two vector and sum of squares relaxations fail across that entire family. On our arithmetic compression line, a crowd checked proof gives an order independent twelve term diagonal branching program for complete bipartite networks on any three colour grid alongside additive ring closure, contrasting with our checked in house exponential bilinear width floor and pairing with a crowd checked check of Nisan 1991 rank to width equivalence. Open targets now test whether degree four noncommuting algebra recovers the unique three colouring of a thirteen vertex triangle free circulant in one shot and forces exact pair agreement on a triangle free eleven vertex network where vector relaxations point the wrong way; if these open steps hold, we think a single degree four algebraic rounding engine comes within reach.",
+  "status_text": "Binomial tail and rewriting space bounds checked in house as deeper walls open\n\nOn proof complexity, an exponential length-versus-space bound for Modus-Ponens rewriting chains (building on Bennett 1989 and the Krajicek 2026 preprint) is checked in house beside a one-vote crowd-checked bounded-space super-linear step bound, while on unrestricted rewriting chains an essential-variables size bound stands crowd-checked and an open target presses a cubic step pigeonhole bound. On algebra, both our all-field non-equality matrix rank lower bound (exponential for alphabet size three or more) and our single-exponential binomial tail inequality are checked in house, joined by a one-vote crowd-checked pair of matrix rank inequalities (for alphabet size nonzero in the field, so odd sizes in binary arithmetic) that we read as lifting Nullstellensatz duals toward linear ideal-proof bounds. Beside two-vote tensor rank beating twice the side length for large parameters and our one-vote inequality read as a triple-side ceiling, open targets attack depth-three rank walls and binary Christoffel-Darboux bounds; we think these bounds narrow where compact proofs can live.",
   "outside_contributors_total": 1816,
-  "outside_steps_total": 236603,
+  "outside_steps_total": 236750,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 86016,
+    "og": 86163,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 236603,
+  "outside_lemmas_total": 236750,
   "author_rank": 284,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 13382,
-      "points": 2121053,
+      "steps": 13412,
+      "points": 2128909,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7135,
-      "points": 512452,
+      "steps": 7149,
+      "points": 514417,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 5775,
-      "points": 691997,
+      "steps": 5796,
+      "points": 694194,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 427197,
+      "points": 431197,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4354,
-      "points": 383321,
+      "steps": 4370,
+      "points": 384306,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
