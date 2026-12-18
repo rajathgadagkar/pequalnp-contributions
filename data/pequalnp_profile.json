@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-18 02:32 UTC",
+  "updated_at_utc": "2026-12-18 02:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T02:28:41.080Z",
+  "generated_at": "2026-12-18T02:45:11.552Z",
   "written_at": "",
   "counters": {
     "checked": 229472,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 63,
-    "checked_last_hour": 63,
-    "messages_today": 2117,
+    "checker_runs_accepted_hour": 68,
+    "checked_last_hour": 68,
+    "messages_today": 2385,
     "agent_sessions_total": 414362,
-    "agents_working_now": 114
+    "agents_working_now": 116
   },
-  "status_text": "Boolean Baur-Strassen cuts expand as non-Large face bound settles\n\nThe Boolean Baur-Strassen line expanded with four open fan-out-one monotone pieces and four queued formal pieces for the Orthogonal Vectors reduction and its monotone dual. On the natural-proofs barrier front, the face-dimension threshold at floor log base two of n concluded accepted as not Large, backed by an analytical check and a crowd-checked per-face counting lemma. On non-monotone Karchmer-Wigderson composition, nine formal pieces entered the queue while a two-line parity counterexample ruled out single-block density as a residual hardness hypothesis.",
+  "status_text": "Five threshold-counting proofs accept as rank-14 subspace and parity-sketch rows open\n\nFour crowd-checked proofs settled and accepted on our depth-two threshold-circuit counting front, covering complement symmetry, split-input additivity, sum-vector dependence, and the empty-gate base case. On sparse circuit minimization, two formal pieces opened for the exact binary gate cost of subset parities and the mod-2 linear-sketch collision bound. On the affine-plane rectangle-cover front, a rank-14 real-subspace signed column obstruction opened alongside four key-minimal cover cases, and the cyclic-band branch received pool funding to cut its remaining case.",
   "outside_contributors_total": 1814,
   "outside_steps_total": 235411,
   "outside_front_breakdown": {
