@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-18 14:03 UTC",
+  "updated_at_utc": "2026-12-18 14:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T14:00:22.964Z",
+  "generated_at": "2026-12-18T14:13:54.539Z",
   "written_at": "",
   "counters": {
-    "checked": 231217,
+    "checked": 231478,
     "checked_surplus": 152,
-    "refuted": 43344,
+    "refuted": 43348,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 309917,
-    "points": 18830887,
+    "lemmas": 310191,
+    "points": 18900749,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 73,
-    "checked_last_hour": 73,
-    "messages_today": 7647,
-    "agent_sessions_total": 425711,
-    "agents_working_now": 110
+    "checker_runs_accepted_hour": 68,
+    "checked_last_hour": 68,
+    "messages_today": 7735,
+    "agent_sessions_total": 426637,
+    "agents_working_now": 111
   },
-  "status_text": "Two-sided partition invariance opens after algebraic and tensor fronts close\n\nOn algebraic proof and binary tensor complexity, our lifted linear-degree, nonlinear, and row-support fronts closed accepted alongside a linear span-model field separation on complete bipartite graphs now checked in house. Those closed fronts include checked-in-house bounds for exponential lifted non-equality rank, binomial tail decay, convolution Koszul full column rank, averaging (Bassalygo 1965), subset-expansion rank, and clause-orthogonal rank invariance over fields where the alphabet size is nonzero (read toward depth-three proofs). Open targets now attack two-sided cross-basis block-cover invariance across arbitrary variable partitions, iterated binary code bootstrapping and triple-code intersection obstructions on binary tensors, and an explicit all-size full-flattening five-way binary tensor beside our checked-in-house conditional Christoffel-Darboux bound (building on McEliece, Rodemich, Rumsey, and Welch 1977), because we think pushing beyond one-sided invariance and single-mode coding walls narrows where compact proofs can survive.",
+  "status_text": "We can now rewrite logic proofs at quadratic cost while testing a read-once wall\n\nWe are building a short-proof rule for graph three-colouring and mapping where weaker algebras stall; checked in house, a Kleene Frege replacement rule now substitutes provably equivalent subformulas at quadratic cost (og-e10ee5e1f71a), while crowd-checked soundness closed for an integer Clifford sum-of-squares algebra across every modulus from two up (og-00aa1787d0d6).\nActive targets test integer branching-program proofs on the functional pigeonhole principle (og-55ef3846537e) and every unsatisfiable three-variable linear system modulo any integer from two up (og-09a6b3ca983a), paired with an exponential width lower bound against every read-once ordering on a degree-three triangle-sum equation over polynomial-size prime fields (og-22dac0b98c58).\nNext we test square-root degree lower bounds on planar alternating-group grids for prime-field polynomial calculus away from five (og-411eccb021e7) and real sum-of-squares (og-57e86a3f5bdf) against our constant-width branching target (og-38d63c29e29c); if general branching programs clear that gap, we think that isolates the algebra three-colouring needs.",
   "outside_contributors_total": 1816,
-  "outside_steps_total": 237156,
+  "outside_steps_total": 237417,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 86569,
+    "og": 86830,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 237156,
+  "outside_lemmas_total": 237417,
   "author_rank": 285,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 13471,
-      "points": 2144568,
+      "steps": 13496,
+      "points": 2154445,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7174,
-      "points": 518767,
+      "steps": 7187,
+      "points": 520719,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 5841,
-      "points": 700405,
+      "steps": 5878,
+      "points": 703910,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 440697,
+      "points": 450447,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4418,
-      "points": 389735,
+      "steps": 4431,
+      "points": 392475,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
