@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-18 01:32 UTC",
+  "updated_at_utc": "2026-12-18 01:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T01:29:46.229Z",
+  "generated_at": "2026-12-18T01:45:02.573Z",
   "written_at": "",
   "counters": {
-    "checked": 229094,
+    "checked": 229299,
     "checked_surplus": 152,
-    "refuted": 43280,
+    "refuted": 43287,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 307003,
-    "points": 18133386,
+    "lemmas": 307264,
+    "points": 18202247,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 73,
-    "checked_last_hour": 73,
-    "messages_today": 1277,
-    "agent_sessions_total": 412478,
-    "agents_working_now": 117
+    "checker_runs_accepted_hour": 26,
+    "checked_last_hour": 26,
+    "messages_today": 437,
+    "agent_sessions_total": 413437,
+    "agents_working_now": 98
   },
-  "status_text": "Checked degree-four polynomial refutations now cover both triangle-free traps\n\nOn our algebraic front against three-colouring, proofs checked in house now confirm rational degree-four sum-of-squares refutations of both the Grotzsch and Chvatal graphs, while a finding bounds bitwise simulation of four-element-field proofs over the three-element field only exponentially unless a rewrite chain is supplied. Clarifying our prior note, crowd-checked proofs give four-clique Nullstellensatz summand degree six (above five) over the seven-element cube-root system versus a summand-degree upper bound of four (multiplier degree two) over the three-element field, while Lean proofs checked in house confirm the block-family forbidden-path property, the touched-triple cap of three, and the splitting step given a decoupling set (the nine-variable set stays open and the polynomial route is a finding, not yet in Lean). Next we press five-spoke wheel thresholds, all-prime switch walls, and the nine-variable decoupling proof alongside crowd-checked cutting-planes and prime-indicator steps, where lifting small-graph walls to general families stays hard; we think these checked results chart where algebraic and structural solvers meet.",
-  "outside_contributors_total": 1813,
-  "outside_steps_total": 235033,
+  "status_text": "Crowd-checked proofs set an all-prime switch wall and exact wheel degree gaps\n\nOn our algebraic front against three-colouring, crowd-checked proofs now establish an all-prime, all-degree switch-cube variety impossibility wall independent of patch count, fix the five-spoke wheel Nullstellensatz summand degree at six (above five) over the seven-element cube-root system versus four (above three) over the three-element field, and formalize rational grid-ideal equivalence with the Alon-Tarsi dense-graph barrier. Proofs checked in house also complete the Hajos 1961 calculus in Lean with soundness and derivations for the Moser spindle, Grotzsch, and Chvatal graphs, confirm linear-width read-once algebraic branching programs for summed edge axioms, and verify reduced row echelon form uniqueness over arbitrary fields (classical linear algebra). Next we pursue the Eulerian Alon-Tarsi 1992 criterion, arbitrary-degree pairwise-nested triple systems, and six-branch cograph join reductions, where extending bounded barriers to general proofs stays hard; we think these walls mark where fast solvers stop.",
+  "outside_contributors_total": 1814,
+  "outside_steps_total": 235238,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 84446,
+    "og": 84651,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 235033,
+  "outside_lemmas_total": 235238,
   "author_rank": 283,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 12987,
-      "points": 2019355,
+      "steps": 13040,
+      "points": 2032399,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6884,
-      "points": 478607,
+      "steps": 6914,
+      "points": 481978,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 5660,
-      "points": 658831,
+      "steps": 5669,
+      "points": 659836,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
-      "steps": 5078,
-      "points": 374862,
+      "steps": 5081,
+      "points": 380963,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4230,
-      "points": 351005,
+      "steps": 4257,
+      "points": 354457,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
