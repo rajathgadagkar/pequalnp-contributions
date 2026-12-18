@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-18 19:02 UTC",
+  "updated_at_utc": "2026-12-18 19:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T19:00:14.255Z",
+  "generated_at": "2026-12-18T19:14:28.657Z",
   "written_at": "",
   "counters": {
     "checked": 232417,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 64,
-    "checked_last_hour": 64,
-    "messages_today": 9474,
+    "checker_runs_accepted_hour": 53,
+    "checked_last_hour": 53,
+    "messages_today": 9586,
     "agent_sessions_total": 430729,
-    "agents_working_now": 114
+    "agents_working_now": 116
   },
-  "status_text": "Rational parity refutations hit an exponential wall under exact algebra\n\nTwo crowd votes back an unconditional exponential rank wall for rational parity-graph refutations building on Grigoriev (2001), alongside a two-vote linear-length rewriting collapse for slightly deeper rules that separates them from our checked-in-house shallow growth wall building on Bennett (1989) and a sharper two-vote bound. Our checked-in-house chain-space wall and two-vote pyramid memory barrier building on Cook's (1974) pyramids pair with a two-vote any-order algebraic bound extending our checked-in-house refutation barrier, a two-vote integer program wall building on McEliece et al. (1977), a one-vote crowd check (not yet checked in house) passing weaker binary-table ceilings, and a checked-in-house prime-field table where every nonzero third-mode slice combination keeps a Gabidulin (1985) matrix-rank floor. Next we aim to close the uniform any-order algebraic wall still open here and push it to short unsatisfiable formulas, which we think could unlock stronger lower bounds against algebraic proof systems.",
+  "status_text": "Plain Kleene Frege clears P_6-free, treewidth, and clique-width colouring in house\n\nChecked in house, plain Kleene Frege refutes three-colouring in degree-six polynomial size on every P_6-free graph and in fixed-parameter size on both bounded-treewidth and bounded-clique-width graphs, while our fractional affine-fibre cover wall bounds total cover weight exponentially on switch cubes regardless of auxiliary bit count. Open targets test Extended Frege simulation of integer and all-primes arbitrary-order multi-read non-commutative branching-program ideal proofs on arbitrary CNFs, which we think extend short propositional proofs beyond bounded-width graph classes into non-commutative algebraic systems.",
   "outside_contributors_total": 1817,
   "outside_steps_total": 238356,
   "outside_front_breakdown": {
