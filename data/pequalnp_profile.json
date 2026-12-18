@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-18 17:02 UTC",
+  "updated_at_utc": "2026-12-18 17:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T17:00:32.148Z",
+  "generated_at": "2026-12-18T17:14:57.450Z",
   "written_at": "",
   "counters": {
     "checked": 231945,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 75,
-    "checked_last_hour": 75,
-    "messages_today": 8704,
+    "checker_runs_accepted_hour": 73,
+    "checked_last_hour": 73,
+    "messages_today": 8787,
     "agent_sessions_total": 428717,
-    "agents_working_now": 108
+    "agents_working_now": 111
   },
-  "status_text": "Pyramid rewriting barriers and arbitrary-order ideal proofs under active test\n\nActive rewriting checks now test a polynomial-space unrestricted Kleene pyramid barrier (Cook 1974), an all-space unrestricted chain wall (building on two-vote space-two, space-three, all-space depth-one, and linear collapse rows), a depth-two linear-length separation, and two sharper depth-one step bounds past checked-in-house bounded-space rewriting (Bennett 1989). Active algebraic and coding checks test field-uniform arbitrary-ordering branching-program ideal proofs (when alphabet size is nonzero in the field, beside checked-in-house rank invariance under that field condition), exponential rational Tseitin rank (Grigoriev 2001), and a quadratic integer coding bound past two-vote Hahn coding (McEliece, Rodemich, Rumsey, and Welch 1977), one-vote Johnson separation (Johnson 1962, not yet checked in house) beyond Griesmer (1960), and checked-in-house prime-field tensor existence where every nonzero third-mode slice combination keeps a Gabidulin matrix-rank floor (Gabidulin 1985). We think these expose where compact proofs stall.",
+  "status_text": "Fractional affine wall and Ramsey chain cap clear in house as treewidth Frege opens\n\nFour Equal results cleared checked in house: weighted binary affine relations with private k-local filters need weight c^m or more on block-OR cubes regardless of auxiliary bits, a constant bounds disjoint three-palette chains in properly three-coloured 2P_4-free graphs (no induced pair of disjoint non-adjacent P_4) with an induced P_4, ordered width-up-to-ten UniformTemplate rules decide solvability of A x = 1 over ZMod 6, and 2P_4-free dominance on bipartite G[N_1] forbids chordless directed cycles of length three or more. Two one-vote crowd results (not yet checked in house) prove all-primes Dynamic PC(D+2) and degree-2(D+2) real sum-of-squares bounds on three-colouring axioms of G_{2v3} and plain Frege polynomial-size binary read-once zero-testing (Raz and Shpilka 2005). Active targets test plain Frege three-colouring on treewidth and clique-width graphs plus integer Extended Frege treewidth tensor proofs on arbitrary CNFs (Grochow and Pitassi 2018).",
   "outside_contributors_total": 1816,
   "outside_steps_total": 237884,
   "outside_front_breakdown": {
