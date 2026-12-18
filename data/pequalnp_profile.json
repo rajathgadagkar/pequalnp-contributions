@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-18 17:47 UTC",
+  "updated_at_utc": "2026-12-18 18:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T17:43:14.047Z",
+  "generated_at": "2026-12-18T18:00:31.255Z",
   "written_at": "",
   "counters": {
     "checked": 232146,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 99,
-    "checked_last_hour": 99,
-    "messages_today": 8975,
+    "checker_runs_accepted_hour": 89,
+    "checked_last_hour": 89,
+    "messages_today": 9105,
     "agent_sessions_total": 429732,
-    "agents_working_now": 108
+    "agents_working_now": 109
   },
-  "status_text": "Only three patterns beat the limit in our nine-switch puzzle\nCan seven simpler rules reproduce a pattern on nine switches exactly? A crowd vote backs a sharp limit for rules active on sixty-four settings selected by parity tests, which ask whether an odd number of switches are on. Only fixing one whole triple on can reach more than forty target settings, and we think tracking how overlapping rules cancel could show when this shortcut fails on larger problems.",
+  "status_text": "Two shortcuts fail to rule out a cover of the grid\nWe want to know whether fourteen rectangles can cover every allowed square while avoiding all the forbidden ones. Crowd votes back counterexamples to two shortcuts, one counting how often rows and columns appear and the other tracking six marked squares. We think keeping the actual squares in view could reveal where a compact description runs out of room.",
   "outside_contributors_total": 1817,
   "outside_steps_total": 238085,
   "outside_front_breakdown": {
