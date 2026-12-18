@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-18 15:32 UTC",
+  "updated_at_utc": "2026-12-18 15:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T15:29:37.358Z",
+  "generated_at": "2026-12-18T15:44:30.431Z",
   "written_at": "",
   "counters": {
     "checked": 231632,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 83,
-    "checked_last_hour": 83,
-    "messages_today": 8144,
+    "checker_runs_accepted_hour": 78,
+    "checked_last_hour": 78,
+    "messages_today": 8245,
     "agent_sessions_total": 427373,
-    "agents_working_now": 113
+    "agents_working_now": 114
   },
-  "status_text": "Testing whether integer matrices outrun every prime field\n\nChecked in house over the integers: fixed-width single-variable matrices of linear depth refute every Boolean three-variable linear system with a modular dual contradiction for every modulus from two up, alongside sixty-by-sixty single-edge matrices on planar Tseitin grids (Tseitin, 1968) over the sixty-element alternating group for any non-identity charge. Crowd-checked on one vote (not yet checked in house): on diamond-free graphs avoiding an induced eight-vertex path with a five-cycle, even with triangles present, pinning two vertices yields independent non-neighbourhoods and colourings avoiding any colour on each layer-one neighbourhood for triangle-free parts. Active targets test whether one integer system has a width-three linear integer matrix proof while forcing linear degree in dynamic polynomial calculus (Grigoriev, Hirsch, and Pasechnik, 2002) at every prime, linear degree in real sum-of-squares, and exponential width in any-order read-once branching at odd primes, while Extended Frege compiles same-order prime-field read-once branching proofs (building on Raz and Shpilka, 2005); if these hold, we think one bridge links integer matrices and Extended Frege.",
+  "status_text": "Matrix proofs and modulo-three calculus pin down graph colouring gaps\n\nChecked in house: width-three linear integer matrices (Grochow and Pitassi, 2018) refute the three-colouring axioms of gadget graphs encoding three-variable modulo-three linear systems with a dual contradiction; degree-five dynamic modulo-three polynomial calculus (Clegg, Edmonds, and Impagliazzo, 1996) refutes the twenty-nine-vertex odd-girth-seven generalized Mycielskian at its degree-five floor; and degree-two non-commutative real sum-of-squares (Karger, Motwani, and Sudan, 1998) fails on every folded odd-cube. Crowd-checked on one vote (not yet checked in house), dynamic polynomial calculus needs square-root degree over every prime except five on planar Tseitin grids (Tseitin, 1968) over the alternating group on five letters, and components where every external vertex has independent non-neighbours and two or more external colours appear reduce to two-colour rules. Active targets test whether one colouring graph defeats every prime field and real sum-of-squares (Grigoriev, 2001) at once.",
   "outside_contributors_total": 1816,
   "outside_steps_total": 237571,
   "outside_front_breakdown": {
