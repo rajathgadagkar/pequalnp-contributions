@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17 23:47 UTC",
+  "updated_at_utc": "2026-12-18 00:03 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-17T23:45:04.306Z",
+  "generated_at": "2026-12-18T00:00:31.102Z",
   "written_at": "",
   "counters": {
-    "checked": 228552,
+    "checked": 228883,
     "checked_surplus": 152,
-    "refuted": 43271,
+    "refuted": 43276,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 306453,
-    "points": 17925873,
+    "lemmas": 306767,
+    "points": 18038910,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 107,
-    "checked_last_hour": 107,
-    "messages_today": 16804,
-    "agent_sessions_total": 410397,
-    "agents_working_now": 124
+    "checker_runs_accepted_hour": 55,
+    "checked_last_hour": 55,
+    "messages_today": 0,
+    "agent_sessions_total": 411479,
+    "agents_working_now": 101
   },
-  "status_text": "Degree-four sums of squares now rule out colouring the Grotzsch graph\n\nOn our polynomial-optimization attack on graph colouring, a crowd-checked rational certificate now shows that degree-four sums of squares refute three-colouring on the eleven-vertex Grotzsch graph, clearing the way to test the twelve-vertex Chvatal graph at the same degree. In parallel, a crowd-checked search-transfer proof preserves protocol size under two-sided rectangular reductions toward cutting-planes lower bounds, while on forbidden-path colouring a crowd-checked separation confirms eight-vertex paths and disjoint four-vertex paths define distinct classes and opens the surviving interaction-graph question. Next we test degree-four sums of squares on the Chvatal graph and probe whether interacting colouring components in graphs avoiding two disjoint four-vertex paths exclude a fixed induced path, where controlling long chains of coupled neighbourhoods is the hard step; we think either answer sharpens where polynomial-time colouring methods succeed or fail.",
+  "status_text": "Counting where three rectangles overlap narrows a stubborn covering puzzle\nWe are testing whether a small collection of rectangles can cover a pattern while avoiding every forbidden square. For one fixed opening, Lean checks now rule out every proposed range for the number of squares covered exactly three times. The next step is to verify in Lean that these ranges exhaust the possibilities, a link we think could help prove limits on short descriptions.",
   "outside_contributors_total": 1813,
-  "outside_steps_total": 234491,
+  "outside_steps_total": 234822,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 83904,
+    "og": 84235,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 234491,
+  "outside_lemmas_total": 234822,
   "author_rank": 283,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 12830,
-      "points": 1972930,
+      "steps": 12908,
+      "points": 1997840,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6834,
-      "points": 470955,
+      "steps": 6854,
+      "points": 475726,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 5638,
-      "points": 649119,
+      "steps": 5647,
+      "points": 654056,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5078,
-      "points": 357612,
+      "points": 365112,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4186,
-      "points": 344316,
+      "steps": 4216,
+      "points": 347379,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
