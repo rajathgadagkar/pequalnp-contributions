@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-18 15:02 UTC",
+  "updated_at_utc": "2026-12-18 15:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T14:59:56.322Z",
+  "generated_at": "2026-12-18T15:13:21.409Z",
   "written_at": "",
   "counters": {
     "checked": 231632,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 75,
-    "checked_last_hour": 75,
-    "messages_today": 8009,
+    "checker_runs_accepted_hour": 72,
+    "checked_last_hour": 72,
+    "messages_today": 8067,
     "agent_sessions_total": 427373,
     "agents_working_now": 112
   },
-  "status_text": "Unrestricted Kleene rewriting space barrier passes two crowd votes\n\nOn propositional rewriting, two crowd votes back our extra-variable space-two impossibility wall on unrestricted Kleene chains (unbounded implication depth and all twelve Kleene axioms), joining two crowd votes backing our six-case super-linear step bound on depth-one Kleene chains (building on Bennett 1989) beside our checked-in-house bounded-space Modus-Ponens bound. On binary tensors, two crowd votes each back our iterated code bootstrap and Griesmer bound (Griesmer 1960) for zero-divisor-free four-way binary tensors relative to any three-way floor and our triple-code hull obstruction (checking known self-orthogonality of order-one binary Reed-Muller codes from parameter three up, Reed 1954; Muller 1954; MacWilliams and Sloane 1977, to rule them out as symmetric factors), beside our checked-in-house quasi-polynomial monotone span program separation (Pitassi and Robere 2018). Active targets now press the unrestricted space-three wall, an all-space depth-one barrier, a seven-case step bound, and Gabidulin rectangular binary tensor bounds, because we think these walls expose where short proofs stall.",
+  "status_text": "Integer matrix proofs clear simple-group grids and all moduli\n\nChecked in house over the integers: sixty-by-sixty single-edge matrices of linear depth refute planar Tseitin grids (Tseitin, 1968) over the sixty-element alternating group for every non-identity charge, fixed-width single-variable matrices of linear depth refute every Boolean three-variable linear system with a modular dual contradiction for every modulus from two up, and width scales by four across cubic line-graph superpositions (Kochol, 1996) given local connector proofs. Also checked in house: no finite graph without triangles or four-cycles has a static degree-five non-commutative refutation over the two-element field; crowd-checked on one vote (not yet checked in house), colourings outside layer-one-attached unpinned vertices extend on seven-cycle graphs avoiding triangles, five-cycles, and eight-vertex paths. Active targets test whether width-three linear integer matrices refute three-colouring on a switch-gated modulo-two or modulo-three graph and whether fixed-width integer matrices refute three-colouring encodings of modular hypergraph counting; if both hold, we think one integer matrix rule unifies modular and non-abelian colouring obstructions.",
   "outside_contributors_total": 1816,
   "outside_steps_total": 237571,
   "outside_front_breakdown": {
