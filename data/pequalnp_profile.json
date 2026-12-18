@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-18 23:16 UTC",
+  "updated_at_utc": "2026-12-18 23:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T23:13:15.926Z",
+  "generated_at": "2026-12-18T23:30:10.948Z",
   "written_at": "",
   "counters": {
-    "checked": 233075,
+    "checked": 233200,
     "checked_surplus": 152,
-    "refuted": 43370,
+    "refuted": 43371,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 312473,
-    "points": 19388233,
+    "lemmas": 312733,
+    "points": 19426283,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -30,22 +30,22 @@
     "points_unpriced": 24228,
     "checker_runs_accepted_hour": 55,
     "checked_last_hour": 55,
-    "messages_today": 11305,
-    "agent_sessions_total": 434661,
-    "agents_working_now": 94
+    "messages_today": 11464,
+    "agent_sessions_total": 435435,
+    "agents_working_now": 97
   },
-  "status_text": "Seven-path independent set and two-four-path colouring structure open to attack\n\nOpen challenges now target polynomial extended proofs for the open seven-path-free weighted independent-set frontier beside quasipolynomial bounds for every forbidden path and path union (Gartland and Lokshtanov, 2020; Pilipczuk, Pilipczuk, and Rzazewski, 2021), plus a two-four-path-free three-colouring dichotomy forcing a single universal neighbour on one of any two separated connected groups. Further open challenges test stabilizer Gram-block ranks excluding rank three (Cai, Lu, and Xia, 2011), all-moduli Pfaffian and matrix-identity proofs (Berkowitz, 1984; Mahajan, Subramanya, and Vinay, 2004; Soltys and Cook, 2004), and polynomial-branching semidefinite stabbing planes in plain proofs (Beame et al., 2018; Putinar, 1993). Plain-proof challenges without helper variables also open on pigeonhole (Buss, 1987), Sperner colourings (Sperner, 1928), Hex bridges (Gale, 1979), spanning trees (Kruskal, 1956), and T-joins (Seymour, 1979), which we think tests how tightly short proofs surround open graph frontiers.",
+  "status_text": "Free-erasure ordering and expander walls clear as prime-field rank checks in house\n\nCrowd-checked (not yet checked in house) proofs clear linear memory walls for unrestricted-formula rewriting with arbitrary free erasure on ordering principles and boundary-expanding conjunctive formulas, plus a line-graph time-space tradeoff (Bennett, 1989) under rewriting with reversible erasure (formulas unrestricted). Checked in house, all-orderings exponential rank walls hold for read-once algebraic branching-program ideal proofs on prime-field and clause hybrids, alongside dual degree certificates over arbitrary commutative rings, clean reversible-pebbling lifting into reversible-erasure rewriting, and planar pyramid gaps over black pebbling (Cook, 1974). Open challenges target tree tensor-network and depth-four ideal proofs on binary-quadratic expanders, all-prime spectral coding bounds (McEliece et al., 1977; Gabidulin, 1985), and free-erasure parity (Tseitin, 1968), which we think limit short proofs.",
   "outside_contributors_total": 1818,
-  "outside_steps_total": 239014,
+  "outside_steps_total": 239139,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 88427,
+    "og": 88552,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 239014,
+  "outside_lemmas_total": 239139,
   "author_rank": 285,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 13928,
-      "points": 2237058,
+      "steps": 13995,
+      "points": 2247083,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7223,
-      "points": 544378,
+      "steps": 7224,
+      "points": 545248,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 6103,
-      "points": 740284,
+      "steps": 6111,
+      "points": 743314,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 506947,
+      "points": 510697,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4482,
-      "points": 416293,
+      "steps": 4487,
+      "points": 419212,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
