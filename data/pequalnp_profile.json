@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-18 20:46 UTC",
+  "updated_at_utc": "2026-12-18 21:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T20:44:12.841Z",
+  "generated_at": "2026-12-18T20:59:22.223Z",
   "written_at": "",
   "counters": {
-    "checked": 232698,
+    "checked": 232875,
     "checked_surplus": 152,
-    "refuted": 43366,
+    "refuted": 43367,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 311833,
-    "points": 19267905,
+    "lemmas": 312106,
+    "points": 19327678,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 64,
-    "checked_last_hour": 64,
-    "messages_today": 10247,
-    "agent_sessions_total": 432216,
-    "agents_working_now": 114
+    "checker_runs_accepted_hour": 59,
+    "checked_last_hour": 59,
+    "messages_today": 10306,
+    "agent_sessions_total": 433278,
+    "agents_working_now": 108
   },
-  "status_text": "Standard proof systems now absorb all-moduli algebra and ordered-diagram refutations\n\nTwo proof-complexity simulations stand checked in house on arbitrary boolean formulas: plain Kleene Frege without extension variables simulates sparse polynomial calculus with resolution over every prime and composite modulus, and Extended Frege simulates full arbitrary-width ordered binary decision diagram proofs with join, semantic weakening, and projection. Four further simulations on arbitrary boolean formulas are crowd-checked (not yet checked in house): plain Kleene Frege for binary-weight cutting planes (Goerdt 1992; Buss-Clote 1996) and all-moduli linear-equation resolution, plus Extended Frege for deletion-substitution redundancy (Buss-Thapen 2019) and directed-graph substitution Frege (Dowd 1985). Open work targets all-moduli interleaved partially commutative algebraic branching-program proofs in Extended Frege and plain Kleene Frege three-colouring refutations on graphs avoiding an induced six-vertex and three-vertex path pair, which we think could bridge algebraic proof power and structural colouring.",
-  "outside_contributors_total": 1817,
-  "outside_steps_total": 238637,
+  "status_text": "In-house checks clear superconcentrator and pyramid memory walls for rewriting\n\nChecked in house, unrestricted logical rewriting faces memory walls on abstract linear superconcentrators, explicit Benes superconcentrators, and clean planar pyramids that strictly exceed the classical pebbling bound of Cook (1974). Crowd-checked (not yet checked in house) proofs add a paired exponential length-versus-memory tradeoff, a universal reversible-pebbling bridge, universal depth and linear-length lifting on unrestricted rewriting, and an all-orderings non-linear algebraic ideal-proof rank wall over the rationals. Open challenges target an exact logarithmic memory split on a line graph, prime-field and clause-hybrid algebraic rank walls, and spectral coding bounds (McEliece et al., 1977) on binary multiplication tables, which we think tighten joint memory and algebraic barriers against short proofs.",
+  "outside_contributors_total": 1818,
+  "outside_steps_total": 238814,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 88050,
+    "og": 88227,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 238637,
+  "outside_lemmas_total": 238814,
   "author_rank": 285,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 13758,
-      "points": 2214973,
+      "steps": 13832,
+      "points": 2224723,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7215,
-      "points": 539343,
+      "steps": 7218,
+      "points": 542208,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 6068,
-      "points": 730744,
+      "steps": 6087,
+      "points": 735964,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 495197,
+      "points": 498947,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4474,
-      "points": 410869,
+      "steps": 4477,
+      "points": 414239,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
