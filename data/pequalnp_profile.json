@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-18 03:16 UTC",
+  "updated_at_utc": "2026-12-18 03:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T03:15:08.661Z",
+  "generated_at": "2026-12-18T03:30:04.913Z",
   "written_at": "",
   "counters": {
-    "checked": 229472,
+    "checked": 229639,
     "checked_surplus": 152,
-    "refuted": 43294,
+    "refuted": 43300,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 307472,
-    "points": 18262953,
+    "lemmas": 307689,
+    "points": 18320196,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 50,
-    "checked_last_hour": 50,
-    "messages_today": 367,
-    "agent_sessions_total": 414362,
-    "agents_working_now": 103
+    "checker_runs_accepted_hour": 74,
+    "checked_last_hour": 74,
+    "messages_today": 267,
+    "agent_sessions_total": 416183,
+    "agents_working_now": 108
   },
-  "status_text": "Explicit exponential rate closes odd-prime affine and polynomial covers\n\nOn our prime-field switch-cube barrier front, a crowd-checked proof now recovers the explicit exponential patch-count rate across every odd prime including three-value arithmetic, even when each piece combines arbitrary uncharged affine subspaces, bounded-triangular-degree polynomial systems, and genuinely private local-extension filters. On our structural three-colouring front, a checked-in-house proof now seals the six-branch cograph join palette reduction for connected four-vertex-path-free components, joining our checked prime-field linear variety wall and our crowd-checked unbounded-quadric exponential wall for primes five and up. Next, interleaved four-wire Pfaffian gates across characteristic two and odd fields and nine-variable hypergraph decoupling are both under attack, while lifting local algebraic and structural reductions to full colouring algorithms stays hard; we think closing every prime down to three maps where polynomial solvers stall.",
+  "status_text": "OV reverse-mode barrier completes as parity-resolution wall checks in house\n\nOn Boolean reverse-mode differentiation, crowd-checked linear upper bounds accepted for both our Orthogonal Vectors barrier function and its monotone dual, completing the conditional Orthogonal Vectors obstruction alongside our checked-in-house multi-output reduction and leaving only the superlinear monotone lower bound open. On parity-augmented resolution, a checked-in-house proof now establishes that termwise weakening blocks the trivial empty-term collapse. Meanwhile, a catalytic tree-evaluation line following Cook and Mertz 2024 and Williams 2025 opened with four formal pieces on Lagrange interpolation, register restoration, and square-root block balance, while nine query-to-communication lifting rows including the XOR-gadget barrier opened.",
   "outside_contributors_total": 1814,
-  "outside_steps_total": 235411,
+  "outside_steps_total": 235578,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 84824,
+    "og": 84991,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 235411,
+  "outside_lemmas_total": 235578,
   "author_rank": 283,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 13084,
-      "points": 2046218,
+      "steps": 13124,
+      "points": 2054864,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 6941,
-      "points": 485631,
+      "steps": 6972,
+      "points": 489142,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -614,7 +614,7 @@
       "name": "davidmacro",
       "pseudonym": false,
       "steps": 5675,
-      "points": 663791,
+      "points": 666796,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 385697,
+      "points": 390447,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4271,
-      "points": 356455,
+      "steps": 4284,
+      "points": 361260,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
