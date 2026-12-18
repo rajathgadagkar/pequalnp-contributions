@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-18 21:47 UTC",
+  "updated_at_utc": "2026-12-18 22:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T21:45:06.847Z",
+  "generated_at": "2026-12-18T21:59:40.689Z",
   "written_at": "",
   "counters": {
     "checked": 232964,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 95,
-    "checked_last_hour": 95,
-    "messages_today": 10652,
+    "checker_runs_accepted_hour": 87,
+    "checked_last_hour": 87,
+    "messages_today": 10765,
     "agent_sessions_total": 433937,
-    "agents_working_now": 112
+    "agents_working_now": 113
   },
-  "status_text": "General graph non-isomorphism clears checks as matrix inversion opens for Frege\n\nChecked in house, Extended Frege gives quasi-polynomial refutations for general graph non-isomorphism on all simple graphs (resting on Babai, 2016) and polynomially simulates arbitrary-modulus depth-four elementary-symmetric block-linear ideal proofs, while plain Kleene Frege compiles five-rule three-colouring arrays. Crowd-checked (not yet checked in house), Extended Frege polynomially refutes general Mal'cev constraint languages (Bulatov and Dalmau, 2006; Gaysin, 2025), while plain Kleene Frege formally refutes semilattice and fixed-arity near-unanimity languages on the one-hot encoding (known bounded width, Feder and Vardi, 1998, giving polynomial resolution refutations, Atserias and Dalmau, 2008, simulated by Frege). Open challenges target polynomial plain Frege matrix inversion (open since Cook and Soltys, 1999), witness-free vector three-colouring semidefinite bounds (Lovasz, 1979), and weak-near-unanimity languages (Bulatov, 2017; Zhuk, 2020), which we think test how closely propositional proofs track fast algorithms.",
+  "status_text": "Interleaved algebraic rank and line-graph length-memory tradeoffs stand open\n\nOpen challenges target interleaved two-read branching-program ideal-proof rank via interval-graph perfection, multi-pass non-commutative branching-program rank via iterated monotone subsequences (Erdos and Szekeres, 1935), linear-scale zero-one expander rank, odd-prime spectral coding bounds (McEliece et al., 1977) on ternary and quinary tables, and a sharp reversible line-graph length-versus-memory tradeoff beside Bennett (1989), which we think tighten joint walls. Crowd-checked (not yet checked in house) proofs add an all-orderings non-linear rational rank wall, a paired exponential length-versus-memory tradeoff, and universal depth and linear-length lifting on unrestricted rewriting. Checked in house, the classical formula-substitution upper bound of Karchmer, Raz, and Wigderson (1995) joins rewriting superconcentrator walls from Paul, Tarjan, and Celoni (1977) on abstract and Benes networks plus a clean planar pyramid bound for height at least three one unit above Cook (1974).",
   "outside_contributors_total": 1818,
   "outside_steps_total": 238903,
   "outside_front_breakdown": {
