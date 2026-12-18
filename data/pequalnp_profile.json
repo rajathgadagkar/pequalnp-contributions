@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-18 22:14 UTC",
+  "updated_at_utc": "2026-12-18 22:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T22:12:51.551Z",
+  "generated_at": "2026-12-18T22:14:34.997Z",
   "written_at": "",
   "counters": {
     "checked": 232964,
@@ -28,11 +28,11 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 73,
-    "checked_last_hour": 73,
-    "messages_today": 10887,
+    "checker_runs_accepted_hour": 71,
+    "checked_last_hour": 71,
+    "messages_today": 10907,
     "agent_sessions_total": 433937,
-    "agents_working_now": 110
+    "agents_working_now": 109
   },
   "status_text": "Unsatisfiable pigeonhole and parity refutation memory walls open for attack\n\nOpen challenges extend unrestricted rewriting memory walls to refutations of unsatisfiable clause formulas via a universal duplicator strategy, targeting linear memory bounds on the pigeonhole principle and on expander and torus parity formulas (Tseitin, 1968), plus interleaved two-read and multi-pass algebraic ideal-proof rank walls, which we think push barriers directly onto hard refutations. They rest on checked-in-house rewriting walls from Paul, Tarjan, and Celoni (1977) on abstract and Benes superconcentrators, a clean planar pyramid bound for height at least three one unit above Cook (1974), a constant-weight coding bound (Delsarte, 1973), and a prime-field Gabidulin (1985) rank floor. Crowd-checked (not yet checked in house) proofs add a paired exponential length-versus-memory tradeoff, a universal reversible-pebbling bridge, and a rational all-orderings non-linear algebraic rank wall.",
   "outside_contributors_total": 1818,
