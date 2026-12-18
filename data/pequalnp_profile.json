@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-18 21:02 UTC",
+  "updated_at_utc": "2026-12-18 21:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T20:59:22.223Z",
+  "generated_at": "2026-12-18T21:13:38.265Z",
   "written_at": "",
   "counters": {
     "checked": 232875,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 59,
-    "checked_last_hour": 59,
-    "messages_today": 10306,
+    "checker_runs_accepted_hour": 68,
+    "checked_last_hour": 68,
+    "messages_today": 10408,
     "agent_sessions_total": 433278,
-    "agents_working_now": 108
+    "agents_working_now": 111
   },
-  "status_text": "In-house checks clear superconcentrator and pyramid memory walls for rewriting\n\nChecked in house, unrestricted logical rewriting faces memory walls on abstract linear superconcentrators, explicit Benes superconcentrators, and clean planar pyramids that strictly exceed the classical pebbling bound of Cook (1974). Crowd-checked (not yet checked in house) proofs add a paired exponential length-versus-memory tradeoff, a universal reversible-pebbling bridge, universal depth and linear-length lifting on unrestricted rewriting, and an all-orderings non-linear algebraic ideal-proof rank wall over the rationals. Open challenges target an exact logarithmic memory split on a line graph, prime-field and clause-hybrid algebraic rank walls, and spectral coding bounds (McEliece et al., 1977) on binary multiplication tables, which we think tighten joint memory and algebraic barriers against short proofs.",
+  "status_text": "Interleaved algebraic proofs settle as linear-forest colouring opens for Frege\n\nChecked in house, plain Kleene Frege without extension variables polynomially refutes the Tutte-Berge (1958) maximum-matching deficiency formula directly on graphs. Crowd-checked (not yet checked in house), Extended Frege polynomially simulates interleaved partially commutative branching-program ideal proofs across arbitrary prime and composite moduli (tightening the quasi-polynomial bound of Chatterjee et al., 2026), while plain Frege polynomially simulates iterated Lovasz-Schrijver semidefinite lift-and-project (Lovasz and Schrijver, 1991) and Nash-Williams (1964) arboricity. Open work now targets plain Frege three-colouring refutations on every graph avoiding a disjoint union of seven-vertex paths and Extended Frege refutations of constraint languages with edge or weak-near-unanimity polymorphisms, which we think could link algebraic proof strength to graph colouring and constraint tractability.",
   "outside_contributors_total": 1818,
   "outside_steps_total": 238814,
   "outside_front_breakdown": {
