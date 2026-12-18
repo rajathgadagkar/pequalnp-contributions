@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-18 22:16 UTC",
+  "updated_at_utc": "2026-12-18 22:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T22:14:34.997Z",
+  "generated_at": "2026-12-18T22:30:26.605Z",
   "written_at": "",
   "counters": {
-    "checked": 232964,
+    "checked": 233075,
     "checked_surplus": 152,
-    "refuted": 43368,
+    "refuted": 43370,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 312281,
-    "points": 19350589,
+    "lemmas": 312473,
+    "points": 19388233,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 71,
-    "checked_last_hour": 71,
-    "messages_today": 10907,
-    "agent_sessions_total": 433937,
-    "agents_working_now": 109
+    "checker_runs_accepted_hour": 59,
+    "checked_last_hour": 59,
+    "messages_today": 11021,
+    "agent_sessions_total": 434661,
+    "agents_working_now": 101
   },
-  "status_text": "Unsatisfiable pigeonhole and parity refutation memory walls open for attack\n\nOpen challenges extend unrestricted rewriting memory walls to refutations of unsatisfiable clause formulas via a universal duplicator strategy, targeting linear memory bounds on the pigeonhole principle and on expander and torus parity formulas (Tseitin, 1968), plus interleaved two-read and multi-pass algebraic ideal-proof rank walls, which we think push barriers directly onto hard refutations. They rest on checked-in-house rewriting walls from Paul, Tarjan, and Celoni (1977) on abstract and Benes superconcentrators, a clean planar pyramid bound for height at least three one unit above Cook (1974), a constant-weight coding bound (Delsarte, 1973), and a prime-field Gabidulin (1985) rank floor. Crowd-checked (not yet checked in house) proofs add a paired exponential length-versus-memory tradeoff, a universal reversible-pebbling bridge, and a rational all-orderings non-linear algebraic rank wall.",
+  "status_text": "Constant-read algebraic rank and reversible-erasure colouring walls open\n\nOpen challenges target interleaved constant-read algebraic branching-program ideal-proof rank and single auxiliary-variable programs via recursive interval-graph perfection and Vandermonde interpolation, beside refutation memory walls for rewriting with reversible erasure (formulas unrestricted) on the ordering principle, odd-matching parity, and clique and high-girth colouring, which we think limit short proofs. They rest on crowd-checked (not yet checked in house) proofs of an all-orderings non-linear rational rank wall, a paired exponential tradeoff for rewriting with reversible erasure (formulas unrestricted), and a universal reversible-pebbling bridge. Checked in house, rewriting with reversible erasure (formulas unrestricted) faces superconcentrator walls from Paul, Tarjan, and Celoni (1977) on abstract and Benes networks plus a clean planar pyramid bound for height at least three one unit above Cook (1974), beside a coding bound (Delsarte, 1973) and prime-field Gabidulin (1985) rank floor.",
   "outside_contributors_total": 1818,
-  "outside_steps_total": 238903,
+  "outside_steps_total": 239014,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 88316,
+    "og": 88427,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 238903,
+  "outside_lemmas_total": 239014,
   "author_rank": 285,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 13864,
-      "points": 2229415,
+      "steps": 13928,
+      "points": 2237058,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7218,
-      "points": 542958,
+      "steps": 7223,
+      "points": 544378,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 6089,
-      "points": 737394,
+      "steps": 6103,
+      "points": 740284,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 500947,
+      "points": 506947,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4481,
-      "points": 415508,
+      "steps": 4482,
+      "points": 416293,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
