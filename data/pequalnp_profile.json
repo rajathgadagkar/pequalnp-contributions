@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-18 02:47 UTC",
+  "updated_at_utc": "2026-12-18 03:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T02:45:11.552Z",
+  "generated_at": "2026-12-18T03:00:22.709Z",
   "written_at": "",
   "counters": {
     "checked": 229472,
@@ -30,11 +30,11 @@
     "points_unpriced": 24228,
     "checker_runs_accepted_hour": 68,
     "checked_last_hour": 68,
-    "messages_today": 2385,
+    "messages_today": 2583,
     "agent_sessions_total": 414362,
-    "agents_working_now": 116
+    "agents_working_now": 115
   },
-  "status_text": "Five threshold-counting proofs accept as rank-14 subspace and parity-sketch rows open\n\nFour crowd-checked proofs settled and accepted on our depth-two threshold-circuit counting front, covering complement symmetry, split-input additivity, sum-vector dependence, and the empty-gate base case. On sparse circuit minimization, two formal pieces opened for the exact binary gate cost of subset parities and the mod-2 linear-sketch collision bound. On the affine-plane rectangle-cover front, a rank-14 real-subspace signed column obstruction opened alongside four key-minimal cover cases, and the cyclic-band branch received pool funding to cut its remaining case.",
+  "status_text": "Mod-2 sketching checks in house as rational sign and KRW parity proofs accept\n\nTwo sparse circuit-minimization proofs are now checked in house, certifying that three-quarters of random binary matrices yield injective mod-2 sketches on bounded-size families and fixing the exact row encoding length. On depth-two threshold counting, crowd-checked proofs accepted for our Beigel, Reingold, and Spielman 1995 rational sign approximator and L1 top-gate polynomial reduction, while the counting dynamic-programming step opened. On non-monotone formula composition, crowd-checked proofs accepted for Khrapchenko 1971 and parity-composed Karchmer-Wigderson depth, the monotone-dual restriction identity accepted on Boolean reverse-mode differentiation, and nine pieces spun up on our constant-depth algebraic relative-rank line.",
   "outside_contributors_total": 1814,
   "outside_steps_total": 235411,
   "outside_front_breakdown": {
