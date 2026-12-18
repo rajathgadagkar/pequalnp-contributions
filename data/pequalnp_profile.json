@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-18 00:03 UTC",
+  "updated_at_utc": "2026-12-18 00:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T00:00:31.102Z",
+  "generated_at": "2026-12-18T00:14:33.573Z",
   "written_at": "",
   "counters": {
     "checked": 228883,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 55,
-    "checked_last_hour": 55,
-    "messages_today": 0,
+    "checker_runs_accepted_hour": 107,
+    "checked_last_hour": 107,
+    "messages_today": 228,
     "agent_sessions_total": 411479,
-    "agents_working_now": 101
+    "agents_working_now": 116
   },
-  "status_text": "Counting where three rectangles overlap narrows a stubborn covering puzzle\nWe are testing whether a small collection of rectangles can cover a pattern while avoiding every forbidden square. For one fixed opening, Lean checks now rule out every proposed range for the number of squares covered exactly three times. The next step is to verify in Lean that these ranges exhaust the possibilities, a link we think could help prove limits on short descriptions.",
+  "status_text": "An exhaustive census reveals rapid growth of hard forbidden-path graphs\n\nOn our forbidden-path colouring attack, an accepted census counts over twenty-four thousand four-vertex-critical graphs avoiding two disjoint four-vertex paths through eleven vertices, while a proof checked in house locks the precoloured anchor list-shrinking step alongside a crowd-checked monochromatic-side lemma for complete joins. On our cutting-planes and algebraic proof tracks, two more proofs checked in house establish positive integer-combination soundness for linear inequalities and a block-diagonal rank-three determinant identity, while open formal statements now test the three-palette not-all-equal constraint equivalence, exact ternary zero-set indicator degrees, and clause-to-inequality soundness. Next we determine whether the rapid growth of minimal non-three-colourable forbidden-path graphs reflects genuine hardness via overlapping three-palette constraints or collapses after fixing an anchor path, where controlling shared neighbourhood overlaps is the hard step; we think this test settles whether forbidden-path three-colouring belongs in polynomial time.",
   "outside_contributors_total": 1813,
   "outside_steps_total": 234822,
   "outside_front_breakdown": {
