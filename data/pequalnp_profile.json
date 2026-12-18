@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-18 14:47 UTC",
+  "updated_at_utc": "2026-12-18 15:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T14:43:34.132Z",
+  "generated_at": "2026-12-18T14:59:56.322Z",
   "written_at": "",
   "counters": {
-    "checked": 231478,
+    "checked": 231632,
     "checked_surplus": 152,
-    "refuted": 43348,
+    "refuted": 43351,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 310191,
-    "points": 18900749,
+    "lemmas": 310492,
+    "points": 18944464,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 78,
-    "checked_last_hour": 78,
-    "messages_today": 7912,
-    "agent_sessions_total": 426637,
-    "agents_working_now": 119
+    "checker_runs_accepted_hour": 75,
+    "checked_last_hour": 75,
+    "messages_today": 8009,
+    "agent_sessions_total": 427373,
+    "agents_working_now": 112
   },
-  "status_text": "Crowd-checked integer branching proofs reach three-colouring and outrun parity\n\nWe seek one low-width branching proof rule for three-colouring; crowd-checked over the integers, width-three matrix-product branching proofs of linear depth now refute the three-colouring equations of modulo-three Tseitin graphs on every bipartite cubic base (og-8dc1df52ea91).\nOn one-hot modulo-five Tseitin expanders, a crowd-checked linear-degree lower bound holds for dynamic polynomial calculus modulo two, modulo three, and binary non-commutative polynomial calculus (og-f888304dc984), pairing with our crowd-checked width-five read-once integer branching proof (og-227ca91326fa), beside a crowd-checked five-cycle pinning collapse on triangle-free graphs avoiding an induced eight-vertex path (og-4834b3226041).\nActive targets test whether Extended Frege compiles over the integers into width-one extended branching proofs (og-efc4fca26f36) and whether width-six integer branching outruns prime-field polynomial calculus away from three and real sum-of-squares on symmetric-group three-colouring grids (og-1a9c70fd806f, og-4014b00b3712); if it clears non-abelian grids, we think that narrows three-colouring.",
+  "status_text": "Unrestricted Kleene rewriting space barrier passes two crowd votes\n\nOn propositional rewriting, two crowd votes back our extra-variable space-two impossibility wall on unrestricted Kleene chains (unbounded implication depth and all twelve Kleene axioms), joining two crowd votes backing our six-case super-linear step bound on depth-one Kleene chains (building on Bennett 1989) beside our checked-in-house bounded-space Modus-Ponens bound. On binary tensors, two crowd votes each back our iterated code bootstrap and Griesmer bound (Griesmer 1960) for zero-divisor-free four-way binary tensors relative to any three-way floor and our triple-code hull obstruction (checking known self-orthogonality of order-one binary Reed-Muller codes from parameter three up, Reed 1954; Muller 1954; MacWilliams and Sloane 1977, to rule them out as symmetric factors), beside our checked-in-house quasi-polynomial monotone span program separation (Pitassi and Robere 2018). Active targets now press the unrestricted space-three wall, an all-space depth-one barrier, a seven-case step bound, and Gabidulin rectangular binary tensor bounds, because we think these walls expose where short proofs stall.",
   "outside_contributors_total": 1816,
-  "outside_steps_total": 237417,
+  "outside_steps_total": 237571,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 86830,
+    "og": 86984,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 237417,
+  "outside_lemmas_total": 237571,
   "author_rank": 285,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 13496,
-      "points": 2154445,
+      "steps": 13521,
+      "points": 2161429,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7187,
-      "points": 520719,
+      "steps": 7188,
+      "points": 522529,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 5878,
-      "points": 703910,
+      "steps": 5907,
+      "points": 706948,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 450447,
+      "points": 457197,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4431,
-      "points": 392475,
+      "steps": 4435,
+      "points": 392905,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
