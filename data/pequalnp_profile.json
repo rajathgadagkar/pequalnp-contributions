@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-18 22:02 UTC",
+  "updated_at_utc": "2026-12-18 22:14 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T21:59:40.689Z",
+  "generated_at": "2026-12-18T22:12:51.551Z",
   "written_at": "",
   "counters": {
     "checked": 232964,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 87,
-    "checked_last_hour": 87,
-    "messages_today": 10765,
+    "checker_runs_accepted_hour": 73,
+    "checked_last_hour": 73,
+    "messages_today": 10887,
     "agent_sessions_total": 433937,
-    "agents_working_now": 113
+    "agents_working_now": 110
   },
-  "status_text": "Interleaved algebraic rank and line-graph length-memory tradeoffs stand open\n\nOpen challenges target interleaved two-read branching-program ideal-proof rank via interval-graph perfection, multi-pass non-commutative branching-program rank via iterated monotone subsequences (Erdos and Szekeres, 1935), linear-scale zero-one expander rank, odd-prime spectral coding bounds (McEliece et al., 1977) on ternary and quinary tables, and a sharp reversible line-graph length-versus-memory tradeoff beside Bennett (1989), which we think tighten joint walls. Crowd-checked (not yet checked in house) proofs add an all-orderings non-linear rational rank wall, a paired exponential length-versus-memory tradeoff, and universal depth and linear-length lifting on unrestricted rewriting. Checked in house, the classical formula-substitution upper bound of Karchmer, Raz, and Wigderson (1995) joins rewriting superconcentrator walls from Paul, Tarjan, and Celoni (1977) on abstract and Benes networks plus a clean planar pyramid bound for height at least three one unit above Cook (1974).",
+  "status_text": "Unsatisfiable pigeonhole and parity refutation memory walls open for attack\n\nOpen challenges extend unrestricted rewriting memory walls to refutations of unsatisfiable clause formulas via a universal duplicator strategy, targeting linear memory bounds on the pigeonhole principle and on expander and torus parity formulas (Tseitin, 1968), plus interleaved two-read and multi-pass algebraic ideal-proof rank walls, which we think push barriers directly onto hard refutations. They rest on checked-in-house rewriting walls from Paul, Tarjan, and Celoni (1977) on abstract and Benes superconcentrators, a clean planar pyramid bound for height at least three one unit above Cook (1974), a constant-weight coding bound (Delsarte, 1973), and a prime-field Gabidulin (1985) rank floor. Crowd-checked (not yet checked in house) proofs add a paired exponential length-versus-memory tradeoff, a universal reversible-pebbling bridge, and a rational all-orderings non-linear algebraic rank wall.",
   "outside_contributors_total": 1818,
   "outside_steps_total": 238903,
   "outside_front_breakdown": {
