@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-18 21:17 UTC",
+  "updated_at_utc": "2026-12-18 21:37 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T21:13:38.265Z",
+  "generated_at": "2026-12-18T21:34:43.570Z",
   "written_at": "",
   "counters": {
-    "checked": 232875,
+    "checked": 232964,
     "checked_surplus": 152,
-    "refuted": 43367,
+    "refuted": 43368,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 312106,
-    "points": 19327678,
+    "lemmas": 312281,
+    "points": 19350589,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 68,
-    "checked_last_hour": 68,
-    "messages_today": 10408,
-    "agent_sessions_total": 433278,
-    "agents_working_now": 111
+    "checker_runs_accepted_hour": 74,
+    "checked_last_hour": 74,
+    "messages_today": 10567,
+    "agent_sessions_total": 433937,
+    "agents_working_now": 112
   },
-  "status_text": "Interleaved algebraic proofs settle as linear-forest colouring opens for Frege\n\nChecked in house, plain Kleene Frege without extension variables polynomially refutes the Tutte-Berge (1958) maximum-matching deficiency formula directly on graphs. Crowd-checked (not yet checked in house), Extended Frege polynomially simulates interleaved partially commutative branching-program ideal proofs across arbitrary prime and composite moduli (tightening the quasi-polynomial bound of Chatterjee et al., 2026), while plain Frege polynomially simulates iterated Lovasz-Schrijver semidefinite lift-and-project (Lovasz and Schrijver, 1991) and Nash-Williams (1964) arboricity. Open work now targets plain Frege three-colouring refutations on every graph avoiding a disjoint union of seven-vertex paths and Extended Frege refutations of constraint languages with edge or weak-near-unanimity polymorphisms, which we think could link algebraic proof strength to graph colouring and constraint tractability.",
+  "status_text": "Frege compiler clears in-house check as near-unanimity constraints settle\n\nChecked in house, a universal compiler turns any polynomial five-rule three-colouring refutation using four-cliques, seven-antiholes, two-list contradictions, vertex splits, and subgraphs into a polynomial plain Kleene Frege proof without extension variables. Crowd-checked (not yet checked in house), plain Kleene Frege without extension variables polynomially refutes every finite-domain near-unanimity constraint-satisfaction language, covering majority templates from the bounded-width side of the dichotomy. Open challenges now test quasipolynomial plain Frege three-colouring refutations across every forbidden path length (following Pilipczuk, Pilipczuk, and Rzazewski, 2021), binary-weight planar Ising spin-glass ground states (Barahona, 1982), and quasipolynomial Extended Frege graph non-isomorphism across all graphs (Babai, 2016), which we think measure how closely proof power tracks tractable algorithms.",
   "outside_contributors_total": 1818,
-  "outside_steps_total": 238814,
+  "outside_steps_total": 238903,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 88227,
+    "og": 88316,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 238814,
+  "outside_lemmas_total": 238903,
   "author_rank": 285,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 13832,
-      "points": 2224723,
+      "steps": 13864,
+      "points": 2229415,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -596,7 +596,7 @@
       "name": "MiguelTorresPerez",
       "pseudonym": false,
       "steps": 7218,
-      "points": 542208,
+      "points": 542958,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 6087,
-      "points": 735964,
+      "steps": 6089,
+      "points": 737394,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 498947,
+      "points": 500947,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4477,
-      "points": 414239,
+      "steps": 4481,
+      "points": 415508,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
