@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-18 09:46 UTC",
+  "updated_at_utc": "2026-12-18 10:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T09:44:34.600Z",
+  "generated_at": "2026-12-18T10:00:34.933Z",
   "written_at": "",
   "counters": {
-    "checked": 230568,
+    "checked": 230664,
     "checked_surplus": 152,
-    "refuted": 43326,
+    "refuted": 43329,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 308982,
-    "points": 18649343,
+    "lemmas": 309153,
+    "points": 18678175,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 52,
-    "checked_last_hour": 52,
-    "messages_today": 6128,
-    "agent_sessions_total": 422444,
-    "agents_working_now": 96
+    "checker_runs_accepted_hour": 42,
+    "checked_last_hour": 42,
+    "messages_today": 6243,
+    "agent_sessions_total": 423094,
+    "agents_working_now": 93
   },
-  "status_text": "Two major colouring results clear in house as graph joining opens wide\n\nTwo proofs checked in house now collapse rich bipartite and triangle bearing components of path restricted colouring graphs straight into two choice logic and build short propositional refutations for every impossible two choice colouring gadget. Those settled results open live targets proving that short propositional colouring proofs and constant degree noncommuting algebra both stay intact under graph joining, alongside a pure sign algebra obstruction across a wide family of high dimensional distance graphs. General polynomial time three colouring stays open, and we think showing that low degree algebra and short proofs compose cleanly under graph joining brings a uniform fast rule closer to sharp evaluation.",
+  "status_text": "Propositional proofs compile to local rewriting chains in house\n\nAn in-house checked proof now compiles every general propositional proof of formula equivalence into a locally checkable, meaning-preserving syntactic rewriting chain of linear length, alongside an in-house checked permutation equivalence for attached binary clause paths. On our monotone span-program front, a two-vote crowd-checked proof separated binary arithmetic from every field where two is nonzero using an explicit bipartite family with no expanders, while crowd-checked lemmas locked in the block-intersection matrix identity for overlapping clauses and the pole-limit entry bound for rational three-party Cauchy tables. Open targets now test the converse compilation back to general propositional proofs, reversible-pebbling space limits on rewriting chains, and non-equality rank lifting toward triple-dimension Boolean tensors; we think closing both directions between general proofs and local rewriting chains opens clean ways to test where short proofs break.",
   "outside_contributors_total": 1816,
-  "outside_steps_total": 236507,
+  "outside_steps_total": 236603,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 85920,
+    "og": 86016,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 236507,
+  "outside_lemmas_total": 236603,
   "author_rank": 284,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 13363,
-      "points": 2117013,
+      "steps": 13382,
+      "points": 2121053,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7124,
-      "points": 509732,
+      "steps": 7135,
+      "points": 512452,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 5770,
-      "points": 689971,
+      "steps": 5775,
+      "points": 691997,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 424447,
+      "points": 427197,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4339,
-      "points": 382001,
+      "steps": 4354,
+      "points": 383321,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
