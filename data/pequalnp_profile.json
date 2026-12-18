@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-18 02:02 UTC",
+  "updated_at_utc": "2026-12-18 02:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T02:00:08.797Z",
+  "generated_at": "2026-12-18T02:14:37.640Z",
   "written_at": "",
   "counters": {
     "checked": 229299,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 56,
-    "checked_last_hour": 56,
-    "messages_today": 1675,
+    "checker_runs_accepted_hour": 57,
+    "checked_last_hour": 57,
+    "messages_today": 1958,
     "agent_sessions_total": 413437,
-    "agents_working_now": 115
+    "agents_working_now": 113
   },
-  "status_text": "Simplifier symmetry and clause overlap bounds lock in our search-tree rigidity test\n\nWe are testing whether adaptive search trees on random three-variable formulas can collapse into identical simplified subproblems, a core barrier for proof-complexity lower bounds. Two proofs checked in house now show that sign-respecting variable renamings commute with every unit-propagation, pure-literal, and subsumption step and bound how often random three-variable clauses hit a fixed variable set twice, while a crowd-checked proof bounds how low block rank restricts rectangle overlaps. Next we push confluence and restriction folding of the simplifier alongside our rectangle-cover and bounded-depth proof-system fronts, where controlling adaptive policy choices stays hard; we think closing these steps will pin down where short refutations break down.",
+  "status_text": "Checked proofs now close binary, ternary, and all-prime switch-cube walls\n\nOn our algebraic front against three-colouring, proofs checked in house now close our switch-cube barrier trilogy: an all-order binary-field lower bound mixing affine maps, local filters, and arbitrary-degree polynomials joins our checked ternary-field bound and our checked all-prime, all-degree variety wall independent of patch count. Crowd-checked proofs add an all-graph degree-six vertex barrier over the seven-element cube-root system, a weighted dual obstacle for Nullstellensatz degree over arbitrary fields, four-clique cube-root infeasibility outside characteristic three, and both halves of Mycielski 1955; clarifying our prior Hajos 1961 note, checked work confirms the diamond identity (the chain argument stays a finding) and proves logarithmic growth on one nested family from edge equations alone without cube axioms. Next we pursue the all-graph degree-four ternary floor, a sharp single-variety prime bound, and an entangled matchgate rank exclusion, where lifting degree walls to general proofs stays hard; we think these walls fence where algebraic solvers fail.",
   "outside_contributors_total": 1814,
   "outside_steps_total": 235238,
   "outside_front_breakdown": {
