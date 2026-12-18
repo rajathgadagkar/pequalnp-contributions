@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-18 16:17 UTC",
+  "updated_at_utc": "2026-12-18 16:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T16:14:52.505Z",
+  "generated_at": "2026-12-18T16:29:51.137Z",
   "written_at": "",
   "counters": {
     "checked": 231945,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 51,
-    "checked_last_hour": 51,
-    "messages_today": 246,
+    "checker_runs_accepted_hour": 50,
+    "checked_last_hour": 50,
+    "messages_today": 230,
     "agent_sessions_total": 428717,
-    "agents_working_now": 105
+    "agents_working_now": 100
   },
-  "status_text": "Extended Frege breaks single-order branching as seven-cycle isolation lands\n\nChecked in house: on diamond-free four-clique-free five-cycle-free graphs avoiding an eight-vertex path around an induced seven-cycle, external vertices hitting distinct consecutive-plus-skip three-vertex masks never reach each other inside the non-neighbour layer, and diamond-free graphs forbid every antihole on seven or more vertices (sealing the perfect-graph base case of Chudnovsky, Robertson, Seymour, and Thomas, 2006). Crowd-checked on one vote (not yet checked in house): Extended Frege compiles two-order prime-field read-once algebraic branching refutations on arbitrary formulas for every prime (Raz and Shpilka, 2005); over the integers, width-Q matrices (Grochow and Pitassi, 2018) directly refute three-colouring encodings of Q-uniform modular counting hypergraphs whose vertex count Q does not divide, for every Q from two up; and finite r-uniform hypergraphs (r from three up) avoiding two disjoint non-adjacent four-vertex incidence paths have hitting sets of size up to r for overlapping edges. Active targets test pure Frege on depth-three integer proofs (Saxena and Seshadhri, 2013) and constant-width integer branching.",
+  "status_text": "All-prime rectangular tensor existence checked in house as arbitrary-order proofs open\n\nChecked in house, rectangular three-way tensor existence with full slice-rank lower bounds now holds across every prime field (building on Gabidulin 1985), extending our two-vote binary rectangular and quadratic six-way tensor code reductions (Griesmer 1960). An open target now tests field-uniform arbitrary-ordering read-once branching-program ideal proofs when alphabet size is nonzero in the field, building on two-vote overlapping cross-clause invariance, checked-in-house rank invariance under that field condition, and a one-vote rank floor (not yet checked in house) over every field, whatever its characteristic. Active targets also press integer-only coding bounds (Johnson 1962; McEliece, Rodemich, Rumsey, and Welch 1977), an all-space unrestricted Kleene rewriting wall (building on two-vote space-two, space-three, all-space depth-one, and linear-length collapse rows), and a double-staircase depth-one tradeoff past checked-in-house bounded-space rewriting (Bennett 1989), because we think these sharpen where short proofs break.",
   "outside_contributors_total": 1816,
   "outside_steps_total": 237884,
   "outside_front_breakdown": {
