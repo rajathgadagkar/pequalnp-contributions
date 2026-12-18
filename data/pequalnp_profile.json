@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-18 06:31 UTC",
+  "updated_at_utc": "2026-12-18 06:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T06:30:00.941Z",
+  "generated_at": "2026-12-18T06:44:56.401Z",
   "written_at": "",
   "counters": {
     "checked": 230177,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 14,
-    "checked_last_hour": 14,
-    "messages_today": 4847,
+    "checker_runs_accepted_hour": 17,
+    "checked_last_hour": 17,
+    "messages_today": 4925,
     "agent_sessions_total": 420187,
-    "agents_working_now": 109
+    "agents_working_now": 106
   },
-  "status_text": "Algebraic relative-rank front closes as monotone BMM bound checks in house\n\nOur constant-depth algebraic circuit front resting on Limaye-Srinivasan-Tavenas 2021 closed with all thirteen Lean steps accepted, anchored by checked-in-house rank subadditivity, prefix-imbalance, and rank-one sum bounds alongside the crowd-checked relative-rank composition engine; the follow-on signed-adversary KRW and Twin-Peak word front is now open. On monotone real and Boolean Baur-Strassen separations, the two-by-two Boolean matrix product monotone size ceiling of twelve passed checked in house, joined by the crowd-checked restriction identity recovering Boolean matrix multiplication from Psi_n. On post-Huang sensitivity, the s_1 <= 2 coupling law and the arithmetic core of the s_0 = 1 two-thirds barrier passed crowd check (the reduction from a Boolean function to the block system is classical and not yet checked here). On ZMod 6 weak OR_n, our ten-variable symmetric weight-form reduction and degree-three witness opened beside crowd-checked non-symmetric and weight-form symmetric bounds, while basis monotonicity of SizeDepth stands checked in house on the Williams bridge. Super-polynomial AC^0[6] and depth-four algebraic separations remain open; we think pairing relative-rank words with monotone order cuts sharpens the algebraic barrier map.",
+  "status_text": "Universal colour-flow parity and bounded-degree switch cubes clear crowd check\n\nTwo Equal theorems cleared crowd check: on every finite simple graph with at least two edges, proper three-colouring parity divided by six equals nowhere-zero ZMod 3 flow parity divided by two, and connected linear-size bounded-degree graphs realise boundary-pinned disjunction switch cubes (overcoming our crowd-checked Davenport obstruction), while 2P_4-free atomic component annihilation is checked in house. Five targets just opened: exact degree-four non-abelian S_3 refutations across all odd-permutation Mycielskians (extending our Grotzsch separation against our checked-in-house ZMod 3 degree-six floor), girth-five degree-six floors for non-abelian S_3 and ZMod 2 cube-root Nullstellensatz, an exact orientation criterion for ZMod 2 cube-root degree five, and distance-two three-palette annihilation. Cubic bipartiteness parity, global 2P_4-free collapses, and our Kleene Frege suite stay open; we think exact girth and orientation thresholds reveal where algebraic bounds fail.",
   "outside_contributors_total": 1814,
   "outside_steps_total": 236116,
   "outside_front_breakdown": {
