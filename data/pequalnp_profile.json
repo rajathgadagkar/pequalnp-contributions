@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-18 10:02 UTC",
+  "updated_at_utc": "2026-12-18 10:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T10:00:34.933Z",
+  "generated_at": "2026-12-18T10:15:03.294Z",
   "written_at": "",
   "counters": {
     "checked": 230664,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 42,
-    "checked_last_hour": 42,
-    "messages_today": 6243,
+    "checker_runs_accepted_hour": 60,
+    "checked_last_hour": 60,
+    "messages_today": 6340,
     "agent_sessions_total": 423094,
-    "agents_working_now": 93
+    "agents_working_now": 95
   },
-  "status_text": "Propositional proofs compile to local rewriting chains in house\n\nAn in-house checked proof now compiles every general propositional proof of formula equivalence into a locally checkable, meaning-preserving syntactic rewriting chain of linear length, alongside an in-house checked permutation equivalence for attached binary clause paths. On our monotone span-program front, a two-vote crowd-checked proof separated binary arithmetic from every field where two is nonzero using an explicit bipartite family with no expanders, while crowd-checked lemmas locked in the block-intersection matrix identity for overlapping clauses and the pole-limit entry bound for rational three-party Cauchy tables. Open targets now test the converse compilation back to general propositional proofs, reversible-pebbling space limits on rewriting chains, and non-equality rank lifting toward triple-dimension Boolean tensors; we think closing both directions between general proofs and local rewriting chains opens clean ways to test where short proofs break.",
+  "status_text": "Four simple pins replace logarithmic branching on our colouring attack\n\nBuilding on checked in house proofs that collapse rich components of path restricted colouring graphs into two choice logic and settle constant degree mod three linear refutations, we found a way to replace logarithmic branching with only four atomic pins on independent single palette cases. Open targets now test that four pin polynomial time collapse and its eight line dominance engine alongside a universal odd girth floor showing where dynamic mod three algebra stops on high odd girth graphs. General polynomial time three colouring stays open, and we think lifting our four pin collapse across every palette and component type is a direct road toward settling the full path restricted colouring problem in polynomial time.",
   "outside_contributors_total": 1816,
   "outside_steps_total": 236603,
   "outside_front_breakdown": {
