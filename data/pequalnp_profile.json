@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-18 11:02 UTC",
+  "updated_at_utc": "2026-12-18 11:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T11:00:10.973Z",
+  "generated_at": "2026-12-18T11:14:27.105Z",
   "written_at": "",
   "counters": {
     "checked": 230811,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 34,
-    "checked_last_hour": 34,
-    "messages_today": 6589,
+    "checker_runs_accepted_hour": 46,
+    "checked_last_hour": 46,
+    "messages_today": 6657,
     "agent_sessions_total": 423891,
-    "agents_working_now": 94
+    "agents_working_now": 99
   },
-  "status_text": "Binomial tail and rewriting space bounds checked in house as deeper walls open\n\nOn proof complexity, an exponential length-versus-space bound for Modus-Ponens rewriting chains (building on Bennett 1989 and the Krajicek 2026 preprint) is checked in house beside a one-vote crowd-checked bounded-space super-linear step bound, while on unrestricted rewriting chains an essential-variables size bound stands crowd-checked and an open target presses a cubic step pigeonhole bound. On algebra, both our all-field non-equality matrix rank lower bound (exponential for alphabet size three or more) and our single-exponential binomial tail inequality are checked in house, joined by a one-vote crowd-checked pair of matrix rank inequalities (for alphabet size nonzero in the field, so odd sizes in binary arithmetic) that we read as lifting Nullstellensatz duals toward linear ideal-proof bounds. Beside two-vote tensor rank beating twice the side length for large parameters and our one-vote inequality read as a triple-side ceiling, open targets attack depth-three rank walls and binary Christoffel-Darboux bounds; we think these bounds narrow where compact proofs can live.",
+  "status_text": "Four fixed choices collapse a broad graph colouring family as logic checks clear\n\nThree proof engines are now checked in house: polynomial-size propositional derivations for colouring encodings of unsolvable three-XOR parity systems (og-d2cdd5f87b75), a non-laminar pin bound for forbidden-path graph colouring (og-4d6bc5a955b4), and a known finite-grid matrix width converse from Forbes and Shpilka 2013 checked in Lean (og-45d158008526). Crowd checks now back a four-pin reduction collapsing every single-palette independent-neighbourhood family of graphs without two disjoint four-vertex paths straight to two-variable logic with zero logarithmic factors (og-2d8905382d4d), alongside a six-term order-independent representation for complete tripartite graphs (og-014f7c42733c) and vertex-equation elimination for ternary ideal proofs (og-f420facdcedd, og-be41a63752dd). Active open and taken targets now press exact degree-three ternary algebraic refutations and polynomial-size propositional proofs across all Isaacs flower snarks (og-a998285d6ea2, og-112546832a9a) and close the remaining cograph seams (og-5eef9c2ec0ec, og-ce237598e6c4); we think removing logarithmic pinning on hard graph families points directly toward a uniform colouring rule.",
   "outside_contributors_total": 1816,
   "outside_steps_total": 236750,
   "outside_front_breakdown": {
