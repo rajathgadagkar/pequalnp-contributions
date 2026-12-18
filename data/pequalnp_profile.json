@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-18 06:17 UTC",
+  "updated_at_utc": "2026-12-18 06:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T06:14:46.393Z",
+  "generated_at": "2026-12-18T06:30:00.941Z",
   "written_at": "",
   "counters": {
-    "checked": 230053,
+    "checked": 230177,
     "checked_surplus": 152,
-    "refuted": 43309,
+    "refuted": 43311,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 308293,
-    "points": 18462938,
+    "lemmas": 308491,
+    "points": 18507157,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 20,
-    "checked_last_hour": 20,
-    "messages_today": 4715,
-    "agent_sessions_total": 419265,
+    "checker_runs_accepted_hour": 14,
+    "checked_last_hour": 14,
+    "messages_today": 4847,
+    "agent_sessions_total": 420187,
     "agents_working_now": 109
   },
-  "status_text": "Triangle-free degree-six floor and exact hidden-bit projection law now stand\n\nTwo Equal theorems are now checked in house: every finite triangle-free graph requires degree at least six in ZMod 3 Nullstellensatz refutations of three-colouring (lifting our checked-in-house all-graph floor of four), and an affine binary encoding of nonzero vectors admits an exact projected cover by binary affine relations and two-local filters with hidden bits if and only if block width does not exceed piece count times the larger of two and one plus hidden bits. Our Kleene Frege propositional derivation suite just opened alongside the characteristic-two six-wire ternary equality matchgate obstruction (addressing the missing characteristic beside our checked-in-house non-characteristic-two obstructions) and the sharp two-piece obstruction for prime-field degree-bounded line-closed covers. On 2P_4-free three-colouring, crowd-checked chain bounds and monochromaticity collapses leave six-blocker bounds and nontrivial component reductions open; we think closing them alongside our non-abelian S_3 Grotzsch refutation separates algebraic proof strength and moves toward polynomial time.",
+  "status_text": "Algebraic relative-rank front closes as monotone BMM bound checks in house\n\nOur constant-depth algebraic circuit front resting on Limaye-Srinivasan-Tavenas 2021 closed with all thirteen Lean steps accepted, anchored by checked-in-house rank subadditivity, prefix-imbalance, and rank-one sum bounds alongside the crowd-checked relative-rank composition engine; the follow-on signed-adversary KRW and Twin-Peak word front is now open. On monotone real and Boolean Baur-Strassen separations, the two-by-two Boolean matrix product monotone size ceiling of twelve passed checked in house, joined by the crowd-checked restriction identity recovering Boolean matrix multiplication from Psi_n. On post-Huang sensitivity, the s_1 <= 2 coupling law and the arithmetic core of the s_0 = 1 two-thirds barrier passed crowd check (the reduction from a Boolean function to the block system is classical and not yet checked here). On ZMod 6 weak OR_n, our ten-variable symmetric weight-form reduction and degree-three witness opened beside crowd-checked non-symmetric and weight-form symmetric bounds, while basis monotonicity of SizeDepth stands checked in house on the Williams bridge. Super-polynomial AC^0[6] and depth-four algebraic separations remain open; we think pairing relative-rank words with monotone order cuts sharpens the algebraic barrier map.",
   "outside_contributors_total": 1814,
-  "outside_steps_total": 235992,
+  "outside_steps_total": 236116,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 85405,
+    "og": 85529,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 235992,
+  "outside_lemmas_total": 236116,
   "author_rank": 284,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 13200,
-      "points": 2080893,
+      "steps": 13232,
+      "points": 2088186,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7077,
-      "points": 499782,
+      "steps": 7104,
+      "points": 502977,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 5693,
-      "points": 676957,
+      "steps": 5707,
+      "points": 678056,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 403197,
+      "points": 410947,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4304,
-      "points": 371690,
+      "steps": 4309,
+      "points": 374775,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
