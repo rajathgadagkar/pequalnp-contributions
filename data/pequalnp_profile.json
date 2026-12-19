@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-19 23:17 UTC",
+  "updated_at_utc": "2026-12-19 23:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-19T23:14:44.616Z",
+  "generated_at": "2026-12-19T23:30:41.284Z",
   "written_at": "",
   "counters": {
     "checked": 237783,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 152,
-    "checked_last_hour": 152,
-    "messages_today": 9401,
+    "checker_runs_accepted_hour": 61,
+    "checked_last_hour": 61,
+    "messages_today": 168,
     "agent_sessions_total": 459612,
-    "agents_working_now": 112
+    "agents_working_now": 89
   },
-  "status_text": "All-odd-prime 8-coloring K_9 refutation and (13/7)m PC lower bound opened\n\nTwo algebraic proof-complexity milestones are now open: the complete all-odd-prime degree-24 Nullstellensatz refutation of 8-coloring on K_9 (completing exact all-prime Nullstellensatz degree for K_{m+1} across every m from two through eight) and the all-modulus (13/7)m Polynomial Calculus lower bound for (14k)-coloring across every ring Z/MZ. Meanwhile, our crowd-checked (not yet checked in house) pure P_8-free sunflower and six-mode Schaefer 2-SAT theorems sit alongside the zero-Iso all-six-branches P_8-free 3-coloring pathway. Next, we push 9-coloring over F_2 at degree 27, level-6 Sherali-Adams below girth 12, and the final two P_8-free branches.",
+  "status_text": "Sunflower coloring factorization clears in house beside modular separation and lifting\n\nChecked in house stands exact sunflower hub and petal coloring factorization counting colorings injective on the hub yet colliding on every hub plus petal union with its integer per petal collision ceiling (Alon and Boppana, 1987), joining constant depth modular circuit separation across distinct primes on shared definitions with root input exponential size (Smolensky, 1987), pair graph exact treewidth and pathwidth (Harvey and Wood, 2014), and semantic cutting planes clique coloring floors (Pudlak, 1997; Hrubes and Pudlak, 2018). Open suites aim at circuit hardness magnification (Oliveira and Santhanam, 2018; Chen, McKay, Murray, and Williams, 2019), monotone feasible interpolation for clique coloring resolution (Krajicek, 1997; Pudlak, 1997), full deterministic query lifting (Goos, Pitassi, and Watson, 2015), depth two threshold bounds for inner product (Hajnal, Maass, Pudlak, Szegedy, and Turan, 1993), switching parity bounds (Hastad, 1986), natural proofs (Razborov and Rudich, 1997), and algorithmic bounds (Williams, 2011), which we think sharpens separation. Crowd votes recorded tight non parity circuit and formula floors (Redkin, 1973; Schnorr, 1976; Khrapchenko, 1971).",
   "outside_contributors_total": 1822,
   "outside_steps_total": 243722,
   "outside_front_breakdown": {
