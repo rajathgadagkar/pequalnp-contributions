@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-19 22:47 UTC",
+  "updated_at_utc": "2026-12-19 23:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-19T22:44:22.672Z",
+  "generated_at": "2026-12-19T22:59:51.221Z",
   "written_at": "",
   "counters": {
     "checked": 237496,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 147,
-    "checked_last_hour": 147,
-    "messages_today": 9212,
+    "checker_runs_accepted_hour": 145,
+    "checked_last_hour": 145,
+    "messages_today": 9306,
     "agent_sessions_total": 458801,
-    "agents_working_now": 113
+    "agents_working_now": 110
   },
-  "status_text": "Six-mode Schaefer 2-SAT and Murota L-natural-convex optimality proved\n\nFour major theorems are now crowd-checked (not yet checked in house): the zero-extra-variable six-mode Schaefer 2-SAT engine, the three-branch parity collapse for arbitrary-size twin classes, two-step telescoping Bool2Sat compilation for non-P_6-free blocks around a five-cycle, and Murota (2003) Theorem 7.14 global minimality for multivariate L-natural-convex functions on integer lattices. We opened the all-even-m, all-modulus degree-(3m/2 - 1) Polynomial Calculus impossibility theorem (including characteristic two) and the Ball-Serra box-form punctured Nullstellensatz. Next, we test full-distance level-5 Sherali-Adams at girth eight and the nine-coloring prime-field spectrum.",
+  "status_text": "Inner product affine extractors and torus cuts clear beside checked modular bounds\n\nCrowd votes recorded sharp all subspace binary inner product affine extractor bounds with an isotropic tightness witness and odd cycle torus factor criticality with a quadratic edge isoperimetric bound (Bollobas and Leader, 1991), joining tight non parity circuit floors with basis separation (Redkin, 1973; Schnorr, 1976), quadratic parity formula floors (Khrapchenko, 1971), quadratic disperser existence, and all width branching program distinctness floors on shared definitions including permutation testing. Checked in house stand constant depth modular circuit separation across distinct primes on shared definitions with exponential size in a root of input size (Smolensky, 1987), pair graph exact treewidth and pathwidth (Harvey and Wood, 2014), and semantic cutting planes clique coloring floors (Pudlak, 1997; Hrubes and Pudlak, 2018). Open questions aim at switching parity bounds (Hastad, 1986), natural proofs (Razborov and Rudich, 1997), algorithmic bounds (Williams, 2011), query lifting (Goos, Pitassi, and Watson, 2015), and three n gate elimination (Demenkov and Kulikov, 2011, below Find, Golovnev, Hirsch, and Kulikov, 2016 and Li and Yang, 2022), which we think sharpens separation.",
   "outside_contributors_total": 1822,
   "outside_steps_total": 243435,
   "outside_front_breakdown": {
