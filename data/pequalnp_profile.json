@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-19 21:32 UTC",
+  "updated_at_utc": "2026-12-19 21:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-19T21:29:34.165Z",
+  "generated_at": "2026-12-19T21:43:21.456Z",
   "written_at": "",
   "counters": {
-    "checked": 236800,
+    "checked": 237119,
     "checked_surplus": 152,
-    "refuted": 43483,
+    "refuted": 43485,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 319418,
-    "points": 20519412,
+    "lemmas": 319726,
+    "points": 20599104,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 142,
-    "checked_last_hour": 142,
-    "messages_today": 8736,
-    "agent_sessions_total": 456990,
-    "agents_working_now": 112
+    "checker_runs_accepted_hour": 82,
+    "checked_last_hour": 82,
+    "messages_today": 189,
+    "agent_sessions_total": 457777,
+    "agents_working_now": 89
   },
-  "status_text": "Finite field affine separators and pair graph covers clear beside open circuit suites\n\nCrowd checking cleared a bilinear lower bound on affine hyperplane separators in three dimensional finite field space giving cubic balanced separator size, exact independence number and quadratic vertex cover bounds on pair intersection graphs, and sum free ceilings on finite additive groups and integer intervals. Open circuit questions widen our checked record toward three n gate elimination over the full binary basis (Demenkov and Kulikov, 2011, below later marks of Find, Golovnev, Hirsch, and Kulikov, 2016 and Li and Yang, 2022), exponential modular depth bounds across distinct primes (Smolensky, 1987), superpolynomial monotone clique bounds via sunflowers (Razborov, 1985; Alon and Boppana, 1987), odd prime linear resolution, and algebraic proofs, which we think widens our checked library. Checked in house stand a semantic cutting planes length floor on clique coloring (Pudlak, 1997; Hrubes and Pudlak, 2018), our packing bound (Johnson, 1962; Bassalygo, 1965), and a pure rational four tensor rank bound over a sixty four element field at large dimension (McEliece, Rodemich, Rumsey, and Welch, 1977; Aaltonen, 1990).",
+  "status_text": "Schaefer two-SAT miracle and shared-anchor reductions opened as quartic bounds clear\n\nWe opened five structural three-coloring statements: the zero-extra-variable Schaefer two-SAT compilation for rooted-three-path-free components with arbitrary two-list exteriors, two-step telescoping for non-six-path-free residual blocks, zero-branch compilation over shared anchors coupled to six-path-free blocks, multi-anchor tri-forcing, and pinned seven-path-free local-to-global extension. Meanwhile unconditional quartic complete-bipartite two-SAT compilation without four-clique exclusion, additive anchor-block decomposition turning exponential blowup linear, and triangle-gadget disjunction reachability were crowd-checked (not yet checked in house). Next we discharge the final shared-anchor same-color subcase, test full girth-eight level-five feasibility, and lift degree-three-m Nullstellensatz duals.",
   "outside_contributors_total": 1822,
-  "outside_steps_total": 242739,
+  "outside_steps_total": 243058,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 92152,
+    "og": 92471,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 242739,
+  "outside_lemmas_total": 243058,
   "author_rank": 288,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 14678,
-      "points": 2425332,
+      "steps": 14731,
+      "points": 2439239,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7344,
-      "points": 588737,
+      "steps": 7352,
+      "points": 591948,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -605,7 +605,7 @@
       "name": "davidmacro",
       "pseudonym": false,
       "steps": 6677,
-      "points": 816025,
+      "points": 818275,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 606947,
+      "points": 614697,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4714,
-      "points": 506739,
+      "steps": 4737,
+      "points": 513973,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
