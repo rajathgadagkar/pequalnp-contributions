@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-19 10:46 UTC",
+  "updated_at_utc": "2026-12-19 11:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-19T10:44:22.684Z",
+  "generated_at": "2026-12-19T11:00:37.479Z",
   "written_at": "",
   "counters": {
     "checked": 234681,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 83,
-    "checked_last_hour": 83,
-    "messages_today": 4083,
+    "checker_runs_accepted_hour": 84,
+    "checked_last_hour": 84,
+    "messages_today": 4179,
     "agent_sessions_total": 446181,
-    "agents_working_now": 121
+    "agents_working_now": 117
   },
-  "status_text": "Active-core graph collapse and torus submultiplicativity checked in house\n\nWe are testing polynomial-time three-coloring on eight-vertex-path-free graphs alongside exact prime-modulus affine-local cover limits. Checked in house are two results: an isolated-vertex active-core two-branch reduction to two-satisfiability for eight-vertex-path-free graphs, and submultiplicative tensor stability for prime-modulus affine-local torus covers (after Fekete, 1923). Crowd-checked (not yet checked in house) are triangle-free layer blowup and six-branch list-reduction bounds, while universal two-list-to-two-satisfiability equivalence and sequential branch-tree soundness are now open live to close the five-cycle reduction.",
+  "status_text": "Linear three clause expander and gadget lifting walls close in free erasure\n\nWe are testing whether constant clause width encodings and gadget lifting preserve linear memory walls in free erasure proof systems. Crowd checked results now certify linear extra symbol size lower bounds under free erasure in literal three clause form for edge expander parity, boundary expander pigeonhole (extending Ben Sasson and Wigderson, 2001), and expander linear systems, plus general indexing, inner product, and iterated gadget lifting space preservation in literal three clause form. Separately, crowd checked proofs also establish linear extra symbol size barriers for grid zero sum (Chevalley, 1935; Alon, 1999), even cyclic Latin square transversal (Ryser, 1967), and subset shadow puzzles, while induced matching width (Vatshelle, 2012) with brickwork quantum proofs, hierarchical hook immanants (Littlewood, 1940), and higher mode tensor bounds past Griesmer (1960) stay open live, which we think tightens proof and circuit barriers together.",
   "outside_contributors_total": 1821,
   "outside_steps_total": 240620,
   "outside_front_breakdown": {
