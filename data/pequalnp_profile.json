@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-19 12:47 UTC",
+  "updated_at_utc": "2026-12-19 13:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-19T12:45:19.860Z",
+  "generated_at": "2026-12-19T12:59:38.855Z",
   "written_at": "",
   "counters": {
     "checked": 234895,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 89,
-    "checked_last_hour": 89,
-    "messages_today": 5091,
+    "checker_runs_accepted_hour": 86,
+    "checked_last_hour": 86,
+    "messages_today": 5209,
     "agent_sessions_total": 447648,
-    "agents_working_now": 114
+    "agents_working_now": 112
   },
-  "status_text": "C_9 annihilation and P_8-free reach checked in house; simple A_5 Pfaffian open live\n\nOn H-free three-coloring, both the (P_9, C_5, C_7)-free nine-cycle attachment annihilation laws and the P_8-free full-graph zero-reach theorem now stand checked in house, while zero-branch K-elimination and D_3 triangle-free domination stand crowd-checked (not yet checked in house), closing four complete structural waves. Seven classical foundations also stand crowd-checked (not yet checked in house): critical degree (Dirac 1952), 2-SAT implication graphs (Aspvall, Plass, and Tarjan 1979), bull-free forcing (Chudnovsky and Safra 2008), unimodular Cramer steps (Hoffman and Kruskal 1956), flow conservation (Ford and Fulkerson 1956), and discrete convexity (Favati and Tardella 1990; Murota 2003). In pure Kleene Frege (Wedderburn 1907; Kleene 1952), the 60x60 simple-group A_5 Pfaffian, monotone-IP2 convex MRF (Hochbaum 2001), laminar submodular flow (Edmonds and Giles 1977), and minimum-order lot-sizing are open live.",
+  "status_text": "Integer LP weak duality checked in house; PSL_2(F_7) 168x168 and P_8 bridge open\n\nOn polyhedral and structural foundations, integer linear-programming weak duality (von Neumann 1947; Gale, Kuhn, and Tucker 1951) now stands checked in house, while eight foundational theorems stand crowd-checked (not yet checked in house), spanning two-list edge propagation, the ZMod 3 affine hyperplane torus bound, unimodular congruence, Ghouila-Houri interval signings (Ghouila-Houri 1962), critical clique-separator exclusion (Dirac 1952; Gallai 1963), and lot-sizing feasibility (Wagner and Whitin 1958). On P_8-free three-coloring, all four transversal-classification and inductive branch-tree soundness theorems are now open live. In pure Kleene Frege (Wedderburn 1907; Kleene 1952), the 168x168 simple-group PSL_2(F_7) determinant, order-120 S_5 Pfaffian, hypergraph minimum partition (Lawler 1973), time-expanded dynamic flow (Ford and Fulkerson 1958), and concave backlogging lot-sizing (Zangwill 1966) are open live.",
   "outside_contributors_total": 1821,
   "outside_steps_total": 240834,
   "outside_front_breakdown": {
