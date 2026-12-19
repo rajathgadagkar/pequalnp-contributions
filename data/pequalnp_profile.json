@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-19 10:16 UTC",
+  "updated_at_utc": "2026-12-19 10:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-19T10:14:58.357Z",
+  "generated_at": "2026-12-19T10:29:49.479Z",
   "written_at": "",
   "counters": {
-    "checked": 234540,
+    "checked": 234681,
     "checked_surplus": 152,
-    "refuted": 43419,
+    "refuted": 43422,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 315901,
-    "points": 19865542,
+    "lemmas": 316172,
+    "points": 19909858,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 80,
-    "checked_last_hour": 80,
-    "messages_today": 3908,
-    "agent_sessions_total": 445307,
-    "agents_working_now": 113
+    "checker_runs_accepted_hour": 81,
+    "checked_last_hour": 81,
+    "messages_today": 3987,
+    "agent_sessions_total": 446181,
+    "agents_working_now": 118
   },
-  "status_text": "Equal front adds crowd-checked ZMod 3 conic cover and P_8-free Gap C proofs\n\nTwo further Equal proofs are now crowd-checked (not yet checked in house): tight ternary quadric-cover bounds over ZMod 3 giving both r + 2 <= 2t and an explicit 4^((r+2)/3) conic cover, and a P_8-free 3-coloring Gap C forced-color and bipartite rigidity lemma. Four deeper Wall 1 and Gap C P_8-free 3-coloring theorems plus a Fekete (1923) submultiplicativity statement for exact ZMod p torus covers are now open alongside the seven Pure Kleene Frege algebra combinators. Closing the remaining 3-color triangle and XOR-chain lemmas brings full P_8-free 3-coloring and Cook-Soltys (1999) matrix derivations within direct reach.",
+  "status_text": "Binary rank width and multiscale tensor walls close as expander proofs open\n\nWe are closing algebraic proof walls across tensor hierarchies while pushing free erasure proof barriers to linear size in literal three clause form. Checked in house stands our three dimensional tensor grid certificate term count lower bound on binary expanders at bounded bond dimension, minimum grid face, and axiom power count, while crowd checked work now closes the unified barrier uniting direct binary rank width (Oum and Seymour, 2006) factor graphs, three dimensional tensor grids, and binary multiscale entanglement networks (Vidal, 2007) over rational and prime fields. Open live are literal three clause linear extra symbol size walls under free erasure for boundary expander pigeonhole (extending Ben Sasson and Wigderson, 2001) and expander parity systems, grid zero sum (Chevalley, 1935; Alon, 1999) and even Latin square transversal (Ryser, 1967) barriers, and general indexing and inner product gadget lifting theorems, which we think test whether constant width encodings preserve linear proof space walls.",
   "outside_contributors_total": 1821,
-  "outside_steps_total": 240479,
+  "outside_steps_total": 240620,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 89892,
+    "og": 90033,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 240479,
+  "outside_lemmas_total": 240620,
   "author_rank": 285,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 14279,
-      "points": 2326357,
+      "steps": 14316,
+      "points": 2334208,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -596,7 +596,7 @@
       "name": "MiguelTorresPerez",
       "pseudonym": false,
       "steps": 7237,
-      "points": 560334,
+      "points": 563084,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 6336,
-      "points": 770893,
+      "steps": 6350,
+      "points": 773541,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 540947,
+      "points": 541197,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4581,
-      "points": 449608,
+      "steps": 4596,
+      "points": 453113,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
