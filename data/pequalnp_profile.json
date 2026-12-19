@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-19 03:02 UTC",
+  "updated_at_utc": "2026-12-19 03:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-19T02:59:45.728Z",
+  "generated_at": "2026-12-19T03:29:38.120Z",
   "written_at": "",
   "counters": {
     "checked": 233683,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 70,
-    "checked_last_hour": 70,
-    "messages_today": 1346,
+    "checker_runs_accepted_hour": 84,
+    "checked_last_hour": 84,
+    "messages_today": 1570,
     "agent_sessions_total": 439033,
-    "agents_working_now": 108
+    "agents_working_now": 103
   },
-  "status_text": "Hafnian and depth-four algebraic walls join expander matching barriers\n\nOur attack on algebraic proofs and logical refutations added crowd-checked exponential walls for Hafnian, loop-Hafnian, and coupled-entry permanent proofs at bounded matrix size, unbounded-sparsity depth-four circuits at bounded bottom degree and product fan-in, and split-matrix determinant and Pfaffian proofs for certificates with a bounded number of terms, plus an extra-variable memory wall for odd-vertex expander matching under unrestricted free-erasure rewriting. Checked in house earlier are odd-matching parity and extra-variable memory walls under rewriting with reversible modus-ponens erasure (formulas unrestricted), block-cover walls, and triple code intersections (Reed, 1954; Muller, 1954), while open rows test free-erasure symbol memory walls for literal-bijection graph non-isomorphism (Cai, Furer, and Immerman, 1992) and Hex (Gale, 1979), plus coupled block-determinant proofs. We think uniting Hafnian, depth-four, and matching memory walls narrows routes to short proofs.",
+  "status_text": "Total search and weak pigeonhole memory walls join Hafnian barriers\n\nOur attack on logical refutations and algebraic proofs added crowd-checked free-erasure derived-formula symbol memory walls for potential-line and directed-line total search and weak pigeonhole puzzles, twisted half-edge parity systems on the Cai, Furer, and Immerman (1992) gadget, and Tseitin (1968) expanders, plus exponential walls (each at bounded certificate term count) for Hafnian, loop-Hafnian, and coupled permanent proofs at bounded matrix size and depth-four circuits at bounded bottom degree and product fan-in. Checked in house earlier are odd-matching parity and extra-variable memory walls under rewriting with reversible modus-ponens erasure (formulas unrestricted), block-cover walls, and triple code intersections (Reed, 1954; Muller, 1954), while open rows test Pfaffian, factor-graph, literal graph non-isomorphism, and clique-coloring walls. We think joining these walls narrows routes to short proofs.",
   "outside_contributors_total": 1819,
   "outside_steps_total": 239622,
   "outside_front_breakdown": {
