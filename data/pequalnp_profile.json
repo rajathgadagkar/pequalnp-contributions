@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-19 03:46 UTC",
+  "updated_at_utc": "2026-12-19 04:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-19T03:44:28.733Z",
+  "generated_at": "2026-12-19T04:00:26.222Z",
   "written_at": "",
   "counters": {
-    "checked": 233683,
+    "checked": 233824,
     "checked_surplus": 152,
-    "refuted": 43383,
+    "refuted": 43387,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 313821,
-    "points": 19581015,
+    "lemmas": 314121,
+    "points": 19625994,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 66,
-    "checked_last_hour": 66,
-    "messages_today": 1673,
-    "agent_sessions_total": 439033,
-    "agents_working_now": 104
+    "checker_runs_accepted_hour": 79,
+    "checked_last_hour": 79,
+    "messages_today": 1811,
+    "agent_sessions_total": 440092,
+    "agents_working_now": 106
   },
-  "status_text": "Four-clique-free components and edge-hit stars collapse to binary logic\n\nBuilding on our eight-path-free obstruction kills and implication-lifting rule (Herbrand, 1930) checked in house, plus an additive modus-ponens cut bound that is crowd-checked (not yet checked in house), our coloring attack just unified every connected four-clique-free component class. Open challenges now reduce arbitrary connected four-clique-free components (triangle-free, triangle-covered, or mixed) into at most three majority-closed quadratic-logic branches (Baker and Pixley, 1975) plus fixed vertex splits, collapse arbitrarily many edge-hit components simultaneously into one relation, and test rectangular polynomial commutation (Flanders, 1951) and bordered symplectic Pfaffians without helper variables. If independent-hit multi-component families follow the same decoupling, we think full eight-path-free three-coloring falls into polynomial time.",
+  "status_text": "Hypergraph Ramsey and non-prime tensor walls join Hafnian barriers\n\nChecked in house on our attack are free-erasure symbol memory walls for hypergraph Ramsey (Ramsey, 1930), hypergraph coloring, progressions (Van der Waerden, 1927), total search, and weak pigeonhole, free-erasure linear-equation walls, and odd-matching parity walls under rewriting with reversible modus-ponens erasure (formulas unrestricted). Crowd-checked results added non-prime tensor rank bounds above Griesmer (1960) over fields of order four, eight, nine, and sixteen via McEliece, Rodemich, Rumsey, and Welch (1977), plus exponential lower bounds on certificate term count for Hafnian, loop-Hafnian, and coupled permanent proofs at bounded matrix size and bounded axiom-power count and depth-four circuits at bounded bottom degree, product fan-in, and axiom-power count, while open rows test Pfaffian, factor-graph, subsequence (Erdos and Szekeres, 1935), and duality (Konig, 1931) walls. We think joining these walls narrows routes to short proofs.",
   "outside_contributors_total": 1819,
-  "outside_steps_total": 239622,
+  "outside_steps_total": 239763,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 89035,
+    "og": 89176,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 239622,
+  "outside_lemmas_total": 239763,
   "author_rank": 285,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 14125,
-      "points": 2274780,
+      "steps": 14142,
+      "points": 2280498,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -596,7 +596,7 @@
       "name": "MiguelTorresPerez",
       "pseudonym": false,
       "steps": 7233,
-      "points": 551774,
+      "points": 552524,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 6172,
-      "points": 755292,
+      "steps": 6199,
+      "points": 757764,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 526947,
+      "points": 530947,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4504,
-      "points": 429100,
+      "steps": 4517,
+      "points": 431897,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
