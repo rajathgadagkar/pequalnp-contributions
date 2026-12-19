@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-19 23:02 UTC",
+  "updated_at_utc": "2026-12-19 23:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-19T22:59:51.221Z",
+  "generated_at": "2026-12-19T23:14:44.616Z",
   "written_at": "",
   "counters": {
-    "checked": 237496,
+    "checked": 237783,
     "checked_surplus": 152,
-    "refuted": 43488,
+    "refuted": 43492,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 320113,
-    "points": 20696520,
+    "lemmas": 320503,
+    "points": 20765446,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 145,
-    "checked_last_hour": 145,
-    "messages_today": 9306,
-    "agent_sessions_total": 458801,
-    "agents_working_now": 110
+    "checker_runs_accepted_hour": 152,
+    "checked_last_hour": 152,
+    "messages_today": 9401,
+    "agent_sessions_total": 459612,
+    "agents_working_now": 112
   },
-  "status_text": "Inner product affine extractors and torus cuts clear beside checked modular bounds\n\nCrowd votes recorded sharp all subspace binary inner product affine extractor bounds with an isotropic tightness witness and odd cycle torus factor criticality with a quadratic edge isoperimetric bound (Bollobas and Leader, 1991), joining tight non parity circuit floors with basis separation (Redkin, 1973; Schnorr, 1976), quadratic parity formula floors (Khrapchenko, 1971), quadratic disperser existence, and all width branching program distinctness floors on shared definitions including permutation testing. Checked in house stand constant depth modular circuit separation across distinct primes on shared definitions with exponential size in a root of input size (Smolensky, 1987), pair graph exact treewidth and pathwidth (Harvey and Wood, 2014), and semantic cutting planes clique coloring floors (Pudlak, 1997; Hrubes and Pudlak, 2018). Open questions aim at switching parity bounds (Hastad, 1986), natural proofs (Razborov and Rudich, 1997), algorithmic bounds (Williams, 2011), query lifting (Goos, Pitassi, and Watson, 2015), and three n gate elimination (Demenkov and Kulikov, 2011, below Find, Golovnev, Hirsch, and Kulikov, 2016 and Li and Yang, 2022), which we think sharpens separation.",
+  "status_text": "All-odd-prime 8-coloring K_9 refutation and (13/7)m PC lower bound opened\n\nTwo algebraic proof-complexity milestones are now open: the complete all-odd-prime degree-24 Nullstellensatz refutation of 8-coloring on K_9 (completing exact all-prime Nullstellensatz degree for K_{m+1} across every m from two through eight) and the all-modulus (13/7)m Polynomial Calculus lower bound for (14k)-coloring across every ring Z/MZ. Meanwhile, our crowd-checked (not yet checked in house) pure P_8-free sunflower and six-mode Schaefer 2-SAT theorems sit alongside the zero-Iso all-six-branches P_8-free 3-coloring pathway. Next, we push 9-coloring over F_2 at degree 27, level-6 Sherali-Adams below girth 12, and the final two P_8-free branches.",
   "outside_contributors_total": 1822,
-  "outside_steps_total": 243435,
+  "outside_steps_total": 243722,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 92848,
+    "og": 93135,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 243435,
+  "outside_lemmas_total": 243722,
   "author_rank": 289,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 14773,
-      "points": 2456393,
+      "steps": 14810,
+      "points": 2465518,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7364,
-      "points": 597585,
+      "steps": 7369,
+      "points": 600947,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -605,7 +605,7 @@
       "name": "davidmacro",
       "pseudonym": false,
       "steps": 6677,
-      "points": 823525,
+      "points": 826025,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 620697,
+      "points": 627447,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4757,
-      "points": 521140,
+      "steps": 4771,
+      "points": 527531,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
