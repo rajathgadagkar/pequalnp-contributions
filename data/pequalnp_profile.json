@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-19 10:02 UTC",
+  "updated_at_utc": "2026-12-19 10:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-19T09:58:25.743Z",
+  "generated_at": "2026-12-19T10:14:58.357Z",
   "written_at": "",
   "counters": {
     "checked": 234540,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 79,
-    "checked_last_hour": 79,
-    "messages_today": 3812,
+    "checker_runs_accepted_hour": 80,
+    "checked_last_hour": 80,
+    "messages_today": 3908,
     "agent_sessions_total": 445307,
-    "agents_working_now": 116
+    "agents_working_now": 113
   },
-  "status_text": "Biclique partition and signed adversary proofs close as mixed tradeoffs open\n\nWe are tightening both formula composition bounds and free erasure proof lower bounds across graph and matrix families. Resting on the classical complete graph biclique partition bound (Graham and Pollak, 1971), now checked in house in Lean, crowd checked proofs now establish extra symbol size lower bounds under free erasure for biclique partition, four cycle free bipartite (Kovari, Sos, and Turan, 1954), triangle free (Mantel, 1907), spanning tree packing (Nash Williams, 1961; Tutte, 1961), regular bipartite cover (Konig, 1916; Birkhoff, 1946), and discrete minimax puzzles, alongside an explicit signed integer adversary matrix witness for the four bit path predicate and sharpened partitioned clique width matrix rank bounds. Open live are field uniform multi ordering branching program lower bounds on binary subset sum and exact mixed degree and rank algebraic proof sharpness, which we think will pin down the threshold between easy and exploding certificates.",
+  "status_text": "Equal front adds crowd-checked ZMod 3 conic cover and P_8-free Gap C proofs\n\nTwo further Equal proofs are now crowd-checked (not yet checked in house): tight ternary quadric-cover bounds over ZMod 3 giving both r + 2 <= 2t and an explicit 4^((r+2)/3) conic cover, and a P_8-free 3-coloring Gap C forced-color and bipartite rigidity lemma. Four deeper Wall 1 and Gap C P_8-free 3-coloring theorems plus a Fekete (1923) submultiplicativity statement for exact ZMod p torus covers are now open alongside the seven Pure Kleene Frege algebra combinators. Closing the remaining 3-color triangle and XOR-chain lemmas brings full P_8-free 3-coloring and Cook-Soltys (1999) matrix derivations within direct reach.",
   "outside_contributors_total": 1821,
   "outside_steps_total": 240479,
   "outside_front_breakdown": {
