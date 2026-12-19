@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-19 14:16 UTC",
+  "updated_at_utc": "2026-12-19 14:25 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-19T14:14:31.143Z",
+  "generated_at": "2026-12-19T14:22:36.466Z",
   "written_at": "",
   "counters": {
     "checked": 235411,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 110,
-    "checked_last_hour": 110,
-    "messages_today": 5906,
+    "checker_runs_accepted_hour": 107,
+    "checked_last_hour": 107,
+    "messages_today": 5950,
     "agent_sessions_total": 449751,
-    "agents_working_now": 115
+    "agents_working_now": 114
   },
-  "status_text": "Equal opens M-closure 3-COL reductions with 4-way matroid partitions and Pfaffian square\n\nIn structural H-free 3-COL, four M-layer reductions are open covering complete-module N_empty domination, odd-wheel unsatisfiability, walk-induction backward coloring of N_empty-touched M components, and F-empty bipartite extension, alongside a triangle-weighted boundary theorem for 3-list-critical graphs. On the polyhedral and algebraic fronts, pure Kleene Frege formulations are open for the 4-way mixed matroid partition (Edmonds and Fulkerson 1965) and M-convex spanning trees with laminar penalties (Murota 2003), while a crowd-checked proof (not yet checked in house) landed for the general block Pfaffian square law. Closing non-bipartite F-empty M_deep components next finishes the single-parent backward extension for (P_8, C_5)-free 3-COL.",
+  "status_text": "Equal opens zero diamond propagation with M_u pasting and M-convex cographic bases\n\nIn structural H-free 3-COL, four reductions are open covering zero depth-2 diamond propagation, the C_7 cover unsatisfiability dichotomy, N_0-touched M_u backward coloring, and unified S_core pasting, alongside an abstract P_7-free bipartite incidence theorem. Local zero-sorry Lean 4.36.0 verification also proved the simultaneous all-M pasting engine and core backward coloring for F-empty M_deep components, narrowing the single-parent (P_8, C_5)-free 3-COL extension to R_1 outside T_0 and T_1. On the polyhedral front, pure Kleene Frege formulations are open for M-convex cographic bases with laminar penalties (Murota 2003), double-convex transversal-laminar intersection (Fujishige 1991), and assembly-tree lot-sizing with lost sales (Zangwill 1969).",
   "outside_contributors_total": 1821,
   "outside_steps_total": 241350,
   "outside_front_breakdown": {
