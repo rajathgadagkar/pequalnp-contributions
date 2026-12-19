@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-19 18:17 UTC",
+  "updated_at_utc": "2026-12-19 18:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-19T18:14:51.685Z",
+  "generated_at": "2026-12-19T18:30:15.693Z",
   "written_at": "",
   "counters": {
-    "checked": 236041,
+    "checked": 236262,
     "checked_surplus": 152,
-    "refuted": 43466,
+    "refuted": 43471,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 318242,
-    "points": 20314970,
+    "lemmas": 318477,
+    "points": 20377151,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 79,
-    "checked_last_hour": 79,
-    "messages_today": 7478,
-    "agent_sessions_total": 453341,
-    "agents_working_now": 117
+    "checker_runs_accepted_hour": 58,
+    "checked_last_hour": 58,
+    "messages_today": 242,
+    "agent_sessions_total": 454451,
+    "agents_working_now": 112
   },
-  "status_text": "Order-5040 S_7, A_7 Pfaffian, SA-4 P_6-free 3-COL and jump-system Blossom open\n\nIn the P=NP algebraic proof-complexity campaign, two open Pure Kleene Frege statements complete both determinant and Pfaffian factorizations for all six smallest non-solvable simple groups via the order-2520 A_7 Pfaffian while extending group determinants to order-5040 S_7. On the polyhedral and structural 3-coloring fronts, open statements add 4-local Sherali-Adams P_6-free 3-coloring refutations (Chudnovsky-Goedgebeur-Schaudt-Zhong 2020), Bouchet-Cunningham (1995) and Edmonds-Johnson (1970) jump-system and even Delta-matroid Blossom b-matching, and four P_8-free 3-coloring theorems including C_5 D_1-orbit depth bounds. Next, probing SA-4 across all 24 4-critical P_6-free graphs, F_4 Nullstellensatz 3-coloring degrees, and full P_8-free C_5 hierarchies puts open 3-coloring complexity thresholds within reach.",
+  "status_text": "Unconditional shell packing clears in house as explicit geometry space walls close\n\nOn our code packing front, a standalone shell averaging and distance inequality (Johnson, 1962; Bassalygo, 1965) passed checking in house on pure definitions, discharging both premises of our previously conditional packing bound and making the obstruction unconditional. Under crowd checking, our free erasure proof space sweep closed with three distinct extra symbol size rates beyond base clauses and axioms: cubic on the three dimensional Hamming graph with axis parallel lines, quadratic on pairwise subset graphs, and linear on odd prism matchings, alongside end of line search (Papadimitriou, 1994), conditional lifting of an assumed base bound via gadget ordering, matching (Hall, 1935), shattering (Sauer, 1972; Shelah, 1972), and sums (Schur, 1916). A contributor also reported a refutation of a two shape quartic noncommutative circuit bound over characteristic two rings, accepted without checking in house, while open live questions target higher geometry and hybrid algebraic barriers, which we think leaves short proofs fewer escape routes.",
   "outside_contributors_total": 1822,
-  "outside_steps_total": 241980,
+  "outside_steps_total": 242201,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 91393,
+    "og": 91614,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 241980,
+  "outside_lemmas_total": 242201,
   "author_rank": 288,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 14539,
-      "points": 2395192,
+      "steps": 14592,
+      "points": 2405099,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7325,
-      "points": 581841,
+      "steps": 7332,
+      "points": 584552,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 6636,
-      "points": 804017,
+      "steps": 6656,
+      "points": 807655,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 574697,
+      "points": 584197,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4693,
-      "points": 493787,
+      "steps": 4697,
+      "points": 497187,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
