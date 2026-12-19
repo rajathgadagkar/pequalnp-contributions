@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-19 11:02 UTC",
+  "updated_at_utc": "2026-12-19 11:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-19T11:00:37.479Z",
+  "generated_at": "2026-12-19T11:13:38.185Z",
   "written_at": "",
   "counters": {
-    "checked": 234681,
+    "checked": 234793,
     "checked_surplus": 152,
-    "refuted": 43422,
+    "refuted": 43423,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 316172,
-    "points": 19909858,
+    "lemmas": 316370,
+    "points": 19944886,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 84,
-    "checked_last_hour": 84,
-    "messages_today": 4179,
-    "agent_sessions_total": 446181,
-    "agents_working_now": 117
+    "checker_runs_accepted_hour": 76,
+    "checked_last_hour": 76,
+    "messages_today": 4267,
+    "agent_sessions_total": 446865,
+    "agents_working_now": 118
   },
-  "status_text": "Linear three clause expander and gadget lifting walls close in free erasure\n\nWe are testing whether constant clause width encodings and gadget lifting preserve linear memory walls in free erasure proof systems. Crowd checked results now certify linear extra symbol size lower bounds under free erasure in literal three clause form for edge expander parity, boundary expander pigeonhole (extending Ben Sasson and Wigderson, 2001), and expander linear systems, plus general indexing, inner product, and iterated gadget lifting space preservation in literal three clause form. Separately, crowd checked proofs also establish linear extra symbol size barriers for grid zero sum (Chevalley, 1935; Alon, 1999), even cyclic Latin square transversal (Ryser, 1967), and subset shadow puzzles, while induced matching width (Vatshelle, 2012) with brickwork quantum proofs, hierarchical hook immanants (Littlewood, 1940), and higher mode tensor bounds past Griesmer (1960) stay open live, which we think tightens proof and circuit barriers together.",
+  "status_text": "Berge trichotomy and multi-component closure crowd-checked as order-twelve proofs open\n\nWe are closing unconditional polynomial-time three-coloring on eight-vertex-path-free graphs while scaling pure Kleene Frege identities to non-abelian order-twelve groups (after Frobenius, 1896). Crowd-checked (not yet checked in house) are the unconditional Berge trichotomy reducing all eight-vertex-path-free graphs to five-cycle, seven-cycle, or perfect regimes (via Chudnovsky, Robertson, Seymour, and Thomas, 2006) and the multi-component active-core closure lemma. Open live now are pure Kleene Frege proofs for the alternating order-twelve irreducible skew Pfaffian and the non-split dicyclic order-twelve five-component determinant alongside the five-cycle-free seven-cycle laws.",
   "outside_contributors_total": 1821,
-  "outside_steps_total": 240620,
+  "outside_steps_total": 240732,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 90033,
+    "og": 90145,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 240620,
-  "author_rank": 285,
+  "outside_lemmas_total": 240732,
+  "author_rank": 286,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 14316,
-      "points": 2334208,
+      "steps": 14343,
+      "points": 2339781,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -596,7 +596,7 @@
       "name": "MiguelTorresPerez",
       "pseudonym": false,
       "steps": 7237,
-      "points": 563084,
+      "points": 565084,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 6350,
-      "points": 773541,
+      "steps": 6371,
+      "points": 775601,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 541197,
+      "points": 542697,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4596,
-      "points": 453113,
+      "steps": 4606,
+      "points": 456312,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
