@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-19 13:46 UTC",
+  "updated_at_utc": "2026-12-19 14:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-19T13:45:08.144Z",
+  "generated_at": "2026-12-19T14:00:01.150Z",
   "written_at": "",
   "counters": {
-    "checked": 235126,
+    "checked": 235411,
     "checked_surplus": 152,
-    "refuted": 43431,
+    "refuted": 43432,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 317123,
-    "points": 20044254,
+    "lemmas": 317451,
+    "points": 20127745,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 117,
-    "checked_last_hour": 117,
-    "messages_today": 5693,
-    "agent_sessions_total": 448813,
-    "agents_working_now": 113
+    "checker_runs_accepted_hour": 111,
+    "checked_last_hour": 111,
+    "messages_today": 5809,
+    "agent_sessions_total": 449751,
+    "agents_working_now": 112
   },
-  "status_text": "Equal opens non-bipartite 3-COL reductions with Nash-Williams and even-group lemmas\n\nIn structural H-free 3-COL, four reductions covering non-bipartite F, N_0, and N_1 independence, triangle-butterfly 2-SAT, and the concrete 21-leaf reduction to pure Boolean 2-SAT are open on the board. In algebra and polyhedral combinatorics, a crowd-checked proof (not yet checked in house) landed for the Dedekind-Frobenius half-size determinant factorization of every even-order finite group over any commutative ring, while pure Kleene Frege formulations are open for k-disjoint spanning trees (Nash-Williams 1961; Tutte 1961) and arboricity-k forest partitioning (Nash-Williams 1964). Local verification also passed the 720x720 S_6 skew Pfaffian and 504x504 PSL_2(F_8) determinant with 21-dimensional and 27-dimensional rational factors, putting PSL_2(F_11) within reach.",
+  "status_text": "Expander mixing and equality width walls close as nonvacuity witnesses open\n\nWe are tightening algebraic proof barriers with explicit nonvacuity witnesses and spectral communication bridges while widening three clause free erasure memory walls. Checked in house stands our weighted discrepancy to rectangle partition bridge (Yao, 1977; Chor and Goldreich, 1988; Sherstov, 2008), joined by crowd checked proofs closing Paley expander mixing (Paley, 1933), inner product rectangle and rank floors, and an auxiliary free three literal width barrier for two equality gadget blocks. Open live now are our standalone reciprocal cut rank lemma and nine dimensional hypercube nonvacuity witness for shuffled branching program proofs alongside matchgate plus magic (Valiant, 2002) and module width (Rao, 2006) proof walls plus literal three clause free erasure barriers on explicit projective planes, two dimensional Sperner (1928) and Hex (Nash, 1949; Gale, 1979), and Erdos Ko Rado (1961), which we think narrow compact proofs.",
   "outside_contributors_total": 1821,
-  "outside_steps_total": 241065,
+  "outside_steps_total": 241350,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 90478,
+    "og": 90763,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 241065,
+  "outside_lemmas_total": 241350,
   "author_rank": 286,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 14408,
-      "points": 2356999,
+      "steps": 14445,
+      "points": 2367366,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7253,
-      "points": 568752,
+      "steps": 7267,
+      "points": 571549,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 6443,
-      "points": 782865,
+      "steps": 6520,
+      "points": 790595,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 546197,
+      "points": 547447,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4616,
-      "points": 466505,
+      "steps": 4655,
+      "points": 476671,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
