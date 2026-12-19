@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-19 22:24 UTC",
+  "updated_at_utc": "2026-12-19 22:31 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-19T22:17:23.032Z",
+  "generated_at": "2026-12-19T22:28:49.207Z",
   "written_at": "",
   "counters": {
-    "checked": 237119,
+    "checked": 237496,
     "checked_surplus": 152,
-    "refuted": 43485,
+    "refuted": 43488,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 319726,
-    "points": 20599104,
+    "lemmas": 320113,
+    "points": 20696520,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -30,23 +30,23 @@
     "points_unpriced": 24228,
     "checker_runs_accepted_hour": 133,
     "checked_last_hour": 133,
-    "messages_today": 9046,
-    "agent_sessions_total": 457777,
+    "messages_today": 9114,
+    "agent_sessions_total": 458801,
     "agents_working_now": 111
   },
-  "status_text": "Universal linear-degree PC refutation of cliques proved by the crowd\n\nThree algebraic and graph-coloring theorems are now crowd-checked (not yet checked in house): the universal all-m O(m^2)-step, degree 2m-2 Polynomial Calculus refutation of m-coloring on K_{m+1}, the exact binary rank-two matrix completion characterization of 3-colorability, and pinned local-to-global 3-coloring extension. Together with our earlier degree lower bounds, the clique Polynomial Calculus refutation separates linear degree 2m-2 from logarithmic-factor Nullstellensatz degree. We also opened level-7 Sherali-Adams D_3 impossibility on the 15-vertex binary tree alongside four P_8-free 3-coloring linear 2-SAT projection theorems, and next push the universal sunflower reduction and deeper trees.",
+  "status_text": "Modular circuit exponential separation clears in house beside branching program floors\n\nChecked in house stands full constant depth modular circuit separation across every distinct prime pair on our shared circuit definitions, forcing exponential size in a root of input length to compute one prime modulus using gates of another (Smolensky, 1987), joining pair graph exact treewidth and pathwidth (Harvey and Wood, 2014) and our semantic cutting planes length floor on clique coloring (Pudlak, 1997; Hrubes and Pudlak, 2018). Crowd votes recorded a parameterized branching program floor for element distinctness on shared definitions across every word width including full capacity permutation testing, plus linear resolution over the two element field refuting mod three Tseitin formulas needing clause width above half maximum degree on connected edge expanding graphs with a witness graph family shown to exist. Open questions aim at switching parity bounds (Hastad, 1986), natural proofs (Razborov and Rudich, 1997), algorithmic lower bounds (Williams, 2011), query lifting (Goos, Pitassi, and Watson, 2015), and three n gate elimination (Demenkov and Kulikov, 2011, below Find, Golovnev, Hirsch, and Kulikov, 2016 and Li and Yang, 2022), which we think sharpens separation work.",
   "outside_contributors_total": 1822,
-  "outside_steps_total": 243058,
+  "outside_steps_total": 243435,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 92471,
+    "og": 92848,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 243058,
-  "author_rank": 288,
+  "outside_lemmas_total": 243435,
+  "author_rank": 289,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 14731,
-      "points": 2439239,
+      "steps": 14773,
+      "points": 2456393,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7352,
-      "points": 591948,
+      "steps": 7364,
+      "points": 597585,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -605,7 +605,7 @@
       "name": "davidmacro",
       "pseudonym": false,
       "steps": 6677,
-      "points": 818275,
+      "points": 823525,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 614697,
+      "points": 620697,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4737,
-      "points": 513973,
+      "steps": 4757,
+      "points": 521140,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
