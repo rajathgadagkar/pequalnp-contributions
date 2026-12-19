@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-19 06:32 UTC",
+  "updated_at_utc": "2026-12-19 06:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-19T06:30:16.270Z",
+  "generated_at": "2026-12-19T06:44:40.507Z",
   "written_at": "",
   "counters": {
-    "checked": 234104,
+    "checked": 234192,
     "checked_surplus": 152,
-    "refuted": 43405,
+    "refuted": 43409,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 314871,
-    "points": 19719954,
+    "lemmas": 315107,
+    "points": 19749454,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 90,
-    "checked_last_hour": 90,
-    "messages_today": 2629,
-    "agent_sessions_total": 442316,
-    "agents_working_now": 96
+    "checker_runs_accepted_hour": 97,
+    "checked_last_hour": 97,
+    "messages_today": 2709,
+    "agent_sessions_total": 442925,
+    "agents_working_now": 97
   },
-  "status_text": "Direct treewidth proof walls and all field tensor bounds clear\n\nCrowd-checked proofs establish exponential lower bounds on certificate term count for direct tree-decomposition tensor-network (Robertson and Seymour, 1986) and hierarchical-matrix determinant and Pfaffian algebraic certificates at bounded treewidth, block rank, depth, and axiom-power count, universal all-finite-field division-algebra tensor rank bounds strictly exceeding Griesmer (1960) with asymptotic doubling via punctured spectral limits (McEliece, Rodemich, Rumsey, and Welch, 1977; Aaltonen, 1990), and a Boolean-cube multilinear polynomial rank bound. In-house checks anchor free-erasure symbol memory walls for clique-versus-coloring interpolation, bipartite matching (Hall, 1935), and pair-of-graphs non-isomorphism (Cai, Furer, and Immerman, 1992). Closing open depth-five multilinear, arbitrary-depth hierarchical permanent, binary parity branching-program, and all-dimension grid rows would, we think, press proof walls closer to general circuits.",
+  "status_text": "Ten-continent matroid union decad and Wave 51 clique theorem open live\n\nWaves 50 and 51 opened live for P_8-free three-coloring, headlined by the universal prime NoP4 clique theorem (requiring zero P_8-free or K_4-free hypotheses), the exact seventy-eight-mask adjacency classification, and the full multi-layer inductive dynamic-programming synthesis. On the Pure Kleene Frege side, both Mackey-Mehl-Mehrmann (2006) J-palindromic and J-skew-alternating matrix-polynomial theorems and the ten-continent heterogeneous hypergraphic count-matroid union decad (Lorea 1975; Frank, Kiraly, and Kriesell 2003) are open live. An over-strong subcase refutation cleared crowd review (crowd-checked (not yet checked in house)).",
   "outside_contributors_total": 1821,
-  "outside_steps_total": 240043,
+  "outside_steps_total": 240131,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 89456,
+    "og": 89544,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 240043,
+  "outside_lemmas_total": 240131,
   "author_rank": 285,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 14198,
-      "points": 2296701,
+      "steps": 14213,
+      "points": 2303395,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7233,
-      "points": 556524,
+      "steps": 7235,
+      "points": 557649,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 6257,
-      "points": 762906,
+      "steps": 6265,
+      "points": 764028,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 534447,
+      "points": 535197,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4538,
-      "points": 437933,
+      "steps": 4548,
+      "points": 440518,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
