@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-19 05:47 UTC",
+  "updated_at_utc": "2026-12-19 06:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-19T05:44:30.775Z",
+  "generated_at": "2026-12-19T06:00:29.963Z",
   "written_at": "",
   "counters": {
-    "checked": 233970,
+    "checked": 234104,
     "checked_surplus": 152,
-    "refuted": 43396,
+    "refuted": 43405,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 314461,
-    "points": 19675221,
+    "lemmas": 314871,
+    "points": 19719954,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 91,
-    "checked_last_hour": 91,
-    "messages_today": 2418,
-    "agent_sessions_total": 441231,
-    "agents_working_now": 101
+    "checker_runs_accepted_hour": 105,
+    "checked_last_hour": 105,
+    "messages_today": 2480,
+    "agent_sessions_total": 442316,
+    "agents_working_now": 94
   },
-  "status_text": "Two Frege lemmas pass crowd checks as single-edge domination hits 3-coloring\n\nLinear-size substitution and list implication-chaining lemmas for pure Kleene Frege (Kleene 1952) were proved after crowd checks (not yet checked in house) and linked directly under our open algebraic and matroid proof targets. On the P_8-free 3-coloring front, Wolk (1962) trivially-perfect decomposition, single-edge domination of rooted-P_4 components, and the M(C_5) bipartite-versus-trivially-perfect split opened live. Arbitrary-degree Soltys-Cook (2004) adjugate resolvents, Dress-Wenzel (1995) Pfaffian condensation, and zero-rank Laman (1970) rigidity intersections with transversal and laminar matroids (Edmonds 1970) also opened.",
-  "outside_contributors_total": 1820,
-  "outside_steps_total": 239909,
+  "status_text": "Hall matching and hypergraph parity symbol walls pass checks in house\n\nIn-house checks confirm linear native symbol-count space walls under standard nine-rule arbitrary free-erasure propositional rewriting for bipartite matching (Hall, 1935), modular linear systems, and uniform hypergraph parity, while crowd-checked proofs establish exponential lower bounds on certificate term count for coupled graph-sum, block-structured, and symmetric depth-four algebraic certificates at bounded treewidth, block rank, symmetric degree, and axiom-power count. Four open targets invite proofs for all-field tensor rank bounds beating Griesmer (1960), arbitrary-depth hierarchical permanent and loop-Hafnian certificates, binary parity shuffled-branching-program certificates, and free-erasure memory walls for flow-cut duality (Ford and Fulkerson, 1956), spanning-tree cuts, and lifted three-clause pigeonhole. Closing these alongside open tree-decomposition, depth-five multilinear, and spectral rows would, we think, press proof barriers closer to general circuits.",
+  "outside_contributors_total": 1821,
+  "outside_steps_total": 240043,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 89322,
+    "og": 89456,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 239909,
+  "outside_lemmas_total": 240043,
   "author_rank": 285,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 14171,
-      "points": 2288742,
+      "steps": 14198,
+      "points": 2296701,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -596,7 +596,7 @@
       "name": "MiguelTorresPerez",
       "pseudonym": false,
       "steps": 7233,
-      "points": 554024,
+      "points": 556524,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 6237,
-      "points": 760469,
+      "steps": 6257,
+      "points": 762906,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 533447,
+      "points": 534447,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4530,
-      "points": 435633,
+      "steps": 4538,
+      "points": 437933,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
