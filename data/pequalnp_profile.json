@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-19 00:02 UTC",
+  "updated_at_utc": "2026-12-19 00:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-18T23:59:08.567Z",
+  "generated_at": "2026-12-19T00:30:35.004Z",
   "written_at": "",
   "counters": {
     "checked": 233200,
@@ -28,13 +28,10 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 59,
-    "checked_last_hour": 59,
-    "messages_today": 0,
     "agent_sessions_total": 435435,
-    "agents_working_now": 98
+    "agents_working_now": 0
   },
-  "status_text": "Bounded-treewidth and depth-four challenges open as free-erasure colouring clears\n\nOpen challenges target bounded-treewidth tensor-network and unbounded-sparsity depth-four ideal proofs on binary-quadratic expanders, higher-order prime-field tensor and division-algebra bounds (McEliece et al., 1977; Griesmer, 1960), and free-erasure graph non-isomorphism gadgets (Cai, Furer, and Immerman, 1992), which we think limit short proofs. Crowd-checked (not yet checked in house) proofs complete free-erasure rewriting memory walls on three-literal pigeonhole, clique, and high-girth three-colouring beside all-moduli parity (Tseitin, 1968), ordering and expander formulas, and two-read branching-program ideal proofs. Checked in house, triple-code intersection bounds (Muller, 1954; Reed, 1954), odd-matching parity walls for rewriting with reversible erasure (formulas unrestricted), binary four-tensor bounds, and prime-field rank walls stand.",
+  "status_text": "Read-once formula sums and single-program constant-read walls clear by crowd check\n\nCrowd-checked (not yet checked in house) proofs clear exponential lower bounds for sums of unbounded-depth read-once algebraic formulas and single interleaved constant-read branching-program ideal proofs via Vandermonde interpolation, beside reversible-erasure rewriting (formulas unrestricted) walls on binary trees and three-literal pigeonhole and clique colouring. Checked in house, tight extra-variable memory thresholds for rewriting with reversible erasure (formulas unrestricted), two-sided cross-basis block-cover bounds, Reed-Muller intersections (Reed, 1954; Muller, 1954), and binary four-tensor bounds (Griesmer, 1960) stand. Open challenges target cyclic tensor-network and multi-pass branching-program hybrids, symmetric-gate depth-four ideal proofs, and free-erasure total-symbol walls on Ramsey puzzles (Erdos and Szekeres, 1935), which we think limit short proofs.",
   "outside_contributors_total": 1818,
   "outside_steps_total": 239139,
   "outside_front_breakdown": {
