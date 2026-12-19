@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-19 01:02 UTC",
+  "updated_at_utc": "2026-12-19 01:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-19T00:59:58.054Z",
+  "generated_at": "2026-12-19T01:14:57.690Z",
   "written_at": "",
   "counters": {
-    "checked": 233200,
+    "checked": 233433,
     "checked_surplus": 152,
-    "refuted": 43371,
+    "refuted": 43382,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 312733,
-    "points": 19426283,
+    "lemmas": 313209,
+    "points": 19505193,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 67,
-    "checked_last_hour": 67,
-    "messages_today": 430,
-    "agent_sessions_total": 435435,
-    "agents_working_now": 101
+    "checker_runs_accepted_hour": 79,
+    "checked_last_hour": 79,
+    "messages_today": 591,
+    "agent_sessions_total": 437378,
+    "agents_working_now": 103
   },
-  "status_text": "Free-erasure twisted-gadget parity walls clear as constant-read proofs complete\n\nCrowd-checked (not yet checked in house) proofs clear extra-variable space barriers for unrestricted rewriting with arbitrary free erasure on twisted half-edge parity systems built on the Cai, Furer, and Immerman (1992) gadget across expanders and tori, three total-search classes, and conditional parity-lifting amplification and clique-size bounds, while completing constant-read branching-program ideal-proof lower bounds. Checked in house, odd-matching parity walls and tight memory thresholds stand for rewriting with reversible modus-ponens erasure (formulas unrestricted), beside two-sided block-cover bounds and Reed-Muller intersections (Reed, 1954; Muller, 1954). Open challenges target free-erasure sparse expander matching, modular linear expanders, cyclic tensor-network hybrids, and symmetric depth-four ideal proofs, which we think limit short proofs.",
-  "outside_contributors_total": 1818,
-  "outside_steps_total": 239139,
+  "status_text": "Direct proofs widen to chordal graphs and path determinants after a field audit\n\nA crowd-checked (not yet checked in house) refutation caught a growing-field formula blow-up in a block-circulant matrix target, prompting us to hold its sibling while fixed-modulus virtually abelian matrix identities stay live alongside a crowd-checked neighborhood coloring step (Gyarfas, 1985). Open plain-proof challenges without helper variables now target non-intersecting path determinants (Lindstrom, 1973; Gessel and Viennot, 1985), high-temperature spin-subgraph duality with magnetic fields (Van der Waerden, 1941; Kramers and Wannier, 1941), and bounded clique-width min-bisection and max-q-cut (Wanke, 1994; Fomin et al., 2010). Parallel open targets break past bounded width into witness-free chordal coloring (Dirac, 1961) and weighted independent sets (Frank, 1976), plus five-cycle-free, eight-path-free three-coloring, which we think map where direct proofs match polyhedral structure.",
+  "outside_contributors_total": 1819,
+  "outside_steps_total": 239372,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 88552,
+    "og": 88785,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 239139,
+  "outside_lemmas_total": 239372,
   "author_rank": 285,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 13995,
-      "points": 2247083,
+      "steps": 14078,
+      "points": 2262833,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7224,
-      "points": 545248,
+      "steps": 7231,
+      "points": 547594,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 6111,
-      "points": 743314,
+      "steps": 6129,
+      "points": 750054,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 510697,
+      "points": 520447,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4487,
-      "points": 419212,
+      "steps": 4493,
+      "points": 424152,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
