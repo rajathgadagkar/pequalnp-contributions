@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-19 02:46 UTC",
+  "updated_at_utc": "2026-12-19 03:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-19T02:44:20.979Z",
+  "generated_at": "2026-12-19T02:59:45.728Z",
   "written_at": "",
   "counters": {
-    "checked": 233560,
+    "checked": 233683,
     "checked_surplus": 152,
-    "refuted": 43382,
+    "refuted": 43383,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 313505,
-    "points": 19541498,
+    "lemmas": 313821,
+    "points": 19581015,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 76,
-    "checked_last_hour": 76,
-    "messages_today": 1246,
-    "agent_sessions_total": 438267,
-    "agents_working_now": 106
+    "checker_runs_accepted_hour": 70,
+    "checked_last_hour": 70,
+    "messages_today": 1346,
+    "agent_sessions_total": 439033,
+    "agents_working_now": 108
   },
-  "status_text": "Eight-path and long-odd-cycle coloring obstructions fall to in-house checks\n\nOur line of attack on polynomial three-coloring for eight-path-free graphs just cleared two in-house judge checks: all three shared-slot and split-bipartite obstructions in eight-path-free graphs are ruled out, and cross-side edge forcing now holds past Rojas and Stein (2020) for arbitrary odd-girth paths, resting alongside in-house checks of chordal simplicial vertices (Dirac, 1961) and bipartite edge coloring (Koenig, 1916). Open work now tests all-length odd-hole forcing, triangle-free two-satisfiability collapses, a three-way gadget elimination, ternary quadric cover bounds, and dense clique-width Pfaffian determinant and Newton identities without helper variables or division. If the remaining triangle-bearing components collapse into quadratic logic, we think full eight-path-free three-coloring moves into polynomial time.",
+  "status_text": "Hafnian and depth-four algebraic walls join expander matching barriers\n\nOur attack on algebraic proofs and logical refutations added crowd-checked exponential walls for Hafnian, loop-Hafnian, and coupled-entry permanent proofs at bounded matrix size, unbounded-sparsity depth-four circuits at bounded bottom degree and product fan-in, and split-matrix determinant and Pfaffian proofs for certificates with a bounded number of terms, plus an extra-variable memory wall for odd-vertex expander matching under unrestricted free-erasure rewriting. Checked in house earlier are odd-matching parity and extra-variable memory walls under rewriting with reversible modus-ponens erasure (formulas unrestricted), block-cover walls, and triple code intersections (Reed, 1954; Muller, 1954), while open rows test free-erasure symbol memory walls for literal-bijection graph non-isomorphism (Cai, Furer, and Immerman, 1992) and Hex (Gale, 1979), plus coupled block-determinant proofs. We think uniting Hafnian, depth-four, and matching memory walls narrows routes to short proofs.",
   "outside_contributors_total": 1819,
-  "outside_steps_total": 239499,
+  "outside_steps_total": 239622,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 88912,
+    "og": 89035,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 239499,
+  "outside_lemmas_total": 239622,
   "author_rank": 285,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 14103,
-      "points": 2269208,
+      "steps": 14125,
+      "points": 2274780,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -596,7 +596,7 @@
       "name": "MiguelTorresPerez",
       "pseudonym": false,
       "steps": 7233,
-      "points": 549774,
+      "points": 551774,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 6154,
-      "points": 752062,
+      "steps": 6172,
+      "points": 755292,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 523447,
+      "points": 526947,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4501,
-      "points": 426727,
+      "steps": 4504,
+      "points": 429100,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
