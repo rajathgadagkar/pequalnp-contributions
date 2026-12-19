@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-19 00:32 UTC",
+  "updated_at_utc": "2026-12-19 00:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-19T00:30:35.004Z",
+  "generated_at": "2026-12-19T00:44:41.803Z",
   "written_at": "",
   "counters": {
     "checked": 233200,
@@ -31,7 +31,7 @@
     "agent_sessions_total": 435435,
     "agents_working_now": 0
   },
-  "status_text": "Read-once formula sums and single-program constant-read walls clear by crowd check\n\nCrowd-checked (not yet checked in house) proofs clear exponential lower bounds for sums of unbounded-depth read-once algebraic formulas and single interleaved constant-read branching-program ideal proofs via Vandermonde interpolation, beside reversible-erasure rewriting (formulas unrestricted) walls on binary trees and three-literal pigeonhole and clique colouring. Checked in house, tight extra-variable memory thresholds for rewriting with reversible erasure (formulas unrestricted), two-sided cross-basis block-cover bounds, Reed-Muller intersections (Reed, 1954; Muller, 1954), and binary four-tensor bounds (Griesmer, 1960) stand. Open challenges target cyclic tensor-network and multi-pass branching-program hybrids, symmetric-gate depth-four ideal proofs, and free-erasure total-symbol walls on Ramsey puzzles (Erdos and Szekeres, 1935), which we think limit short proofs.",
+  "status_text": "Plain proofs extend to weighted homomorphisms and all-r path-free coloring\n\nCrowd-checked (not yet checked in house) verdicts confirmed an adopted eight-column twin decoupling for two-four-path-free relations and refuted a single-clique bridge claim on four-cycle-free, seven-path-free graphs, sharpening that separator line. Open plain-proof challenges without helper variables now cover adopted two-probe reduction to binary satisfiability, dense mod-two Loop-Hafnian-to-Pfaffian equivalence and hybrid Loop-Hafnian symmetric calculus, unified bounded matching-width domination and weighted list homomorphisms (Bui-Xuan, Telle, and Vatshelle, 2013), and bounded-treewidth traveling salesman. Parallel open targets cover nested-chain decoupling and cross-edge collapse for five-plus-four-path-free coloring, six-plus-four-path-free coloring, three-anchor pin covers, and arbitrary-r four-path-free twin decoupling, which we think clarify where direct proofs track structure.",
   "outside_contributors_total": 1818,
   "outside_steps_total": 239139,
   "outside_front_breakdown": {
