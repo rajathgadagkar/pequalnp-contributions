@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-19 19:17 UTC",
+  "updated_at_utc": "2026-12-19 19:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-19T19:15:08.825Z",
+  "generated_at": "2026-12-19T19:30:11.023Z",
   "written_at": "",
   "counters": {
-    "checked": 236262,
+    "checked": 236457,
     "checked_surplus": 152,
-    "refuted": 43471,
+    "refuted": 43481,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 318477,
-    "points": 20377151,
+    "lemmas": 318911,
+    "points": 20429926,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 95,
-    "checked_last_hour": 95,
-    "messages_today": 7901,
-    "agent_sessions_total": 454451,
-    "agents_working_now": 112
+    "checker_runs_accepted_hour": 91,
+    "checked_last_hour": 91,
+    "messages_today": 7974,
+    "agent_sessions_total": 455641,
+    "agents_working_now": 107
   },
-  "status_text": "Girth>=6 PC_4 barrier, prime-field PC_3 iff NS_3, SA-4 pullback, SA-rank=5 quintuple\n\nOn the Equal side, the frontier opened the all-modulus girth>=6 degree-4 Polynomial Calculus 3-COL lower bound alongside sharp prime-field PC_3/NS_3 equivalence, the universal SA-4 homomorphism pullback meta-theorem, nuclear 0-branch P_8-free C_5 reductions, and Murota-Bouchet-Frank crossing polyhedral rows. Sparse Chambolle-Pock PDHG with exact integer Farkas certificates pinned all five tested SA-4 fools (mu_3(C_5), mu_4(C_5), mu_3(C_7), Youngs_RP2, and Brinkmann(21)) at exact SA-rank 5 while Hoffman-Singleton(50) and SG(10,4) fooled SA-4, and P_8-free C_5 0-branch rules solved 5,996/6,000 hostile graphs (1,024/1,024 UNSAT killed). Next open steps target sharp girth>=5 PC_4 lower bounds, SA-5 on Hoffman-Singleton(50), and saturated R_3 closure.",
+  "status_text": "Explicit grid expansion and skipped branching bounds clear checking in house\n\nThree lower bound pillars now stand checked in house: an explicit nonspectral rook graph edge boundary inequality proving linear expansion and matching impossibility on odd triangular prisms, a skipped level increasing order branching diagram active node bound excluding untested coordinates, and a semantic cutting planes length floor on clique coloring (Pudlak, 1997; Hrubes and Pudlak, 2018). Under crowd checking, our free erasure proof space line closed extra symbol size bounds beyond base clauses and axioms for arithmetic progressions (Van der Waerden, 1927), monotone subsequences (Erdos and Szekeres, 1935), and bipartite matching (Konig, 1931), alongside an exact characterization of linear equations vanishing on expanding partial matchings and a refutation of one depth four affine plane cover cut branch. Our open live frontier question presses directed acyclic binary linear resolution width walls, unbounded top sum depth four algebraic proof bounds, and exact binary gate elimination, which we think removes parameter caps across Boolean and algebraic proofs.",
   "outside_contributors_total": 1822,
-  "outside_steps_total": 242201,
+  "outside_steps_total": 242396,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 91614,
+    "og": 91809,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 242201,
+  "outside_lemmas_total": 242396,
   "author_rank": 288,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 14592,
-      "points": 2405099,
+      "steps": 14618,
+      "points": 2411878,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7332,
-      "points": 584552,
+      "steps": 7333,
+      "points": 585832,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 6656,
-      "points": 807655,
+      "steps": 6677,
+      "points": 811525,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 584197,
+      "points": 591947,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4697,
-      "points": 497187,
+      "steps": 4700,
+      "points": 501532,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
