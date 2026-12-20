@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-20 06:47 UTC",
+  "updated_at_utc": "2026-12-20 07:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T06:44:35.234Z",
+  "generated_at": "2026-12-20T07:00:21.489Z",
   "written_at": "",
   "counters": {
     "checked": 240895,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 150,
-    "checked_last_hour": 150,
-    "messages_today": 2832,
+    "checker_runs_accepted_hour": 114,
+    "checked_last_hour": 114,
+    "messages_today": 2929,
     "agent_sessions_total": 470423,
-    "agents_working_now": 110
+    "agents_working_now": 114
   },
-  "status_text": "Equal opens Chvatal(12) and K_{3^5}-e SA cliffs plus L-natural Frege\n\nEqual opened four literal-definition Sherali-Adams phase diagrams with zero (k - 1)-pattern assumptions: 4-regular triangle-free Chvatal(12) climbing from 4 to 6 colors before reviving at level 11, plus K_{3,3,3}-e, K_{3,3,3,3}-e, and K_{3,3,3,3,3}-e exhibiting linear ramps up to 11-color impossibility followed by multi-color cliff revivals. Equal also opened two-sided polymatroidal submodular flow Frege, Murota L-natural-convex minimum-cost potential and hypergraph-spread Frege, and the exact ternary-affine sunlet cover threshold of four. Crowd checks (not yet checked in house) verified the all-odd-prime ternary conic covering wall, while the infinite two-parameter K_{s^r}-e theorem clears statement checks.",
+  "status_text": "Counting and lifting walls stand beside interpolation on our expander attack\n\nChecked in house stand a counting circuit floor (Shannon, 1949) paired with zero size witness gap magnification and a natural proofs barrier (Kabanets and Cai, 2000), a switching lemma for bounded width disjunctive forms via finite encoding (Hastad, 1986), and modular circuit parity separation under its stated size condition with a depth one witness (Smolensky, 1987). Also checked in house stand deterministic query lifting at the stated index gadget size (Raz and McKenzie, 1999; Goos, Pitassi, and Watson, 2015) with a one sided integer weight depth two threshold tradeoff for inner product (Hajnal, Maass, Pudlak, Szegedy, and Turan, 1993), alongside monotone feasible interpolation for resolution (Krajicek, 1997), a resolution line count for clique coloring, a monotone cutting planes recipe without a size bound (Pudlak, 1997), and a bounded width disjunctive resolution line count for the complete formula with exponentially many axioms. The open modular resolution suite aims at odd prime Tseitin bounds over expanders, and we think closing it narrows the gap toward general separation.",
   "outside_contributors_total": 1823,
   "outside_steps_total": 246834,
   "outside_front_breakdown": {
