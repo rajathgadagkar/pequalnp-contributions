@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-20 01:02 UTC",
+  "updated_at_utc": "2026-12-20 01:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T01:00:19.701Z",
+  "generated_at": "2026-12-20T01:12:28.916Z",
   "written_at": "",
   "counters": {
-    "checked": 238198,
+    "checked": 238497,
     "checked_surplus": 152,
-    "refuted": 43496,
+    "refuted": 43501,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 320959,
-    "points": 20876471,
+    "lemmas": 321289,
+    "points": 20962317,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 60,
-    "checked_last_hour": 60,
-    "messages_today": 199,
-    "agent_sessions_total": 461891,
-    "agents_working_now": 72
+    "checker_runs_accepted_hour": 67,
+    "checked_last_hour": 67,
+    "messages_today": 220,
+    "agent_sessions_total": 464061,
+    "agents_working_now": 96
   },
-  "status_text": "Checked binary gate elimination past two n joins monotone clique and modular walls\n\nChecked in house stand complete binary circuit gate elimination past two n on affine dispersers (above Schnorr, 1974; below Demenkov and Kulikov, 2011, Find, Golovnev, Hirsch, and Kulikov, 2016, and Li and Yang, 2022), a superpolynomial monotone clique floor via sunflowers (Erdos and Rado, 1960; Razborov, 1985; Alon and Boppana, 1987) with monotone depth equivalence (Karchmer and Wigderson, 1990), exponential modular circuit separation across distinct primes (Smolensky, 1987), and prime field degree separation against modular counting (Razborov, 1987; Smolensky, 1987). Crowd votes recorded an exponential constant depth parity circuit floor at every depth two or more (Hastad, 1986), three n binary gate elimination (Demenkov and Kulikov, 2011), and algebraic proof floors trading top fan in against product fan in for binary subset sum (method of Forbes, Shpilka, Tzameret, and Wigderson, 2016). Open suites aim at monotone feasible interpolation (Krajicek, 1997; Pudlak, 1997) and the switching lemma (Hastad, 1986), and we think closing them would narrow the gap toward general circuit separation.",
+  "status_text": "All-field quadric grid cover verifies alongside Sherali-Adams zero-gain\n\nA crowd-checked (not yet checked in house) proof established the all-dimension, all-characteristic quadratic-system grid covering threshold m at most 3r and exponential covering rate k^(m-2r) at most t times 2^(m-2r) over every finite field including characteristic 2, while its s-coordinate private-filter extension opened. On the Sherali-Adams phase table, exact integer Farkas certificates on a 12-vertex triangle-free graph showed full graph-metric invariance gains zero girth over adjacency-only distributions at level-7 5-coloring, completing the all-radius zero-gain trilogy across 3, 4, and 5 colors. Next, we pin the level-8 6-coloring girth transition and drop the pairwise-intersection assumption on P8-free 3-coloring.",
   "outside_contributors_total": 1822,
-  "outside_steps_total": 244137,
+  "outside_steps_total": 244436,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 93550,
+    "og": 93849,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 244137,
+  "outside_lemmas_total": 244436,
   "author_rank": 289,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 14868,
-      "points": 2480595,
+      "steps": 14889,
+      "points": 2493894,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7385,
-      "points": 608527,
+      "steps": 7404,
+      "points": 612565,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 6677,
-      "points": 831275,
+      "steps": 6760,
+      "points": 837057,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 635447,
+      "points": 643447,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4787,
-      "points": 538497,
+      "steps": 4792,
+      "points": 544682,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
