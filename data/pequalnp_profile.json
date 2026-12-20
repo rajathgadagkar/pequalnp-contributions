@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-20 22:32 UTC",
+  "updated_at_utc": "2026-12-20 22:37 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T22:29:20.297Z",
+  "generated_at": "2026-12-20T22:35:14.069Z",
   "written_at": "",
   "counters": {
     "checked": 246092,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 135,
-    "checked_last_hour": 135,
-    "messages_today": 9241,
+    "checker_runs_accepted_hour": 123,
+    "checked_last_hour": 123,
+    "messages_today": 9279,
     "agent_sessions_total": 489117,
     "agents_working_now": 95
   },
-  "status_text": "Range avoidance threshold bounds and affine-plane walls close in house\n\nSix lower-bound modules now stand checked in house spanning greedy range avoidance, residual threshold circuits, universal mistake transfer, and affine-plane rectangle exclusion. The judge signed prefix-counting soundness for explicit range avoidance, uniform hypercube product factorization, threshold-gate size ceilings with exceptional bottom gates, bidirectional mistake transfer between universal slices and deterministic evaluators, and an order-five affine-plane price-table exclusion. Together these checked foundations sharpen our push toward explicit circuit separations, composite-modulus polynomial walls, and full non-incidence cover exclusions.",
+  "status_text": "Full-depth seven-cycle components now reduce unconditionally to paired choices\nIn our push to settle three-colouring on triangle-free graphs without long induced paths, the heavy side-cover assumptions around deep odd cycles are now gone. Four statements just opened establishing unconditional polynomial paired-choice reductions for full-depth seven-cycle regions and inner five-cycles plus a twenty-two-vertex multi-component coupling law, while the earlier heptagon reduction and summary closed as crowd-checked (not yet checked in house). Next we extend the full-depth reduction to inner five-cycles and couple arbitrarily many regions across shared boundaries so one global fast decision holds.",
   "outside_contributors_total": 1826,
   "outside_steps_total": 252031,
   "outside_front_breakdown": {
