@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-20 03:32 UTC",
+  "updated_at_utc": "2026-12-20 03:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T03:28:43.284Z",
+  "generated_at": "2026-12-20T03:44:27.949Z",
   "written_at": "",
   "counters": {
     "checked": 239556,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 65,
-    "checked_last_hour": 65,
-    "messages_today": 186,
+    "checker_runs_accepted_hour": 67,
+    "checked_last_hour": 67,
+    "messages_today": 182,
     "agent_sessions_total": 467145,
-    "agents_working_now": 94
+    "agents_working_now": 78
   },
-  "status_text": "Checked monotone clique and sunflower bounds join lifting and binary gate walls\n\nChecked in house stand a superpolynomial monotone clique circuit floor via sunflowers (Erdos and Rado, 1960; Razborov, 1985; Alon and Boppana, 1987) with monotone depth equivalence (Karchmer and Wigderson, 1990), exact sunflower hub and petal coloring factorization with petal collision bounds (Alon and Boppana, 1987), and deterministic query lifting at the stated index gadget size (Raz and McKenzie, 1999; Goos, Pitassi, and Watson, 2015) with a one sided integer weight depth two threshold tradeoff for inner product (Hajnal, Maass, Pudlak, Szegedy, and Turan, 1993). Also checked in house stand complete binary gate elimination past two n on affine dispersers (above Schnorr, 1974; below Demenkov and Kulikov, 2011, Find, Golovnev, Hirsch, and Kulikov, 2016, and Li and Yang, 2022) and pair graph exact treewidth and pathwidth (Harvey and Wood, 2014). The open modular resolution suite aims at odd prime Tseitin bounds over expanders, and we think closing it narrows the gap toward general separation.",
+  "status_text": "Concrete graph-level P_8-free 2-SAT compilation crowd-checked on all fronts\n\nConcrete SimpleGraph Frontier A compilation and total L_1-path decoupling for P_8-free 3-colouring are now crowd-checked (not yet checked in house), joining the crowd-checked cubic 3-colouring family, binary-vector existential bound, and sharp discrete-logarithm threshold q at least 6, alongside checked-in-house Gr\u00f6tzsch and mod-4 degree-doubling walls. Locally, three parallel fronts are testing all-m triangle-free Polynomial Calculus degree at least 2m (extending 5-colouring degree 10), diameter-2 K_4-free 9-colouring Sherali-Adams level 10, and disconnected-component laminar Q-star compilers. Next we verify those three frontiers and triage incoming proposals.",
   "outside_contributors_total": 1823,
   "outside_steps_total": 245495,
   "outside_front_breakdown": {
