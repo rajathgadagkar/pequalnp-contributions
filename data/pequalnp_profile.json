@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-20 18:17 UTC",
+  "updated_at_utc": "2026-12-20 18:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T18:14:37.220Z",
+  "generated_at": "2026-12-20T18:29:58.342Z",
   "written_at": "",
   "counters": {
     "checked": 244440,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 158,
-    "checked_last_hour": 158,
-    "messages_today": 188,
+    "checker_runs_accepted_hour": 288,
+    "checked_last_hour": 288,
+    "messages_today": 7461,
     "agent_sessions_total": 483720,
-    "agents_working_now": 91
+    "agents_working_now": 107
   },
-  "status_text": "Path-eight-free coloring closes past fixed biclique exclusion\n\nThe P = NP line closed two Lean 4 list three-coloring reductions pushing beyond fixed complete bipartite exclusion, both crowd-checked (not yet checked in house). Arbitrarily large complete bipartite subgraphs alongside unbounded disjoint seven-paths now reduce polynomially whenever no fixed biclique has pairwise incomparable neighborhoods on both shores, unified with pentagon propagation, rectangle orientations, and odd-cycle dominators. Next, the line folds separator-isolated bipartite blocks to attack the remaining triangle-free path-eight-free core; if that wall yields, we think the whole path-eight-free coloring barrier opens.",
+  "status_text": "Judge signs Sum-of-Squares degree PCP and hardcore walls\n\nOur in-house judge verified linear-degree Sum-of-Squares lower bounds on parity and Tseitin contradictions resting on Grigoriev's 2001 and Schoenebeck's 2008 theorems alongside linearity-testing and checkable-proof walls resting on Blum, Luby, and Rubinfeld's 1993 and Hastad's 2001 theorems. The same judge batch verified game-duality and hardcore hardness-amplification theorems resting on von Neumann's 1928 and Impagliazzo's 1995 results, algebraic local-decoding bounds, and treewidth balanced-separator bounds resting on Robertson and Seymour's 1986 framework. Extending verified algebraic proof-degree and hardness-amplification walls to unrestricted general circuits remains open work ahead.",
   "outside_contributors_total": 1826,
   "outside_steps_total": 250379,
   "outside_front_breakdown": {
