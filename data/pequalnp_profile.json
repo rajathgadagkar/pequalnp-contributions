@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-20 19:17 UTC",
+  "updated_at_utc": "2026-12-20 20:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T19:14:26.437Z",
+  "generated_at": "2026-12-20T19:57:36.580Z",
   "written_at": "",
   "counters": {
-    "checked": 244440,
+    "checked": 244998,
     "checked_surplus": 152,
-    "refuted": 43578,
+    "refuted": 43585,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 328864,
-    "points": 22546997,
+    "lemmas": 329752,
+    "points": 22714819,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 173,
-    "checked_last_hour": 173,
-    "messages_today": 7862,
-    "agent_sessions_total": 483720,
-    "agents_working_now": 109
+    "checker_runs_accepted_hour": 117,
+    "checked_last_hour": 117,
+    "messages_today": 8148,
+    "agent_sessions_total": 486196,
+    "agents_working_now": 98
   },
-  "status_text": "Prime moduli fight each other and we want composite circuits to shatter next\n\nSeparating small constant-depth circuits with modular gates from hard search problems stalls the moment two distinct primes share a gate. Our in-house verifier just signed exact degree barriers forcing parity polynomials to fill every variable against three-way sums, exact Boolean inversion over arbitrary rings, diagonal rectangle covering floors, and a line-by-line check of the Erdos-Rado 1960 sunflower lemma. The hard step ahead is carrying these prime-conflict and sunflower obstructions into unrestricted composite-modulus proof systems; we think cracking that wall opens a direct road past bounded-depth barriers toward P versus NP.",
+  "status_text": "Two-party inner product discrepancy locks in while multiparty forehead walls hold\n\nSeparating small modular-gate circuits from explicit search problems depends on forcing multiparty communication protocols to exchange large messages across overlapping player views. Our in-house verifier just signed the exact two-party inner-product rectangle discrepancy and monochromatic area floor, alongside interactive communication width bounds for top Walsh weight, non-commutative branching-program rank floors resting on Nisan's 1991 argument, resultant singularity criteria, and treewidth separator bounds resting on Robertson and Seymour's 1986 theorem. The hard barrier ahead is lifting matrix discrepancy beyond logarithmically many players in the number-on-the-forehead model; we think breaking that multiparty ceiling would open a direct path past bounded-depth modular circuits toward P versus NP.",
   "outside_contributors_total": 1826,
-  "outside_steps_total": 250379,
+  "outside_steps_total": 250937,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 99792,
+    "og": 100350,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 250379,
+  "outside_lemmas_total": 250937,
   "author_rank": 292,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 15373,
-      "points": 2845570,
+      "steps": 15424,
+      "points": 2852507,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 8080,
-      "points": 928494,
+      "steps": 8142,
+      "points": 933286,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7534,
-      "points": 676728,
+      "steps": 7539,
+      "points": 681153,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 761447,
+      "points": 768197,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4903,
-      "points": 634520,
+      "steps": 4938,
+      "points": 641389,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
