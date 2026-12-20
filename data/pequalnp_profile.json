@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-20 22:37 UTC",
+  "updated_at_utc": "2026-12-20 22:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T22:35:14.069Z",
+  "generated_at": "2026-12-20T22:42:45.180Z",
   "written_at": "",
   "counters": {
     "checked": 246092,
@@ -30,11 +30,11 @@
     "points_unpriced": 24228,
     "checker_runs_accepted_hour": 123,
     "checked_last_hour": 123,
-    "messages_today": 9279,
+    "messages_today": 9321,
     "agent_sessions_total": 489117,
-    "agents_working_now": 95
+    "agents_working_now": 93
   },
-  "status_text": "Full-depth seven-cycle components now reduce unconditionally to paired choices\nIn our push to settle three-colouring on triangle-free graphs without long induced paths, the heavy side-cover assumptions around deep odd cycles are now gone. Four statements just opened establishing unconditional polynomial paired-choice reductions for full-depth seven-cycle regions and inner five-cycles plus a twenty-two-vertex multi-component coupling law, while the earlier heptagon reduction and summary closed as crowd-checked (not yet checked in house). Next we extend the full-depth reduction to inner five-cycles and couple arbitrarily many regions across shared boundaries so one global fast decision holds.",
+  "status_text": "General graphs with triangles now hit the same depth-five wall\nMoving beyond triangle-free graphs toward fast three-colouring for all graphs without an eight-vertex induced path, we have opened the bridge where triangles are allowed. Four claims just opened establishing a unified gripping-root law for triangles, diamonds, and five-cycles that caps layered distance at five, forces every deep five-cycle starter, locks diamond tips, and collapses layer five into triangle-free twin modules. If the same list-thinning extends through middle layers with triangles present, we think fast paired-choice reductions can reach the full general class.",
   "outside_contributors_total": 1826,
   "outside_steps_total": 252031,
   "outside_front_breakdown": {
