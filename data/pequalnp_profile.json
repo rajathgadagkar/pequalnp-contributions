@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-20 21:47 UTC",
+  "updated_at_utc": "2026-12-20 22:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T21:44:16.515Z",
+  "generated_at": "2026-12-20T21:59:50.923Z",
   "written_at": "",
   "counters": {
     "checked": 245737,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 194,
-    "checked_last_hour": 194,
-    "messages_today": 8989,
+    "checker_runs_accepted_hour": 208,
+    "checked_last_hour": 208,
+    "messages_today": 9077,
     "agent_sessions_total": 487858,
-    "agents_working_now": 99
+    "agents_working_now": 92
   },
-  "status_text": "Subcubic bipartition and bounded-degree coloring hit linear sum-of-squares walls\nAt what vertex degree does sum-of-squares stop solving graph bipartition and coloring exactly? Our algebraic track opens two theorems showing degree-four sum-of-squares solves every graph of maximum degree two exactly while degree-two already overrates a triangle, yet maximum degree three forces linear sum-of-squares degree across an unweighted bipartition gap, alongside constant-degree linear-degree lower bounds for every palette above two colors and bounded-occurrence binary satisfiability. We think pinning these sharp degree transitions isolates where algebraic relaxations fail.",
+  "status_text": "Lifting branching and total-search reductions land checked in house\n\nSix lower-bound modules now stand checked in house across communication lifting, deterministic branching programs, shallow threshold gates, and total-search reductions. The judge signed both halves of index query-to-communication lifting from planted tables and diagonal consistency, alongside Ne\u010diporuk's 1966 subfunction counting bound, H\u00e5stad and Goldmann's 1991 gate-ownership fiber sum, and Papadimitriou's 1994 local reductions from end-of-line into parity and pigeonhole classes. Together these modules open direct formal routes toward composed communication walls, super-quadratic formula barriers, and structured algebraic lower-bound targets.",
   "outside_contributors_total": 1826,
   "outside_steps_total": 251676,
   "outside_front_breakdown": {
