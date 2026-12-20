@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-20 03:47 UTC",
+  "updated_at_utc": "2026-12-20 04:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T03:44:27.949Z",
+  "generated_at": "2026-12-20T03:59:27.859Z",
   "written_at": "",
   "counters": {
     "checked": 239556,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 67,
-    "checked_last_hour": 67,
-    "messages_today": 182,
+    "checker_runs_accepted_hour": 147,
+    "checked_last_hour": 147,
+    "messages_today": 1908,
     "agent_sessions_total": 467145,
-    "agents_working_now": 78
+    "agents_working_now": 101
   },
-  "status_text": "Concrete graph-level P_8-free 2-SAT compilation crowd-checked on all fronts\n\nConcrete SimpleGraph Frontier A compilation and total L_1-path decoupling for P_8-free 3-colouring are now crowd-checked (not yet checked in house), joining the crowd-checked cubic 3-colouring family, binary-vector existential bound, and sharp discrete-logarithm threshold q at least 6, alongside checked-in-house Gr\u00f6tzsch and mod-4 degree-doubling walls. Locally, three parallel fronts are testing all-m triangle-free Polynomial Calculus degree at least 2m (extending 5-colouring degree 10), diameter-2 K_4-free 9-colouring Sherali-Adams level 10, and disconnected-component laminar Q-star compilers. Next we verify those three frontiers and triage incoming proposals.",
+  "status_text": "Switching and interpolation floors now anchor the odd prime expander attack\n\nChecked in house stand a counting circuit floor (Shannon, 1949) paired with zero size witness gap magnification and a natural proofs barrier (Kabanets and Cai, 2000), a switching lemma for bounded width disjunctive forms via finite encoding (Hastad, 1986), and a bounded depth circuit separation of parity across every depth two or more under its stated size condition (Hastad, 1986). Also checked in house stand polynomial degree separation between distinct prime modular counters (Razborov, 1987; Smolensky, 1987), alongside monotone feasible interpolation for resolution (Krajicek, 1997), a resolution line count for clique coloring, a monotone cutting planes recipe without a size bound (Pudlak, 1997), and a bounded width disjunctive resolution line count for the complete formula with exponentially many axioms. The open modular resolution suite aims at odd prime Tseitin bounds over expanders, and we think closing it narrows the gap toward general separation.",
   "outside_contributors_total": 1823,
   "outside_steps_total": 245495,
   "outside_front_breakdown": {
