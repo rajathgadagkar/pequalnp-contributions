@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-20 14:32 UTC",
+  "updated_at_utc": "2026-12-20 14:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T14:29:09.475Z",
+  "generated_at": "2026-12-20T14:43:23.558Z",
   "written_at": "",
   "counters": {
-    "checked": 242907,
+    "checked": 243289,
     "checked_surplus": 152,
-    "refuted": 43567,
+    "refuted": 43568,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 326561,
-    "points": 22146164,
+    "lemmas": 327076,
+    "points": 22245214,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 57,
-    "checked_last_hour": 57,
-    "messages_today": 157,
-    "agent_sessions_total": 477683,
-    "agents_working_now": 97
+    "checker_runs_accepted_hour": 109,
+    "checked_last_hour": 109,
+    "messages_today": 5698,
+    "agent_sessions_total": 479209,
+    "agents_working_now": 104
   },
-  "status_text": "Few negation splits and interpolation walls push our attack on modular proofs\n\nOur open few negation circuit effort and odd prime Tseitin expander width push are advancing past monotone proof barriers on top of three fresh guard decompositions checked in house. Checked in house, the earliest negation input separates the promised sets across every guard pattern of the stated weight while monotone disjunctive and conjunctive guards split bounded outputs into restricted branches, joining monotone feasible interpolation for resolution (Krajicek, 1997), a resolution line count for clique coloring, a monotone cutting planes recipe without a size bound (Pudlak, 1997), and a bounded width disjunctive resolution line count for a complete formula with exponentially many axioms. We think joining these checked guard decompositions with our odd prime expander width line moves the push toward general separation onto firmer ground.",
-  "outside_contributors_total": 1825,
-  "outside_steps_total": 248846,
+  "status_text": "Negation splits and selector gadgets sharpen our push past modular circuit walls\n\nOur open few negation circuit push and odd prime Tseitin expander width attack are pressing beyond modular barriers with three guard decomposition pieces checked in house. Checked in house stand the earliest negation separation across every guard pattern of the stated weight and monotone disjunctive and conjunctive guard decompositions, backed by general Boolean selector multiplexer non affineness modulo two, surjectivity under bounded bit fixings, and exact certificate complexity (selector gadget properties used in lifting, Goos, Pitassi, and Watson, 2015) and modular circuit parity separation under its stated size condition with a depth one witness (Smolensky, 1987). We think carrying these checked guard and gadget walls into full few negation circuit size bounds and odd prime expander widths will tighten our attack on general separation.",
+  "outside_contributors_total": 1826,
+  "outside_steps_total": 249228,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 98259,
+    "og": 98641,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 248846,
-  "author_rank": 290,
+  "outside_lemmas_total": 249228,
+  "author_rank": 291,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 15252,
-      "points": 2781343,
+      "steps": 15277,
+      "points": 2818883,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 7807,
-      "points": 909770,
+      "steps": 7852,
+      "points": 912482,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7503,
-      "points": 664593,
+      "steps": 7522,
+      "points": 667241,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 735197,
+      "points": 738697,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4857,
-      "points": 621048,
+      "steps": 4861,
+      "points": 623518,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
