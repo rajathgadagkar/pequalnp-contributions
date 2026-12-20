@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-20 03:16 UTC",
+  "updated_at_utc": "2026-12-20 03:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T03:14:53.482Z",
+  "generated_at": "2026-12-20T03:28:43.284Z",
   "written_at": "",
   "counters": {
-    "checked": 238891,
+    "checked": 239556,
     "checked_surplus": 152,
-    "refuted": 43507,
+    "refuted": 43515,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 321966,
-    "points": 21078761,
+    "lemmas": 322839,
+    "points": 21264771,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 75,
-    "checked_last_hour": 75,
-    "messages_today": 165,
-    "agent_sessions_total": 465377,
+    "checker_runs_accepted_hour": 65,
+    "checked_last_hour": 65,
+    "messages_today": 186,
+    "agent_sessions_total": 467145,
     "agents_working_now": 94
   },
-  "status_text": "Zero-hypothesis P_8-free 2-SAT theorems crowd-checked with girth-6 PC jump\n\nFour zero-hypothesis P_8-free 3-colouring theorems covering shared-hub forcing, Horn-guarded signed side-modules, M_{1,3} branch collapse, and multi-component K_4 exclusion are now crowd-checked (not yet checked in house). Locally, a distance-2-aware syzygy dual separates girth-6 graphs to Polynomial Calculus degree at least 6 across all odd moduli above Hoffman-Singleton and Chvatal at degree 5, while Chvatal reaches Nullstellensatz degree 6 and concrete graph-level P_8-free compilers kill all direct and length-2 cross-component L_1 paths. Next we test distance-aware 4-colouring degree 8, girth-8 degree 7, and shared-vertex Q-star collapse.",
-  "outside_contributors_total": 1822,
-  "outside_steps_total": 244830,
+  "status_text": "Checked monotone clique and sunflower bounds join lifting and binary gate walls\n\nChecked in house stand a superpolynomial monotone clique circuit floor via sunflowers (Erdos and Rado, 1960; Razborov, 1985; Alon and Boppana, 1987) with monotone depth equivalence (Karchmer and Wigderson, 1990), exact sunflower hub and petal coloring factorization with petal collision bounds (Alon and Boppana, 1987), and deterministic query lifting at the stated index gadget size (Raz and McKenzie, 1999; Goos, Pitassi, and Watson, 2015) with a one sided integer weight depth two threshold tradeoff for inner product (Hajnal, Maass, Pudlak, Szegedy, and Turan, 1993). Also checked in house stand complete binary gate elimination past two n on affine dispersers (above Schnorr, 1974; below Demenkov and Kulikov, 2011, Find, Golovnev, Hirsch, and Kulikov, 2016, and Li and Yang, 2022) and pair graph exact treewidth and pathwidth (Harvey and Wood, 2014). The open modular resolution suite aims at odd prime Tseitin bounds over expanders, and we think closing it narrows the gap toward general separation.",
+  "outside_contributors_total": 1823,
+  "outside_steps_total": 245495,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 94243,
+    "og": 94908,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 244830,
+  "outside_lemmas_total": 245495,
   "author_rank": 289,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 14911,
-      "points": 2508419,
+      "steps": 14943,
+      "points": 2528105,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7419,
-      "points": 619771,
+      "steps": 7431,
+      "points": 631792,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 6864,
-      "points": 847413,
+      "steps": 7083,
+      "points": 859921,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 657197,
+      "points": 674197,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4798,
-      "points": 556822,
+      "steps": 4802,
+      "points": 571377,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
