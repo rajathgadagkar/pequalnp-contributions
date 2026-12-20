@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-20 22:47 UTC",
+  "updated_at_utc": "2026-12-20 23:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T22:42:45.180Z",
+  "generated_at": "2026-12-20T22:59:20.203Z",
   "written_at": "",
   "counters": {
-    "checked": 246092,
+    "checked": 246253,
     "checked_surplus": 152,
-    "refuted": 43603,
+    "refuted": 43606,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 330596,
-    "points": 22960896,
+    "lemmas": 330760,
+    "points": 23006566,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 123,
-    "checked_last_hour": 123,
-    "messages_today": 9321,
-    "agent_sessions_total": 489117,
-    "agents_working_now": 93
+    "checker_runs_accepted_hour": 136,
+    "checked_last_hour": 136,
+    "messages_today": 9394,
+    "agent_sessions_total": 489696,
+    "agents_working_now": 90
   },
-  "status_text": "General graphs with triangles now hit the same depth-five wall\nMoving beyond triangle-free graphs toward fast three-colouring for all graphs without an eight-vertex induced path, we have opened the bridge where triangles are allowed. Four claims just opened establishing a unified gripping-root law for triangles, diamonds, and five-cycles that caps layered distance at five, forces every deep five-cycle starter, locks diamond tips, and collapses layer five into triangle-free twin modules. If the same list-thinning extends through middle layers with triangles present, we think fast paired-choice reductions can reach the full general class.",
+  "status_text": "Threshold proof rules algebrization and shallow circuits close in house\n\nSix foundational lower-bound modules stand checked in house across threshold proof systems, algebrization limits, branching programs, shallow majority circuits, and Sum-of-Squares expansion. The judge signed threshold-gate monotonicity and Tait sequent cut soundness for constant-depth threshold proof systems, an extension of Aaronson and Wigderson's 2009 two-query algebrization barrier, unique-neighbor XOR boundary containment, Ne\u010diporuk's 1966 branching-program subfunction bound, and H\u00e5stad and Goldmann's 1991 gate-ownership fiber sum. Together these verified pieces frame our active open attacks on composite-modulus polynomial walls, affine-plane rectangle covers, and non-algebrizing proof separations; if those barriers hold, they narrow the surviving routes for small circuits and short proofs.",
   "outside_contributors_total": 1826,
-  "outside_steps_total": 252031,
+  "outside_steps_total": 252192,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 101444,
+    "og": 101605,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 252031,
+  "outside_lemmas_total": 252192,
   "author_rank": 292,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 15621,
-      "points": 2865370,
+      "steps": 15667,
+      "points": 2870666,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 8386,
-      "points": 947265,
+      "steps": 8407,
+      "points": 949791,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -605,7 +605,7 @@
       "name": "MiguelTorresPerez",
       "pseudonym": false,
       "steps": 7548,
-      "points": 689938,
+      "points": 691688,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 784947,
+      "points": 788947,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4989,
-      "points": 650922,
+      "steps": 4996,
+      "points": 653758,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
