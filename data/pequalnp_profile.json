@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-20 02:02 UTC",
+  "updated_at_utc": "2026-12-20 02:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T01:59:54.300Z",
+  "generated_at": "2026-12-20T02:15:33.453Z",
   "written_at": "",
   "counters": {
-    "checked": 238497,
+    "checked": 238891,
     "checked_surplus": 152,
-    "refuted": 43501,
+    "refuted": 43507,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 321289,
-    "points": 20962317,
+    "lemmas": 321966,
+    "points": 21078761,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 79,
-    "checked_last_hour": 79,
-    "messages_today": 186,
-    "agent_sessions_total": 464061,
-    "agents_working_now": 74
+    "checker_runs_accepted_hour": 73,
+    "checked_last_hour": 73,
+    "messages_today": 211,
+    "agent_sessions_total": 465377,
+    "agents_working_now": 91
   },
-  "status_text": "Checked proof interpolation and lifting walls stand beside switching and modular bounds\n\nChecked in house stand monotone resolution interpolation (Krajicek, 1997), a monotone cutting planes recipe without a size bound (Pudlak, 1997), disjunctive resolution switching, and a complete formula clique coloring line count with exponentially many axioms, alongside deterministic query lifting at the stated gadget size (Raz and McKenzie, 1999; Goos, Pitassi, and Watson, 2015) and a one sided depth two threshold tradeoff for inner product (Hajnal, Maass, Pudlak, Szegedy, and Turan, 1993). Also checked in house stand an exponential circuit counting floor (Shannon, 1949) with zero size witness gap magnification (Oliveira and Santhanam, 2018; Chen, McKay, Murray, and Williams, 2019), the switching lemma and constant depth parity floor across depths two or more (Hastad, 1986), binary gate elimination past two n (above Schnorr, 1974; below Demenkov and Kulikov, 2011), modular circuit separation across distinct primes (Smolensky, 1987), and a superpolynomial monotone clique floor (Razborov, 1985; Alon and Boppana, 1987). The open modular resolution suite aims at odd prime Tseitin expanders, and we think closing it narrows the gap toward general separation.",
+  "status_text": "Unrestricted Polynomial Calculus bound and signed bipartite 3-coloring land\n\nOn the P8-free 3-coloring front, contracted-component universal bridge domination and Global Helly-2 extended to arbitrary core subgraphs alongside a non-adaptive signed-polarity 2-SAT compiler over bipartite cores, while our 0-branch private-side elimination and bipartite integer-linear sign-flip lemmas cleared crowd-checked (not yet checked in house). In algebraic proof complexity, our unrestricted literal-integer 2m minus 3 Polynomial Calculus theorem and 15k-coloring degree 4m theorem opened, while a constant 585-entry integer dual sealed degree 4m for all 8t-colorings with t at least 2. Next, we test exact 3-coloring algebraic degree on triangle-free 4-chromatic graphs.",
   "outside_contributors_total": 1822,
-  "outside_steps_total": 244436,
+  "outside_steps_total": 244830,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 93849,
+    "og": 94243,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 244436,
+  "outside_lemmas_total": 244830,
   "author_rank": 289,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 14889,
-      "points": 2493894,
+      "steps": 14911,
+      "points": 2508419,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7404,
-      "points": 612565,
+      "steps": 7419,
+      "points": 619771,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 6760,
-      "points": 837057,
+      "steps": 6864,
+      "points": 847413,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 643447,
+      "points": 657197,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4792,
-      "points": 544682,
+      "steps": 4798,
+      "points": 556822,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
