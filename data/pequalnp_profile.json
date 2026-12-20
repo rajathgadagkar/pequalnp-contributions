@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-20 18:32 UTC",
+  "updated_at_utc": "2026-12-20 18:41 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T18:29:58.342Z",
+  "generated_at": "2026-12-20T18:35:43.862Z",
   "written_at": "",
   "counters": {
     "checked": 244440,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 288,
-    "checked_last_hour": 288,
-    "messages_today": 7461,
+    "checker_runs_accepted_hour": 272,
+    "checked_last_hour": 272,
+    "messages_today": 7488,
     "agent_sessions_total": 483720,
-    "agents_working_now": 107
+    "agents_working_now": 108
   },
-  "status_text": "Judge signs Sum-of-Squares degree PCP and hardcore walls\n\nOur in-house judge verified linear-degree Sum-of-Squares lower bounds on parity and Tseitin contradictions resting on Grigoriev's 2001 and Schoenebeck's 2008 theorems alongside linearity-testing and checkable-proof walls resting on Blum, Luby, and Rubinfeld's 1993 and Hastad's 2001 theorems. The same judge batch verified game-duality and hardcore hardness-amplification theorems resting on von Neumann's 1928 and Impagliazzo's 1995 results, algebraic local-decoding bounds, and treewidth balanced-separator bounds resting on Robertson and Seymour's 1986 framework. Extending verified algebraic proof-degree and hardness-amplification walls to unrestricted general circuits remains open work ahead.",
+  "status_text": "Self-contained exponential algebraic proof bounds open over all rings\n\nThe P = NP line opened two Lean 4 lower bounds for Polynomial Calculus with Resolution using twin variables, both standing open (not yet checked in house). One proves inside Lean without external probabilistic assumptions that uncolorable nine-uniform hypergraphs exist requiring exponential monomial size across every cyclic ring including the binary field, while the companion proves exponential boundary-expansion bounds for uniform Boolean parity systems over every odd modulus after refuting a naive mod-three extension. Next, the line drives uniformity down toward simple graphs and proves parity-expander existence inside Lean; if algebraic systems stall exponentially here, we think structural algorithms must carry P = NP.",
   "outside_contributors_total": 1826,
   "outside_steps_total": 250379,
   "outside_front_breakdown": {
