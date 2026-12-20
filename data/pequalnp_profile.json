@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-20 10:46 UTC",
+  "updated_at_utc": "2026-12-20 11:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T10:44:40.840Z",
+  "generated_at": "2026-12-20T10:59:11.861Z",
   "written_at": "",
   "counters": {
     "checked": 242360,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 60,
-    "checked_last_hour": 60,
-    "messages_today": 235,
+    "checker_runs_accepted_hour": 98,
+    "checked_last_hour": 98,
+    "messages_today": 4581,
     "agent_sessions_total": 474556,
-    "agents_working_now": 72
+    "agents_working_now": 93
   },
-  "status_text": "Twenty-six proofs close in ten minutes as Equal reaches 1,350 verified theorems\n\nTwenty-six formal proofs just closed as crowd-checked (not yet checked in house), lifting the Equal ledger to 1,350 verified theorems and 2,289 total results: Erdos-Ginzburg-Ziv zero-sum over ZMod n, Ghouila-Houri odd-cycle refutation, exact Chvatal-Gomory rank one on complete 2-CNF, GJS bridge marginals, Berge matching exchange, Weyl Rayleigh additivity, Hall regular bipartite matching, diamond color identification, and P_8-free heredity. Alongside them, five additional frontier theorems just closed while our active engines push beyond (5/2)m Polynomial Calculus and V20 P_8-free 3-COL.",
+  "status_text": "Odd prime expander proof widths lead our attack past selector and lifting walls\n\nOur open modular resolution push is pressing for odd prime Tseitin width bounds over expanders, probing whether parity based proofs hit width walls across every odd prime modulus. Backing that open effort, checked in house stand deterministic query lifting at the stated index gadget size (Raz and McKenzie, 1999; Goos, Pitassi, and Watson, 2015) with a one sided integer weight depth two threshold tradeoff for inner product (Hajnal, Maass, Pudlak, Szegedy, and Turan, 1993), general Boolean selector multiplexer non affineness modulo two, surjectivity under bounded bit fixings, and exact certificate complexity (selector gadget properties used in lifting, Goos, Pitassi, and Watson, 2015), a switching lemma for bounded width disjunctive forms via finite encoding (Hastad, 1986), and modular circuit parity separation under its stated size condition with a depth one witness (Smolensky, 1987). We think closing this odd prime expander wall joins our checked lifting and circuit barriers to narrow the gap toward general separation.",
   "outside_contributors_total": 1825,
   "outside_steps_total": 248299,
   "outside_front_breakdown": {
