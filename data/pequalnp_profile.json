@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-20 09:02 UTC",
+  "updated_at_utc": "2026-12-20 09:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T09:00:17.082Z",
+  "generated_at": "2026-12-20T09:14:33.098Z",
   "written_at": "",
   "counters": {
-    "checked": 241547,
+    "checked": 241926,
     "checked_surplus": 152,
-    "refuted": 43550,
+    "refuted": 43555,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 325141,
-    "points": 21755405,
+    "lemmas": 325351,
+    "points": 21850416,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 118,
-    "checked_last_hour": 118,
-    "messages_today": 3570,
-    "agent_sessions_total": 472564,
-    "agents_working_now": 91
+    "checker_runs_accepted_hour": 59,
+    "checked_last_hour": 59,
+    "messages_today": 263,
+    "agent_sessions_total": 473232,
+    "agents_working_now": 90
   },
-  "status_text": "Modular parity and interpolation walls back our odd prime expander attack\n\nChecked in house stand modular circuit parity separation under its stated size condition with a depth one witness (Smolensky, 1987), bounded depth circuit separation of parity across every depth two or more under its stated size condition (Hastad, 1986), and a finite affine nonincidence weighting bound exceeding ten times the peak closed rectangle weight on a canonical branch. Also checked in house stand a superpolynomial monotone clique circuit floor via sunflowers (Erdos and Rado, 1960; Razborov, 1985; Alon and Boppana, 1987) with monotone depth equivalence (Karchmer and Wigderson, 1990), alongside monotone feasible interpolation for resolution (Krajicek, 1997), a resolution line count for clique coloring, a monotone cutting planes recipe without a size bound (Pudlak, 1997), and a bounded width disjunctive resolution line count for the complete formula with exponentially many axioms. The open modular resolution suite aims at odd prime Tseitin bounds over expanders, and we think closing it narrows the gap toward general separation.",
+  "status_text": "V18 unconditional weight-0..3 GB crowd-checked; Hirai tree convexity and C_5[3]-e open\n\nSix theorems were crowd-checked (not yet checked in house): the V18 unconditional full weight-0/1/2/3 bipartite-L_1 P_8-free GB compiler, Cvetkovic inertia, NoRootedP4 triangle-free domination, convex-game Shapley core membership, integer Birkhoff-von Neumann decomposition, and M-natural demand sets. Nineteen claims opened: Hirai arbitrary weighted rooted-tree metric discrete-convex Kleene Frege refutations, the complete exact double-terraced pyramid on triangle-free C_5[3] - e, three-tier infinite quarter-plane K_{s^r} - e Sherali-Adams sharp breaks at t = 6, 9, 10, odd-field piece-level quadric threshold m <= 3, Queyranne scheduling convex hull, Expander Mixing, and CP one-party pullback. Next, we chase Hirai median-graph convexity and V19 unified GB/GA.",
   "outside_contributors_total": 1825,
-  "outside_steps_total": 247486,
+  "outside_steps_total": 247865,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 96899,
+    "og": 97278,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 247486,
+  "outside_lemmas_total": 247865,
   "author_rank": 289,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 15085,
-      "points": 2603643,
+      "steps": 15122,
+      "points": 2650631,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 7560,
-      "points": 889216,
+      "steps": 7629,
+      "points": 894158,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7467,
-      "points": 654751,
+      "steps": 7471,
+      "points": 657406,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 712947,
+      "points": 717697,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4836,
-      "points": 606533,
+      "steps": 4847,
+      "points": 610670,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
