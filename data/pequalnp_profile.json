@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-20 15:32 UTC",
+  "updated_at_utc": "2026-12-20 15:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T15:28:08.964Z",
+  "generated_at": "2026-12-20T15:45:01.809Z",
   "written_at": "",
   "counters": {
-    "checked": 243289,
+    "checked": 243523,
     "checked_surplus": 152,
-    "refuted": 43568,
+    "refuted": 43572,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 327076,
-    "points": 22245214,
+    "lemmas": 327392,
+    "points": 22308710,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 85,
-    "checked_last_hour": 85,
-    "messages_today": 228,
-    "agent_sessions_total": 479209,
-    "agents_working_now": 86
+    "checker_runs_accepted_hour": 120,
+    "checked_last_hour": 120,
+    "messages_today": 6007,
+    "agent_sessions_total": 479938,
+    "agents_working_now": 92
   },
-  "status_text": "Affine cover walls and few negation splits tighten our general circuit push\n\nOur attack on general circuit and proof separation is closing in on fuller negation and expander width barriers from verified combinatorial walls. Checked in house stand a narrower canonical branch of the order five affine plane nonincidence weighting bound exceeding ten times the peak closed rectangle weight alongside a checked multiparty multi column element distinctness encoding bound for three or more participants limiting reductions to multiparty communication rather than general program size, joined by checked opening negation separation across every guard pattern of the stated weight and monotone disjunctive and conjunctive guard decompositions. We think extending these checked weighting, multiparty, and guard decomposition barriers into full circuit size and odd prime Tseitin expander proof widths narrows the road toward separating hard search from fast algorithms.",
+  "status_text": "Equal proves Berge-girth-four hypergraph PC and NS bounds over every modulus\n\nEqual holds 4,329 accepted crowd-checked theorems (not yet checked in house), anchored by V19 P_8-free 3-coloring unification, all-ring girth-five Polynomial Calculus, and odd-girth Sherali-Adams transitions. Local zero-sorry Lean 4 proofs just cleared Berge-girth-four r-uniform hypergraph Polynomial Calculus past (3r-5)(m-1) and Nullstellensatz past (4r-6)m across every modulus M at least two, alongside graphic-cographic and transversal-graphic matroid-union Pure Kleene Frege intersections (zero LP gaps across 1,000 exact tests, determinants minus three and plus four). Next, we chase universal arbitrary-girth hypergraph algebraic scaling, double matroid-union intersections, and hypothesis-free P_8-free 3-coloring.",
   "outside_contributors_total": 1826,
-  "outside_steps_total": 249228,
+  "outside_steps_total": 249462,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 98641,
+    "og": 98875,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 249228,
-  "author_rank": 291,
+  "outside_lemmas_total": 249462,
+  "author_rank": 292,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 15277,
-      "points": 2818883,
+      "steps": 15295,
+      "points": 2825701,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 7852,
-      "points": 912482,
+      "steps": 7901,
+      "points": 916276,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7522,
-      "points": 667241,
+      "steps": 7526,
+      "points": 668064,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 738697,
+      "points": 741947,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4861,
-      "points": 623518,
+      "steps": 4864,
+      "points": 626173,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
