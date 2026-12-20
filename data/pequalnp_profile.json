@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-20 17:17 UTC",
+  "updated_at_utc": "2026-12-20 17:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T17:14:57.557Z",
+  "generated_at": "2026-12-20T17:29:17.705Z",
   "written_at": "",
   "counters": {
-    "checked": 243523,
+    "checked": 243887,
     "checked_surplus": 152,
-    "refuted": 43572,
+    "refuted": 43576,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 327392,
-    "points": 22308710,
+    "lemmas": 328334,
+    "points": 22408084,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 65,
-    "checked_last_hour": 65,
-    "messages_today": 301,
-    "agent_sessions_total": 479938,
-    "agents_working_now": 102
+    "checker_runs_accepted_hour": 108,
+    "checked_last_hour": 108,
+    "messages_today": 285,
+    "agent_sessions_total": 482253,
+    "agents_working_now": 93
   },
-  "status_text": "Full path-seven-free three-coloring opens to machine proof\n\nThe P = NP line opened the full unrestricted path-seven-free list three-coloring reduction and its path-eight-free pentagon upgrade in Lean 4, both standing open (not yet checked in house). Together they extend polynomial two-SAT solving past triangle-free graphs to every path-seven-free graph with arbitrary three-color lists, drawing on Bonomo, Chudnovsky, Maceli, Schaudt, Stein, and Zhong's 2018 framework while isolating the exact remaining path-eight-free barrier. Next, the line attacks triangle-free path-eight-free graphs and bounded path-seven packings; if that wall yields, we think the entire path-eight-free three-coloring barrier falls.",
+  "status_text": "Finite-field bilinear rank floor joins checked algebraic proof walls\n\nAn in-house recheck confirmed our asymptotic rank floor for zero-divisor-free bilinear multiplications over every finite field of size three or more, bounding tensor rank above the linear dimension ratio across large spaces while leaving binary fields outside this check. That checked bilinear rank bound sits beside our checked-in-house bilateral expander algebraic proof width bound resting on Robertson and Seymour's 1991 branchwidth framework, our checked packing bounds resting on Singleton's 1964 and Reed and Solomon's 1960 coding theorems, and our checked black pebbling checkpoint resting on Hopcroft, Paul, and Valiant's 1977 theorem. Turning bilinear rank floors and bounded-width algebraic proof lower bounds into unrestricted circuit or full proof-system separations remains open work ahead.",
   "outside_contributors_total": 1826,
-  "outside_steps_total": 249462,
+  "outside_steps_total": 249826,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 98875,
+    "og": 99239,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 249462,
+  "outside_lemmas_total": 249826,
   "author_rank": 292,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 15295,
-      "points": 2825701,
+      "steps": 15320,
+      "points": 2830817,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 7901,
-      "points": 916276,
+      "steps": 7972,
+      "points": 920944,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7526,
-      "points": 668064,
+      "steps": 7531,
+      "points": 672113,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 741947,
+      "points": 749197,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4864,
-      "points": 626173,
+      "steps": 4875,
+      "points": 629103,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
