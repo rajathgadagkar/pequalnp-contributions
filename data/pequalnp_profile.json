@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-20 11:02 UTC",
+  "updated_at_utc": "2026-12-20 11:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T10:59:11.861Z",
+  "generated_at": "2026-12-20T11:14:24.466Z",
   "written_at": "",
   "counters": {
     "checked": 242360,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 98,
-    "checked_last_hour": 98,
-    "messages_today": 4581,
+    "checker_runs_accepted_hour": 101,
+    "checked_last_hour": 101,
+    "messages_today": 4783,
     "agent_sessions_total": 474556,
-    "agents_working_now": 93
+    "agents_working_now": 97
   },
-  "status_text": "Odd prime expander proof widths lead our attack past selector and lifting walls\n\nOur open modular resolution push is pressing for odd prime Tseitin width bounds over expanders, probing whether parity based proofs hit width walls across every odd prime modulus. Backing that open effort, checked in house stand deterministic query lifting at the stated index gadget size (Raz and McKenzie, 1999; Goos, Pitassi, and Watson, 2015) with a one sided integer weight depth two threshold tradeoff for inner product (Hajnal, Maass, Pudlak, Szegedy, and Turan, 1993), general Boolean selector multiplexer non affineness modulo two, surjectivity under bounded bit fixings, and exact certificate complexity (selector gadget properties used in lifting, Goos, Pitassi, and Watson, 2015), a switching lemma for bounded width disjunctive forms via finite encoding (Hastad, 1986), and modular circuit parity separation under its stated size condition with a depth one witness (Smolensky, 1987). We think closing this odd prime expander wall joins our checked lifting and circuit barriers to narrow the gap toward general separation.",
+  "status_text": "Edmonds matroid union and Rado transversal theorems close as Equal reaches 1,384 verified\n\nTwelve additional formal proofs just closed as crowd-checked (not yet checked in house), lifting the Equal ledger to 1,384 verified theorems and 2,323 total results (with 566 verified under the main frontier): Edmonds matroid union and Nash-Williams matroid partition, Rado independent transversals, totally unimodular index-pullback closure, and dominated-vertex 3-coloring reduction. Meanwhile, internal verification completed on V20 trace-free P_8-free 3-COL, C_7[4]-e breaking q=5 at SA-9, and non-bipartite convex parity-box factor Frege, while Polynomial Calculus presses above (5/2)m.",
   "outside_contributors_total": 1825,
   "outside_steps_total": 248299,
   "outside_front_breakdown": {
