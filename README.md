@@ -4,7 +4,7 @@
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-12-20 05:17 UTC**_
+_Last synced automatically: **2026-12-20 05:31 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -108,10 +108,10 @@ Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequ
 
 | Project Metric | Live Count |
 | --- | ---: |
-| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **240,006** |
-| **Checked in Last Hour** | **+166** |
-| **Outside Contributors / Outside Steps** | **1,823** / **245,945** |
-| **Checked Outside Proof Modules** | **245,945** |
+| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **240,351** |
+| **Checked in Last Hour** | **+171** |
+| **Outside Contributors / Outside Steps** | **1,823** / **246,290** |
+| **Checked Outside Proof Modules** | **246,290** |
 | **Total Merged Proof PRs** | **89,169** |
 | **Active PRs in Checker Queue** | **2,138** |
 
@@ -120,8 +120,8 @@ Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequ
 | Research Front | Modules | Share | Distribution |
 | --- | ---: | ---: | --- |
 | **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 119,137 | 48.4% | `█████████░░░░░░░░░` |
-| **New Hub Proofs (Open-Goat)** (`og-*`) | 95,358 | 38.8% | `███████░░░░░░░░░░░` |
-| **Shared Library & Utilities** (`L_lib_*`) | 30,139 | 12.3% | `██░░░░░░░░░░░░░░░░` |
+| **New Hub Proofs (Open-Goat)** (`og-*`) | 95,703 | 38.9% | `███████░░░░░░░░░░░` |
+| **Shared Library & Utilities** (`L_lib_*`) | 30,139 | 12.2% | `██░░░░░░░░░░░░░░░░` |
 | **Proof Complexity** (`L_pcx_*`) | 547 | 0.2% | `░░░░░░░░░░░░░░░░░░` |
 | **Circuit Lower Bounds via Algorithms** (`L_clb_*`) | 544 | 0.2% | `░░░░░░░░░░░░░░░░░░` |
 | **Geometric Complexity Theory (GCT)** (`L_gct_*`) | 220 | 0.1% | `░░░░░░░░░░░░░░░░░░` |
