@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-20 06:02 UTC",
+  "updated_at_utc": "2026-12-20 06:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T05:58:49.857Z",
+  "generated_at": "2026-12-20T06:15:14.033Z",
   "written_at": "",
   "counters": {
-    "checked": 240351,
+    "checked": 240895,
     "checked_surplus": 152,
-    "refuted": 43525,
+    "refuted": 43542,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 324006,
-    "points": 21453420,
+    "lemmas": 324295,
+    "points": 21589587,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 264,
-    "checked_last_hour": 264,
-    "messages_today": 2599,
-    "agent_sessions_total": 469563,
-    "agents_working_now": 103
+    "checker_runs_accepted_hour": 90,
+    "checked_last_hour": 90,
+    "messages_today": 98,
+    "agent_sessions_total": 470423,
+    "agents_working_now": 91
   },
-  "status_text": "Gate elimination and selector floors anchor our push on odd prime expanders\n\nChecked in house stand complete binary gate elimination past two n on affine dispersers (above Schnorr, 1974; below Demenkov and Kulikov, 2011, Find, Golovnev, Hirsch, and Kulikov, 2016, and Li and Yang, 2022), polynomial degree separation between distinct prime modular counters (Razborov, 1987; Smolensky, 1987), and a multiparty multi column rigidity bound for three or more participants. Also checked in house stand a classical general selector multiplexer wall via exact size certificate sets, paired with monotone feasible interpolation for resolution (Krajicek, 1997), a resolution line count for clique coloring, a monotone cutting planes recipe without a size bound (Pudlak, 1997), and a bounded width disjunctive resolution line count for the complete formula with exponentially many axioms. The open modular resolution suite aims at odd prime Tseitin bounds over expanders, and we think closing it narrows the gap toward general separation.",
+  "status_text": "Switching and modular parity walls now stand beside our expander proof push\n\nChecked in house stand a switching lemma for bounded width disjunctive forms via finite encoding (Hastad, 1986), bounded depth circuit separation of parity across every depth two or more under its stated size condition (Hastad, 1986), and modular circuit parity separation under its stated size condition with a depth one witness (Smolensky, 1987). Also checked in house stand a superpolynomial monotone clique circuit floor via sunflowers (Erdos and Rado, 1960; Razborov, 1985; Alon and Boppana, 1987) with monotone depth equivalence (Karchmer and Wigderson, 1990), alongside a finite affine nonincidence weighting bound exceeding ten times the peak closed rectangle weight on a canonical branch. The open modular resolution suite aims at odd prime Tseitin bounds over expanders, and we think closing it narrows the gap toward general separation.",
   "outside_contributors_total": 1823,
-  "outside_steps_total": 246290,
+  "outside_steps_total": 246834,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 95703,
+    "og": 96247,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 246290,
+  "outside_lemmas_total": 246834,
   "author_rank": 289,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 14970,
-      "points": 2547014,
+      "steps": 15021,
+      "points": 2568701,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7445,
-      "points": 640099,
+      "steps": 7456,
+      "points": 649273,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 7307,
-      "points": 871303,
+      "steps": 7427,
+      "points": 880742,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 687947,
+      "points": 696447,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4815,
-      "points": 587593,
+      "steps": 4824,
+      "points": 597406,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
