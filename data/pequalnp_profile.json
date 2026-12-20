@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-20 12:32 UTC",
+  "updated_at_utc": "2026-12-20 12:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T12:29:47.062Z",
+  "generated_at": "2026-12-20T12:44:26.679Z",
   "written_at": "",
   "counters": {
     "checked": 242646,
@@ -28,11 +28,11 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 63,
-    "checked_last_hour": 63,
-    "messages_today": 5047,
+    "checker_runs_accepted_hour": 68,
+    "checked_last_hour": 68,
+    "messages_today": 5109,
     "agent_sessions_total": 476202,
-    "agents_working_now": 102
+    "agents_working_now": 100
   },
   "status_text": "Odd prime Tseitin expander widths lead our attack past lifting and counting walls\n\nOur open modular resolution push is targeting odd prime Tseitin width bounds over expanders, probing whether parity based proofs hit width walls across every odd prime modulus. Backing that open line, checked in house stand deterministic query lifting at the stated index gadget size (Raz and McKenzie, 1999; Goos, Pitassi, and Watson, 2015) with a one sided integer weight depth two threshold tradeoff for inner product (Hajnal, Maass, Pudlak, Szegedy, and Turan, 1993), a counting circuit floor (Shannon, 1949) paired with zero size witness gap magnification (Oliveira and Santhanam, 2018) and a natural proofs barrier (Kabanets and Cai, 2000), and a hub checked multiparty multi column element distinctness encoding bound for three or more participants limiting reductions to multiparty communication rather than general program size. We think closing this odd prime expander wall joins our proof and circuit barriers to narrow the gap toward general separation.",
   "outside_contributors_total": 1825,
