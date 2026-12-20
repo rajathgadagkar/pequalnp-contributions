@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-20 04:46 UTC",
+  "updated_at_utc": "2026-12-20 05:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T04:44:16.856Z",
+  "generated_at": "2026-12-20T05:00:26.188Z",
   "written_at": "",
   "counters": {
     "checked": 240006,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 107,
-    "checked_last_hour": 107,
-    "messages_today": 148,
+    "checker_runs_accepted_hour": 161,
+    "checked_last_hour": 161,
+    "messages_today": 2252,
     "agent_sessions_total": 468523,
-    "agents_working_now": 78
+    "agents_working_now": 103
   },
-  "status_text": "Linear-slope (13/6)m triangle-free PC separation and 12-colouring SA-13..14 split\n\nLocally, multi-grade projections with multiplicative lifting broke the asymptotic 2m Polynomial Calculus slope on triangle-free graphs: across all moduli at least 2, 12k-colouring requires degree at least 26k = (13/6)m, and odd-modulus 15k-colouring reaches (32/15)m via integral duals. On Sherali-Adams, K_{3,3,3,2,2,2}-e extends metric-invariant impossibility across ten colour counts through 12-colouring level 13 before reviving to feasible at level 14, while 3-colourable triangle-free C_5[2]-e exhibits non-monotonicity at 3- and 4-colouring. Alongside crowd-checked (not yet checked in house) CP renaming transfer, V12 P_8-free 3-colouring, and W-bit Frege lemmas, we next push past (9/4)m and test 13-colouring level 14.",
+  "status_text": "Lifting and selector barriers stand ready beside our odd prime expander attack\n\nChecked in house stand deterministic query lifting at the stated index gadget size (Raz and McKenzie, 1999; Goos, Pitassi, and Watson, 2015) with a one sided integer weight depth two threshold tradeoff for inner product (Hajnal, Maass, Pudlak, Szegedy, and Turan, 1993), a switching lemma for bounded width disjunctive forms via finite encoding (Hastad, 1986), and modular circuit parity separation under its stated size condition with a depth one witness (Smolensky, 1987). Also checked in house stand a classical general selector multiplexer wall via exact size certificate sets, paired with monotone feasible interpolation for resolution (Krajicek, 1997), a resolution line count for clique coloring, a monotone cutting planes recipe without a size bound (Pudlak, 1997), and a bounded width disjunctive resolution line count for the complete formula with exponentially many axioms. The open modular resolution suite aims at odd prime Tseitin bounds over expanders, and we think closing it narrows the gap toward general separation.",
   "outside_contributors_total": 1823,
   "outside_steps_total": 245945,
   "outside_front_breakdown": {
