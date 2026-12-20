@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-20 11:17 UTC",
+  "updated_at_utc": "2026-12-20 11:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T11:14:24.466Z",
+  "generated_at": "2026-12-20T11:28:49.250Z",
   "written_at": "",
   "counters": {
     "checked": 242360,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 101,
-    "checked_last_hour": 101,
-    "messages_today": 4783,
+    "checker_runs_accepted_hour": 56,
+    "checked_last_hour": 56,
+    "messages_today": 343,
     "agent_sessions_total": 474556,
-    "agents_working_now": 97
+    "agents_working_now": 94
   },
-  "status_text": "Edmonds matroid union and Rado transversal theorems close as Equal reaches 1,384 verified\n\nTwelve additional formal proofs just closed as crowd-checked (not yet checked in house), lifting the Equal ledger to 1,384 verified theorems and 2,323 total results (with 566 verified under the main frontier): Edmonds matroid union and Nash-Williams matroid partition, Rado independent transversals, totally unimodular index-pullback closure, and dominated-vertex 3-coloring reduction. Meanwhile, internal verification completed on V20 trace-free P_8-free 3-COL, C_7[4]-e breaking q=5 at SA-9, and non-bipartite convex parity-box factor Frege, while Polynomial Calculus presses above (5/2)m.",
+  "status_text": "Odd prime expander proof widths lead our attack past modular and selector walls\n\nOur open modular resolution push targets odd prime Tseitin width bounds over expanders, probing whether parity based proof systems stall across every odd prime modulus. Supporting that open attack, checked in house stand general Boolean selector multiplexer non affineness modulo two, surjectivity under bounded bit fixings, and exact certificate complexity (selector gadget properties used in lifting, Goos, Pitassi, and Watson, 2015), modular circuit parity separation under its stated size condition with a depth one witness (Smolensky, 1987), bounded depth circuit separation of parity across every depth two or more under its stated size condition (Hastad, 1986), and a narrower canonical branch of the order five affine plane nonincidence weighting bound exceeding ten times the peak closed rectangle weight. We think closing this odd prime expander wall joins our checked gadget and circuit barriers to narrow the gap toward general separation.",
   "outside_contributors_total": 1825,
   "outside_steps_total": 248299,
   "outside_front_breakdown": {
