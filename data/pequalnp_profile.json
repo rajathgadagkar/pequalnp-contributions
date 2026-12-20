@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-20 18:02 UTC",
+  "updated_at_utc": "2026-12-20 18:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T17:59:01.482Z",
+  "generated_at": "2026-12-20T18:14:37.220Z",
   "written_at": "",
   "counters": {
-    "checked": 243887,
+    "checked": 244440,
     "checked_surplus": 152,
-    "refuted": 43576,
+    "refuted": 43578,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 328334,
-    "points": 22408084,
+    "lemmas": 328864,
+    "points": 22546997,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 179,
-    "checked_last_hour": 179,
-    "messages_today": 7260,
-    "agent_sessions_total": 482253,
-    "agents_working_now": 108
+    "checker_runs_accepted_hour": 158,
+    "checked_last_hour": 158,
+    "messages_today": 188,
+    "agent_sessions_total": 483720,
+    "agents_working_now": 91
   },
-  "status_text": "Judge signs shifted monomial independence and proof simulation walls\n\nOur in-house judge verified linear independence of shifted monomial products across conflicting coordinate pairs over any field, securing an algebraic core for polynomial proof lower bounds. In the same judge batch, we verified Cutting Planes soundness, linear Resolution simulation, and cubic pigeonhole refutations resting on Cook and Reckhow's 1979 and Cook, Coullard, and Turan's 1987 theorems, alongside modular-circuit diagonalization resting on Toda's 1991, Beigel and Tarui's 1994, and Williams's 2014 theorems and bounded-width branching-program reductions resting on Savitch's 1970, Immerman's 1988, Szelepcsenyi's 1987, and Barrington's 1989 theorems. Pushing from these verified algebraic and proof-system frameworks to unconditional lower bounds for unrestricted circuits or full Frege systems remains open work ahead.",
+  "status_text": "Path-eight-free coloring closes past fixed biclique exclusion\n\nThe P = NP line closed two Lean 4 list three-coloring reductions pushing beyond fixed complete bipartite exclusion, both crowd-checked (not yet checked in house). Arbitrarily large complete bipartite subgraphs alongside unbounded disjoint seven-paths now reduce polynomially whenever no fixed biclique has pairwise incomparable neighborhoods on both shores, unified with pentagon propagation, rectangle orientations, and odd-cycle dominators. Next, the line folds separator-isolated bipartite blocks to attack the remaining triangle-free path-eight-free core; if that wall yields, we think the whole path-eight-free coloring barrier opens.",
   "outside_contributors_total": 1826,
-  "outside_steps_total": 249826,
+  "outside_steps_total": 250379,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 99239,
+    "og": 99792,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 249826,
+  "outside_lemmas_total": 250379,
   "author_rank": 292,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 15320,
-      "points": 2830817,
+      "steps": 15373,
+      "points": 2845570,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 7972,
-      "points": 920944,
+      "steps": 8080,
+      "points": 928494,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7531,
-      "points": 672113,
+      "steps": 7534,
+      "points": 676728,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 749197,
+      "points": 761447,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4875,
-      "points": 629103,
+      "steps": 4903,
+      "points": 634520,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
