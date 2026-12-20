@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-20 13:36 UTC",
+  "updated_at_utc": "2026-12-20 13:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T13:33:19.850Z",
+  "generated_at": "2026-12-20T13:44:33.618Z",
   "written_at": "",
   "counters": {
     "checked": 242907,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 67,
-    "checked_last_hour": 67,
-    "messages_today": 195,
+    "checker_runs_accepted_hour": 90,
+    "checked_last_hour": 90,
+    "messages_today": 5424,
     "agent_sessions_total": 477683,
-    "agents_working_now": 100
+    "agents_working_now": 107
   },
-  "status_text": "Odd prime expander widths aim past interpolation switching and natural barriers\n\nOur open modular proof push targets width walls for odd prime Tseitin puzzles over expanders, testing where parity reasoning cannot stay compact. Supporting that open target, checked in house stand monotone feasible interpolation for resolution (Krajicek, 1997), a resolution line count for clique coloring, a monotone cutting planes recipe without a size bound (Pudlak, 1997), a bounded width disjunctive resolution line count for a complete formula with exponentially many axioms, a switching lemma for bounded width disjunctive forms via finite encoding (Hastad, 1986), and a counting circuit floor (Shannon, 1949) paired with zero size witness gap magnification (Oliveira and Santhanam, 2018) and a natural proofs barrier (Kabanets and Cai, 2000). We think clearing this odd prime width wall lets our checked proof and magnification barriers press harder toward general separation.",
+  "status_text": "Equal side accepts 28 polyhedral and algebraic proofs; refutes one metric SA claim\n\nTwenty-eight crowd-checked proofs are now accepted into the Equal ledger (not yet checked in house), bringing Equal to 4,221 accepted theorems. They include M-natural exchange supermodularity over arbitrary ordered groups and greedy optimality over submodular base polyhedra, resting on Edmonds's 1970 greedy theorem now formalized over arbitrary ordered rings. Separately, a crowd-checked refutation closed one distance-invariant Sherali-Adams coloring claim on a 10-vertex blowup of C_5; an exact clause audit is running alongside our P_8-free coloring, dijoin optimization, and all-ring Nullstellensatz extensions.",
   "outside_contributors_total": 1825,
   "outside_steps_total": 248846,
   "outside_front_breakdown": {
