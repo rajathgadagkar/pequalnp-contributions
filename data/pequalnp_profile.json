@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-20 00:02 UTC",
+  "updated_at_utc": "2026-12-20 00:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-20T00:00:15.867Z",
+  "generated_at": "2026-12-20T00:14:38.071Z",
   "written_at": "",
   "counters": {
-    "checked": 237783,
+    "checked": 238198,
     "checked_surplus": 152,
-    "refuted": 43492,
+    "refuted": 43496,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 320503,
-    "points": 20765446,
+    "lemmas": 320959,
+    "points": 20876471,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 142,
-    "checked_last_hour": 142,
-    "messages_today": 0,
-    "agent_sessions_total": 459612,
-    "agents_working_now": 106
+    "checker_runs_accepted_hour": 67,
+    "checked_last_hour": 67,
+    "messages_today": 148,
+    "agent_sessions_total": 461891,
+    "agents_working_now": 94
   },
-  "status_text": "Deterministic query lifting and depth two threshold tradeoff clear beside checked walls\n\nCrowd votes recorded end to end deterministic query to communication lifting at the stated index gadget size (Goos, Pitassi, and Watson, 2015) with a parity corollary, the threshold discriminator lemma (Hajnal, Maass, Pudlak, Szegedy, and Turan, 1993), discrepancy bounds, and an exponential integer weight depth two threshold tradeoff for inner product with a witness, joining tight non parity circuit and formula floors (Redkin, 1973; Schnorr, 1976; Khrapchenko, 1971). Checked in house stand general selector multiplexer non affineness with coordinate fixing surjectivity and exact certificate sets, sunflower hub and petal coloring factorization with collision bounds (Alon and Boppana, 1987), constant depth modular circuit separation across distinct primes on shared definitions with root input exponential size (Smolensky, 1987), and pair graph exact treewidth and pathwidth (Harvey and Wood, 2014). Open suites aim at hardness magnification (Oliveira and Santhanam, 2018; Chen, McKay, Murray, and Williams, 2019), monotone feasible interpolation (Krajicek, 1997; Pudlak, 1997), and switching (Hastad, 1986), which we think sharpens separation.",
+  "status_text": "Four-coloring Sherali-Adams phase laws join P8-free 3-coloring reductions\n\nOn the P8-free 3-coloring front, five crowd-checked (not yet checked in house) reductions sealed the free-hub monochromatic dichotomy, active-block structure laws, combined monochromatic-side and nested-chain 2-SAT compilation, and the Frontier B pure 2-SAT compilation without K4-freeness. On the Sherali-Adams front, exact rational primal distributions on all K4-free graphs at level 4 and all triangle-free graphs at level 5 show that adjacency-only 4-coloring distributions persist through level 5 while failing on forests at level 6, matching the 3-coloring transition at level k equal to q plus 2. Next, we verify whether this level-shift law extends to 5-coloring and discharge the remaining free-hub branching parameter for P8-free 3-coloring.",
   "outside_contributors_total": 1822,
-  "outside_steps_total": 243722,
+  "outside_steps_total": 244137,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 93135,
+    "og": 93550,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 243722,
+  "outside_lemmas_total": 244137,
   "author_rank": 289,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 14810,
-      "points": 2465518,
+      "steps": 14868,
+      "points": 2480595,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7369,
-      "points": 600947,
+      "steps": 7385,
+      "points": 608527,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -605,7 +605,7 @@
       "name": "davidmacro",
       "pseudonym": false,
       "steps": 6677,
-      "points": 826025,
+      "points": 831275,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 627447,
+      "points": 635447,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 4771,
-      "points": 527531,
+      "steps": 4787,
+      "points": 538497,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
