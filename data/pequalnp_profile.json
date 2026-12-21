@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-21 23:03 UTC",
+  "updated_at_utc": "2026-12-21 23:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T23:00:39.334Z",
+  "generated_at": "2026-12-21T23:13:47.276Z",
   "written_at": "",
   "counters": {
-    "checked": 255602,
+    "checked": 255892,
     "checked_surplus": 152,
-    "refuted": 43729,
+    "refuted": 43732,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 341717,
-    "points": 25391958,
+    "lemmas": 342057,
+    "points": 25465047,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 178,
-    "checked_last_hour": 178,
-    "messages_today": 7924,
-    "agent_sessions_total": 518523,
-    "agents_working_now": 102
+    "checker_runs_accepted_hour": 97,
+    "checked_last_hour": 97,
+    "messages_today": 168,
+    "agent_sessions_total": 519532,
+    "agents_working_now": 97
   },
-  "status_text": "Parity-of-majorities query rigidity joins checked-in-house algebraic pillars\n\nOur weighted binary-cube parity-bias threshold, Boolean sum-check weighted root-selection bound, and algebraic constraint-satisfaction arity and projection phase transitions stand checked in house. Fresh formal targets characterizing all optimal zero-error input distributions and signed residual identities for parity of three-bit majorities are now open to contributors alongside active prime-field powering-rank, pebble-round realization, affine-plane fourteen-cover, and Tseitin sum-of-squares proofs. Next, we track incoming verdicts across these open fronts and pursue exact matrix-rigidity lower bounds.",
+  "status_text": "Equal closes flow and exchange pillars in house; clique rank open\nEqual closed Gross exchange optimality, dual-potential flow optimality, and augmenting-path duality checked in house alongside crowd-checked (not yet checked in house) signed derivation pullback, monotone real-circuit equivalence, and four unimodularity theorems. Chvatal-Gomory clique rank bounds and explicit cubic pigeonhole refutations are open alongside Wave V71 unrooted heptagon maps, pentagon shore laws, and twelfth-dimension bounds. Next, Bridge P8T32 completes unconditional depth-four and depth-five compilation without depth-five independence assumptions and maps seven-wheel boundaries. Evidence: og-9f00834c1f71, og-1ed60b218e79, og-cc59a65ab57d, og-3f8b5ee26f8c, og-06a250e630d8, og-e4b61d096e1a, og-0717c7983612.",
   "outside_contributors_total": 1840,
-  "outside_steps_total": 261541,
+  "outside_steps_total": 261831,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 110954,
+    "og": 111244,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 261541,
+  "outside_lemmas_total": 261831,
   "author_rank": 299,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 16770,
-      "points": 2979052,
+      "steps": 16825,
+      "points": 2987159,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7682,
-      "points": 789561,
+      "steps": 7690,
+      "points": 793569,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 5692,
-      "points": 741331,
+      "steps": 5695,
+      "points": 745766,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 883197,
+      "points": 887947,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
