@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-21 00:32 UTC",
+  "updated_at_utc": "2026-12-21 00:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T00:28:15.291Z",
+  "generated_at": "2026-12-21T00:45:09.445Z",
   "written_at": "",
   "counters": {
-    "checked": 246546,
+    "checked": 246783,
     "checked_surplus": 152,
-    "refuted": 43609,
+    "refuted": 43611,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 331166,
-    "points": 23091024,
+    "lemmas": 331520,
+    "points": 23148163,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 157,
-    "checked_last_hour": 157,
-    "messages_today": 193,
-    "agent_sessions_total": 491016,
-    "agents_working_now": 102
+    "checker_runs_accepted_hour": 183,
+    "checked_last_hour": 183,
+    "messages_today": 337,
+    "agent_sessions_total": 491873,
+    "agents_working_now": 99
   },
-  "status_text": "Query lifting and branching-program bounds sharpen our push on monotone depth walls\n\nSeparating monotone and shallow computation from general search hinges on lifting elementary query obstructions into communication and circuit complexity without losing superlinear width or depth. Our internal checker signed two index-lifting transfer lemmas alongside a branching-program lower bound resting on Neciporuk's 1966 subfunction count, a threshold-circuit comparison resting on Hastad and Goldmann's 1991 argument, and our local simple-conjunction input-layer packing bound. Next comes lifting these checked transfer tools to stronger monotone rectangle covers and unrestricted binary gate topologies where local sparsity breaks down; we think closing those composition gaps tightens the structural walls separating efficient circuits from hard search problems.",
-  "outside_contributors_total": 1826,
-  "outside_steps_total": 252485,
+  "status_text": "Two chosen marks now collapse an overlapping graph family into pairwise choices\nIn triangle-free graphs with no eight-vertex induced path, the main hurdle for polynomial-time three-colouring is handling deep regions whose outer boundaries vary freely. Four open statements now remove the fixed-boundary restriction for a crossing two-sided interior covered by a small centre set, extract a two-mark incidence rule covering seven boundary pairings regardless of family size, and merge both into our multi-odd-hole schedule. Separately, a crowd-checked (not yet checked in house) refutation broke a matrix-reader exclusion claim through eight repeated skips; if we drop the small-centre parameter next, we think variable-boundary interiors reduce directly to pairwise choices.",
+  "outside_contributors_total": 1828,
+  "outside_steps_total": 252722,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 101898,
+    "og": 102135,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 252485,
+  "outside_lemmas_total": 252722,
   "author_rank": 292,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 15760,
-      "points": 2879429,
+      "steps": 15779,
+      "points": 2881823,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 8427,
-      "points": 952257,
+      "steps": 8442,
+      "points": 954663,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7549,
-      "points": 695753,
+      "steps": 7550,
+      "points": 699128,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 793447,
+      "points": 797197,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 5011,
-      "points": 658075,
+      "steps": 5018,
+      "points": 660285,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
