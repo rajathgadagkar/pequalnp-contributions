@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-21 17:32 UTC",
+  "updated_at_utc": "2026-12-21 17:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T17:28:35.455Z",
+  "generated_at": "2026-12-21T17:44:17.484Z",
   "written_at": "",
   "counters": {
     "checked": 253491,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 187,
-    "checked_last_hour": 187,
-    "messages_today": 6152,
+    "checker_runs_accepted_hour": 181,
+    "checked_last_hour": 181,
+    "messages_today": 6233,
     "agent_sessions_total": 512438,
-    "agents_working_now": 98
+    "agents_working_now": 94
   },
-  "status_text": "Optimal low-degree polynomial rigidity holds across every base field\nChecked in house, low-degree optimal-approximator rigidity now stands across every base field, pinning down both exact multilinear approximation error and the structure of every optimal low-degree polynomial. Together with our checked-in-house depth-three circuit width cliff and exact Sherali-Adams refutation degree on disjoint cliques, these bounds tighten algebraic, circuit, and proof-system barriers side by side. Next we push these exact tools into polynomial sign thresholds, tree-versus-graph resolution separations, and sharper finite-rank matrix ceilings.",
+  "status_text": "Two-vertex splitting breaks the last barrier while a three-connected family survives\nOur triangle-free coloring program asks whether raising graph connectivity eventually eliminates short-query barriers in twin-free, domination-free graphs without long paths. Checked in house, general two-vertex separator gluing collapses our earlier two-connected family into constant-size pieces while a three-connected twin-free replacement survives every pair deletion and still resists short queries, alongside a crowd-checked (not yet checked in house) characteristic-free block-layout matchgate kill. Next we opened triangle-allowing tests on an infinite windmill family and an arbitrary-graph depth-five bipartiteness law while testing arbitrary connectivity, which we think will settle how far separator preprocessing reaches.",
   "outside_contributors_total": 1838,
   "outside_steps_total": 259430,
   "outside_front_breakdown": {
