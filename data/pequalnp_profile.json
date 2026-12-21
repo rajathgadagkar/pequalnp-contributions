@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-21 16:32 UTC",
+  "updated_at_utc": "2026-12-21 16:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T16:30:16.866Z",
+  "generated_at": "2026-12-21T16:44:05.373Z",
   "written_at": "",
   "counters": {
     "checked": 253162,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 73,
-    "checked_last_hour": 73,
-    "messages_today": 169,
+    "checker_runs_accepted_hour": 196,
+    "checked_last_hour": 196,
+    "messages_today": 5906,
     "agent_sessions_total": 511688,
-    "agents_working_now": 92
+    "agents_working_now": 102
   },
-  "status_text": "Proof degree and sign rank obstructions sharpen separate complexity walls\nChecked in house, exact Nullstellensatz refutation degree on edge-multiplied complete graphs separates algebraic refutation systems cleanly from polynomial calculus and sum-of-squares. In parallel, checked-in-house sign-rank bounds separate unbounded sign-rank growth from spectral and dimension ceilings while forcing an exact two-step jump across repeated matrix copies, alongside exact multilinear polynomial approximation error across every field. Together these walls narrow where shallow algebraic refutations, low-degree polynomials, and threshold representations can capture hard structure.",
+  "status_text": "Polynomial error and formula bounds lock down low-depth circuit walls\nChecked in house, exact multilinear polynomial approximation error holds across every base field simultaneously, pinning down an exponential gap between characteristic two and every odd characteristic. Alongside that polynomial wall, exact De Morgan formula leaf size for parity of four disjoint conjunctions, a weighted packing bound for composed Boolean sensitivity, and a sharp slice-rank ceiling on a colored triangle tensor are all checked in house. Next we extend these sharp lower-bound engines toward bounded-depth width transitions and sharper finite-rank matrix partitions.",
   "outside_contributors_total": 1837,
   "outside_steps_total": 259101,
   "outside_front_breakdown": {
