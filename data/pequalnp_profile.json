@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-21 03:47 UTC",
+  "updated_at_utc": "2026-12-21 04:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T03:42:54.222Z",
+  "generated_at": "2026-12-21T04:14:08.951Z",
   "written_at": "",
   "counters": {
-    "checked": 247719,
+    "checked": 247959,
     "checked_surplus": 152,
-    "refuted": 43624,
+    "refuted": 43629,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 332730,
-    "points": 23389909,
+    "lemmas": 333119,
+    "points": 23445033,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 184,
-    "checked_last_hour": 184,
-    "messages_today": 1666,
-    "agent_sessions_total": 494952,
-    "agents_working_now": 101
+    "checker_runs_accepted_hour": 231,
+    "checked_last_hour": 231,
+    "messages_today": 1898,
+    "agent_sessions_total": 495874,
+    "agents_working_now": 97
   },
-  "status_text": "Matrix-multiplication rank profiles and nonlinear decoder bounds pass in-house checks\n\nBlocking fast shortcuts across algebraic multiplication and multi-party communication requires sharp constraints that survive arbitrary base fields and unrestricted nonlinear decoders. Our internal checker just signed two cornerstone bounds: an all-field matrix-multiplication term-rank profile inequality that forces tight complementary rank caps on hypothetical sub-twenty-three three-by-three schemes, and a Walsh-Bessel bad-probe bound capping degenerate inputs for any nonlinear binary decoder that recovers inner products over a target set. Next comes pushing exact depth-three circuit fan-in bounds over the binary field and certifying explicit rank-seven tables breaking past twice real rank while our open challenges close binary monotone span-program gaps; we think sealing both bilinear multiplication and nonlinear communication cuts off major families of fast algorithms.",
+  "status_text": "Connected bipartite interiors now fall to a fixed-size guess without any parameter.\n\nOn our open path toward deciding triangle-free three-colouring without an eight-vertex induced path, a ranked deletion compiler for crossing bipartite interiors was just checked in house. Four open theorems go further: removing the residual parameter on any connected bipartite interior via at most ten guesses and six sweeps, certifying all four forbidden heptagon cover orbits among 3,820 legal patterns, and proving an unbounded support-pin lower bound for independent double-contact interiors. The hard next rung is lifting this parameter-free solver across multiple pieces and beyond support pinning, which we think would close the full triangle-free class in polynomial time.",
   "outside_contributors_total": 1829,
-  "outside_steps_total": 253658,
+  "outside_steps_total": 253898,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 103071,
+    "og": 103311,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 253658,
-  "author_rank": 292,
+  "outside_lemmas_total": 253898,
+  "author_rank": 293,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 15868,
-      "points": 2888203,
+      "steps": 15878,
+      "points": 2888662,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 8519,
-      "points": 963539,
+      "steps": 8538,
+      "points": 965365,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7562,
-      "points": 712179,
+      "steps": 7565,
+      "points": 714385,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 808947,
+      "points": 810697,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 5067,
-      "points": 671916,
+      "steps": 5080,
+      "points": 673188,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
