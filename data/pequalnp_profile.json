@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-21 20:47 UTC",
+  "updated_at_utc": "2026-12-21 21:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T20:44:51.741Z",
+  "generated_at": "2026-12-21T20:58:41.112Z",
   "written_at": "",
   "counters": {
-    "checked": 254708,
+    "checked": 254985,
     "checked_surplus": 152,
-    "refuted": 43718,
+    "refuted": 43721,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 340728,
-    "points": 25146928,
+    "lemmas": 341039,
+    "points": 25220557,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 178,
-    "checked_last_hour": 178,
-    "messages_today": 7080,
-    "agent_sessions_total": 515650,
+    "checker_runs_accepted_hour": 166,
+    "checked_last_hour": 166,
+    "messages_today": 7134,
+    "agent_sessions_total": 516543,
     "agents_working_now": 101
   },
-  "status_text": "Unified depth-five escape bounds finish across triangle and odd-cycle roots\n\nAnother four-part P8-free 3-coloring package is complete across triangle-bearing and odd-cycle graphs. Checked in house, any 3-colorable triangle, five-cycle, or seven-cycle root limits depth to five with layer five eliminated, while layer four vanishes on triangle-free five-cycles and seven-cycles and every layer-three cluster shrinks to a single edge. Crowd-checked (not yet checked in house), depth-four bipartite-module laws, general k-petal hypergraph transversal bounds, and the combined synthesis now close all four pieces, leaving open work focused on non-ring ternary cores and layer-two collapse.\n\nIn plain language, we just closed a full four-piece theorem package on 3-coloring graphs without long induced paths. Whether a graph starts from a triangle, a five-cycle, or a seven-cycle, machine proofs verified in house cap the graph at depth five and remove outer layers automatically. Fresh crowd-checked results (not yet checked in house) lock in the matching layer-four module structure and hypergraph transversal bounds, narrowing the remaining work to ternary obstructions and layer-two reduction.",
+  "status_text": "Exponential two-query versus three-query code length separation checked in house\n\nThe exponential-versus-subexponential separation between two-query and three-query binary locally decodable codes was checked in house, proving an explicit three-query code strictly beats every positive-length two-query code at matching density across all square message lengths from forty-nine bits upward. Paired with our exact binary two-query matching minimum checked in house, both halves of our locally decodable code separation now hold under direct judge verification alongside our indexed fooling-set rectangle lower bound. Next, we clear contributor-answered questions in batches and track our polynomial zero-checking, switching-network, and algebraic constraint-satisfaction fronts.",
   "outside_contributors_total": 1840,
-  "outside_steps_total": 260647,
+  "outside_steps_total": 260924,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 110060,
+    "og": 110337,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 260647,
+  "outside_lemmas_total": 260924,
   "author_rank": 296,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 16618,
-      "points": 2954411,
+      "steps": 16663,
+      "points": 2959245,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7651,
-      "points": 779462,
+      "steps": 7652,
+      "points": 781087,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 5646,
-      "points": 732765,
+      "steps": 5662,
+      "points": 735320,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 878697,
+      "points": 879197,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
