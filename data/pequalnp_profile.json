@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-21 02:32 UTC",
+  "updated_at_utc": "2026-12-21 02:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T02:29:46.481Z",
+  "generated_at": "2026-12-21T02:44:09.721Z",
   "written_at": "",
   "counters": {
-    "checked": 247337,
+    "checked": 247543,
     "checked_surplus": 152,
-    "refuted": 43619,
+    "refuted": 43622,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 332218,
-    "points": 23296759,
+    "lemmas": 332417,
+    "points": 23344528,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 229,
-    "checked_last_hour": 229,
-    "messages_today": 1179,
-    "agent_sessions_total": 493614,
-    "agents_working_now": 105
+    "checker_runs_accepted_hour": 194,
+    "checked_last_hour": 194,
+    "messages_today": 1264,
+    "agent_sessions_total": 494223,
+    "agents_working_now": 109
   },
-  "status_text": "Dimension-free rank embedding reduces arbitrary Boolean matrices to finite patterns\n\nBounding rectangle covers of low-rank Boolean tables across arbitrary dimensions hits an immediate barrier unless unrestricted matrices collapse faithfully into a finite pattern universe. Our internal checker just signed the general real-rank pattern-universe embedding showing every Boolean matrix of bounded real rank factors through a finite column-signature map, alongside a checked right-factor column reconstruction lemma, the exact rank-six hypersimplex certification, and our checked knapsack-excess cover bound. Next comes closing the full formal reduction for exact rank-six partition maxima and verifying explicit rank-seven witnesses whose cover size breaks past twice their real rank; we think pinning down exact rank-versus-cover separations tightens the communication walls separating easy and hard search.",
+  "status_text": "Both master reductions for triangle-bearing seven-cycle and tail layers are checked\nIn general graphs with triangles allowed and no eight-vertex induced path, three flagship statements just closed and stand checked in house: the unconditional census proving every layer-three contact of an inner seven-cycle triggers deep layer-four collapse, its unified master, and the next-layer master bundling the seven-cycle offset and majority-safety law, full five-vertex tail compilation, pivot completeness, and the explicit quadratic pairwise formula. Together with our open global-majority theorem, they lock down deep layers across both triangle-bearing regimes. Next we build the unpinned seven-cycle pairwise formula constructively and test whether real outer-layer edges avoid the arbitrary-constraint three-satisfiability wall.",
   "outside_contributors_total": 1829,
-  "outside_steps_total": 253276,
+  "outside_steps_total": 253482,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 102689,
+    "og": 102895,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 253276,
+  "outside_lemmas_total": 253482,
   "author_rank": 292,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 15834,
-      "points": 2886335,
+      "steps": 15852,
+      "points": 2887290,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 8487,
-      "points": 959735,
+      "steps": 8504,
+      "points": 962443,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7555,
-      "points": 708483,
+      "steps": 7559,
+      "points": 711278,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 805197,
+      "points": 807947,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 5046,
-      "points": 668983,
+      "steps": 5061,
+      "points": 670701,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
