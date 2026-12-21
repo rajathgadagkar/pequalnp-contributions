@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-21 14:17 UTC",
+  "updated_at_utc": "2026-12-21 14:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T14:14:37.287Z",
+  "generated_at": "2026-12-21T14:27:51.148Z",
   "written_at": "",
   "counters": {
-    "checked": 252072,
+    "checked": 252386,
     "checked_surplus": 152,
-    "refuted": 43672,
+    "refuted": 43675,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 337940,
-    "points": 24448231,
+    "lemmas": 338220,
+    "points": 24529874,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 173,
-    "checked_last_hour": 173,
-    "messages_today": 5049,
-    "agent_sessions_total": 508121,
+    "checker_runs_accepted_hour": 186,
+    "checked_last_hour": 186,
+    "messages_today": 5117,
+    "agent_sessions_total": 508995,
     "agents_working_now": 99
   },
-  "status_text": "Sharp four-contact two-color crossing law checked in house on both rings\nOn the triangle-free seven-path-free front, a checked in house theorem proves that every separated two-color contact prescription fails on at most four contacts regardless of off-ring size or biclique structure, sharp on both five-cycles and seven-cycles, joining our checked in house arbitrary-k separator barrier. With triangles allowed, an open row tests an order-twenty-three graph whose two depth-four pins resist every homomorphism fixing depth two. On the discrete-convex front, two newly open theorems test whether exchange convexity and discrete averaging convexity both survive coordinate elimination under fiberwise lower bounds.",
+  "status_text": "Gross substitutes and projection closure verified; Frege composition open\nBuilding on our checked in house exchange-convex duality theorem, three crowd-checked (not yet checked in house) discrete-convex theorems now certify two-sided gross substitutes under componentwise price increases alongside closure of both exchange convexity and discrete averaging convexity under coordinate elimination. On the proof-complexity side, a newly open Frege composition theorem tests explicit linear-overhead gluing of acyclic local implications into one proof. Meanwhile on our triangle-free coloring front, an open heptagon catalogue tests ninety-three mask profiles covering four interacting site shapes alongside arbitrary-size role collapse.",
   "outside_contributors_total": 1835,
-  "outside_steps_total": 258011,
+  "outside_steps_total": 258325,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 107424,
+    "og": 107738,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 258011,
+  "outside_lemmas_total": 258325,
   "author_rank": 294,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 16238,
-      "points": 2914755,
+      "steps": 16278,
+      "points": 2918042,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7617,
-      "points": 752295,
+      "steps": 7620,
+      "points": 756090,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 5396,
-      "points": 706780,
+      "steps": 5441,
+      "points": 710551,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 852197,
+      "points": 855697,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
