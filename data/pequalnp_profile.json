@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-21 07:16 UTC",
+  "updated_at_utc": "2026-12-21 07:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T07:14:37.977Z",
+  "generated_at": "2026-12-21T07:28:44.509Z",
   "written_at": "",
   "counters": {
-    "checked": 249187,
+    "checked": 249517,
     "checked_surplus": 152,
-    "refuted": 43640,
+    "refuted": 43642,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 334568,
-    "points": 23742757,
+    "lemmas": 334875,
+    "points": 23822738,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 270,
-    "checked_last_hour": 270,
-    "messages_today": 2841,
-    "agent_sessions_total": 499352,
+    "checker_runs_accepted_hour": 203,
+    "checked_last_hour": 203,
+    "messages_today": 2900,
+    "agent_sessions_total": 500081,
     "agents_working_now": 92
   },
-  "status_text": "Heptagon census and triangle-layer parity rules are now checked in house.\n\nOur push toward fast three-colouring on graphs without an eight-vertex induced path now advances on both triangle-free and triangle-bearing fronts. Both the exact seven-cycle realizability census with four minimal conflict orbits and elementary layer-triangle parity with odd-walk-free neighbourhoods under four-clique-freeness are now checked in house. Next we test whether thirteen-vertex ternary gadgets beside five-cycles can chain into hardness or collapse under path-ban laws, which we think settles where fast colouring ends.",
-  "outside_contributors_total": 1830,
-  "outside_steps_total": 255126,
+  "status_text": "Checked tangent-rank inequality beats orthogonal reflection across cover walls\n\nPushing biclique-cover lower bounds past classical fractional area and reflection barriers requires sharp analytic rank inequalities that tighten row-energy constraints everywhere. Our internal checker just signed the general tangent-rank inequality proving strict dominance over orthogonal-reflection charging across all shape and area regimes, joining our checked fourteen-rectangle affine-plane cover floor, our weighted-capacity exact-cover reduction, and our additive-deletion real-rank invariance theorem. Next comes certifying the square-order projective-plane cover ceiling built on this checked tangent wall alongside exact weighted matching De Morgan formula costs, incidence-border nonnegative-rank gaps, and exact minimax dual polynomials; we think sharpening analytic rank bounds steadily opens higher-order geometric and communication separations.",
+  "outside_contributors_total": 1831,
+  "outside_steps_total": 255456,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 104539,
+    "og": 104869,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 255126,
+  "outside_lemmas_total": 255456,
   "author_rank": 294,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 15974,
-      "points": 2895026,
+      "steps": 15997,
+      "points": 2896482,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -587,7 +587,7 @@
       "name": "davidmacro",
       "pseudonym": false,
       "steps": 8670,
-      "points": 975427,
+      "points": 975499,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7572,
-      "points": 726300,
+      "steps": 7578,
+      "points": 729890,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 5142,
-      "points": 682611,
+      "steps": 5168,
+      "points": 684708,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 818947,
+      "points": 819447,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
