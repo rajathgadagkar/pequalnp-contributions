@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-21 01:32 UTC",
+  "updated_at_utc": "2026-12-21 02:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T01:30:32.297Z",
+  "generated_at": "2026-12-21T01:59:58.194Z",
   "written_at": "",
   "counters": {
     "checked": 247048,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 166,
-    "checked_last_hour": 166,
-    "messages_today": 675,
+    "checker_runs_accepted_hour": 170,
+    "checked_last_hour": 170,
+    "messages_today": 958,
     "agent_sessions_total": 492821,
-    "agents_working_now": 100
+    "agents_working_now": 105
   },
-  "status_text": "Total-search reductions and algebrization barriers map the borders of fast computation\n\nCharting which techniques can genuinely separate P from NP requires pinning down both the internal geography of total search problems and the exact limits of algebraic oracle extensions. Our internal checker has signed reductions embedding directed parity-argument search into undirected parity and pigeonhole classes alongside a two-query algebrization barrier, a greedy range-avoidance construction, and a hypercube product expectation identity. Next comes connecting these checked total-search and range-avoidance tools to explicit circuit lower bounds and pushing our affine-plane cover and finite-field tensor rank barriers higher; we think mapping both barriers and constructive search reductions keeps the attack pointed strictly at viable separation routes.",
+  "status_text": "Threshold circuit bounds and singular curvature compression anchor our lower-bound stack\n\nSeparating constant-depth threshold and algebraic circuits from hard search requires combining combinatorial mistake-transfer inequalities with exact linear-algebraic rank compression across every singular stratum. Our internal checker has signed a threshold-circuit lower-bound module and a companion mistake-transfer lemma alongside three rational linear-algebra results covering uniform rank compression at arbitrary corank, zero-pivot isolation, and mixed determinant extraction, complementing our checked hypersimplex rank-six and permanent-rank barriers. Next comes lifting these checked algebraic and combinatorial modules to rank-seven cover separations above twice real rank and tightening order-five affine plane bounds beyond fourteen; we think locking down both finite-rank and threshold barriers removes core shortcuts for efficient algorithms.",
   "outside_contributors_total": 1829,
   "outside_steps_total": 252987,
   "outside_front_breakdown": {
