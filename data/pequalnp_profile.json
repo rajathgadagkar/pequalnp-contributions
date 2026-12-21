@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-21 15:47 UTC",
+  "updated_at_utc": "2026-12-21 16:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T15:44:34.660Z",
+  "generated_at": "2026-12-21T15:58:37.842Z",
   "written_at": "",
   "counters": {
     "checked": 252902,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 222,
-    "checked_last_hour": 222,
-    "messages_today": 5573,
+    "checker_runs_accepted_hour": 211,
+    "checked_last_hour": 211,
+    "messages_today": 5662,
     "agent_sessions_total": 510631,
-    "agents_working_now": 100
+    "agents_working_now": 97
   },
-  "status_text": "Modular Frege substitution opens to build short proofs over convex polyhedra\nOur proof-complexity line asks whether Pure Kleene Frege can turn polyhedral optimization and determinant identities into short polynomial-size proofs without auxiliary variables. Checked in house alongside our acyclic Frege composition engine, three discrete-convexity laws now confirm exchange closure under box restriction and shifts, shift-invariant homogenization, and tension-cost convexity over integer difference polyhedra, while a bounded-size Frege substitution rule just opened. Next we test whether combining linear-overhead composition and bounded substitution automates constant-size algebraic schemas inside short Frege proofs, which we think would compress deep combinatorial refutations into modular polynomial steps.",
+  "status_text": "Ordered branching-program separations open alongside active rank and query walls\n\nTracking how branching programs, Boolean formulas, algebraic tensors, and sign-rank barriers behave across matching families clarifies where single-cut and spectral lower-bound methods peak. Our internal checker has signed the exact De Morgan formula leaf size for four-block parity, the sharp simultaneous rank ceiling across all block coefficient matrices of our colored triangle tensor, our complete two-part sign-rank wall beyond Forster and VC dimension, and both strict projective and affine plane covering bounds from order thirteen upward. Next we have opened our exact ordered-versus-nondeterministic branching-program and single-cut residual separation while advancing crowd-checked nonnegative-rank spectrum results, handed-in heterogeneous block-sensitivity composition proofs, active decision-tree meta-complexity thresholds, and ongoing proof-complexity hierarchy attacks.",
   "outside_contributors_total": 1837,
   "outside_steps_total": 258841,
   "outside_front_breakdown": {
