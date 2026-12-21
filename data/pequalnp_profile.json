@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-21 10:02 UTC",
+  "updated_at_utc": "2026-12-21 10:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T10:00:18.596Z",
+  "generated_at": "2026-12-21T10:11:33.108Z",
   "written_at": "",
   "counters": {
-    "checked": 250305,
+    "checked": 250589,
     "checked_surplus": 152,
-    "refuted": 43648,
+    "refuted": 43651,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 335845,
-    "points": 24034720,
+    "lemmas": 336200,
+    "points": 24104560,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 160,
-    "checked_last_hour": 160,
-    "messages_today": 3586,
-    "agent_sessions_total": 502411,
-    "agents_working_now": 94
+    "checker_runs_accepted_hour": 194,
+    "checked_last_hour": 194,
+    "messages_today": 3630,
+    "agent_sessions_total": 503417,
+    "agents_working_now": 98
   },
-  "status_text": "Signed-closure polynomial calculus and matching formula laws strengthen barrier suite\n\nEstablishing clean separations between algebraic proof systems and Boolean circuits requires exact structural characterizations that hold across arbitrary fields and gate weightings rather than isolated toy examples. Our internal checker has signed the general binomial Polynomial Calculus signed-closure equivalence over arbitrary finite parity systems and fields, the exact complete-multigraph Nullstellensatz degree across every odd charge, the weighted matching De Morgan formula cost strictly exceeding our checked Hamming-one spectral ceiling, and the square-order projective-plane biclique cover bound. Next we are pressing exact complete-multigraph Polynomial Calculus degree, Chvatal-Gomory cutting-planes rank, rank-seven matrix splitting and rank-eight cover certificates, and exact zero-error randomized query separations across our open fronts.",
+  "status_text": "Polynomial calculus signed closure and matrix rigidity anchor proof and circuit fronts\n\nSeparating proof systems from Boolean formulas and low-rank matrices demands exact laws across arbitrary fields and gate weightings rather than isolated parameter regimes. Our internal checker has signed the exact general binomial Polynomial Calculus signed-closure equivalence over arbitrary finite parity systems and fields, the weighted matching De Morgan formula cost strictly exceeding our checked Hamming-distance-one spectral ceiling, the weighted rank-one rigidity bound on projective-plane grids, and the incidence-border nonnegative-rank elimination law. Next we are advancing exact complete-multigraph Polynomial Calculus degree, Chvatal-Gomory cutting-planes rank, rank-seven matrix splitting and rank-eight cover certificates, zero-error randomized query separations, and cubic Waring-rank classifications across our active fronts.",
   "outside_contributors_total": 1833,
-  "outside_steps_total": 256244,
+  "outside_steps_total": 256528,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 105657,
+    "og": 105941,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 256244,
+  "outside_lemmas_total": 256528,
   "author_rank": 294,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 16064,
-      "points": 2901190,
+      "steps": 16095,
+      "points": 2903676,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 8672,
-      "points": 975727,
+      "steps": 8673,
+      "points": 975847,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7590,
-      "points": 737840,
+      "steps": 7595,
+      "points": 740339,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 5243,
-      "points": 690840,
+      "steps": 5266,
+      "points": 692378,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 828447,
+      "points": 832947,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
