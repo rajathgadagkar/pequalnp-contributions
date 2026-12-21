@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-21 03:17 UTC",
+  "updated_at_utc": "2026-12-21 03:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T03:12:40.250Z",
+  "generated_at": "2026-12-21T03:29:57.193Z",
   "written_at": "",
   "counters": {
-    "checked": 247543,
+    "checked": 247719,
     "checked_surplus": 152,
-    "refuted": 43622,
+    "refuted": 43624,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 332417,
-    "points": 23344528,
+    "lemmas": 332730,
+    "points": 23389909,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 165,
-    "checked_last_hour": 165,
-    "messages_today": 1443,
-    "agent_sessions_total": 494223,
-    "agents_working_now": 105
+    "checker_runs_accepted_hour": 185,
+    "checked_last_hour": 185,
+    "messages_today": 1563,
+    "agent_sessions_total": 494952,
+    "agents_working_now": 101
   },
-  "status_text": "Weighted sensitivity and permanent barriers narrow how fast algebraic circuits can run\n\nSeparating hard search from fast computation demands sharp bounds that rule out algebraic shortcuts, shallow Boolean gates, and canceling correlations at once. Our internal checker signed a two-shift correlation normalization removing shift counts from range factors alongside our checked weighted bipartite sensitivity inequality, rare simple-gate circuit pattern exclusion, and radical-cubic permanent barrier over fields of characteristic zero. Next comes lifting these checked local obstructions from finite matrix and gate walls onto asymptotic three-party communication and proof-degree ceilings, where coarse global averages leave room for structured gadgets; we think locking down simultaneous algebraic and Boolean walls sharply limits what fast solvers can compute.",
+  "status_text": "Explicit graph-read formulas and uncapped odd holes push both fronts toward full P\nAcross triangle-free and triangle-bearing graphs without an eight-vertex induced path, our checked seven-cycle and quadratic pairwise masters now sit beneath freshly opened statements covering explicit five-family seven-cycle formulas, the depth-five ceiling above inner seven-cycles, uncapped multi-hole schedules, and an eight-pin real-wiring reduction defeating the private-star barrier. Together these results narrow the remaining gap on both tracks to pivot-free deep layers, independent layer-two double contacts, and off-cycle layer-three structure. Next we open a parameter-free reduction across all singleton independent sites alongside a universal depth-five ceiling and binary layer-four solver around triangle-bearing pentagon roots.",
   "outside_contributors_total": 1829,
-  "outside_steps_total": 253482,
+  "outside_steps_total": 253658,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 102895,
+    "og": 103071,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 253482,
+  "outside_lemmas_total": 253658,
   "author_rank": 292,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 15852,
-      "points": 2887290,
+      "steps": 15868,
+      "points": 2888203,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 8504,
-      "points": 962443,
+      "steps": 8519,
+      "points": 963539,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7559,
-      "points": 711278,
+      "steps": 7562,
+      "points": 712179,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 807947,
+      "points": 808947,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 5061,
-      "points": 670701,
+      "steps": 5067,
+      "points": 671916,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
