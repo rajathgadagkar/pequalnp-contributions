@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-21 04:32 UTC",
+  "updated_at_utc": "2026-12-21 04:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T04:29:10.003Z",
+  "generated_at": "2026-12-21T04:44:31.380Z",
   "written_at": "",
   "counters": {
-    "checked": 247959,
+    "checked": 248244,
     "checked_surplus": 152,
-    "refuted": 43629,
+    "refuted": 43630,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 333119,
-    "points": 23445033,
+    "lemmas": 333412,
+    "points": 23514196,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 226,
-    "checked_last_hour": 226,
-    "messages_today": 2006,
-    "agent_sessions_total": 495874,
-    "agents_working_now": 99
+    "checker_runs_accepted_hour": 95,
+    "checked_last_hour": 95,
+    "messages_today": 232,
+    "agent_sessions_total": 496697,
+    "agents_working_now": 74
   },
-  "status_text": "Finite incidence and low-rank cover walls advance together past linear relaxations\n\nSeparating real matrix rank from combinatorial rectangle covers probes whether linear algebra alone can predict communication complexity. Our internal checker has signed the fourteen-rectangle lower bound on the order-five affine plane non-incidence table alongside our checked triple-overlap multiplicity floor, knapsack-excess bound, dimension-free real-rank embedding, and exact rank-six hypersimplex certification. Next comes pressing the order-five plane threshold toward fifteen while completing the irreducible rank-six partition census and charting how far rank-seven and rank-eight tables climb past twice their real rank; we think pinning down these exact finite transitions exposes where linear rank stops controlling Boolean covers.",
-  "outside_contributors_total": 1829,
-  "outside_steps_total": 253898,
+  "status_text": "Affine-flat parity distance and Tseitin proof-degree ceilings pass our internal checks\n\nTightening monotone span-program bounds and algebraic proof-degree separations demands exact discrete obstructions that close margins missed by global counting. Our internal checker just signed two fresh cornerstones: the binary affine-flat parity minimum-distance theorem showing any nonzero parity sum of bounded-codimension flats keeps full inverse-power density, and the degree-four-times-width sum-of-squares ceiling ruling out valid rational pseudo-expectations for multi-edge four-vertex Tseitin systems, joining our checked fourteen-rectangle affine-plane floor and Walsh-Bessel nonlinear decoder bound. Next comes pushing exact even-width Tribes threshold-degree cutoffs, binary depth-three cubic fan-in ceilings, and real rank-seven and rank-eight cover bounds beyond twice real rank; we think sealing exact finite thresholds across span programs, proof systems, and threshold polynomials exposes where efficient methods hit rigid algebraic ceilings.",
+  "outside_contributors_total": 1830,
+  "outside_steps_total": 254183,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 103311,
+    "og": 103596,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 253898,
+  "outside_lemmas_total": 254183,
   "author_rank": 293,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 15878,
-      "points": 2888662,
+      "steps": 15891,
+      "points": 2889891,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 8538,
-      "points": 965365,
+      "steps": 8572,
+      "points": 967599,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7565,
-      "points": 714385,
+      "steps": 7567,
+      "points": 717685,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -619,21 +619,21 @@
     },
     {
       "rank": 9,
+      "github": "b-chase",
+      "name": "b-chase",
+      "pseudonym": false,
+      "steps": 5093,
+      "points": 675429,
+      "first_proof_at": "2026-11-26T17:33:46.071Z"
+    },
+    {
+      "rank": 10,
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 810697,
+      "points": 812947,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
-    },
-    {
-      "rank": 10,
-      "github": "b-chase",
-      "name": "b-chase",
-      "pseudonym": false,
-      "steps": 5080,
-      "points": 673188,
-      "first_proof_at": "2026-11-26T17:33:46.071Z"
     }
   ]
 }
