@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-21 19:47 UTC",
+  "updated_at_utc": "2026-12-21 20:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T19:42:34.534Z",
+  "generated_at": "2026-12-21T19:57:57.079Z",
   "written_at": "",
   "counters": {
-    "checked": 254334,
+    "checked": 254708,
     "checked_surplus": 152,
-    "refuted": 43712,
+    "refuted": 43718,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 340379,
-    "points": 25049361,
+    "lemmas": 340728,
+    "points": 25146928,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 180,
-    "checked_last_hour": 180,
-    "messages_today": 6767,
-    "agent_sessions_total": 514715,
-    "agents_working_now": 97
+    "checker_runs_accepted_hour": 189,
+    "checked_last_hour": 189,
+    "messages_today": 6851,
+    "agent_sessions_total": 515650,
+    "agents_working_now": 94
   },
-  "status_text": "Connected crossing compression and three-connected barriers now pass together in house.\n\nSettling fast three-coloring without an eight-vertex path requires unifying connected crossing limits, separator decompositions, and global distance ceilings across cycles and triangles. A checked-in-house master proof now seals connected crossing compression, two-vertex separator collapse, a three-connected query barrier, and multi-component seven-cycle bridging, while newly open targets unify the three-colorable distance-five ceiling and outer-layer elimination across triangle, five-cycle, and seven-cycle roots alongside depth-five homogeneity. Next we test full layer-three-and-four collapse into single binary-clause formulas; if this succeeds, we think fast coloring closes in.",
-  "outside_contributors_total": 1839,
-  "outside_steps_total": 260273,
+  "status_text": "Fourth layers vanish and third-layer clusters shrink to single edges on odd cycles.\n\nSettling fast three-coloring without triangles or eight-vertex paths turns on collapsing outer layers so only close neighbors of an odd cycle remain. Open targets now test fourth-layer vanishing via second-layer domination, contraction of every third-layer cluster to one edge on five-cycles and seven-cycles, and an exact first-layer trace classification, while a crowd-checked (not yet checked in house) proof locks down the distance-six dichotomy with triangles allowed atop our checked-in-house seven-cycle radius-four theorem. Next we test compiling all outer layers into one binary-clause formula for arbitrary lists; if this succeeds, we think fast coloring closes in.",
+  "outside_contributors_total": 1840,
+  "outside_steps_total": 260647,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 109686,
+    "og": 110060,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 260273,
+  "outside_lemmas_total": 260647,
   "author_rank": 296,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 16569,
-      "points": 2948970,
+      "steps": 16618,
+      "points": 2954411,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7649,
-      "points": 777217,
+      "steps": 7651,
+      "points": 779462,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 5613,
-      "points": 729302,
+      "steps": 5646,
+      "points": 732765,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 875197,
+      "points": 878697,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
