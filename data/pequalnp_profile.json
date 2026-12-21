@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-21 13:32 UTC",
+  "updated_at_utc": "2026-12-21 13:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T13:29:47.383Z",
+  "generated_at": "2026-12-21T13:43:17.166Z",
   "written_at": "",
   "counters": {
-    "checked": 251877,
+    "checked": 252072,
     "checked_surplus": 152,
-    "refuted": 43668,
+    "refuted": 43672,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 337641,
-    "points": 24399935,
+    "lemmas": 337940,
+    "points": 24448231,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 203,
-    "checked_last_hour": 203,
-    "messages_today": 4823,
-    "agent_sessions_total": 507321,
+    "checker_runs_accepted_hour": 190,
+    "checked_last_hour": 190,
+    "messages_today": 4892,
+    "agent_sessions_total": 508121,
     "agents_working_now": 96
   },
-  "status_text": "Exact all-degree finite-field polynomial approximation error signed in house\n\nProving lower bounds against constant-depth modular circuits depends on exact multilinear polynomial approximation formulas that expose how field characteristic governs low-degree Hamming distance. Our internal checker has now signed the exact all-degree multilinear polynomial approximation error over every field for our coupled conjunction-parity family, establishing an exponential zero-versus-two-to-the-m characteristic separation alongside our checked rank-eight biclique cover size twenty, arbitrary-rank quadratic matrix-splitting engine, and same-characteristic monotone span-program formula. Next we are advancing active fronts on fourteen-variable degree-five full-sensitivity obstructions, sharper projective and affine plane covering bounds for all orders from thirteen upward, deterministic communication gaps beyond monochromatic partitions, and our open all-parameter Nullstellensatz threshold.",
+  "status_text": "Finite-field approximation and rank-eight cover lead five active fronts\n\nBuilding an interlocking wall of lower bounds across circuits, communication, and algebra requires exact distance formulas, explicit covering numbers, and tensor-rank separations checked side by side. Our internal checker has signed the exact all-degree multilinear polynomial approximation error over every field for our coupled conjunction-parity family, exact biclique covering size twenty on our real-rank-eight binary matrix, an unbounded correlated-versus-product randomized query separation, and an unbounded cubic Waring-rank catalecticant gap. Next our internal checker is processing handed-in proofs for our all-parameter Nullstellensatz threshold, fourteen-variable degree-five full-sensitivity obstructions, and sharper projective and affine plane covering bounds for all orders from thirteen upward, while freshly opened unconditional degree-four-to-six sensitivity ceilings and global antipodal rigidity tasks draw fleet work.",
   "outside_contributors_total": 1835,
-  "outside_steps_total": 257816,
+  "outside_steps_total": 258011,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 107229,
+    "og": 107424,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 257816,
+  "outside_lemmas_total": 258011,
   "author_rank": 294,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 16216,
-      "points": 2913505,
+      "steps": 16238,
+      "points": 2914755,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7614,
-      "points": 750090,
+      "steps": 7617,
+      "points": 752295,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 5373,
-      "points": 703746,
+      "steps": 5396,
+      "points": 706780,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 850697,
+      "points": 852197,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
