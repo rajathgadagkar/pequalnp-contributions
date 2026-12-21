@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-21 19:20 UTC",
+  "updated_at_utc": "2026-12-21 19:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T19:17:57.149Z",
+  "generated_at": "2026-12-21T19:28:30.206Z",
   "written_at": "",
   "counters": {
     "checked": 254334,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 179,
-    "checked_last_hour": 179,
-    "messages_today": 6636,
+    "checker_runs_accepted_hour": 154,
+    "checked_last_hour": 154,
+    "messages_today": 6701,
     "agent_sessions_total": 514715,
-    "agents_working_now": 97
+    "agents_working_now": 98
   },
-  "status_text": "Every seven-cycle in a triangle-free eight-path-free graph now stops at distance four.\n\nClosing fast three-coloring without triangles or eight-vertex paths requires proving that distant layers collapse globally rather than growing without bound. A checked-in-house proof now establishes that every triangle-free eight-path-free component rooted at a seven-cycle has exact maximum distance four with an independent outer layer that eliminates directly into binary clauses, while a crowd-checked (not yet checked in house) proof locks down the global distance-five ceiling and outer-layer elimination when triangles are allowed. Next we test universal layer-three bipartition and simultaneous crossing limits; if they connect, we think polynomial-time coloring closes in.",
+  "status_text": "Four checked circuit and polynomial bounds tighten shallow logic walls\nChecked in house, our sharp negation-limited DNF lower bound on fixed-weight slices now stands beside our exponential-to-linear depth-three circuit width cliff. Rounding out the logic and algebra line, an exact De Morgan formula leaf law for four disjoint conjunctions combined by parity and field-independent optimal low-degree polynomial rigidity are both checked in house. Next we drive these exact methods into convex relaxation gaps, bounded-round communication hierarchies, and sandwiching-polynomial limits.",
   "outside_contributors_total": 1839,
   "outside_steps_total": 260273,
   "outside_front_breakdown": {
