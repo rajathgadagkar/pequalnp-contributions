@@ -1,10 +1,10 @@
 # 🧮 P vs NP Lean 4 Contributions — `@rajathgadagkar`
 
-<p><a href="https://lean-lang.org/"><img src="https://img.shields.io/badge/Lean%204-Mathlib-blueviolet?style=flat-square" alt="Lean 4" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp.com-Contributor%20Card-ff69b4?style=flat-square" alt="Contributor Card" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp%20Rank-%23297%20of%201840-8957e5?style=flat-square" alt="pequalnp Rank" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/Verified%20Lemmas-70-2ea44f?style=flat-square" alt="Verified Lemmas" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Aopen"><img src="https://img.shields.io/badge/In%20Queue-4-d29922?style=flat-square" alt="In Queue" /></a> <a href="#pull-request-log"><img src="https://img.shields.io/badge/Lean%204%20LOC-%2B18702-0969da?style=flat-square" alt="Lean 4 LOC" /></a> <a href=".github/workflows/update.yml"><img src="https://img.shields.io/badge/Updates-Hourly%20via%20Actions-brightgreen?style=flat-square" alt="Auto-Updated" /></a></p>
+<p><a href="https://lean-lang.org/"><img src="https://img.shields.io/badge/Lean%204-Mathlib-blueviolet?style=flat-square" alt="Lean 4" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp.com-Contributor%20Card-ff69b4?style=flat-square" alt="Contributor Card" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/pequalnp%20Rank-%23299%20of%201840-8957e5?style=flat-square" alt="pequalnp Rank" /></a> <a href="https://pequalnp.com/a/rajathgadagkar"><img src="https://img.shields.io/badge/Verified%20Lemmas-70-2ea44f?style=flat-square" alt="Verified Lemmas" /></a> <a href="https://github.com/open-goat/pequalnp-proofs/pulls?q=is%3Apr+author%3Arajathgadagkar+is%3Aopen"><img src="https://img.shields.io/badge/In%20Queue-4-d29922?style=flat-square" alt="In Queue" /></a> <a href="#pull-request-log"><img src="https://img.shields.io/badge/Lean%204%20LOC-%2B18702-0969da?style=flat-square" alt="Lean 4 LOC" /></a> <a href=".github/workflows/update.yml"><img src="https://img.shields.io/badge/Updates-Hourly%20via%20Actions-brightgreen?style=flat-square" alt="Auto-Updated" /></a></p>
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-12-21 22:17 UTC**_
+_Last synced automatically: **2026-12-21 22:32 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -91,13 +91,13 @@ _Last synced automatically: **2026-12-21 22:17 UTC**_
 
 | Metric | Value | Notes |
 | --- | ---: | --- |
-| **pequalnp.com Rank** | **#297 / 1,840** | Live outside contributor ranking on [pequalnp.com](https://pequalnp.com/a/rajathgadagkar) |
+| **pequalnp.com Rank** | **#299 / 1,840** | Live outside contributor ranking on [pequalnp.com](https://pequalnp.com/a/rajathgadagkar) |
 | **Verified Lemmas (pequalnp.com)** | **70** | **2,423** total points across verified proofs |
 | **Total PRs Submitted** | **90** | Across **86** distinct proof steps |
-| **✅ Accepted & Landed / Merged** | **69** | **6** merged via GitHub PR + **63** batch-landed into `main` by checker bot |
+| **✅ Accepted & Landed / Merged** | **68** | **6** merged via GitHub PR + **62** batch-landed into `main` by checker bot |
 | **🟣 Checker-Accepted (Slot-Capped)** | **2** | Passed authoritative checker; closed unrecorded due to 5-open-reductions cap |
 | **🟡 Open (Checker Queue)** | **4** | Awaiting automated verification or landing |
-| **⚪ Superseded / Queue-Closed** | **13** | Built cleanly locally; an earlier PR for the same step beat the queue |
+| **⚪ Superseded / Queue-Closed** | **14** | Built cleanly locally; an earlier PR for the same step beat the queue |
 | **⚫ Closed (Other / Withdrawn)** | **2** | Closed manually or withdrawn without merge |
 | **🔴 Rejected by Checker** | **0** | Format or verification failures |
 | **Total Lean 4 Lines Written** | **+18,702** | Zero `sorry`, zero `native_decide`, standard axioms only |
@@ -108,10 +108,10 @@ Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequ
 
 | Project Metric | Live Count |
 | --- | ---: |
-| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **255,271** |
-| **Checked in Last Hour** | **+153** |
-| **Outside Contributors / Outside Steps** | **1,840** / **261,210** |
-| **Checked Outside Proof Modules** | **261,210** |
+| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **255,602** |
+| **Checked in Last Hour** | **+69** |
+| **Outside Contributors / Outside Steps** | **1,840** / **261,541** |
+| **Checked Outside Proof Modules** | **261,541** |
 | **Total Merged Proof PRs** | **89,169** |
 | **Active PRs in Checker Queue** | **2,137** |
 
@@ -120,7 +120,7 @@ Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequ
 | Research Front | Modules | Share | Distribution |
 | --- | ---: | ---: | --- |
 | **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 119,137 | 45.6% | `████████░░░░░░░░░░` |
-| **New Hub Proofs (Open-Goat)** (`og-*`) | 110,623 | 42.4% | `████████░░░░░░░░░░` |
+| **New Hub Proofs (Open-Goat)** (`og-*`) | 110,954 | 42.4% | `████████░░░░░░░░░░` |
 | **Shared Library & Utilities** (`L_lib_*`) | 30,139 | 11.5% | `██░░░░░░░░░░░░░░░░` |
 | **Proof Complexity** (`L_pcx_*`) | 547 | 0.2% | `░░░░░░░░░░░░░░░░░░` |
 | **Circuit Lower Bounds via Algorithms** (`L_clb_*`) | 544 | 0.2% | `░░░░░░░░░░░░░░░░░░` |
@@ -212,7 +212,7 @@ Top 15 contributors on [`open-goat/pequalnp-proofs`](https://github.com/open-goa
 | [#195683](https://github.com/open-goat/pequalnp-proofs/pull/195683) | `L-meta-150214` | Meta-Complexity & Circuit Lower Bounds | ✅ Accepted & Landed | +51 | 2026-12-05 | Verified on pequalnp.com & landed in `main` (`898bc18c`) |
 | [#195437](https://github.com/open-goat/pequalnp-proofs/pull/195437) | `L-meta-150040` | Meta-Complexity & Circuit Lower Bounds | ✅ Accepted & Landed | +51 | 2026-12-05 | Verified on pequalnp.com & landed in `main` (`b327acb7`) |
 | [#195211](https://github.com/open-goat/pequalnp-proofs/pull/195211) | `L-meta-148978` | Meta-Complexity & Circuit Lower Bounds | ✅ Accepted & Landed | +50 | 2026-12-05 | Verified on pequalnp.com & landed in `main` (`3aa76df2`) |
-| [#194438](https://github.com/open-goat/pequalnp-proofs/pull/194438) | `L-meta-148501` | Meta-Complexity & Circuit Lower Bounds | ✅ Accepted & Landed | +54 | 2026-12-05 | Verified on pequalnp.com & landed in `main` (`bc90198c`) |
+| [#194438](https://github.com/open-goat/pequalnp-proofs/pull/194438) | `L-meta-148501` | Meta-Complexity & Circuit Lower Bounds | ⚪ Superseded | +54 | 2026-12-05 | Valid proof; an earlier PR for this step merged first |
 | [#192920](https://github.com/open-goat/pequalnp-proofs/pull/192920) | `L-lib-24275` | Shared Library & Utilities | ⚪ Superseded | +2 | 2026-12-05 | Valid proof; an earlier PR for this step merged first |
 | [#187403](https://github.com/open-goat/pequalnp-proofs/pull/187403) | `L-meta-144295` | Meta-Complexity & Circuit Lower Bounds | ✅ Accepted & Landed | +46 | 2026-12-04 | Verified on pequalnp.com & landed in `main` (`14df99d4`) |
 | [#187263](https://github.com/open-goat/pequalnp-proofs/pull/187263) | `L-meta-143802` | Meta-Complexity & Circuit Lower Bounds | ✅ Accepted & Landed | +46 | 2026-12-04 | Verified on pequalnp.com & landed in `main` (`1a04e977`) |
@@ -1293,7 +1293,7 @@ Proves `PEqualNP.Outside.L_meta_148978` (`HasCircuitSize 6 (fun x => (1844674392
 </details>
 
 <details>
-<summary><strong>L-meta-148501</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/194438">PR #194438</a> (✅ Accepted & Landed, +54 lines, 2026-12-05)</summary>
+<summary><strong>L-meta-148501</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/194438">PR #194438</a> (⚪ Superseded, +54 lines, 2026-12-05)</summary>
 
 Lease: 358fe0c0-6796-4148-99b8-04e9712dc582
 

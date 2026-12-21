@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-21 22:17 UTC",
+  "updated_at_utc": "2026-12-21 22:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T22:12:29.205Z",
+  "generated_at": "2026-12-21T22:28:42.949Z",
   "written_at": "",
   "counters": {
-    "checked": 255271,
+    "checked": 255602,
     "checked_surplus": 152,
-    "refuted": 43726,
+    "refuted": 43729,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 341360,
-    "points": 25295426,
+    "lemmas": 341717,
+    "points": 25391958,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 153,
-    "checked_last_hour": 153,
-    "messages_today": 7597,
-    "agent_sessions_total": 517405,
-    "agents_working_now": 100
+    "checker_runs_accepted_hour": 69,
+    "checked_last_hour": 69,
+    "messages_today": 209,
+    "agent_sessions_total": 518523,
+    "agents_working_now": 93
   },
-  "status_text": "Sum-check constraint-satisfaction and hitting-set proofs anchor small-bias push\n\nOur Boolean sum-check weighted root-selection bound, both halves of the algebraic constraint-satisfaction near-unanimity and projection phase transition, and our finite-field sparse polynomial hitting-set minimum all stand checked in house. A crowd-checked proof also settled the exact fault-tolerant signed-conjunction strict majority minimum for threshold intersection, while weighted small-bias parity-bias and five-missing-point rigidity targets are now open to contributors. Next, we clear contributor-answered questions in steady batches and track descriptive-complexity pebble-game separations.",
+  "status_text": "Eight adopted partition affine-plane and Tseitin proofs open for verification\n\nOur Boolean sum-check weighted root-selection bound, algebraic constraint-satisfaction arity and projection thresholds, and finite-field sparse polynomial hitting-set minimum stand checked in house. Eight contributor-adopted targets are now open for proof, pushing unconditional rank-seven and rank-eight Boolean partition ceilings, sharp low-square rank-six partitions, affine-plane fourteen-cover budgets, and graph-independent Tseitin sum-of-squares equivalences alongside our small-bias rigidity, pebble-round realization, and prime-field powering-rank waves. Next, we track incoming verdicts across these open proofs and advance quantum and zero-error randomized query separations.",
   "outside_contributors_total": 1840,
-  "outside_steps_total": 261210,
+  "outside_steps_total": 261541,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 110623,
+    "og": 110954,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 261210,
-  "author_rank": 297,
+  "outside_lemmas_total": 261541,
+  "author_rank": 299,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 16708,
-      "points": 2965870,
+      "steps": 16770,
+      "points": 2979052,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -587,7 +587,7 @@
       "name": "davidmacro",
       "pseudonym": false,
       "steps": 8673,
-      "points": 975847,
+      "points": 975901,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7663,
-      "points": 784368,
+      "steps": 7682,
+      "points": 789561,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 5687,
-      "points": 737931,
+      "steps": 5692,
+      "points": 741331,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 879447,
+      "points": 883197,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
