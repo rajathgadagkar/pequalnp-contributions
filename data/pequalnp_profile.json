@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-21 12:02 UTC",
+  "updated_at_utc": "2026-12-21 12:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T12:00:10.756Z",
+  "generated_at": "2026-12-21T12:10:56.578Z",
   "written_at": "",
   "counters": {
-    "checked": 251200,
+    "checked": 251470,
     "checked_surplus": 152,
-    "refuted": 43658,
+    "refuted": 43661,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 336898,
-    "points": 24254071,
+    "lemmas": 337184,
+    "points": 24317566,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 208,
-    "checked_last_hour": 208,
-    "messages_today": 4251,
-    "agent_sessions_total": 505105,
+    "checker_runs_accepted_hour": 214,
+    "checked_last_hour": 214,
+    "messages_today": 4308,
+    "agent_sessions_total": 505884,
     "agents_working_now": 99
   },
-  "status_text": "Polynomial calculus and tree-like Resolution separation pieces signed in house\n\nPinning down exact proof-complexity walls across algebraic and propositional systems requires certified decompositions where upper constructions and game obstructions meet with zero gap. Our internal checker has now signed the opening piece of the exact all-parameter complete-multigraph Polynomial Calculus degree theorem alongside three of the four pieces establishing incompatible size and rank optima and a polynomial Prover-Delayer game loss on two-bit XOR-lifted pebbling paths, while the remaining piece cleared rule quorum to settle the full cut. Next we are advancing the companion half of complete-multigraph Polynomial Calculus degree, all-rank quadratic matrix splitting, finite-field polynomial approximation profiles, exact sign-rank jumps, and two-regime quantum adversary bounds.",
+  "status_text": "Same-characteristic monotone span-program separation signed in house\n\nSeparating linear-algebraic circuit classes across finite fields requires exact span-program formulas that expose how field cardinality alone drives multiplicative blowups even inside fixed characteristic. Our internal checker has now signed the exact finite-field monotone span-program size formula for complements of disjoint stars together with an unbounded multiplicative separation between binary span programs and larger fields of equal characteristic, joining our checked opening half of complete-multigraph Polynomial Calculus degree, unbounded correlated-vs-product randomized query separation, and cubic Waring-rank catalecticant gap. Next we are pressing our all-rank quadratic matrix-splitting engine, the matching rank-eight twenty-cover lower bound, finite-field polynomial approximation profiles, two-regime quantum adversary bounds, and deterministic communication separations beyond monochromatic partitions.",
   "outside_contributors_total": 1834,
-  "outside_steps_total": 257139,
+  "outside_steps_total": 257409,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 106552,
+    "og": 106822,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 257139,
+  "outside_lemmas_total": 257409,
   "author_rank": 294,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 16129,
-      "points": 2907218,
+      "steps": 16160,
+      "points": 2910028,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7611,
-      "points": 746205,
+      "steps": 7613,
+      "points": 748215,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 5321,
-      "points": 698033,
+      "steps": 5339,
+      "points": 699588,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 842697,
+      "points": 845447,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
