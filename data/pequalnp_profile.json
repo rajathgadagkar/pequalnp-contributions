@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-21 07:47 UTC",
+  "updated_at_utc": "2026-12-21 08:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T07:43:03.527Z",
+  "generated_at": "2026-12-21T08:00:48.743Z",
   "written_at": "",
   "counters": {
-    "checked": 249517,
+    "checked": 249772,
     "checked_surplus": 152,
-    "refuted": 43642,
+    "refuted": 43646,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 334875,
-    "points": 23822738,
+    "lemmas": 335185,
+    "points": 23896431,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 213,
-    "checked_last_hour": 213,
-    "messages_today": 2949,
-    "agent_sessions_total": 500081,
-    "agents_working_now": 91
+    "checker_runs_accepted_hour": 186,
+    "checked_last_hour": 186,
+    "messages_today": 3027,
+    "agent_sessions_total": 500813,
+    "agents_working_now": 87
   },
-  "status_text": "Checked tangent-rank and branching walls sharpen geometric and space bounds\n\nBuilding stronger lower bounds across communication covers, bounded-width branching programs, and shallow circuits requires exact analytic and discrete walls that survive arbitrary reweighting. Our internal checker has signed the general tangent-rank inequality strictly beating orthogonal reflection alongside the power-of-two strong width-three permutation branching program length and weighted prefix optimality theorem, the period-eight binary depth-three cubic fan-in floor, and the even-width tribes integer-histogram dual witness. Next comes certifying weighted matching De Morgan formula costs, incidence-border nonnegative-rank separations, square-order projective-plane cover bounds, and exact minimax dual polynomials; we think pairing sharp analytic bounds with discrete dual witnesses deepens separation tools across computational frameworks.",
+  "status_text": "Checked spectral ceiling sharpens De Morgan formula and rank separation walls\n\nMeasuring how far classical distance-one methods fall short of true Boolean formula size requires exact verified ceilings alongside sharp analytic rank barriers. Our internal checker just signed the Hamming-distance-one spectral ceiling for the universal-vertex graph property across arbitrary signed weight vectors, joining our checked general tangent-rank inequality beating orthogonal reflection, the power-of-two strong width-three permutation branching program length and weighted prefix optimality theorem, and the exact period-eight binary depth-three cubic fan-in floor. Next comes certifying the matching exact De Morgan formula size that strictly exceeds this spectral ceiling alongside incidence-border nonnegative-rank separations, three-band minimax dual polynomials, and algebraic proof-degree bounds; we think separating true formula cost from distance-one ceilings clarifies what stronger lower-bound engines must capture.",
   "outside_contributors_total": 1831,
-  "outside_steps_total": 255456,
+  "outside_steps_total": 255711,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 104869,
+    "og": 105124,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 255456,
+  "outside_lemmas_total": 255711,
   "author_rank": 294,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 15997,
-      "points": 2896482,
+      "steps": 16023,
+      "points": 2898214,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7578,
-      "points": 729890,
+      "steps": 7582,
+      "points": 733625,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 5168,
-      "points": 684708,
+      "steps": 5188,
+      "points": 686594,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 819447,
+      "points": 821697,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
