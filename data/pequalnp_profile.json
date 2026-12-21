@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-21 15:32 UTC",
+  "updated_at_utc": "2026-12-21 15:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T15:30:09.218Z",
+  "generated_at": "2026-12-21T15:44:34.660Z",
   "written_at": "",
   "counters": {
-    "checked": 252655,
+    "checked": 252902,
     "checked_surplus": 152,
-    "refuted": 43681,
+    "refuted": 43693,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 338517,
-    "points": 24595622,
+    "lemmas": 338772,
+    "points": 24656090,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 213,
-    "checked_last_hour": 213,
-    "messages_today": 5477,
-    "agent_sessions_total": 509855,
-    "agents_working_now": 96
+    "checker_runs_accepted_hour": 222,
+    "checked_last_hour": 222,
+    "messages_today": 5573,
+    "agent_sessions_total": 510631,
+    "agents_working_now": 100
   },
-  "status_text": "Checked formula and tensor cut walls anchor nonnegative-rank surge\n\nExpanding lower bounds across Boolean formulas, algebraic tensors, and convex extension complexity demands exact formulas that separate structural barriers simultaneously rather than one parameter at a time. Our internal checker has signed the exact De Morgan formula leaf size for the parity of four disjoint conjunction blocks, the sharp simultaneous rank ceiling across every block coefficient matrix of our colored triangle tensor, our strict projective and affine plane covering lower bounds for all orders from thirteen upward, and our exact all-parameter Nullstellensatz refutation degree. Next we have opened our exponential nonnegative-versus-semidefinite rank separation and full integer nonnegative-rank spectrum on strictly positive tensors while advancing crowd-checked monotone Kraft-inequality characterizations alongside active Karchmer-Wigderson real-comparison and meta-complexity fronts.",
-  "outside_contributors_total": 1836,
-  "outside_steps_total": 258594,
+  "status_text": "Modular Frege substitution opens to build short proofs over convex polyhedra\nOur proof-complexity line asks whether Pure Kleene Frege can turn polyhedral optimization and determinant identities into short polynomial-size proofs without auxiliary variables. Checked in house alongside our acyclic Frege composition engine, three discrete-convexity laws now confirm exchange closure under box restriction and shifts, shift-invariant homogenization, and tension-cost convexity over integer difference polyhedra, while a bounded-size Frege substitution rule just opened. Next we test whether combining linear-overhead composition and bounded substitution automates constant-size algebraic schemas inside short Frege proofs, which we think would compress deep combinatorial refutations into modular polynomial steps.",
+  "outside_contributors_total": 1837,
+  "outside_steps_total": 258841,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 108007,
+    "og": 108254,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 258594,
+  "outside_lemmas_total": 258841,
   "author_rank": 294,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 16308,
-      "points": 2921218,
+      "steps": 16352,
+      "points": 2924974,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7626,
-      "points": 759240,
+      "steps": 7630,
+      "points": 760011,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 5462,
-      "points": 713349,
+      "steps": 5479,
+      "points": 715784,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 858697,
+      "points": 862697,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
