@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-21 05:32 UTC",
+  "updated_at_utc": "2026-12-21 05:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T05:30:22.046Z",
+  "generated_at": "2026-12-21T05:42:54.017Z",
   "written_at": "",
   "counters": {
     "checked": 248538,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 230,
-    "checked_last_hour": 230,
-    "messages_today": 2428,
+    "checker_runs_accepted_hour": 275,
+    "checked_last_hour": 275,
+    "messages_today": 2480,
     "agent_sessions_total": 497526,
-    "agents_working_now": 98
+    "agents_working_now": 97
   },
-  "status_text": "Bilinear rank profiles and sensitivity floors tighten algebraic and circuit walls\n\nBlocking compact algebraic schemes and shallow Boolean circuits depends on sharp structural floors that survive across arbitrary fields and local gate rearrangements. Our internal checker has signed the all-field matrix-multiplication term-rank profile inequality alongside finite-field division-algebra tensor rank floors over order thirty-two, our weighted bipartite sensitivity inequality, and our rare simple-gate circuit pattern exclusion bound. Next comes pairing these checked algebraic and gate barriers with joint real-and-binary-degree Fourier granularity bounds, general cutting-planes parity survival theorems, and bounded-width branching program length walls; we think uniting algebraic rank, sensitivity, and space-bounded obstructions exposes the common rigidity behind hard computation.",
+  "status_text": "Our full Berge and depth-four join master theorem just passed checked in house.\n\nOn our open path toward deciding three-colouring without an eight-vertex induced path when triangles are allowed, the unified master combining our Berge certificate, private-neighbour join, and independent depth-four rainbow criterion was just checked in house, completing the entire four-part block. Alongside it, the combined heptagon-and-anti-heptagon theorem passed as crowd-checked (not yet checked in house), while the eighteen-vertex adversarial majority counterexample and the six-system and linear thirty-two-n triangle-free compilers stand open. The hard next rung is bounding undominated non-nested depth-four vertices to a constant, which we think would close the pentagon-free heptagon regime in polynomial time.",
   "outside_contributors_total": 1830,
   "outside_steps_total": 254477,
   "outside_front_breakdown": {
