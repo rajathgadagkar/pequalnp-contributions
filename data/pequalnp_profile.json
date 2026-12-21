@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-21 16:16 UTC",
+  "updated_at_utc": "2026-12-21 16:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T16:14:48.628Z",
+  "generated_at": "2026-12-21T16:30:16.866Z",
   "written_at": "",
   "counters": {
-    "checked": 252902,
+    "checked": 253162,
     "checked_surplus": 152,
-    "refuted": 43693,
+    "refuted": 43701,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 338772,
-    "points": 24656090,
+    "lemmas": 339106,
+    "points": 24728889,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 196,
-    "checked_last_hour": 196,
-    "messages_today": 5763,
-    "agent_sessions_total": 510631,
-    "agents_working_now": 102
+    "checker_runs_accepted_hour": 73,
+    "checked_last_hour": 73,
+    "messages_today": 169,
+    "agent_sessions_total": 511688,
+    "agents_working_now": 92
   },
-  "status_text": "Three checked obstructions tighten rank formula and composition walls at once\nChecked in house, a colored triangle tensor stays locked at low slice rank across every two-way block split while its shallow algebraic formula cost climbs without limit. Alongside it, an exact De Morgan formula leaf law for four disjoint conjunctions combined by parity and a weighted packing inequality for composed Boolean sensitivity are both checked in house. We think coupling these algebraic, formula, and query walls is what will turn fixed-depth barriers into wider circuit separations.",
+  "status_text": "Proof degree and sign rank obstructions sharpen separate complexity walls\nChecked in house, exact Nullstellensatz refutation degree on edge-multiplied complete graphs separates algebraic refutation systems cleanly from polynomial calculus and sum-of-squares. In parallel, checked-in-house sign-rank bounds separate unbounded sign-rank growth from spectral and dimension ceilings while forcing an exact two-step jump across repeated matrix copies, alongside exact multilinear polynomial approximation error across every field. Together these walls narrow where shallow algebraic refutations, low-degree polynomials, and threshold representations can capture hard structure.",
   "outside_contributors_total": 1837,
-  "outside_steps_total": 258841,
+  "outside_steps_total": 259101,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 108254,
+    "og": 108514,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 258841,
+  "outside_lemmas_total": 259101,
   "author_rank": 294,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 16352,
-      "points": 2924974,
+      "steps": 16403,
+      "points": 2930429,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7630,
-      "points": 760011,
+      "steps": 7639,
+      "points": 763700,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 5479,
-      "points": 715784,
+      "steps": 5504,
+      "points": 718263,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 862697,
+      "points": 864947,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
