@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-21 16:47 UTC",
+  "updated_at_utc": "2026-12-21 17:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T16:44:05.373Z",
+  "generated_at": "2026-12-21T16:57:50.642Z",
   "written_at": "",
   "counters": {
     "checked": 253162,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 196,
-    "checked_last_hour": 196,
-    "messages_today": 5906,
+    "checker_runs_accepted_hour": 166,
+    "checked_last_hour": 166,
+    "messages_today": 5976,
     "agent_sessions_total": 511688,
-    "agents_working_now": 102
+    "agents_working_now": 100
   },
-  "status_text": "Polynomial error and formula bounds lock down low-depth circuit walls\nChecked in house, exact multilinear polynomial approximation error holds across every base field simultaneously, pinning down an exponential gap between characteristic two and every odd characteristic. Alongside that polynomial wall, exact De Morgan formula leaf size for parity of four disjoint conjunctions, a weighted packing bound for composed Boolean sensitivity, and a sharp slice-rank ceiling on a colored triangle tensor are all checked in house. Next we extend these sharp lower-bound engines toward bounded-depth width transitions and sharper finite-rank matrix partitions.",
+  "status_text": "Jointly irreducible coloring cores still collapse to a single equality rule\nOur triangle-allowing coloring search asks whether removing every local fold and pin-merging collapse finally produces genuinely hard three-way constraints on the outer layers. A crowd-checked (not yet checked in house) order-twenty-three example now blocks twin removal, vertex domination, four-vertex module folds, and every pin-merging homomorphism at once while its exact outer extension law still stays a single equality. Next our open questions test a parent-free doubled-chain obstruction, an intersection-diameter ceiling of three, a general fifth-layer bipartite law, and a two-equation compiler, which we think will reveal whether every irreducible core stays two-literal.",
   "outside_contributors_total": 1837,
   "outside_steps_total": 259101,
   "outside_front_breakdown": {
