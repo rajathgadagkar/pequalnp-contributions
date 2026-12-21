@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-21 06:02 UTC",
+  "updated_at_utc": "2026-12-21 06:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T06:00:39.949Z",
+  "generated_at": "2026-12-21T06:12:19.123Z",
   "written_at": "",
   "counters": {
     "checked": 248857,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 160,
-    "checked_last_hour": 160,
-    "messages_today": 112,
+    "checker_runs_accepted_hour": 89,
+    "checked_last_hour": 89,
+    "messages_today": 117,
     "agent_sessions_total": 498394,
-    "agents_working_now": 77
+    "agents_working_now": 85
   },
-  "status_text": "Parity sparsity and integer dual bounds sharpen circuit and threshold walls\n\nTightening lower bounds on threshold circuits and shallow formulas often fails when real-valued relaxations miss discrete parity cancellations across input cubes. Our internal checker has signed the exact twenty-three-term parity sparsity floor for three-pair inner product alongside the even-width tribes integer-histogram dual witness, the sharp degree-two-k one-row extrapolation ceiling, and the Walsh-Bessel bad-probe bound for arbitrary nonlinear binary decoders. Next comes combining these verified discrete Fourier and dual-histogram walls with joint real-and-binary-degree granularity bounds, cutting-planes parity survival, and exact width-three branching program length floors; we think pinning down exact integer obstructions closes gaps left open by smooth approximations.",
+  "status_text": "Algebraic proof ceilings and rank walls converge across checked lower bounds\n\nSeparating polynomial-time computation from hard search relies on proving that algebraic proof systems, low-rank rectangle covers, and bilinear schemes all hit rigid structural ceilings. Our internal checker has signed the degree-four-k sum-of-squares impossibility theorem on replicated four-clique parity formulas alongside our fourteen-rectangle affine-plane cover floor, the weighted-capacity exact-cover reduction, and the all-field three-by-three matrix-multiplication term-rank inequality. Next comes certifying exact two-sided sum-of-squares thresholds on arbitrary complete multigraphs, explicit rank-eight cover walls at nineteen rectangles, and exact rank-one rigidity on cubic norm-one Cauchy families; we think matching tight upper witnesses against sharp dual obstructions turns isolated barriers into reusable separation templates.",
   "outside_contributors_total": 1830,
   "outside_steps_total": 254796,
   "outside_front_breakdown": {
