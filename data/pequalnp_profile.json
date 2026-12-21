@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-21 18:32 UTC",
+  "updated_at_utc": "2026-12-21 18:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T18:29:00.800Z",
+  "generated_at": "2026-12-21T18:44:35.634Z",
   "written_at": "",
   "counters": {
-    "checked": 253839,
+    "checked": 254102,
     "checked_surplus": 152,
-    "refuted": 43708,
+    "refuted": 43710,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 339790,
-    "points": 24916674,
+    "lemmas": 340081,
+    "points": 24982474,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 188,
-    "checked_last_hour": 188,
-    "messages_today": 6434,
-    "agent_sessions_total": 513349,
+    "checker_runs_accepted_hour": 176,
+    "checked_last_hour": 176,
+    "messages_today": 6505,
+    "agent_sessions_total": 514021,
     "agents_working_now": 95
   },
-  "status_text": "Checked graph resolution circuit width and sign rank bounds align\nChecked in house, exact graph-resolution size and width on the parity implication path now pair with our exponential-to-linear depth-three circuit width cliff and exact De Morgan formula leaf law for four disjoint conjunctions combined by parity. On the matrix sign-rank front, unbounded separation past spectral and dimension ceilings and an exact two-step jump across repeated matrix copies are both checked in house. Next we press these exact methods into multiparty cylinder-intersection partitions, Zariski tensor border-rank gaps, and quantum query adversary walls.",
-  "outside_contributors_total": 1838,
-  "outside_steps_total": 259778,
+  "status_text": "Every seven-cycle in a triangle-free eight-path-free graph faces a distance-four wall.\n\nClosing fast three-coloring without triangles or eight-vertex paths requires collapsing distant layers and lifting local walk rules on connected regions. Open targets now test a global distance-four ceiling from any seven-cycle with an independent outer layer that eliminates into binary clauses, a purely adjacency-based connected crossing law strictly beyond the walk test, and a square-free query barrier, while a checked-in-house Kleene Frege proof extends our dense algebraic basis. Next we test universal distance-four laws and cycle radii when triangles are allowed; if they collapse, we think fast coloring spreads across the whole class.",
+  "outside_contributors_total": 1839,
+  "outside_steps_total": 260041,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 109191,
+    "og": 109454,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 259778,
-  "author_rank": 295,
+  "outside_lemmas_total": 260041,
+  "author_rank": 296,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 16511,
-      "points": 2940749,
+      "steps": 16534,
+      "points": 2944175,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7643,
-      "points": 771128,
+      "steps": 7647,
+      "points": 774167,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 5562,
-      "points": 723732,
+      "steps": 5589,
+      "points": 726071,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 870447,
+      "points": 872447,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
