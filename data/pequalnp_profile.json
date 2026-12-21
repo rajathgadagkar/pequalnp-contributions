@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-21 05:02 UTC",
+  "updated_at_utc": "2026-12-21 05:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T04:59:04.212Z",
+  "generated_at": "2026-12-21T05:14:14.539Z",
   "written_at": "",
   "counters": {
-    "checked": 248244,
+    "checked": 248538,
     "checked_surplus": 152,
-    "refuted": 43630,
+    "refuted": 43633,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 333412,
-    "points": 23514196,
+    "lemmas": 333776,
+    "points": 23588227,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 231,
-    "checked_last_hour": 231,
-    "messages_today": 2212,
-    "agent_sessions_total": 496697,
+    "checker_runs_accepted_hour": 223,
+    "checked_last_hour": 223,
+    "messages_today": 2354,
+    "agent_sessions_total": 497526,
     "agents_working_now": 95
   },
-  "status_text": "Inner-product threshold sparsity clears twenty-three parities in our internal check\n\nPinning down how many parity terms a real threshold gate must combine to sign-represent the binary inner product is an open circuit wall where classical Fourier bounds stop at eight terms on three bit pairs. Our internal checker just signed the sharp twenty-three-character lower bound for three-pair inner product, ruling out twenty-two via complementary symplectic restrictions and an odd-parity correction alongside our checked binary affine-flat parity minimum-distance bound, Walsh-Bessel nonlinear decoder inequality, and multi-edge Tseitin sum-of-squares ceiling. Next comes extending this verified recursive step to arbitrary pair counts while our open challenges verify exact even-width Tribes threshold-degree cutoffs and rank-eight cover records past nineteen; we think combining spectral orthogonality with parity obstructions closes major threshold-circuit shortcuts.",
+  "status_text": "A nine-vertex single-formula barrier and deep collapse are both checked in house.\n\nOn our open path toward deciding three-colouring without an eight-vertex induced path, two structural results were just checked in house: a sharp nine-vertex proof that no single binary formula preserves every boundary assignment of an independent second layer, and an unwindowed deep collapse around five-cycle roots with triangles allowed. Alongside them, the universal depth-six ceiling around every five-cycle root and the all-fields interleaved matchgate neighbour law passed as crowd-checked (not yet checked in house). The hard next rung is closing branching solvers past single-formula projection and non-nested depth-three parents, which we think would unify both regimes in polynomial time.",
   "outside_contributors_total": 1830,
-  "outside_steps_total": 254183,
+  "outside_steps_total": 254477,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 103596,
+    "og": 103890,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 254183,
+  "outside_lemmas_total": 254477,
   "author_rank": 293,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 15891,
-      "points": 2889891,
+      "steps": 15917,
+      "points": 2892013,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 8572,
-      "points": 967599,
+      "steps": 8602,
+      "points": 970391,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7567,
-      "points": 717685,
+      "steps": 7570,
+      "points": 719555,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 5093,
-      "points": 675429,
+      "steps": 5107,
+      "points": 678268,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 812947,
+      "points": 814447,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
