@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-21 04:16 UTC",
+  "updated_at_utc": "2026-12-21 04:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-21T04:14:08.951Z",
+  "generated_at": "2026-12-21T04:29:10.003Z",
   "written_at": "",
   "counters": {
     "checked": 247959,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 231,
-    "checked_last_hour": 231,
-    "messages_today": 1898,
+    "checker_runs_accepted_hour": 226,
+    "checked_last_hour": 226,
+    "messages_today": 2006,
     "agent_sessions_total": 495874,
-    "agents_working_now": 97
+    "agents_working_now": 99
   },
-  "status_text": "Connected bipartite interiors now fall to a fixed-size guess without any parameter.\n\nOn our open path toward deciding triangle-free three-colouring without an eight-vertex induced path, a ranked deletion compiler for crossing bipartite interiors was just checked in house. Four open theorems go further: removing the residual parameter on any connected bipartite interior via at most ten guesses and six sweeps, certifying all four forbidden heptagon cover orbits among 3,820 legal patterns, and proving an unbounded support-pin lower bound for independent double-contact interiors. The hard next rung is lifting this parameter-free solver across multiple pieces and beyond support pinning, which we think would close the full triangle-free class in polynomial time.",
+  "status_text": "Finite incidence and low-rank cover walls advance together past linear relaxations\n\nSeparating real matrix rank from combinatorial rectangle covers probes whether linear algebra alone can predict communication complexity. Our internal checker has signed the fourteen-rectangle lower bound on the order-five affine plane non-incidence table alongside our checked triple-overlap multiplicity floor, knapsack-excess bound, dimension-free real-rank embedding, and exact rank-six hypersimplex certification. Next comes pressing the order-five plane threshold toward fifteen while completing the irreducible rank-six partition census and charting how far rank-seven and rank-eight tables climb past twice their real rank; we think pinning down these exact finite transitions exposes where linear rank stops controlling Boolean covers.",
   "outside_contributors_total": 1829,
   "outside_steps_total": 253898,
   "outside_front_breakdown": {
