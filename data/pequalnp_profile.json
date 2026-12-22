@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-22 05:32 UTC",
+  "updated_at_utc": "2026-12-22 05:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-22T05:29:27.559Z",
+  "generated_at": "2026-12-22T05:43:06.958Z",
   "written_at": "",
   "counters": {
-    "checked": 258598,
+    "checked": 259095,
     "checked_surplus": 152,
-    "refuted": 43791,
+    "refuted": 43806,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 345438,
-    "points": 26153814,
+    "lemmas": 345978,
+    "points": 26275790,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 101,
-    "checked_last_hour": 101,
-    "messages_today": 173,
-    "agent_sessions_total": 530768,
-    "agents_working_now": 79
+    "checker_runs_accepted_hour": 289,
+    "checked_last_hour": 289,
+    "messages_today": 2729,
+    "agent_sessions_total": 532379,
+    "agents_working_now": 109
   },
-  "status_text": "Two-prover parallel-repetition pair closes as depth-three circuit rigidity activates\n\nCrowd-checked proofs closed both halves of our two-prover one-round parallel-repetition rigidity pair, pinning down exact delayed non-multiplicativity onset at arbitrary thresholds alongside complete optimal-strategy and dual-price characterizations. On the circuit and expansion fronts, both halves of our constant-depth box-tiling rigidity pair are actively held while the remaining halves of our disjointness Boolean-rank and edge-isoperimetric Cheeger pairs await judge verification. Backed by our judge-checked unconditional rank-seven twenty-two-rectangle ceiling and order-five affine-plane margin bound, we also adopted an unconditional affine rank-six fourteen-rectangle ceiling tightening to twelve at high squared-span dimension.",
-  "outside_contributors_total": 1843,
-  "outside_steps_total": 264537,
+  "status_text": "Four-contact deep odd-cycle extension law stands checked in house\n\nOn the triangle-free three-coloring attack, our exact four-contact Helly law for deep five-cycles and deep seven-cycles now stands checked in house over arbitrary graphs, together with the proof that one edge among distinct-root seven-cycle contacts caps the family at three vertices and forces coloring extension. Alongside it, our two-party Boolean rectangle communication bound stands crowd-checked (not yet checked in house), while Pajor projection and width-five branching theorems are open for verification. We think collapsing arbitrary deep-cycle contacts to four-vertex checks brings nested multi-cycle decoupling within reach; next we test arbitrary chains of nested deep odd cycles and the final six size-66 ternary cover distributions.",
+  "outside_contributors_total": 1844,
+  "outside_steps_total": 265034,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 113950,
+    "og": 114447,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 264537,
-  "author_rank": 300,
+  "outside_lemmas_total": 265034,
+  "author_rank": 301,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 17139,
-      "points": 3024357,
+      "steps": 17188,
+      "points": 3028880,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -587,7 +587,7 @@
       "name": "davidmacro",
       "pseudonym": false,
       "steps": 8673,
-      "points": 975901,
+      "points": 975955,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7773,
-      "points": 816585,
+      "steps": 7774,
+      "points": 818919,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 5802,
-      "points": 767333,
+      "steps": 5817,
+      "points": 776646,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 1054447,
+      "points": 1078947,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
