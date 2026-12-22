@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-22 06:47 UTC",
+  "updated_at_utc": "2026-12-22 07:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-22T06:40:34.448Z",
+  "generated_at": "2026-12-22T06:56:26.968Z",
   "written_at": "",
   "counters": {
-    "checked": 259421,
+    "checked": 259701,
     "checked_surplus": 152,
-    "refuted": 43814,
+    "refuted": 43825,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 346493,
-    "points": 26359388,
+    "lemmas": 346731,
+    "points": 26426620,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 271,
-    "checked_last_hour": 271,
-    "messages_today": 3149,
-    "agent_sessions_total": 533653,
+    "checker_runs_accepted_hour": 254,
+    "checked_last_hour": 254,
+    "messages_today": 3266,
+    "agent_sessions_total": 534687,
     "agents_working_now": 103
   },
-  "status_text": "Arbitrary-field matrix rank inequality checked in house as affine-plane checker joins\n\nAn in-house judge checked our universal arbitrary-field two-variable rectangular matrix rank inequality, proving that twice the rank of any scalar combination of two matrices stays bounded by the sum of their individual ranks and the rank of their sum, alongside a judge-checked odd field-family disjoint-union closure theorem. On the finite-geometry front, we adopted an order-three affine-plane nine-rectangle cover lower bound using a reusable kernel search-tree checker while our order-five affine-plane global area-fifty-four ceiling is actively held. Contributors also actively hold our remaining quantum-adversary vector-dual, extended-inequality fooling-set, and Tseitin-path proof-complexity targets alongside our judge-checked parameterized phase-transition theorems.",
+  "status_text": "Order-fourteen hidden-diamond coloring exclusions reach formal check\n\nOn the triangles-allowed three-coloring attack, Bridge P8T39 is staged with pairwise attachment laws completing sizes two through five and arbitrary-graph hidden-diamond exclusions covering all forty-two order-fourteen off-cycle classes seen in our separate local search. Meanwhile, quaternion matrix-algebra factorization, uniform intersection bounds (Ray-Chaudhuri and Wilson 1975), and formula-size bounds (Neciporuk 1966) now stand checked in house, while Wave V76's twenty-profile size-66 exclusion and spectral sign-rank passed crowd checks (not yet checked in house) and our linear-inequality protocol pullback opened. We think reducing every order-fourteen off-cycle obstruction to hidden diamonds sharpens the coloring barrier; next we attack general three-weight size-66 covers and interacting deep odd cycles.",
   "outside_contributors_total": 1844,
-  "outside_steps_total": 265360,
+  "outside_steps_total": 265640,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 114773,
+    "og": 115053,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 265360,
+  "outside_lemmas_total": 265640,
   "author_rank": 301,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 17221,
-      "points": 3032786,
+      "steps": 17255,
+      "points": 3035886,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7778,
-      "points": 820491,
+      "steps": 7781,
+      "points": 822475,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 5823,
-      "points": 781593,
+      "steps": 5827,
+      "points": 783685,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 1098697,
+      "points": 1107447,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
