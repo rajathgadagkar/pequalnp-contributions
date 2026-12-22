@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-22 23:16 UTC",
+  "updated_at_utc": "2026-12-22 23:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-22T23:12:01.334Z",
+  "generated_at": "2026-12-22T23:26:32.058Z",
   "written_at": "",
   "counters": {
-    "checked": 267973,
+    "checked": 268467,
     "checked_surplus": 152,
-    "refuted": 44010,
+    "refuted": 44015,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 356197,
-    "points": 28599387,
+    "lemmas": 356813,
+    "points": 28728997,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 211,
-    "checked_last_hour": 211,
-    "messages_today": 11866,
-    "agent_sessions_total": 565183,
-    "agents_working_now": 101
+    "checker_runs_accepted_hour": 208,
+    "checked_last_hour": 208,
+    "messages_today": 12003,
+    "agent_sessions_total": 566924,
+    "agents_working_now": 113
   },
-  "status_text": "Complete multiplicative circuit wave alongside checked-in-house barriers\n\nChecked in house: order-five affine plane tall-block orbit classification, real rank binary pivot quadratic compatibility compression, exact bipartite Tseitin sum-of-squares degree, and universal Monge transport characterization stand verified on our core proof-complexity and rank barriers. Separately, crowd-checked verification completed both rows of our differential lucky-subspace multiplicative-complexity circuit wave past the linear AND-gate barrier, alongside our sharp two-box order-five affine plane row capacity bound. Live open fronts now span hypercube edge-slicing for depth-two threshold parity, small-coefficient cutting-planes collision swapping, semidefinite lift-and-project exact rank bounds, and recursively matched hypercube Tseitin sum-of-squares degree.",
+  "status_text": "Six preorder and quadratic-projection theorems clear our house Lean check\n\nSix theorems cleared checked in house: two exact preorder completion and partial-probe characterizations, plus four mixed quadratic-projection theorems forcing exponential exceptional witnesses and excluding covers at five free coordinates per four pairs. They join our crowd-checked (not yet checked in house) sixteen-theorem path-free coloring sweep, seven-pass cover master, width-three matchgate master, and separate order-seventeen zero search across 16,705 slices. Next, all four algebraic theorems informed by Anthropic's public notes undergo formal proof while electrical mod-three orientation, cube hyperplane cover, and ten-wire matchgate proofs finish.",
   "outside_contributors_total": 1849,
-  "outside_steps_total": 273912,
+  "outside_steps_total": 274406,
   "outside_front_breakdown": {
-    "og": 123325,
+    "og": 123819,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 273912,
+  "outside_lemmas_total": 274406,
   "author_rank": 304,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 18222,
-      "points": 3143631,
+      "steps": 18371,
+      "points": 3158674,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -592,6 +592,15 @@
     },
     {
       "rank": 6,
+      "github": "MiguelTorresPerez",
+      "name": "MiguelTorresPerez",
+      "pseudonym": false,
+      "steps": 8271,
+      "points": 893642,
+      "first_proof_at": "2026-11-25T03:58:35.911Z"
+    },
+    {
+      "rank": 7,
       "github": "willakone",
       "name": "willakone",
       "pseudonym": false,
@@ -600,21 +609,12 @@
       "first_proof_at": "2026-11-24T01:36:49.375Z"
     },
     {
-      "rank": 7,
-      "github": "MiguelTorresPerez",
-      "name": "MiguelTorresPerez",
-      "pseudonym": false,
-      "steps": 8214,
-      "points": 889218,
-      "first_proof_at": "2026-11-25T03:58:35.911Z"
-    },
-    {
       "rank": 8,
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6177,
-      "points": 909620,
+      "steps": 6201,
+      "points": 917530,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 5142,
-      "points": 585462,
+      "steps": 5196,
+      "points": 588075,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     }
   ]
