@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-22 16:47 UTC",
+  "updated_at_utc": "2026-12-22 17:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-22T16:44:12.699Z",
+  "generated_at": "2026-12-22T16:56:41.408Z",
   "written_at": "",
   "counters": {
-    "checked": 265390,
+    "checked": 265877,
     "checked_surplus": 152,
-    "refuted": 43954,
+    "refuted": 43961,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 353174,
-    "points": 27899190,
+    "lemmas": 353806,
+    "points": 28022220,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 179,
-    "checked_last_hour": 179,
-    "messages_today": 7966,
-    "agent_sessions_total": 553987,
-    "agents_working_now": 109
+    "checker_runs_accepted_hour": 86,
+    "checked_last_hour": 86,
+    "messages_today": 223,
+    "agent_sessions_total": 556711,
+    "agents_working_now": 95
   },
-  "status_text": "Replicated padded edge rank splits cleanly by characteristic as planar gluing opens\nOn our holographic 3-coloring attack, a crowd-checked (not yet checked in house) Lean proof settles the literal replicated and padded rectangular not-equal rank dichotomy, fixing exact rank three over every odd-characteristic field and rank two in characteristic two even when color multiplicities vanish. This pairs with our checked-in-house two-port construction, wire-order formula, and all eight checked-in-house submodular ideal-elimination lemmas. Next we verify planar multi-matchgate gluing closure, symmetric arity-four recognizer classifications, and the final single-deep-vertex order-fifteen coloring slice.",
+  "status_text": "Eight ideal-elimination lemmas stand checked in house as planar matchgate tests run\nOn deterministic ideal-test elimination, all eight planned submodular and Johnson-graph lemmas now stand checked in house, locking the step from tight union overlaps to the logarithmic edge cap behind our cubic deficit below the middle binomial coefficient. On holographic 3-coloring, our checked-in-house two-port construction and wire-order formula join crowd-checked (not yet checked in house) heterogeneous non-repeating port crossings and replicated padded edge-rank splits while planar multi-gate gluing closure is in verification. Meanwhile, our separate local order-fifteen coloring scan clears the final single-deep-vertex slice ahead of the full thirteen-class Lean atlas and the five-weight depth-four regime.",
   "outside_contributors_total": 1848,
-  "outside_steps_total": 271329,
+  "outside_steps_total": 271816,
   "outside_front_breakdown": {
-    "og": 120742,
+    "og": 121229,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 271329,
+  "outside_lemmas_total": 271816,
   "author_rank": 304,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 17761,
-      "points": 3093538,
+      "steps": 17812,
+      "points": 3100055,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7943,
-      "points": 857452,
+      "steps": 7965,
+      "points": 860891,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6110,
-      "points": 873003,
+      "steps": 6126,
+      "points": 879027,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 1347697,
+      "points": 1354697,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
