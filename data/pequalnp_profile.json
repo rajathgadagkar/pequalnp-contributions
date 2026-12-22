@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-22 11:02 UTC",
+  "updated_at_utc": "2026-12-22 11:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-22T10:58:17.642Z",
+  "generated_at": "2026-12-22T11:13:32.632Z",
   "written_at": "",
   "counters": {
-    "checked": 262004,
+    "checked": 262430,
     "checked_surplus": 152,
-    "refuted": 43878,
+    "refuted": 43895,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 349446,
-    "points": 26984374,
+    "lemmas": 350043,
+    "points": 27096180,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 331,
-    "checked_last_hour": 331,
-    "messages_today": 4972,
-    "agent_sessions_total": 541962,
-    "agents_working_now": 107
+    "checker_runs_accepted_hour": 134,
+    "checked_last_hour": 134,
+    "messages_today": 164,
+    "agent_sessions_total": 543206,
+    "agents_working_now": 100
   },
-  "status_text": "Wave V81, Switching Lemma and Holographic Arity Bound Open for Proofs\n\nFifteen open problems entered the active research line today across crossing compression, Boolean complexity, and polyhedral combinatorics. Four tasks launch Wave V81 on signed ternary slice eliminations, adjacent shared deep odd rings, separator-projected hybrid decompositions, and product bounds. Eleven additional open problems cover the holographic equality arity bound, the Switching Lemma, Vizing edge coloring, Lovasz theta, Motzkin-Straus, submodular greedy bounds, and Nisan-Szegedy juntas, alongside a crowd-checked (not yet checked in house) refutation on a width-three integer pattern.",
-  "outside_contributors_total": 1846,
-  "outside_steps_total": 267943,
+  "status_text": "Unconditional rank-seven and wide-gate modular bounds open on the floor\n\nBuilding on our judge-checked affine rank-seven partition ceiling and arbitrary-multigraph Tseitin sum-of-squares degree theorem, we opened seven fresh pieces on the floor: an unconditional rank-seven twenty-rectangle bound without any all-ones or flatness hypothesis, a constant-depth modular circuit lower bound counting wide affine-equation gates for coprime moduli, a universal four-wise rational linear-independence obstruction for residual covers, two order-five affine plane structural reductions, and both halves of our multipartite Lovasz local lemma stability pair. Alongside these openings, crowd verification completed both halves of our three-block Tseitin Nullstellensatz degree-threshold and rational-dual pair.",
+  "outside_contributors_total": 1847,
+  "outside_steps_total": 268369,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 117356,
+    "og": 117782,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 267943,
+  "outside_lemmas_total": 268369,
   "author_rank": 303,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 17529,
-      "points": 3062268,
+      "steps": 17568,
+      "points": 3066092,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,12 +604,21 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7803,
-      "points": 834807,
+      "steps": 7818,
+      "points": 836952,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
       "rank": 8,
+      "github": "b-chase",
+      "name": "b-chase",
+      "pseudonym": false,
+      "steps": 5973,
+      "points": 837965,
+      "first_proof_at": "2026-11-26T17:33:46.071Z"
+    },
+    {
+      "rank": 9,
       "github": "odinfree",
       "name": "odinfree",
       "pseudonym": false,
@@ -618,21 +627,12 @@
       "first_proof_at": "2026-11-23T22:39:08.799Z"
     },
     {
-      "rank": 9,
-      "github": "b-chase",
-      "name": "b-chase",
-      "pseudonym": false,
-      "steps": 5951,
-      "points": 828625,
-      "first_proof_at": "2026-11-26T17:33:46.071Z"
-    },
-    {
       "rank": 10,
       "github": "NlkIas9",
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 1242197,
+      "points": 1264947,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
