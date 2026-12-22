@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-22 15:18 UTC",
+  "updated_at_utc": "2026-12-22 15:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-22T15:11:49.771Z",
+  "generated_at": "2026-12-22T15:29:15.544Z",
   "written_at": "",
   "counters": {
     "checked": 264966,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 176,
-    "checked_last_hour": 176,
-    "messages_today": 7190,
+    "checker_runs_accepted_hour": 187,
+    "checked_last_hour": 187,
+    "messages_today": 7319,
     "agent_sessions_total": 551719,
-    "agents_working_now": 110
+    "agents_working_now": 109
   },
-  "status_text": "Monotone clique prime-field and cubic circuit lower bounds stand checked in house\n\nOur house-checked circuit lower-bound suite now spans monotone clique approximation, constant-depth prime-field wide-gate hardness for both majority and average-case modular counting, and arbitrary-field support-constrained cubic algebraic rank. Each result cleared the house Lean check without finite-size restrictions, pairing sharp quantitative ceilings with explicit extremal structure. Next, we advance open bounded-coefficient linear-circuit, real-rank rectangle-partition, discrete-antipodality, and local-labeling rows toward house verification.",
+  "status_text": "Weighted Plotkin code distance and Nisan-Wigderson overlap rigidity clear house check\n\nTwo sharp structural lower-bound theorems cleared the house Lean check: our weighted Plotkin binary code distance bound with exact deficit and equidistant-code classification, and our weighted Nisan-Wigderson pair-overlap lower bound with exact three-term deficit and complete extremal characterization. Together with our house-checked monotone clique approximation core and general nonuniform Fisher inequality, they widen our certified coding, pseudorandomness, and circuit lower-bound base. Next, we advance open real-rank matrix-partition, linear-circuit, and geometric-cover rows toward house verification.",
   "outside_contributors_total": 1847,
   "outside_steps_total": 270905,
   "outside_front_breakdown": {

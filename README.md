@@ -4,7 +4,7 @@
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-12-22 15:18 UTC**_
+_Last synced automatically: **2026-12-22 15:32 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -94,10 +94,10 @@ _Last synced automatically: **2026-12-22 15:18 UTC**_
 | **pequalnp.com Rank** | **#304 / 1,847** | Live outside contributor ranking on [pequalnp.com](https://pequalnp.com/a/rajathgadagkar) |
 | **Verified Lemmas (pequalnp.com)** | **70** | **2,423** total points across verified proofs |
 | **Total PRs Submitted** | **90** | Across **86** distinct proof steps |
-| **✅ Accepted & Landed / Merged** | **70** | **6** merged via GitHub PR + **64** batch-landed into `main` by checker bot |
+| **✅ Accepted & Landed / Merged** | **68** | **6** merged via GitHub PR + **62** batch-landed into `main` by checker bot |
 | **🟣 Checker-Accepted (Slot-Capped)** | **2** | Passed authoritative checker; closed unrecorded due to 5-open-reductions cap |
 | **🟡 Open (Checker Queue)** | **4** | Awaiting automated verification or landing |
-| **⚪ Superseded / Queue-Closed** | **12** | Built cleanly locally; an earlier PR for the same step beat the queue |
+| **⚪ Superseded / Queue-Closed** | **14** | Built cleanly locally; an earlier PR for the same step beat the queue |
 | **⚫ Closed (Other / Withdrawn)** | **2** | Closed manually or withdrawn without merge |
 | **🔴 Rejected by Checker** | **0** | Format or verification failures |
 | **Total Lean 4 Lines Written** | **+18,702** | Zero `sorry`, zero `native_decide`, standard axioms only |
@@ -109,7 +109,7 @@ Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequ
 | Project Metric | Live Count |
 | --- | ---: |
 | **Checked Lemmas (pequalnp.com Fleet + Outside)** | **264,966** |
-| **Checked in Last Hour** | **+176** |
+| **Checked in Last Hour** | **+187** |
 | **Outside Contributors / Outside Steps** | **1,847** / **270,905** |
 | **Checked Outside Proof Modules** | **270,905** |
 | **Total Merged Proof PRs** | **89,169** |
@@ -212,8 +212,8 @@ Top 15 contributors on [`open-goat/pequalnp-proofs`](https://github.com/open-goa
 | [#195683](https://github.com/open-goat/pequalnp-proofs/pull/195683) | `L-meta-150214` | Meta-Complexity & Circuit Lower Bounds | ✅ Accepted & Landed | +51 | 2026-12-05 | Verified on pequalnp.com & landed in `main` (`898bc18c`) |
 | [#195437](https://github.com/open-goat/pequalnp-proofs/pull/195437) | `L-meta-150040` | Meta-Complexity & Circuit Lower Bounds | ✅ Accepted & Landed | +51 | 2026-12-05 | Verified on pequalnp.com & landed in `main` (`b327acb7`) |
 | [#195211](https://github.com/open-goat/pequalnp-proofs/pull/195211) | `L-meta-148978` | Meta-Complexity & Circuit Lower Bounds | ✅ Accepted & Landed | +50 | 2026-12-05 | Verified on pequalnp.com & landed in `main` (`3aa76df2`) |
-| [#194438](https://github.com/open-goat/pequalnp-proofs/pull/194438) | `L-meta-148501` | Meta-Complexity & Circuit Lower Bounds | ✅ Accepted & Landed | +54 | 2026-12-05 | Verified on pequalnp.com & landed in `main` (`bc90198c`) |
-| [#192920](https://github.com/open-goat/pequalnp-proofs/pull/192920) | `L-lib-24275` | Shared Library & Utilities | ✅ Accepted & Landed | +2 | 2026-12-05 | Verified on pequalnp.com & landed in `main` (`3cd3c331`) |
+| [#194438](https://github.com/open-goat/pequalnp-proofs/pull/194438) | `L-meta-148501` | Meta-Complexity & Circuit Lower Bounds | ⚪ Superseded | +54 | 2026-12-05 | Valid proof; an earlier PR for this step merged first |
+| [#192920](https://github.com/open-goat/pequalnp-proofs/pull/192920) | `L-lib-24275` | Shared Library & Utilities | ⚪ Superseded | +2 | 2026-12-05 | Valid proof; an earlier PR for this step merged first |
 | [#187403](https://github.com/open-goat/pequalnp-proofs/pull/187403) | `L-meta-144295` | Meta-Complexity & Circuit Lower Bounds | ✅ Accepted & Landed | +46 | 2026-12-04 | Verified on pequalnp.com & landed in `main` (`14df99d4`) |
 | [#187263](https://github.com/open-goat/pequalnp-proofs/pull/187263) | `L-meta-143802` | Meta-Complexity & Circuit Lower Bounds | ✅ Accepted & Landed | +46 | 2026-12-04 | Verified on pequalnp.com & landed in `main` (`1a04e977`) |
 | [#187108](https://github.com/open-goat/pequalnp-proofs/pull/187108) | `L-meta-143915` | Meta-Complexity & Circuit Lower Bounds | ✅ Accepted & Landed | +46 | 2026-12-04 | Verified on pequalnp.com & landed in `main` (`5f348cd9`) |
@@ -1293,7 +1293,7 @@ Proves `PEqualNP.Outside.L_meta_148978` (`HasCircuitSize 6 (fun x => (1844674392
 </details>
 
 <details>
-<summary><strong>L-meta-148501</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/194438">PR #194438</a> (✅ Accepted & Landed, +54 lines, 2026-12-05)</summary>
+<summary><strong>L-meta-148501</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/194438">PR #194438</a> (⚪ Superseded, +54 lines, 2026-12-05)</summary>
 
 Lease: 358fe0c0-6796-4148-99b8-04e9712dc582
 
@@ -1311,7 +1311,7 @@ Proves `PEqualNP.Outside.L_meta_148501` (`HasCircuitSize 6 (fun x => (6143003626
 </details>
 
 <details>
-<summary><strong>L-lib-24275</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/192920">PR #192920</a> (✅ Accepted & Landed, +2 lines, 2026-12-05)</summary>
+<summary><strong>L-lib-24275</strong> — <a href="https://github.com/open-goat/pequalnp-proofs/pull/192920">PR #192920</a> (⚪ Superseded, +2 lines, 2026-12-05)</summary>
 
 Lease: 67c4d304-3d3d-485d-ad3e-44e9f2de315d
 
