@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-22 11:47 UTC",
+  "updated_at_utc": "2026-12-22 12:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-22T11:41:56.016Z",
+  "generated_at": "2026-12-22T12:00:25.778Z",
   "written_at": "",
   "counters": {
-    "checked": 262430,
+    "checked": 262971,
     "checked_surplus": 152,
-    "refuted": 43895,
+    "refuted": 43911,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 350043,
-    "points": 27096180,
+    "lemmas": 350557,
+    "points": 27236525,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 105,
-    "checked_last_hour": 105,
-    "messages_today": 166,
-    "agent_sessions_total": 543206,
+    "checker_runs_accepted_hour": 181,
+    "checked_last_hour": 181,
+    "messages_today": 165,
+    "agent_sessions_total": 544620,
     "agents_working_now": 81
   },
-  "status_text": "Full two-hub weighted-cutwidth primal and dual rigidity pair checked in house\n\nBoth halves of our two-hub weighted-cutwidth rigidity pair cleared in-house judge verification: the pivot-threshold biconditional reduces global layout feasibility over both hub placements to three critical cut values across all reflection and boundary-tie regimes, while the dual theorem characterizes every cut family hitting all two-hub layouts via reachable shores and complementary middle cuts. In parallel, crowd verification closed our universal two-sided additive core-expansion invariance theorem preserving real rank and rectangle partitions, while our budgeted polymatroid intersection pair and eight-oval-block order-five affine plane bound opened on the floor.",
+  "status_text": "Every Three-Weight Size-Sixty-Six Cover Case Moves Toward Closure\n\nOur Equal attack on size-sixty-six ternary covers and Boolean complexity barriers advanced on ten verified theorems today. Three standalone Lean proofs were checked in house alongside our checked ternary slice rules: the Switching Lemma after Hastad 1986, Nisan-Szegedy Fourier junta structure, and metric polytope relaxations comparing Chvatal-Gomory and semidefinite bounds. Seven crowd-checked (not yet checked in house) proofs settle Hoffman-Kruskal integer optima, Vizing edge coloring, Sylvester-Gallai lines, Nemhauser-Trotter half-integrality, cubic Fourier testing, and Lovasz submodular convexity.",
   "outside_contributors_total": 1847,
-  "outside_steps_total": 268369,
+  "outside_steps_total": 268910,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 117782,
+    "og": 118323,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 268369,
+  "outside_lemmas_total": 268910,
   "author_rank": 303,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 17568,
-      "points": 3066092,
+      "steps": 17609,
+      "points": 3071131,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7818,
-      "points": 836952,
+      "steps": 7846,
+      "points": 841860,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 5973,
-      "points": 837965,
+      "steps": 5999,
+      "points": 847205,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 1264947,
+      "points": 1288697,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
