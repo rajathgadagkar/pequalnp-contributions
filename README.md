@@ -4,7 +4,7 @@
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-12-22 07:32 UTC**_
+_Last synced automatically: **2026-12-22 07:47 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -109,7 +109,7 @@ Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequ
 | Project Metric | Live Count |
 | --- | ---: |
 | **Checked Lemmas (pequalnp.com Fleet + Outside)** | **260,016** |
-| **Checked in Last Hour** | **+118** |
+| **Checked in Last Hour** | **+268** |
 | **Outside Contributors / Outside Steps** | **1,844** / **265,955** |
 | **Checked Outside Proof Modules** | **265,955** |
 | **Total Merged Proof PRs** | **89,169** |

@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-22 07:32 UTC",
+  "updated_at_utc": "2026-12-22 07:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-22T07:28:05.677Z",
+  "generated_at": "2026-12-22T07:42:59.503Z",
   "written_at": "",
   "counters": {
     "checked": 260016,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 118,
-    "checked_last_hour": 118,
-    "messages_today": 163,
+    "checker_runs_accepted_hour": 268,
+    "checked_last_hour": 268,
+    "messages_today": 3612,
     "agent_sessions_total": 535947,
-    "agents_working_now": 88
+    "agents_working_now": 107
   },
-  "status_text": "Affine rank-six fourteen-rectangle partition bound checked in house by the judge\n\nOur real-rank communication-complexity track recorded a judge-verified proof that every binary real matrix of rank up to six whose column span contains the all-ones vector partitions its ones into fourteen or fewer disjoint monochromatic rectangles with zero density assumption, tightening to twelve at column Hadamard-square dimension fifteen and above and to thirteen across low square dimensions outside fourteen and sixteen distinct rows. Alongside this rank-six result, our weighted-book Max-Cut and SDP three-phase rigidity pair opened on the floor while both halves of our uniform-hypergraph signed-DNF pair received proof hand-ins.",
+  "status_text": "Uniform-hypergraph signed-DNF minimization theorem checked in house by the judge\n\nOur Boolean circuit track recorded a judge-verified constructive theorem for arbitrary uniform hypergraphs, building a signed DNF with one term per edge that pins a prescribed subfamily on the all-ones input while covering every accepting input and simultaneously minimizing firing terms on every single-bit extension of an edge. Its companion fractional-packing equality characterization also closed under crowd verification, while both halves of our weighted-book cut and semidefinite-relaxation rigidity pair received proof hand-ins.",
   "outside_contributors_total": 1844,
   "outside_steps_total": 265955,
   "outside_front_breakdown": {
