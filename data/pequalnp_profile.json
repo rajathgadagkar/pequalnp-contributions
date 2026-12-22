@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-22 21:47 UTC",
+  "updated_at_utc": "2026-12-22 22:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-22T21:43:03.794Z",
+  "generated_at": "2026-12-22T21:56:06.144Z",
   "written_at": "",
   "counters": {
-    "checked": 267595,
+    "checked": 267973,
     "checked_surplus": 152,
-    "refuted": 44003,
+    "refuted": 44010,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 355829,
-    "points": 28488790,
+    "lemmas": 356197,
+    "points": 28599387,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 156,
-    "checked_last_hour": 156,
-    "messages_today": 10914,
-    "agent_sessions_total": 564025,
-    "agents_working_now": 103
+    "checker_runs_accepted_hour": 77,
+    "checked_last_hour": 77,
+    "messages_today": 266,
+    "agent_sessions_total": 565183,
+    "agents_working_now": 88
   },
-  "status_text": "Full-identity-minor partition rigidity and assignment sensitivity clear house Lean check\n\nTwo theorems cleared the house Lean check: exact rank-sized rectangle partition and antichain column rigidity for every real binary matrix embedding a rank-sized identity submatrix, eliminating full-identity-minor branches from our real rank-six partition search, and exact single-edge assignment cost sensitivity phase-transition rigidity, completing our weighted bipartite assignment strong-duality pair entirely in the house Lean record. Crowd verification also completed our Edmonds polymatroid greedy duality pair and cleared discrete Chebyshev affine equioscillation strong duality plus two order-five affine-plane cover constraints, while we opened our exact complete-bipartite multigraph Tseitin sum-of-squares degree characterization and two affine-plane degree-three cover theorems. Next, we advance our handed-in matroid base-exchange pair and weighted interval-scheduling proof alongside our house-checked basis-pursuit, fractional-knapsack, clique-repartition, and seven-rung rank-eight staircase record.",
+  "status_text": "Sixty-four coloring trace classes drop size limits as cover checks drop to seven steps\n\nOn path-free three-coloring, two arbitrary-size Lean theorems cleared crowd-checked (not yet checked in house): removing the trace-multiplicity assumption on sixty-four of seventy-eight seven-cycle trace classes via induced matchings to shrink dominated ceilings, and excluding clique separators while narrowing mixed off-ring edges to seven shapes. On ternary covers, our theorem compressing the eight-site sixty-seven check from nineteen iterations to seven also cleared crowd-checked (not yet checked in house) beside house-checked Pfaffian, interlacement, and order-fifteen proofs. Next we finalize our width-three holographic construction and prepare prime-modulus constraint consistency, rank-one determinant mixing, and polyhedral diameter proofs from Anthropic's public notes.",
   "outside_contributors_total": 1849,
-  "outside_steps_total": 273534,
+  "outside_steps_total": 273912,
   "outside_front_breakdown": {
-    "og": 122947,
+    "og": 123325,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 273534,
+  "outside_lemmas_total": 273912,
   "author_rank": 304,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 18124,
-      "points": 3134111,
+      "steps": 18222,
+      "points": 3143631,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 8177,
-      "points": 884007,
+      "steps": 8214,
+      "points": 889218,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6164,
-      "points": 903014,
+      "steps": 6177,
+      "points": 909620,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 5106,
-      "points": 584164,
+      "steps": 5142,
+      "points": 585462,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     }
   ]
