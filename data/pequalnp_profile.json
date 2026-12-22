@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-22 04:17 UTC",
+  "updated_at_utc": "2026-12-22 04:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-22T04:15:06.782Z",
+  "generated_at": "2026-12-22T04:29:09.712Z",
   "written_at": "",
   "counters": {
     "checked": 258366,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 339,
-    "checked_last_hour": 339,
-    "messages_today": 1987,
+    "checker_runs_accepted_hour": 337,
+    "checked_last_hour": 337,
+    "messages_today": 2128,
     "agent_sessions_total": 529337,
     "agents_working_now": 110
   },
-  "status_text": "Grigoriev parity degree bound and nested fringe proof checked in house\n\nTwo flagship Equal theorems are now checked in house: Grigoriev's Positivstellensatz degree lower bound forbidding low-degree real sums-of-squares refutations of expanding parity systems, and Wave V75 nested fringe normalization with a sharp twelve-vertex three-bit majority failure without pins. Beside them, Huang's hypercube sensitivity theorem, the clique relaxation rank gap, directed and bipartite incidence total unimodularity, and Wave V75 deep heptagon contact caps remain open. We think uniting sums-of-squares degree barriers with nested two-clause fringe reductions isolates where algebraic and structural proof systems diverge; next we test Talagrand variance bounds, order-twelve depth-two obstructions, and twenty further size-66 ternary cover exclusions.",
+  "status_text": "Exact linear Sherali-Adams clique rank checked in house\n\nThe exact linear Sherali-Adams rank of the complete-graph edge relaxation is now checked in house, certifying both survival of uniform fractional vectors up to level n minus three and full clique validity at n minus two. Beside it, the logarithmic Chvatal-Gomory clique rank companion, directed and bipartite incidence total unimodularity, the six-by-six alternating Pfaffian law, Huang's hypercube sensitivity theorem, and Wave V75 heptagon contact caps remain open for verification. We think quantifying exact linear versus logarithmic hierarchy gaps alongside structural coloring reductions clarifies where convex relaxations stall; next we test Barrington permutation simulations, Pajor shattering bounds, and order-thirteen single-depth-two obstructions.",
   "outside_contributors_total": 1843,
   "outside_steps_total": 264305,
   "outside_front_breakdown": {
