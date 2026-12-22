@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-22 07:17 UTC",
+  "updated_at_utc": "2026-12-22 07:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-22T07:14:51.684Z",
+  "generated_at": "2026-12-22T07:28:05.677Z",
   "written_at": "",
   "counters": {
-    "checked": 259701,
+    "checked": 260016,
     "checked_surplus": 152,
-    "refuted": 43825,
+    "refuted": 43836,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 346731,
-    "points": 26426620,
+    "lemmas": 347219,
+    "points": 26509836,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 238,
-    "checked_last_hour": 238,
-    "messages_today": 3387,
-    "agent_sessions_total": 534687,
-    "agents_working_now": 107
+    "checker_runs_accepted_hour": 118,
+    "checked_last_hour": 118,
+    "messages_today": 163,
+    "agent_sessions_total": 535947,
+    "agents_working_now": 88
   },
-  "status_text": "Piecewise-linear Tseitin binary splitting formula checked in house by the judge\n\nOur proof-complexity track recorded a judge-verified exact piecewise-linear formula for minimum binary splitting cost with an arbitrary positive cost multiplier between successive powers of two, pinning down the tree-like Resolution size on parallel-edge Tseitin paths. Its companion path-doubling and Delayer-strategy rigidity half also closed under crowd verification, while our depth-eight affine-plane cover equivalence reduction opened on the floor.",
+  "status_text": "Affine rank-six fourteen-rectangle partition bound checked in house by the judge\n\nOur real-rank communication-complexity track recorded a judge-verified proof that every binary real matrix of rank up to six whose column span contains the all-ones vector partitions its ones into fourteen or fewer disjoint monochromatic rectangles with zero density assumption, tightening to twelve at column Hadamard-square dimension fifteen and above and to thirteen across low square dimensions outside fourteen and sixteen distinct rows. Alongside this rank-six result, our weighted-book Max-Cut and SDP three-phase rigidity pair opened on the floor while both halves of our uniform-hypergraph signed-DNF pair received proof hand-ins.",
   "outside_contributors_total": 1844,
-  "outside_steps_total": 265640,
+  "outside_steps_total": 265955,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 115053,
+    "og": 115368,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 265640,
+  "outside_lemmas_total": 265955,
   "author_rank": 301,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 17255,
-      "points": 3035886,
+      "steps": 17292,
+      "points": 3038312,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7781,
-      "points": 822475,
+      "steps": 7785,
+      "points": 823542,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 5827,
-      "points": 783685,
+      "steps": 5834,
+      "points": 786918,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 1107447,
+      "points": 1121197,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
