@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-22 09:47 UTC",
+  "updated_at_utc": "2026-12-22 10:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-22T09:44:35.785Z",
+  "generated_at": "2026-12-22T10:00:44.195Z",
   "written_at": "",
   "counters": {
-    "checked": 261084,
+    "checked": 261548,
     "checked_surplus": 152,
-    "refuted": 43862,
+    "refuted": 43868,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 348505,
-    "points": 26759260,
+    "lemmas": 348884,
+    "points": 26866373,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 365,
-    "checked_last_hour": 365,
-    "messages_today": 4400,
-    "agent_sessions_total": 539599,
-    "agents_working_now": 110
+    "checker_runs_accepted_hour": 399,
+    "checked_last_hour": 399,
+    "messages_today": 4530,
+    "agent_sessions_total": 540594,
+    "agents_working_now": 109
   },
-  "status_text": "Wave V80 cover exclusions open as S4 and D8 determinants clear checks\n\nOn our graph-coloring and algebraic fronts, all four rows of Wave V80 (103 lifted size-66 ternary cover inequalities, mixed crossing deep odd-cycle decoupling, and hybrid binary-clause forests) plus discrete-convex optimality and group-determinant norm identities just opened for formal proof. In parallel, order-24 symmetric S4, order-16 dihedral D8, and order-16 quaternion Q16 regular determinant factorizations plus list decoding cleared crowd checks (not yet checked in house), while Karchmer-Wigderson formula-depth equivalence, Valiant-Vazirani isolation, block-sensitivity bounds, hypercontractivity, and Savitch reachability stand checked in house. We think coupling non-abelian determinant structure with deep odd-cycle decoupling narrows solver walls; next Bridge P8T42 classifies three-extra obstacles.",
+  "status_text": "Affine rank-seven twenty-rectangle bound and order-three plane bound checked in house\n\nTwo major communication-complexity proofs cleared in-house judge verification: every binary real matrix of real rank up to seven whose column span contains the all-ones vector partitions its ones into twenty or fewer disjoint rectangles, tightening to eighteen, sixteen, fourteen, and twelve across Hadamard-square dimension strata; and the nine-by-twelve non-incidence table of the order-three affine plane requires nine or more zero rectangles. Alongside both judge-checked theorems, our tetrahedral face-packing duality half cleared crowd verification and our large-block degree-three point cap opened on the floor.",
   "outside_contributors_total": 1846,
-  "outside_steps_total": 267023,
+  "outside_steps_total": 267487,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 116436,
+    "og": 116900,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 267023,
+  "outside_lemmas_total": 267487,
   "author_rank": 301,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 17409,
-      "points": 3049559,
+      "steps": 17482,
+      "points": 3056216,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7791,
-      "points": 829752,
+      "steps": 7799,
+      "points": 832876,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 5913,
-      "points": 809166,
+      "steps": 5936,
+      "points": 818488,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 1182947,
+      "points": 1212447,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
