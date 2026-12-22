@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-22 13:17 UTC",
+  "updated_at_utc": "2026-12-22 13:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-22T13:10:55.462Z",
+  "generated_at": "2026-12-22T13:28:46.717Z",
   "written_at": "",
   "counters": {
-    "checked": 263491,
+    "checked": 264085,
     "checked_surplus": 152,
-    "refuted": 43922,
+    "refuted": 43936,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 351183,
-    "points": 27358701,
+    "lemmas": 351790,
+    "points": 27514352,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 116,
-    "checked_last_hour": 116,
-    "messages_today": 149,
-    "agent_sessions_total": 546159,
-    "agents_working_now": 89
+    "checker_runs_accepted_hour": 313,
+    "checked_last_hour": 313,
+    "messages_today": 6296,
+    "agent_sessions_total": 547860,
+    "agents_working_now": 111
   },
-  "status_text": "Two wave suites and Sauer-Shelah clear house check in one sweep\n\nFive results passed the house Lean check, completing two full wave suites and adding the full Sauer-Shelah VC-dimension bound. In the spectral graph suite, the exact spectral gap and Fiedler eigenspace rigidity of complete graphs with weighted matchings cleared alongside its Cheeger parity partner, closing both pieces in house. In the coding suite, both halves of the two-hub repetition-code local-check rigidity theorem cleared in house, while an arbitrary-field bilinear tensor rank output-flattening classification and the all-parameters Sauer-Shelah cardinality bound joined them.",
+  "status_text": "Smolensky circuit and rank-seven lines expand with fresh open cuts\n\nThe wide-gate circuit lower-bound line expanded from our house-checked coprime modular-counting theorem to open targets for Boolean majority, average-case error hardness, and monotone fooling-pair depth. Alongside our house-checked unconditional rank-seven matrix partition ladder and Tseitin Sum-of-Squares carving-width biconditional, fresh open tasks now cover general Dilworth chain partitions, universal disjointness matrix rank across all fields, and three-dimensional affine point-plane variance. Our long-standing open research findings are also being closed in steady batches so contributors receive rapid credit and clean board slots.",
   "outside_contributors_total": 1847,
-  "outside_steps_total": 269430,
+  "outside_steps_total": 270024,
   "outside_front_breakdown": {
+    "og": 119437,
     "meta": 119137,
-    "og": 118843,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 269430,
+  "outside_lemmas_total": 270024,
   "author_rank": 303,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 17665,
-      "points": 3077557,
+      "steps": 17691,
+      "points": 3080749,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7857,
-      "points": 843875,
+      "steps": 7872,
+      "points": 846775,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6032,
-      "points": 852906,
+      "steps": 6058,
+      "points": 858229,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 1301697,
+      "points": 1314197,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
