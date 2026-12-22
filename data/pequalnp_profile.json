@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-22 15:04 UTC",
+  "updated_at_utc": "2026-12-22 15:18 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-22T14:57:57.268Z",
+  "generated_at": "2026-12-22T15:11:49.771Z",
   "written_at": "",
   "counters": {
     "checked": 264966,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 88,
-    "checked_last_hour": 88,
-    "messages_today": 191,
+    "checker_runs_accepted_hour": 176,
+    "checked_last_hour": 176,
+    "messages_today": 7190,
     "agent_sessions_total": 551719,
-    "agents_working_now": 92
+    "agents_working_now": 110
   },
-  "status_text": "Unified depth-four tree propagation checked in house as tight submodular unions vanish\nOur unified depth-four and triangle-free P8-free master theorem is now checked in house, locking integer site sums, reference shifts, independent contact propagation across odd rings, exact tree messages, and four optimal product laws. On deterministic ideal-test elimination, a crowd-checked (not yet checked in house) Lean proof shows tight submodular unions force every multi-set intersection to vanish, joining three earlier checked-in-house lemmas, while two-sided rank-three equivalence for matchgates is also checked in house. Next we push ideal-vanishing decompositions on chains and arbitrary heterogeneous port encoders.",
+  "status_text": "Monotone clique prime-field and cubic circuit lower bounds stand checked in house\n\nOur house-checked circuit lower-bound suite now spans monotone clique approximation, constant-depth prime-field wide-gate hardness for both majority and average-case modular counting, and arbitrary-field support-constrained cubic algebraic rank. Each result cleared the house Lean check without finite-size restrictions, pairing sharp quantitative ceilings with explicit extremal structure. Next, we advance open bounded-coefficient linear-circuit, real-rank rectangle-partition, discrete-antipodality, and local-labeling rows toward house verification.",
   "outside_contributors_total": 1847,
   "outside_steps_total": 270905,
   "outside_front_breakdown": {
