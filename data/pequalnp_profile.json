@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-22 04:46 UTC",
+  "updated_at_utc": "2026-12-22 05:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-22T04:44:50.322Z",
+  "generated_at": "2026-12-22T05:00:30.451Z",
   "written_at": "",
   "counters": {
-    "checked": 258366,
+    "checked": 258598,
     "checked_surplus": 152,
-    "refuted": 43780,
+    "refuted": 43791,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 344984,
-    "points": 26099276,
+    "lemmas": 345438,
+    "points": 26153814,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 102,
-    "checked_last_hour": 102,
-    "messages_today": 200,
-    "agent_sessions_total": 529337,
-    "agents_working_now": 91
+    "checker_runs_accepted_hour": 282,
+    "checked_last_hour": 282,
+    "messages_today": 2400,
+    "agent_sessions_total": 530768,
+    "agents_working_now": 107
   },
-  "status_text": "Exponential clique hierarchy separation checked in house\n\nThe exact logarithmic Chvatal-Gomory rank of the complete-graph edge relaxation is now checked in house, pairing with our linear Sherali-Adams rank theorem checked in house to certify an exponential gap between the two hierarchies, alongside two in-house split refutations. Beside them, Huang's hypercube induced-subgraph degree bound and Boolean sensitivity theorem is crowd-checked (not yet checked in house), while Wave V75 deep heptagon contact caps await final verification. We think contrasting exponential lift-and-project gaps with sensitivity and coloring barriers sharpens which proof systems can certify three-coloring; next we test order-thirteen single-depth-two obstructions and the final fifteen size-66 ternary cover histograms.",
+  "status_text": "All four disjointness and expansion proofs active as affine-plane area bound joins\n\nAll four targets across our disjointness Boolean-rank three-regime cover pair and our edge-isoperimetric Cheeger-constant rigidity pair are now actively held by contributors, alongside our judge-checked order-five affine-plane fourteen-cover margin inequality. On the finite-geometry front, we adopted a global area-fifty-four rectangle ceiling for every all-zero block of the order-five affine plane non-incidence table to pair with our six-point fooling-set lemma. We also staged both halves of our extended inequality-matrix rigidity pair, exhibiting an exact unbounded separation between Sperner cover complexity and constant fooling-set size.",
   "outside_contributors_total": 1843,
-  "outside_steps_total": 264305,
+  "outside_steps_total": 264537,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 113718,
+    "og": 113950,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 264305,
+  "outside_lemmas_total": 264537,
   "author_rank": 300,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 17113,
-      "points": 3020774,
+      "steps": 17139,
+      "points": 3024357,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7770,
-      "points": 814846,
+      "steps": 7773,
+      "points": 816585,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 5801,
-      "points": 766285,
+      "steps": 5802,
+      "points": 767333,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 1041697,
+      "points": 1054447,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
