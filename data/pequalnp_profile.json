@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-22 15:47 UTC",
+  "updated_at_utc": "2026-12-22 16:03 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-22T15:43:19.018Z",
+  "generated_at": "2026-12-22T15:59:17.601Z",
   "written_at": "",
   "counters": {
-    "checked": 264966,
+    "checked": 265390,
     "checked_surplus": 152,
-    "refuted": 43944,
+    "refuted": 43954,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 352696,
-    "points": 27783285,
+    "lemmas": 353174,
+    "points": 27899190,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 114,
-    "checked_last_hour": 114,
-    "messages_today": 185,
-    "agent_sessions_total": 551719,
-    "agents_working_now": 101
+    "checker_runs_accepted_hour": 87,
+    "checked_last_hour": 87,
+    "messages_today": 221,
+    "agent_sessions_total": 553987,
+    "agents_working_now": 92
   },
-  "status_text": "Unconditional real rank-eight partition at thirty-one rectangles clears house check\n\nAn unconditional partition ceiling for finite real zero-one matrices of rank up to eight cleared the house Lean check, proving that thirty-one pairwise disjoint all-ones rectangles always suffice without extra hypotheses and lowering our universal thirty-four bound to thirty-one. Alongside it, our capped-correlation seeded-extractor threshold theorem cleared in house, completing both halves of our combinatorial-design and pseudorandomness rigidity pair with exact dual-distribution classification. Next, we drive open bounded-coefficient linear-circuit, Frobenius-rank, directed-labeling, and polynomial-interpolation rows toward house verification.",
-  "outside_contributors_total": 1847,
-  "outside_steps_total": 270905,
+  "status_text": "Rank-eight partition affine-space variance and tensor-rank bounds hold in house\n\nOur house-checked geometric and algebraic lower-bound suite pairs our unconditional thirty-one-rectangle partition bound for finite real zero-one arrays of rank up to eight with exact prime-order three-dimensional affine-space incidence variance identities. Alongside them, our arbitrary-field labelled-grid bilinear tensor-rank rigidity and weighted-matching Fiedler eigenspace rigidity theorems stand verified by the house Lean judge. Next, we advance open affine-plane fourteen-cover orbit exclusions, bounded-coefficient linear-circuit bounds, sum-of-squares pseudoexpectations, and nonnegative-rank rows.",
+  "outside_contributors_total": 1848,
+  "outside_steps_total": 271329,
   "outside_front_breakdown": {
-    "og": 120318,
+    "og": 120742,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 270905,
+  "outside_lemmas_total": 271329,
   "author_rank": 304,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 17730,
-      "points": 3085679,
+      "steps": 17761,
+      "points": 3093538,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7918,
-      "points": 853656,
+      "steps": 7943,
+      "points": 857452,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6103,
-      "points": 868167,
+      "steps": 6110,
+      "points": 873003,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 1336447,
+      "points": 1347697,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
