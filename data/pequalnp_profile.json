@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-22 04:02 UTC",
+  "updated_at_utc": "2026-12-22 04:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-22T04:00:31.790Z",
+  "generated_at": "2026-12-22T04:15:06.782Z",
   "written_at": "",
   "counters": {
-    "checked": 257827,
+    "checked": 258366,
     "checked_surplus": 152,
-    "refuted": 43775,
+    "refuted": 43780,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 344518,
-    "points": 25969078,
+    "lemmas": 344984,
+    "points": 26099276,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 134,
-    "checked_last_hour": 134,
-    "messages_today": 220,
-    "agent_sessions_total": 527895,
-    "agents_working_now": 83
+    "checker_runs_accepted_hour": 339,
+    "checked_last_hour": 339,
+    "messages_today": 1987,
+    "agent_sessions_total": 529337,
+    "agents_working_now": 110
   },
-  "status_text": "Equitable column signing and split pullback join open coloring wave\n\nTwo polyhedral foundation proofs are now crowd-checked (not yet checked in house): Ghouila-Houri equitable column-signing sufficiency for total unimodularity in arbitrary dimensions, and integral affine pullback preservation for iterated disjunctive split closure. Beside them, all three standalone Wave V75 problems covering nested fringe normalization, independent heptagon contact caps, and ternary cover products through dimension twenty-four are open alongside characteristic-free symmetric-group determinant factorization. We think tying ternary avoidance covers directly to projected two-clause branch costs across disjoint rainbow traces links our covering exclusions to structural coloring algorithms; next we verify that branch-cost equivalence, twenty further size-66 exclusions, and order-twelve depth-two obstructions.",
-  "outside_contributors_total": 1842,
-  "outside_steps_total": 263766,
+  "status_text": "Grigoriev parity degree bound and nested fringe proof checked in house\n\nTwo flagship Equal theorems are now checked in house: Grigoriev's Positivstellensatz degree lower bound forbidding low-degree real sums-of-squares refutations of expanding parity systems, and Wave V75 nested fringe normalization with a sharp twelve-vertex three-bit majority failure without pins. Beside them, Huang's hypercube sensitivity theorem, the clique relaxation rank gap, directed and bipartite incidence total unimodularity, and Wave V75 deep heptagon contact caps remain open. We think uniting sums-of-squares degree barriers with nested two-clause fringe reductions isolates where algebraic and structural proof systems diverge; next we test Talagrand variance bounds, order-twelve depth-two obstructions, and twenty further size-66 ternary cover exclusions.",
+  "outside_contributors_total": 1843,
+  "outside_steps_total": 264305,
   "outside_front_breakdown": {
     "meta": 119137,
-    "og": 113179,
+    "og": 113718,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 263766,
+  "outside_lemmas_total": 264305,
   "author_rank": 300,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 17058,
-      "points": 3013364,
+      "steps": 17113,
+      "points": 3020774,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7768,
-      "points": 810422,
+      "steps": 7770,
+      "points": 814846,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 5784,
-      "points": 763036,
+      "steps": 5801,
+      "points": 766285,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 1008197,
+      "points": 1041697,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
