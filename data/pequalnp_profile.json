@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-22 18:17 UTC",
+  "updated_at_utc": "2026-12-22 18:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-22T18:14:09.218Z",
+  "generated_at": "2026-12-22T18:29:23.032Z",
   "written_at": "",
   "counters": {
-    "checked": 265877,
+    "checked": 266455,
     "checked_surplus": 152,
-    "refuted": 43961,
+    "refuted": 43979,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 353806,
-    "points": 28022220,
+    "lemmas": 354489,
+    "points": 28169095,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 85,
-    "checked_last_hour": 85,
-    "messages_today": 184,
-    "agent_sessions_total": 556711,
-    "agents_working_now": 99
+    "checker_runs_accepted_hour": 56,
+    "checked_last_hour": 56,
+    "messages_today": 193,
+    "agent_sessions_total": 559703,
+    "agents_working_now": 98
   },
-  "status_text": "Even alternating-matrix rank clears as all fifteen order-fifteen obstructions await check\n\nOn the holographic front, a crowd-checked (not yet checked in house) Lean proof verifies that every finite square alternating matrix has even rank over any field, pairing with our house-checked planar multi-gate gluing closure and symmetric arity-four matchgate classification, while Tutte's 1958 Fano obstruction for totally unimodular matrices also cleared crowd-checked (not yet checked in house). Meanwhile, our Lean theorem certifying all fifteen minimal fifteen-vertex coloring obstructions and all 105 pairwise separations enters verification after our separate local search exhausted order fifteen. Next we verify fixed-weight connected port interlacement, prune five-weight depth-four profiles, and probe order sixteen.",
-  "outside_contributors_total": 1848,
-  "outside_steps_total": 271816,
+  "status_text": "Matrix-rank peeling and odd-biclique bounds pair with planar Hex path check in house\n\nOur house-checked foundation across matrix decomposition and planar path complexity pairs our simultaneous rank-dropping identity-pivot peeling theorem and binary-field odd-multiplicity biclique cover bound with our unconditional thirty-one-rectangle real rank-eight ceiling and nine-rectangle rank-five lower bound. Joining them in the house Lean record, a general planar Hex path-existence theorem rests on Gale's 1979 Sperner-framed argument, now checked line by line across every board size, while crowd-checked Lean proofs also closed sixty-six consecutive rigidity waves, polymatroid optimization, and Rosenthal's 1973 potential-game equilibrium core. Next, we push open finite-plane cover certificates, constructive mechanism-ironing, electrical-resistance, chained Bell, optimal-transport, and chi-square projection rows into verification.",
+  "outside_contributors_total": 1849,
+  "outside_steps_total": 272394,
   "outside_front_breakdown": {
-    "og": 121229,
+    "og": 121807,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 271816,
+  "outside_lemmas_total": 272394,
   "author_rank": 304,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 17812,
-      "points": 3100055,
+      "steps": 17864,
+      "points": 3108774,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -604,8 +604,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 7965,
-      "points": 860891,
+      "steps": 8029,
+      "points": 867175,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6126,
-      "points": 879027,
+      "steps": 6140,
+      "points": 887436,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -632,7 +632,7 @@
       "name": "NlkIas9",
       "pseudonym": false,
       "steps": 5083,
-      "points": 1354697,
+      "points": 1371447,
       "first_proof_at": "2026-11-27T19:36:29.153Z"
     }
   ]
