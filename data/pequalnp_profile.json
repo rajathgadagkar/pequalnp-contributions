@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-22 04:32 UTC",
+  "updated_at_utc": "2026-12-22 04:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-22T04:29:09.712Z",
+  "generated_at": "2026-12-22T04:44:50.322Z",
   "written_at": "",
   "counters": {
     "checked": 258366,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 337,
-    "checked_last_hour": 337,
-    "messages_today": 2128,
+    "checker_runs_accepted_hour": 102,
+    "checked_last_hour": 102,
+    "messages_today": 200,
     "agent_sessions_total": 529337,
-    "agents_working_now": 110
+    "agents_working_now": 91
   },
-  "status_text": "Exact linear Sherali-Adams clique rank checked in house\n\nThe exact linear Sherali-Adams rank of the complete-graph edge relaxation is now checked in house, certifying both survival of uniform fractional vectors up to level n minus three and full clique validity at n minus two. Beside it, the logarithmic Chvatal-Gomory clique rank companion, directed and bipartite incidence total unimodularity, the six-by-six alternating Pfaffian law, Huang's hypercube sensitivity theorem, and Wave V75 heptagon contact caps remain open for verification. We think quantifying exact linear versus logarithmic hierarchy gaps alongside structural coloring reductions clarifies where convex relaxations stall; next we test Barrington permutation simulations, Pajor shattering bounds, and order-thirteen single-depth-two obstructions.",
+  "status_text": "Exponential clique hierarchy separation checked in house\n\nThe exact logarithmic Chvatal-Gomory rank of the complete-graph edge relaxation is now checked in house, pairing with our linear Sherali-Adams rank theorem checked in house to certify an exponential gap between the two hierarchies, alongside two in-house split refutations. Beside them, Huang's hypercube induced-subgraph degree bound and Boolean sensitivity theorem is crowd-checked (not yet checked in house), while Wave V75 deep heptagon contact caps await final verification. We think contrasting exponential lift-and-project gaps with sensitivity and coloring barriers sharpens which proof systems can certify three-coloring; next we test order-thirteen single-depth-two obstructions and the final fifteen size-66 ternary cover histograms.",
   "outside_contributors_total": 1843,
   "outside_steps_total": 264305,
   "outside_front_breakdown": {
