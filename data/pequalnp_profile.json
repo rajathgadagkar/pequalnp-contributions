@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-23 07:17 UTC",
+  "updated_at_utc": "2026-12-23 07:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-23T07:11:42.974Z",
+  "generated_at": "2026-12-23T07:29:20.756Z",
   "written_at": "",
   "counters": {
     "checked": 272669,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 185,
-    "checked_last_hour": 185,
-    "messages_today": 3558,
+    "checker_runs_accepted_hour": 216,
+    "checked_last_hour": 216,
+    "messages_today": 3741,
     "agent_sessions_total": 578648,
-    "agents_working_now": 109
+    "agents_working_now": 108
   },
-  "status_text": "Linear set disjointness bound checked in house as multilinear and solvable suites finish\n\nThe complete Kalyanasundaram-Schnitger and Razborov linear distributional and public-coin communication lower bound for set disjointness is now proved and checked in house, finishing both halves of our set disjointness line. On the crowd-checked track, Ran Raz's superpolynomial multilinear formula lower bound over arbitrary fields, the Barrington-Therien solvable-group algebraic barrier, and the unconditional fourteen-cover finite-plane degree exclusion all cleared quorum. Next, our Goldwasser-Sipser set lower-bound protocol, Babai round collapse, Tseitin affine-hull, and finite-plane pencil-rigidity suites are live on the board alongside Nisan branching programs, Toda counting, and finite-field sum-check.",
+  "status_text": "Finite-field sum-check and Schwartz-Zippel checked in house\n\nThe Lund-Fortnow-Karloff-Nisan sum-check protocol and multivariate Schwartz-Zippel bound are now checked in house over every finite field, pairing with the crowd-checked Shamir linearization theorem to close the core interactive-proof bridge. Crowd-checked proofs also landed for Goldwasser-Sipser public-coin set lower bounds, Babai round collapse with Boppana-Hastad-Zachos hierarchy collapse, the rational Tseitin sum-of-squares affine hull, and order-five affine-plane pencil rigidity. Next we push Nisan non-commutative branching-program rank bounds, Valiant-Vazirani isolation with Toda counting closure, and exponential rational Tseitin moment rank.",
   "outside_contributors_total": 1850,
   "outside_steps_total": 278608,
   "outside_front_breakdown": {
