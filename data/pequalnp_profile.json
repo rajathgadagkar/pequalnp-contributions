@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-23 20:02 UTC",
+  "updated_at_utc": "2026-12-23 20:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-23T19:54:25.009Z",
+  "generated_at": "2026-12-23T20:08:19.774Z",
   "written_at": "",
   "counters": {
     "checked": 277489,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 83,
-    "checked_last_hour": 83,
-    "messages_today": 106,
+    "checker_runs_accepted_hour": 191,
+    "checked_last_hour": 191,
+    "messages_today": 8332,
     "agent_sessions_total": 594687,
-    "agents_working_now": 77
+    "agents_working_now": 102
   },
-  "status_text": "Bipartite deletion and Kronecker rank laws lift our checked total to thirty-seven\n\nTwo more proofs just cleared in-house checking today, closing both halves of our bipartite degree-two vertex-deletion theorem for sum-of-squares refutations and certifying a field-independent Kronecker-product rank lower bound for disjoint rectangle decompositions, while crowd checks also verified our exact rational fractional cover equality with its two-sided Kronecker-power greedy sandwich on our rank-eight matrix core and a real-matrix square-column-space recursion. Alongside those closures, our quantitative excess theorem bounding how arbitrary separating cuts shift rational sum-of-squares thresholds together with its both-parity sharpness family entered formal checking. Next we are formalizing an exact three-parameter sum-of-squares degree law across higher-arity Hamming graphs and mixed-radix Cartesian products, and we think unifying these algebraic graph and rank-partition walls will tighten barriers separating polynomial from nondeterministic computation.",
+  "status_text": "All four Wave 73 theorems go live across scaling, permanent barriers and C7 orbits\n\nAll four pure-Lean theorems of Wave 73 went live on the active Equal attack board: unit-weight SAMEBASIS sums-of-two-squares characterization with all-width exterior Pfaffian lifts, exact signed-determinant permanent limits on four-by-four and tensor-squared three-by-three matrices, complete thirteen-orbit seven-cycle closure down to weight-zero traces plus their unified master theorem. A bilinear uniform rank-loss proposal also entered statement verification, extending three-color rank drop beyond single products without triangularity. Wave 74 all-m exponential permanent bounds await statement checks next while Wave 75 packages its next all-k scale and permanent suite.",
   "outside_contributors_total": 1851,
   "outside_steps_total": 283428,
   "outside_front_breakdown": {
