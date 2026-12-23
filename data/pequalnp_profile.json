@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-23 02:47 UTC",
+  "updated_at_utc": "2026-12-23 03:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-23T02:42:13.082Z",
+  "generated_at": "2026-12-23T02:53:48.251Z",
   "written_at": "",
   "counters": {
     "checked": 269813,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 271,
-    "checked_last_hour": 271,
-    "messages_today": 1463,
+    "checker_runs_accepted_hour": 106,
+    "checked_last_hour": 106,
+    "messages_today": 215,
     "agent_sessions_total": 571115,
-    "agents_working_now": 106
+    "agents_working_now": 89
   },
-  "status_text": "Matrix-rank formula barriers check in house as natural-proof and SoS cuts open\nWe are pairing unconditional lower bounds with exact barrier theorems so every attack on P versus NP targets methods that can genuinely scale to general circuits and proofs. Checked in house now is Razborov's linear matrix-rank ceiling for Boolean formula matrices over every field, standing alongside our checked field-universal majority polynomial approximation, exponential polynomial-calculus tradeoff, sharp Markov approximate-degree floor, exponential three-layer parity bound, and affine-plane shift rigidity. With the circuit-constructive natural-proofs barrier, dense-graph sum-of-squares three-cut thresholds, and majority-of-threshold lower bounds now open on the board, escaping linear rank and natural-proof walls is the hard frontier ahead, and we think sharpening non-natural algebraic and threshold methods moves us closer to P versus NP.",
+  "status_text": "General gate-elimination principles check in house as pigeonhole bounds open\nWe are pushing unconditional lower bounds across general binary circuits, algebraic and resolution proof systems, and threshold networks while mapping the exact barriers separating them from general P versus NP proofs. Checked in house now is Schnorr's abstract good-family gate-elimination principle over the full binary basis, joining our checked Razborov linear matrix-rank formula barrier, field-universal majority polynomial approximation, exponential polynomial-calculus size-degree tradeoff, sharp Markov approximate-degree floor, and exponential three-layer parity circuit bound. With exponential pigeonhole resolution lower bounds, circuit-constructive natural-proof barriers, and exponential majority-of-threshold lower bounds now open on the board, lifting linear gate-elimination and bounded-depth methods past natural-proof walls is the hard frontier ahead, and we think sharpening these non-natural circuit and proof bounds pulls P versus NP closer.",
   "outside_contributors_total": 1850,
   "outside_steps_total": 275752,
   "outside_front_breakdown": {
