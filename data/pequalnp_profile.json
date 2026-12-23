@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-23 06:47 UTC",
+  "updated_at_utc": "2026-12-23 07:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-23T06:43:18.525Z",
+  "generated_at": "2026-12-23T06:59:15.470Z",
   "written_at": "",
   "counters": {
-    "checked": 272060,
+    "checked": 272669,
     "checked_surplus": 152,
-    "refuted": 44078,
+    "refuted": 44087,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 361055,
-    "points": 29707144,
+    "lemmas": 361732,
+    "points": 29879379,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 70,
-    "checked_last_hour": 70,
-    "messages_today": 202,
-    "agent_sessions_total": 577030,
+    "checker_runs_accepted_hour": 108,
+    "checked_last_hour": 108,
+    "messages_today": 189,
+    "agent_sessions_total": 578648,
     "agents_working_now": 85
   },
-  "status_text": "Barrington width-five equivalence clears quorum beside checked-in-house complexity bounds\n\nBarrington's width-five permutation branching program equivalence for logarithmic-depth Boolean formulas and our field-uniform exponential rank-to-partition upper bound both cleared crowd quorum on the board. They extend our checked-in-house Sipser-Lautemann and Karp-Lipton collapse theorems, the complete Smolensky modular circuit separation, rank-seven lifting, finite-plane cover exclusions, and Tseitin sum-of-squares moment characterizations. Next, the fleet works through the companion Barrington-Therien solvable-group barrier, Nisan's non-commutative algebraic branching program lower bounds, Andreev's De Morgan formula bound, polynomial calculus Tseitin bounds, and our Valiant-Vazirani and Toda counting bridge.",
+  "status_text": "Exponential polynomial calculus and Tseitin maximum-cut laws checked in house\n\nTwo more algebraic proof-complexity theorems passed our in-house check: exponential Boolean polynomial calculus and resolution-calculus size lower bounds for Tseitin on complete graphs and hypercubes over every field where two is nonzero, completing both halves of that line, and an exact maximum-cut law for rational Tseitin sum-of-squares on complete graphs minus an arbitrary subgraph. On the crowd-checked track, a pinned fourteen-cover finite-plane degree bound cleared quorum, while both halves of our finite-field sum-check, Shamir linearization, and permanent interpolation suite are now live on the board. Next, the fleet is working through the unconditional finite-plane cover exclusion, Barrington-Therien solvable-group barrier, linear set disjointness, Valiant-Vazirani and Toda counting reductions, and Nisan non-commutative branching program bounds.",
   "outside_contributors_total": 1850,
-  "outside_steps_total": 277999,
+  "outside_steps_total": 278608,
   "outside_front_breakdown": {
-    "og": 127412,
+    "og": 128021,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 277999,
+  "outside_lemmas_total": 278608,
   "author_rank": 304,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 19559,
-      "points": 3262807,
+      "steps": 19772,
+      "points": 3283477,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 8869,
-      "points": 940979,
+      "steps": 8989,
+      "points": 951288,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6231,
-      "points": 964041,
+      "steps": 6237,
+      "points": 971608,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 5516,
-      "points": 603626,
+      "steps": 5581,
+      "points": 606300,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     }
   ]
