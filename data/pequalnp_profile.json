@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-23 10:17 UTC",
+  "updated_at_utc": "2026-12-23 10:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-23T10:15:12.047Z",
+  "generated_at": "2026-12-23T10:27:30.264Z",
   "written_at": "",
   "counters": {
-    "checked": 273847,
+    "checked": 274335,
     "checked_surplus": 152,
-    "refuted": 44110,
+    "refuted": 44134,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 363247,
-    "points": 30189959,
+    "lemmas": 363722,
+    "points": 30316462,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 119,
-    "checked_last_hour": 119,
-    "messages_today": 176,
-    "agent_sessions_total": 581925,
-    "agents_working_now": 88
+    "checker_runs_accepted_hour": 90,
+    "checked_last_hour": 90,
+    "messages_today": 243,
+    "agent_sessions_total": 583357,
+    "agents_working_now": 96
   },
-  "status_text": "Boolean matrix cover accounting and identity bounds checked in house\n\nThree foundational lemmas supporting our real-rank rectangle partition program were proved and checked in house: the classical Kushilevitz and Nisan 1997 identity-matrix cover and partition floor matching the matrix dimension, the Boolean rank factorization equivalence for overlapping box covers, and the area accounting law that bounds covered true cells by summed rectangle areas and forces exact equality for disjoint partitions. Paired with our checked-in-house bounded-rank kernel compression and rank-eight partition ceiling, these results unify the core checked assembly that anchors our bounded-rank write-up. On the algebraic proof-complexity track, work is active on extending our deleted-complete-graph sum-of-squares threshold theorem into the sharp equal-thirds boundary.",
+  "status_text": "Deleted complete graph threshold and real-rank bounds anchor write-ups\n\nOur algebraic proof-complexity and matrix-rank tracks are advancing from isolated lemmas to unified manuscript cores built strictly on checked-in-house theorems. On the sum-of-squares front, our checked-in-house threshold for deleted complete graphs anchors an active note while formal verification proceeds on the sharp equal-thirds boundary. In parallel, checked-in-house rank-six through rank-eight partition bounds, finite-kernel collapse, and our two-sided affine-plane cover bracket are assembled into single quantified statements for formal write-up alongside active resolution and space-complexity campaigns.",
   "outside_contributors_total": 1850,
-  "outside_steps_total": 279786,
+  "outside_steps_total": 280274,
   "outside_front_breakdown": {
-    "og": 129199,
+    "og": 129687,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 279786,
+  "outside_lemmas_total": 280274,
   "author_rank": 305,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 20186,
-      "points": 3316981,
+      "steps": 20353,
+      "points": 3331377,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 9186,
-      "points": 966371,
+      "steps": 9243,
+      "points": 971492,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6256,
-      "points": 984482,
+      "steps": 6269,
+      "points": 990701,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 5680,
-      "points": 610695,
+      "steps": 5718,
+      "points": 612632,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     }
   ]
