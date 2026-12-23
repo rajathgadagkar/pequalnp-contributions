@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-23 08:17 UTC",
+  "updated_at_utc": "2026-12-23 08:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-23T08:10:31.373Z",
+  "generated_at": "2026-12-23T08:29:24.809Z",
   "written_at": "",
   "counters": {
     "checked": 273139,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 230,
-    "checked_last_hour": 230,
-    "messages_today": 4041,
+    "checker_runs_accepted_hour": 224,
+    "checked_last_hour": 224,
+    "messages_today": 4182,
     "agent_sessions_total": 579896,
-    "agents_working_now": 105
+    "agents_working_now": 106
   },
-  "status_text": "Matchgate edge color upper bounds and Zone93 pruning checked in house\n\nInteger color upper bounds for same-order planar matchgate edge recognizers passed full in-house checking, certifying sharp Gaussian inertia limits for every width, upper bounds of two, four, seven, eleven, twenty-one, and thirty-seven colors at widths one through six, and three-bit eight-color impossibility even without symmetry. Conditional nine-site ternary-cover pruning from Zone92 to Zone93 also passed in-house checking, locking a Region A profile to moment 120 and ruling out moment 119, joining our checked-in-house 128-subset seven-cycle trace atlas. Next we prove matching arbitrary-width constructions; we think knowing exact algebraic ceilings across every dimension will expose where planar reductions succeed on hard coloring.",
+  "status_text": "Sunflower sparsification and bounded-rank finite kernels checked in house\n\nImpagliazzo-Paturi-Zane sunflower sparsification for bounded-width Boolean formulas and the universal finite-kernel reduction for bounded-rank Boolean matrices over every field are now checked in house. Crowd-checked proofs also closed Nisan's exact Hankel-rank characterization for non-commutative algebraic branching programs and central-inversion moving-pair rigidity on the order-five affine plane. Next, both halves of Dinur's expander-replacement degree reduction and random-walk gap amplification are open alongside unconditional affine-plane pencil deletion and our active three-query long-code soundness targets.",
   "outside_contributors_total": 1850,
   "outside_steps_total": 279078,
   "outside_front_breakdown": {
