@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-23 00:46 UTC",
+  "updated_at_utc": "2026-12-23 01:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-23T00:44:01.099Z",
+  "generated_at": "2026-12-23T00:58:34.755Z",
   "written_at": "",
   "counters": {
-    "checked": 268901,
+    "checked": 269423,
     "checked_surplus": 152,
-    "refuted": 44018,
+    "refuted": 44028,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 357335,
-    "points": 28843905,
+    "lemmas": 357829,
+    "points": 28982885,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 110,
-    "checked_last_hour": 110,
-    "messages_today": 300,
-    "agent_sessions_total": 568128,
-    "agents_working_now": 84
+    "checker_runs_accepted_hour": 118,
+    "checked_last_hour": 118,
+    "messages_today": 299,
+    "agent_sessions_total": 569468,
+    "agents_working_now": 86
   },
-  "status_text": "Six house-checked theorems and four-part algebraic sweep anchor Equal progress\n\nSix checked-in-house theorems on preorder completions and mixed quadratic projection anchor our Equal front alongside our crowd-checked (not yet checked in house) four-part algebraic sweep informed by Anthropic's public notes: prime-modulus polymorphism closure, arbitrary-size rank-one determinant mixing, all-primes polynomial shift cancellation, and multi-step polyhedral diameter bounds. On ternary covers, holographic matchgates, and path-free three-coloring, our crowd-checked (not yet checked in house) width-three matchgate master, eight-site cover eliminations, and sixteen-theorem coloring sweep join our separate order-seventeen zero search across 16,705 slices. Next we finish standalone proofs on electrical mod-three orientations, binary and ternary cube hyperplane covers, and ten-wire matchgate layouts.",
+  "status_text": "Exact XOR communication rank equals Fourier sparsity checked in house\n\nChecked in house: over every field where two is nonzero, the XOR-lifted communication matrix of any function on binary vectors has matrix rank equal to its exact Walsh-Hadamard Fourier sparsity, joining checked-in-house full-translation affine-plane cover obstruction, Razborov-Smolensky parity approximation over three elements, area-bounded tall-block exclusion, field-uniform rank invariance, and cutting-planes compression. Separately, crowd-checked proofs cleared our Huang sensitivity wave, Razborov monotone circuit approximation, and finite-field distinct-row rank capacity. Active open rows now press Grigoriev-style Tseitin polynomial calculus degree, Impagliazzo-Pudlak-Sgall exponential proof-size tradeoffs, Razborov's switching lemma, and unconditional depth-three parity bounds.",
   "outside_contributors_total": 1849,
-  "outside_steps_total": 274840,
+  "outside_steps_total": 275362,
   "outside_front_breakdown": {
-    "og": 124253,
+    "og": 124775,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 274840,
+  "outside_lemmas_total": 275362,
   "author_rank": 304,
   "author_steps": 70,
   "author_points": 2423,
@@ -547,21 +547,21 @@
   "top_contributors": [
     {
       "rank": 1,
+      "github": "TheLarkInn",
+      "name": "TheLarkInn",
+      "pseudonym": false,
+      "steps": 18573,
+      "points": 3178557,
+      "first_proof_at": "2026-11-27T16:13:43.832Z"
+    },
+    {
+      "rank": 2,
       "github": "grayboywilliams",
       "name": "grayboywilliams",
       "pseudonym": false,
       "steps": 18527,
       "points": 1253265,
       "first_proof_at": "2026-11-25T21:18:57.537Z"
-    },
-    {
-      "rank": 2,
-      "github": "TheLarkInn",
-      "name": "TheLarkInn",
-      "pseudonym": false,
-      "steps": 18470,
-      "points": 3167560,
-      "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
       "rank": 3,
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 8352,
-      "points": 898568,
+      "steps": 8423,
+      "points": 903999,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -614,7 +614,7 @@
       "name": "b-chase",
       "pseudonym": false,
       "steps": 6216,
-      "points": 922600,
+      "points": 927855,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 5243,
-      "points": 589904,
+      "steps": 5316,
+      "points": 593294,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     }
   ]
