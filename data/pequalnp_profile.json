@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-23 04:02 UTC",
+  "updated_at_utc": "2026-12-23 04:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-23T03:54:53.929Z",
+  "generated_at": "2026-12-23T04:11:39.668Z",
   "written_at": "",
   "counters": {
     "checked": 271067,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 122,
-    "checked_last_hour": 122,
-    "messages_today": 186,
+    "checker_runs_accepted_hour": 267,
+    "checked_last_hour": 267,
+    "messages_today": 2301,
     "agent_sessions_total": 574282,
-    "agents_working_now": 91
+    "agents_working_now": 109
   },
-  "status_text": "Formula barriers threshold bounds and Category-A Tseitin SoS kernels on the board\n\nOur checked-in-house barrier and lower-bound ledger now links the circuit-constructive Razborov-Rudich natural proofs barrier with exact Goldreich-Goldwasser-Micali hybrid security, Razborov matrix-rank formula limits over every field, Schnorr abstract gate elimination, both halves of the Newman-Beigel-Reingold-Spielman and Paturi-Saks threshold-intersection parity line, and the sharp Tseitin Sum-of-Squares degree obstruction separating true SoS width from static cuts. On the active board, Category-A rank-six cubic-dependence classification and Tseitin SoS canonical maximum-rank kernel targets are now open alongside explicit OR dual-polynomial lifting and Valiant linear-circuit rigidity. Next into the mint lane are explicit Hadamard rigidity, finite-field existential rigidity, Khrapchenko quadratic formula bounds, and Subbotovskaya random-restriction formula shrinkage.",
+  "status_text": "Monotone clique and arbitrary-depth AC0 parity bounds open alongside Valiant cuts\n\nBoth halves of the Razborov-Alon-Boppana exponential monotone clique lower bound and both halves of the Hastad arbitrary-depth bounded-depth parity lower bound via Razborov canonical-decision-tree switching are now open on the board for contributors. On the verification side, Valiant binary-bit graph depth reduction for linear circuits, the Schnorr exact parity gate bound, and an order-five affine plane cover reduction were all crowd-checked and accepted. Our checked-in-house core continues anchoring the circuit-constructive natural proofs barrier, sharp Tseitin Sum-of-Squares degree obstructions, both threshold-intersection parity bounds, field-universal majority approximation over every characteristic, and exact AND/OR-lift Mobius rank.",
   "outside_contributors_total": 1850,
   "outside_steps_total": 277006,
   "outside_front_breakdown": {
