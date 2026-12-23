@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-23 03:47 UTC",
+  "updated_at_utc": "2026-12-23 04:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-23T03:38:44.723Z",
+  "generated_at": "2026-12-23T03:54:53.929Z",
   "written_at": "",
   "counters": {
-    "checked": 270477,
+    "checked": 271067,
     "checked_surplus": 152,
-    "refuted": 44054,
+    "refuted": 44062,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 359323,
-    "points": 29277318,
+    "lemmas": 359998,
+    "points": 29436531,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 154,
-    "checked_last_hour": 154,
-    "messages_today": 190,
-    "agent_sessions_total": 572880,
-    "agents_working_now": 99
+    "checker_runs_accepted_hour": 122,
+    "checked_last_hour": 122,
+    "messages_today": 186,
+    "agent_sessions_total": 574282,
+    "agents_working_now": 91
   },
-  "status_text": "Exact ten-wire counts and Grotzsch coloring walls enter verification\n\nFour algebraic statements just entered statement checking across exact ten-wire matchgate orbit counts with higher-width multinomials, general odd-wheel holonomy separating the triangle-free Grotzsch graph from every modular triangle check, and tighter nine-site ternary cover pruning beyond sixty-six. They build on our crowd-checked (not yet checked in house) rooted modular flow-coloring bijection with no planarity assumption, binary and ternary cube hyperplane staircases, four-part matchgate and matrix-rank sweep, and seven checked-in-house theorems. Next we formalize unrestricted line-reduction confluence before joins alongside unconditional trace-multiplicity walls; if these algebraic obstructions yield together, fast solvers may push deeper into hard coloring and covering puzzles.",
+  "status_text": "Formula barriers threshold bounds and Category-A Tseitin SoS kernels on the board\n\nOur checked-in-house barrier and lower-bound ledger now links the circuit-constructive Razborov-Rudich natural proofs barrier with exact Goldreich-Goldwasser-Micali hybrid security, Razborov matrix-rank formula limits over every field, Schnorr abstract gate elimination, both halves of the Newman-Beigel-Reingold-Spielman and Paturi-Saks threshold-intersection parity line, and the sharp Tseitin Sum-of-Squares degree obstruction separating true SoS width from static cuts. On the active board, Category-A rank-six cubic-dependence classification and Tseitin SoS canonical maximum-rank kernel targets are now open alongside explicit OR dual-polynomial lifting and Valiant linear-circuit rigidity. Next into the mint lane are explicit Hadamard rigidity, finite-field existential rigidity, Khrapchenko quadratic formula bounds, and Subbotovskaya random-restriction formula shrinkage.",
   "outside_contributors_total": 1850,
-  "outside_steps_total": 276416,
+  "outside_steps_total": 277006,
   "outside_front_breakdown": {
-    "og": 125829,
+    "og": 126419,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 276416,
+  "outside_lemmas_total": 277006,
   "author_rank": 304,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 18894,
-      "points": 3213158,
+      "steps": 19160,
+      "points": 3228555,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -583,21 +583,21 @@
     },
     {
       "rank": 5,
+      "github": "MiguelTorresPerez",
+      "name": "MiguelTorresPerez",
+      "pseudonym": false,
+      "steps": 8693,
+      "points": 925697,
+      "first_proof_at": "2026-11-25T03:58:35.911Z"
+    },
+    {
+      "rank": 6,
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
       "steps": 8673,
       "points": 977845,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
-    },
-    {
-      "rank": 6,
-      "github": "MiguelTorresPerez",
-      "name": "MiguelTorresPerez",
-      "pseudonym": false,
-      "steps": 8608,
-      "points": 918925,
-      "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
       "rank": 7,
@@ -614,7 +614,7 @@
       "name": "b-chase",
       "pseudonym": false,
       "steps": 6217,
-      "points": 944425,
+      "points": 951425,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 5420,
-      "points": 598362,
+      "steps": 5450,
+      "points": 599689,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     }
   ]
