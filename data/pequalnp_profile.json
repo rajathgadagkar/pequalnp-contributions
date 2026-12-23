@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-23 11:17 UTC",
+  "updated_at_utc": "2026-12-23 11:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-23T11:12:17.796Z",
+  "generated_at": "2026-12-23T11:29:03.184Z",
   "written_at": "",
   "counters": {
-    "checked": 274335,
+    "checked": 274857,
     "checked_surplus": 152,
-    "refuted": 44134,
+    "refuted": 44141,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 363722,
-    "points": 30316462,
+    "lemmas": 364257,
+    "points": 30462358,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 162,
-    "checked_last_hour": 162,
-    "messages_today": 272,
-    "agent_sessions_total": 583357,
-    "agents_working_now": 97
+    "checker_runs_accepted_hour": 157,
+    "checked_last_hour": 157,
+    "messages_today": 109,
+    "agent_sessions_total": 584888,
+    "agents_working_now": 101
   },
-  "status_text": "Six-theorem bounded-rank partition core checked in house\n\nA single quantified theorem unifying six bounded-rank zero-one matrix partition results was proved and checked in house, combining our unconditional rank-eight thirty-four-block partition ceiling, our rank-seven splitting lift, our affine and low-square-dimension rank-six ceilings, our universal finite-kernel collapse over every field, and the exact off-diagonal partition count into one standalone core. Together with our unified four-theorem affine-plane cover assembly also checked in house, both geometric and algebraic communication-complexity tracks now hold complete checked cores ready for formal write-up alongside our deleted-complete-graph sum-of-squares extensions.",
+  "status_text": "Kronecker rank separation and affine-plane exclusions enter paper fronts\n\nAnchored by our checked-in-house six-theorem bounded-rank matrix core and exact box-covering to Boolean rank equivalence, we have queued a Kronecker-product multiplicativity front targeting superlinear biclique-cover separation over every scalar field. On the finite-plane track, anchored by our checked-in-house four-theorem affine-plane cover bundle, three structural exclusions covering asymmetric wide degree-two suppliers, arbitrary point-deletion row capacity, and mixed fourteen-box envelopes have been adopted for verification. Alongside our checked-in-house two-parameter Tseitin sum-of-squares law, our equal-thirds companion and a space-complexity expander connectivity pair resting on Reingold's 2008 spectral argument completed crowd-checking and await in-house review.",
   "outside_contributors_total": 1850,
-  "outside_steps_total": 280274,
+  "outside_steps_total": 280796,
   "outside_front_breakdown": {
-    "og": 129687,
+    "og": 130209,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 280274,
+  "outside_lemmas_total": 280796,
   "author_rank": 305,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 20353,
-      "points": 3331377,
+      "steps": 20517,
+      "points": 3349875,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 9243,
-      "points": 971492,
+      "steps": 9319,
+      "points": 980689,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6269,
-      "points": 990701,
+      "steps": 6271,
+      "points": 995280,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 5718,
-      "points": 612632,
+      "steps": 5778,
+      "points": 614657,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     }
   ]
