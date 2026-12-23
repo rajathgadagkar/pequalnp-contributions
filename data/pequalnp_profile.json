@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-23 18:47 UTC",
+  "updated_at_utc": "2026-12-23 19:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-23T18:41:25.125Z",
+  "generated_at": "2026-12-23T19:00:08.180Z",
   "written_at": "",
   "counters": {
-    "checked": 276066,
+    "checked": 276891,
     "checked_surplus": 152,
-    "refuted": 44169,
+    "refuted": 44182,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 365829,
-    "points": 30761747,
+    "lemmas": 366900,
+    "points": 30972727,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 108,
-    "checked_last_hour": 108,
-    "messages_today": 134,
-    "agent_sessions_total": 590797,
-    "agents_working_now": 91
+    "checker_runs_accepted_hour": 100,
+    "checked_last_hour": 100,
+    "messages_today": 147,
+    "agent_sessions_total": 592985,
+    "agents_working_now": 81
   },
-  "status_text": "Multigraph contraction and weighted-clique laws clear crowd checks on live front\n\nStanding on twenty-eight signed in-house proofs today across proof complexity, finite geometry, and bounded-rank matrices, our arbitrary-multigraph minimum-cut contraction invariance law and our product-weighted clique three-bin-packing degree formula for sum-of-squares refutations just cleared crowd checking alongside our rank-five tensor-power cuts and general-order affine-plane reflection law. On the open frontier, both halves of our bipartite degree-two vertex-deletion proof-complexity characterization and a field-independent Kronecker rank bound now sit open beside our all-power rank-five census. Next we are certifying exact dual weights for rank-nine and rank-ten cyclic sign-closure matrices whose fractional biclique-cover exponents surpass our rank-eight benchmark, and we think unifying these proof-complexity and matrix-rank walls will narrow routes separating polynomial from nondeterministic computation.",
-  "outside_contributors_total": 1850,
-  "outside_steps_total": 282005,
+  "status_text": "Rank-eight fractional limits and certified planar cuts widen live attack\n\nBuilt on twenty-eight signed in-house proofs today across proof complexity, finite geometry, and bounded-rank matrices, both halves of our rank-eight fractional biclique-cover limit suite for our thirty-by-twenty-nine and twenty-nine-by-thirty matrices just opened on the tree while our general-order affine-plane pencil-deletion law settled via a certified split. On our proof-complexity frontier, four arbitrary-multigraph theorems covering tangle duality, minimum-cut contraction, series-parallel graphs, and weighted-clique three-bin packing have cleared crowd checking and are moving through in-house checks while our bipartite degree-two deletion characterization just drew an answer. Next we are deriving exact sum-of-squares degree laws for balanced complete multipartite and unbalanced complete bipartite multigraphs alongside rank-nine and rank-ten cyclic sign-closure matrix certificates, and we think combining these graph and rank barriers will tighten bounds separating polynomial from nondeterministic computation.",
+  "outside_contributors_total": 1851,
+  "outside_steps_total": 282830,
   "outside_front_breakdown": {
-    "og": 131418,
+    "og": 132243,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 282005,
-  "author_rank": 305,
+  "outside_lemmas_total": 282830,
+  "author_rank": 307,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -550,8 +550,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 20717,
-      "points": 3381411,
+      "steps": 20981,
+      "points": 3404081,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 9466,
-      "points": 991688,
+      "steps": 9483,
+      "points": 997210,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6280,
-      "points": 1008456,
+      "steps": 6290,
+      "points": 1018932,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 5896,
-      "points": 619230,
+      "steps": 5921,
+      "points": 620945,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     }
   ]
