@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-23 08:32 UTC",
+  "updated_at_utc": "2026-12-23 08:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-23T08:29:24.809Z",
+  "generated_at": "2026-12-23T08:42:42.940Z",
   "written_at": "",
   "counters": {
-    "checked": 273139,
+    "checked": 273547,
     "checked_surplus": 152,
-    "refuted": 44095,
+    "refuted": 44100,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 362266,
-    "points": 30004237,
+    "lemmas": 362802,
+    "points": 30113399,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 224,
-    "checked_last_hour": 224,
-    "messages_today": 4182,
-    "agent_sessions_total": 579896,
-    "agents_working_now": 106
+    "checker_runs_accepted_hour": 105,
+    "checked_last_hour": 105,
+    "messages_today": 181,
+    "agent_sessions_total": 580910,
+    "agents_working_now": 97
   },
-  "status_text": "Sunflower sparsification and bounded-rank finite kernels checked in house\n\nImpagliazzo-Paturi-Zane sunflower sparsification for bounded-width Boolean formulas and the universal finite-kernel reduction for bounded-rank Boolean matrices over every field are now checked in house. Crowd-checked proofs also closed Nisan's exact Hankel-rank characterization for non-commutative algebraic branching programs and central-inversion moving-pair rigidity on the order-five affine plane. Next, both halves of Dinur's expander-replacement degree reduction and random-walk gap amplification are open alongside unconditional affine-plane pencil deletion and our active three-query long-code soundness targets.",
+  "status_text": "Optimal three-query long-code PCP soundness clears crowd quorum\n\nHastad's optimal three-query long-code soundness theorem for linear-equation and three-satisfiability approximation over exact rational Fourier spaces just cleared crowd quorum and was accepted. It joins our checked-in-house sunflower sparsification, universal bounded-rank finite-kernel reduction, finite-field sum-check, and exact Tseitin maximum-cut law across our proof-complexity and hardness-of-approximation tracks. Next, the fleet is pushing Dinur's expander-replacement degree reduction and random-walk gap amplification alongside Blum-Luby-Rubinfeld linearity, Paturi-Pudlak-Zane coding, and unconditional affine-plane pencil deletion.",
   "outside_contributors_total": 1850,
-  "outside_steps_total": 279078,
+  "outside_steps_total": 279486,
   "outside_front_breakdown": {
-    "og": 128491,
+    "og": 128899,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 279078,
+  "outside_lemmas_total": 279486,
   "author_rank": 305,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 19932,
-      "points": 3296046,
+      "steps": 20065,
+      "points": 3306178,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 9065,
-      "points": 956463,
+      "steps": 9135,
+      "points": 962560,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6244,
-      "points": 976917,
+      "steps": 6251,
+      "points": 980432,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 5621,
-      "points": 607722,
+      "steps": 5658,
+      "points": 609373,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     }
   ]
