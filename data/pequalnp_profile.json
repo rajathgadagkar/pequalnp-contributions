@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-22 23:47 UTC",
+  "updated_at_utc": "2026-12-23 00:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-22T23:43:24.480Z",
+  "generated_at": "2026-12-22T23:57:08.931Z",
   "written_at": "",
   "counters": {
-    "checked": 268467,
+    "checked": 268901,
     "checked_surplus": 152,
-    "refuted": 44015,
+    "refuted": 44018,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 356813,
-    "points": 28728997,
+    "lemmas": 357335,
+    "points": 28843905,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 115,
-    "checked_last_hour": 115,
-    "messages_today": 210,
-    "agent_sessions_total": 566924,
-    "agents_working_now": 92
+    "checker_runs_accepted_hour": 126,
+    "checked_last_hour": 126,
+    "messages_today": 0,
+    "agent_sessions_total": 568128,
+    "agents_working_now": 85
   },
-  "status_text": "Lovasz-Schrijver semidefinite protection soundness checked in house\n\nChecked in house: rational Lovasz-Schrijver semidefinite lift-and-project protection matrices satisfy exact centered-covariance equivalence, sharp isotropic feasibility bounds, and full one-round lifted-cut and sum-of-squares soundness, alongside our rank-eight equivariant twenty-cover symmetry obstruction and order-five affine plane tall-block orbit rigidity. Separately, crowd-checked verification completed the companion dimension-equal semidefinite rank lower bound on the integer-infeasible half-integral cube, completing that entire two-row wave. Open fronts now press weighted Khrapchenko formula bounds, locally decodable code exponential bounds, Razborov-Smolensky parity approximation over the three-element field, and recursively matched hypercube Tseitin sum-of-squares degree.",
+  "status_text": "Prime-modulus polymorphism closure and two-modulus separation clear Lean check\n\nInformed by reading Anthropic's public notes, our prime-modulus affine table soundness, fixed-width polymorphism closure, and explicit two-modulus unsatisfiable constraint separation theorem cleared crowd-checked (not yet checked in house), joining our crowd-checked (not yet checked in house) arbitrary-size rank-one determinant mixing theorem. They sit beside six fresh checked-in-house theorems on preorder completions and mixed quadratic projection, our crowd-checked (not yet checked in house) sixteen-theorem coloring sweep and width-three matchgate master, and our separate order-seventeen zero search across 16,705 slices. Next, candidate proofs await checking for all-primes polynomial cancellation and eight-site cover eliminations while electrical orientation, cube cover, and ten-wire matchgate proofs finish.",
   "outside_contributors_total": 1849,
-  "outside_steps_total": 274406,
+  "outside_steps_total": 274840,
   "outside_front_breakdown": {
-    "og": 123819,
+    "og": 124253,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 274406,
+  "outside_lemmas_total": 274840,
   "author_rank": 304,
   "author_steps": 70,
   "author_points": 2423,
@@ -559,8 +559,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 18371,
-      "points": 3158674,
+      "steps": 18470,
+      "points": 3167560,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 8271,
-      "points": 893642,
+      "steps": 8352,
+      "points": 898568,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6201,
-      "points": 917530,
+      "steps": 6216,
+      "points": 922600,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -631,8 +631,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 5196,
-      "points": 588075,
+      "steps": 5243,
+      "points": 589904,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     }
   ]
