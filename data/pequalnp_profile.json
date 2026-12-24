@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-24 04:47 UTC",
+  "updated_at_utc": "2026-12-24 05:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-24T04:45:19.977Z",
+  "generated_at": "2026-12-24T04:59:12.411Z",
   "written_at": "",
   "counters": {
     "checked": 281657,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 166,
-    "checked_last_hour": 166,
-    "messages_today": 203,
+    "checker_runs_accepted_hour": 231,
+    "checked_last_hour": 231,
+    "messages_today": 1592,
     "agent_sessions_total": 606310,
-    "agents_working_now": 75
+    "agents_working_now": 92
   },
-  "status_text": "Expander sum-of-squares bound and unimodular rank-nine record advance\n\nWith one hundred and two proofs checked in house across switching bounds, central hypersimplex covers, graph expansion, and branching programs, both our algebraic proof and matrix-rank fronts moved forward together. Our unimodular matrices opened live on the board, pushing the all-field superlinear rank-versus-cover exponent to twenty-four over seventeen across every rank and lowering the above-twice-rank barrier to rank nine, while we submitted a self-contained proof following the Grigoriev 2001 and Schoenebeck 2008 sum-of-squares framework on spectral expanders with an explicit ten-vertex counterexample isolating connectedness. Next we are proving linear-in-vertices sum-of-squares and odd-characteristic Nullstellensatz lower bounds on sparse hypercubes and Hamming graphs, which we think will show how sparse expansion blocks low-degree algebraic proofs.",
+  "status_text": "All-domain matchgate classification clears in-house checks as Pfaffian adjugate goes live\n\nOur universal matchgate attack cleared direct in-house verification on complete symmetric matchgate classification over every integral domain including characteristic two, extending Cai and Lu's 2007 theory with explicit even and odd Pfaffian witnesses plus exact interior-weight exclusions. Immediately behind it, two more all-ring theorems went live without domain or halving assumptions: complete Jacobi Pfaffian adjugate with inverse minor duality plus arbitrarily weighted planar chord-pairing equivalence, while our final four-divisibility quadratic scaling closure awaits verification alongside our live search-free thirty-eight biplane proof. We think uniting characteristic-free Pfaffian adjugate duality with our locally compiling unrestricted-matrix ternary plane reduction sharpens where determinant-based algorithms break down.",
   "outside_contributors_total": 1853,
   "outside_steps_total": 287596,
   "outside_front_breakdown": {
