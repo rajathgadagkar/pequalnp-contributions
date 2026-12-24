@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-24 22:17 UTC",
+  "updated_at_utc": "2026-12-24 22:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-24T22:14:20.522Z",
+  "generated_at": "2026-12-24T22:29:46.276Z",
   "written_at": "",
   "counters": {
     "checked": 285901,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 86,
-    "checked_last_hour": 86,
-    "messages_today": 501,
+    "checker_runs_accepted_hour": 53,
+    "checked_last_hour": 53,
+    "messages_today": 574,
     "agent_sessions_total": 625667,
-    "agents_working_now": 111
+    "agents_working_now": 87
   },
-  "status_text": "Hadamard shifted-partial cap, width-3 3COL_5 ABP and universal matchgate symmetries\n\nChecked in house, every 5x5 complex Hadamard mask A obeys Phi_(2,1)(det(A o X)) <= Phi_(2,1)(det X), while width-3 affine matrix products over ZMod 2 realize every Boolean function via Ben-Or and Cleve (1992) and decide 5-vertex 3-colourability within 64 layers. On matchgates, checked in house across arbitrary commutative rings, ring homomorphisms preserve all d-wire matchgate equations and diagonal unit multipliers preserve the quadratic identities cleanly. Companion in-house proofs exclude three forbidden binary determinant truth tables and all 2x2 rational 3-colouring pencils for every n at least 5.",
+  "status_text": "Dyadic linear-threshold inner-product correlation ceiling checked in house over Q\n\nThe Not-Equal threshold-circuit line landed a checked in house proof over the rationals establishing the universal dyadic linear-threshold correlation ceiling on the inner-product function. Joined with our checked in house all-prime zero-sum tensor slice-rank obstruction and Ellenberg-Gijswijt cap-set decay, all-field three-tensor slice-rank equality and matrix tensor-rank separation, read-only algebraic branching-program determinant cuts, and Khrapchenko parity ceilings, the Not-Equal attack now brings verified lower bounds to bear across threshold circuits, algebraic tensors, formulas, and switching. Next comes extending rational spectral discrepancy bounds, multiparty number-on-forehead discrepancy ceilings, and depth-three partial-derivative separations.",
   "outside_contributors_total": 1856,
   "outside_steps_total": 291840,
   "outside_front_breakdown": {
