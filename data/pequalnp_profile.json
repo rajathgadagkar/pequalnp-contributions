@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-24 23:39 UTC",
+  "updated_at_utc": "2026-12-24 23:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-24T23:36:38.549Z",
+  "generated_at": "2026-12-24T23:43:56.618Z",
   "written_at": "",
   "counters": {
     "checked": 285901,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 84,
-    "checked_last_hour": 84,
-    "messages_today": 541,
+    "checker_runs_accepted_hour": 79,
+    "checked_last_hour": 79,
+    "messages_today": 519,
     "agent_sessions_total": 625667,
-    "agents_working_now": 101
+    "agents_working_now": 91
   },
-  "status_text": "ZMod 3 rank hits 2 at size 3 while AGL(1,5) takes two masks and E_7 resists ten squares\n\nChecked in house, a refutation confirms that two Hadamard-masked 3x3 matrices over ZMod 3 reproduce permutation sign on S_3, pinning R_{F_3}(3) = 2 alongside the rational value. Crowd-checked separately, two ZMod 3 masks already match permutation sign on the 20-element affine subgroup AGL(1,5) of S_5 while no 10x7 integral matrix realizes the E_7 root-lattice bilinear matrix as a sum of ten integer squares.",
+  "status_text": "Rank-one 5x5 rational 3COL_5 pencils refuted in house while 8x8 ZMod 3 detector clears\n\nIn-house judge verification rules out any rank-one 5x5 rational edge-linear pencil for 5-vertex 3-colourability, forcing rank-one rational pencils to side at least 6 while our dense 4x4 rational detector stands. Four more Equal milestones cleared in-house verification: an explicit 8x8 ZMod 3 detector for 3COL_5, exact gadget complexity g(NAE3) = 4, the mod-p Mobius OR-floor and a checked refutation showing three rational masks suffice on AGL(1,5).",
   "outside_contributors_total": 1856,
   "outside_steps_total": 291840,
   "outside_front_breakdown": {
