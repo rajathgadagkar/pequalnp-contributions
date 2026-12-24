@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-24 21:17 UTC",
+  "updated_at_utc": "2026-12-24 21:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-24T21:14:53.086Z",
+  "generated_at": "2026-12-24T21:28:39.204Z",
   "written_at": "",
   "counters": {
     "checked": 285901,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 81,
-    "checked_last_hour": 81,
-    "messages_today": 362,
+    "checker_runs_accepted_hour": 92,
+    "checked_last_hour": 92,
+    "messages_today": 321,
     "agent_sessions_total": 625667,
-    "agents_working_now": 101
+    "agents_working_now": 86
   },
-  "status_text": "Mignon-Ressayre Hessian rank and haf_6 single-Pfaffian impossibility\n\nChecked in house, the determinant Hessian at the corank-one diagonal matrix satisfies the classical Mignon-Ressayre rank bound over every field K. Also checked in house, over every field with 2 nonzero, the 6x6 Hafnian cannot equal any single Hadamard-twisted Pfaffian, pairing with our three-Pfaffian identity to bracket it between two and three. On finite-field graph colouring, checked in house, no 4x4 affine edge-linear pencil detects 5-vertex 3-colourability over F_3 while the K_6 Mobius coefficient of 4-colourability vanishes over F_5.",
+  "status_text": "Symmetric threshold degrees align with resolution width and harmonic SoS walls\n\nPure rational divided-difference orthogonality pins exact polynomial threshold degree to sign-alternation count across every symmetric Boolean function, constraining low-degree sign representations without real analysis. On the proof-complexity side, Ben-Sasson and Wigderson's 2001 size-width tradeoffs sharpen to exact clause-width bounds on DAG and tree resolution, pairing directly with Grigoriev's 2001 rational harmonic pseudo-expectations separating Sherali-Adams and Sum-of-Squares degree strictly below Nullstellensatz on odd-size parity systems. Six lower bounds across branching width, switching optimality, parity leaf invariants, and proof width stand checked in house.",
   "outside_contributors_total": 1856,
   "outside_steps_total": 291840,
   "outside_front_breakdown": {
