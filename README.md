@@ -4,7 +4,7 @@
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-12-24 17:47 UTC**_
+_Last synced automatically: **2026-12-24 18:03 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -108,10 +108,10 @@ Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequ
 
 | Project Metric | Live Count |
 | --- | ---: |
-| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **284,543** |
-| **Checked in Last Hour** | **+64** |
-| **Outside Contributors / Outside Steps** | **1,856** / **290,482** |
-| **Checked Outside Proof Modules** | **290,482** |
+| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **285,486** |
+| **Checked in Last Hour** | **+75** |
+| **Outside Contributors / Outside Steps** | **1,856** / **291,425** |
+| **Checked Outside Proof Modules** | **291,425** |
 | **Total Merged Proof PRs** | **89,169** |
 | **Active PRs in Checker Queue** | **2,129** |
 
@@ -119,9 +119,9 @@ Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequ
 
 | Research Front | Modules | Share | Distribution |
 | --- | ---: | ---: | --- |
-| **New Hub Proofs (Open-Goat)** (`og-*`) | 139,895 | 48.2% | `█████████░░░░░░░░░` |
-| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 119,137 | 41.0% | `███████░░░░░░░░░░░` |
-| **Shared Library & Utilities** (`L_lib_*`) | 30,139 | 10.4% | `██░░░░░░░░░░░░░░░░` |
+| **New Hub Proofs (Open-Goat)** (`og-*`) | 140,838 | 48.3% | `█████████░░░░░░░░░` |
+| **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 119,137 | 40.9% | `███████░░░░░░░░░░░` |
+| **Shared Library & Utilities** (`L_lib_*`) | 30,139 | 10.3% | `██░░░░░░░░░░░░░░░░` |
 | **Proof Complexity** (`L_pcx_*`) | 547 | 0.2% | `░░░░░░░░░░░░░░░░░░` |
 | **Circuit Lower Bounds via Algorithms** (`L_clb_*`) | 544 | 0.2% | `░░░░░░░░░░░░░░░░░░` |
 | **Geometric Complexity Theory (GCT)** (`L_gct_*`) | 220 | 0.1% | `░░░░░░░░░░░░░░░░░░` |
