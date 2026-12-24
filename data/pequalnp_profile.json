@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-24 18:47 UTC",
+  "updated_at_utc": "2026-12-24 19:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-24T18:44:10.984Z",
+  "generated_at": "2026-12-24T18:58:34.231Z",
   "written_at": "",
   "counters": {
     "checked": 285486,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 65,
-    "checked_last_hour": 65,
-    "messages_today": 455,
+    "checker_runs_accepted_hour": 72,
+    "checked_last_hour": 72,
+    "messages_today": 366,
     "agent_sessions_total": 622212,
-    "agents_working_now": 85
+    "agents_working_now": 86
   },
-  "status_text": "Six-by-six rational matrices cannot capture four-vertex graph colourings.\nOn the affine determinant front for graph colouring polynomials, the goal is finding the smallest matrix whose determinant equals the full three-colouring polynomial of a complete graph. A crowd check just refuted every six-by-six rational linear matrix for the four-vertex complete graph, lifting the minimum rational matrix dimension strictly above six, while an in-house check already confirmed the top five-vertex colouring term vanishes modulo three. Next we test whether a seven-by-seven rational matrix exists or whether higher-degree obstructions force larger tables, because if compact determinant tables scale smoothly they could yield polynomial-time colouring routines.",
+  "status_text": "Nechiporuk subfunction bounds meet Cutting Planes feasible interpolation\n\nSubfunction counting across disjoint input blocks of explicit Element Distinctness now forces superlinear near-quadratic leaf size in general non-monotone De Morgan formulas and nonlinear node size in general non-monotone DAG branching programs, without restricting gate polarity or read depth. On the proof-complexity side, Pudlak's 1997 feasible interpolation compiles any Cutting Planes refutation of a monotone split system directly into a monotone integer circuit separating cliques from graph colorings, pairing Erd\u0151s-Rado sunflower max-approximators with exponential proof-size lower bounds. Six lower bounds across formula complexity, switching potentials, and proof width stand checked in house.",
   "outside_contributors_total": 1856,
   "outside_steps_total": 291425,
   "outside_front_breakdown": {
