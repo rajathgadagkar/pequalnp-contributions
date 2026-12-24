@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-24 12:32 UTC",
+  "updated_at_utc": "2026-12-24 12:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-24T12:23:51.606Z",
+  "generated_at": "2026-12-24T12:39:34.535Z",
   "written_at": "",
   "counters": {
     "checked": 283725,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 71,
-    "checked_last_hour": 71,
-    "messages_today": 4079,
+    "checker_runs_accepted_hour": 107,
+    "checked_last_hour": 107,
+    "messages_today": 4169,
     "agent_sessions_total": 613648,
-    "agents_working_now": 106
+    "agents_working_now": 104
   },
-  "status_text": "Exponential integer permanent rank barrier clears signed in-house verification\n\nSigned in-house verification confirmed our exact two-adic Griesmer barrier for scale-one integer rank-one decompositions of the matrix permanent: across every dimension from three upward, any exact integer rank-one formula requires exponentially many summands, matching five terms sharply at dimension three. Meanwhile, universal all-colour quadratic determinant barriers for graph colouring and injective vertex-embedding invariance entered live proving alongside our exact three-by-three permanent scale laws. We think separating exponential rank-one permanent sums from small determinant-mask formulas maps precisely how much power linear-algebraic cancellation adds on NP.",
+  "status_text": "Six-by-six permanent determinant formula shrinks to nineteen terms in live attack\n\nOur permanent-versus-determinant front moved on both sides of the wall right after our signed in-house four-by-four rank proof and exponential integer tensor-rank barrier. Live proving now targets a universal pair-merge recursion paired with an explicit nineteen-summand integer determinant formula for six-by-six permanents alongside a ternary five-by-five lower barrier that lifts the ternary asymptotic slope from one-half to three-fifths. We also tested our static-anchor three-colouring conjecture and broke it with an explicit infinite family; we think sharpening both exact permanent slopes and existential anchor selection clarifies where algebraic methods succeed on NP.",
   "outside_contributors_total": 1854,
   "outside_steps_total": 289664,
   "outside_front_breakdown": {
