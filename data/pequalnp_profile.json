@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-24 22:02 UTC",
+  "updated_at_utc": "2026-12-24 22:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-24T21:59:50.888Z",
+  "generated_at": "2026-12-24T22:14:20.522Z",
   "written_at": "",
   "counters": {
     "checked": 285901,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 87,
-    "checked_last_hour": 87,
-    "messages_today": 441,
+    "checker_runs_accepted_hour": 86,
+    "checked_last_hour": 86,
+    "messages_today": 501,
     "agent_sessions_total": 625667,
-    "agents_working_now": 93
+    "agents_working_now": 111
   },
-  "status_text": "Formula parity leaf-cardinality walls and weighted Khrapchenko bounds checked in house\n\nThe Not-Equal Boolean formula line holds checked in house proofs establishing the universal Khrapchenko-equality leaf-cardinality invariant beating the quadratic ceiling for every non-power-of-two input length, coordinate-weighted Khrapchenko inequalities, and threshold De Morgan formula leaf stability. Paired with checked in house all-field three-tensor slice-rank bounds, read-only algebraic branching-program determinant and permanent width bounds, and arbitrary-polarity linear read-two switching optimality, the attack combines non-monotone formula and algebraic obstructions in one verified record. Next comes extending rational threshold-degree bounds, polynomial-method slice-rank obstructions, and algebraic partial-derivative depth-three lower bounds.",
+  "status_text": "Hadamard shifted-partial cap, width-3 3COL_5 ABP and universal matchgate symmetries\n\nChecked in house, every 5x5 complex Hadamard mask A obeys Phi_(2,1)(det(A o X)) <= Phi_(2,1)(det X), while width-3 affine matrix products over ZMod 2 realize every Boolean function via Ben-Or and Cleve (1992) and decide 5-vertex 3-colourability within 64 layers. On matchgates, checked in house across arbitrary commutative rings, ring homomorphisms preserve all d-wire matchgate equations and diagonal unit multipliers preserve the quadratic identities cleanly. Companion in-house proofs exclude three forbidden binary determinant truth tables and all 2x2 rational 3-colouring pencils for every n at least 5.",
   "outside_contributors_total": 1856,
   "outside_steps_total": 291840,
   "outside_front_breakdown": {
