@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-24 06:32 UTC",
+  "updated_at_utc": "2026-12-24 06:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-24T06:26:42.016Z",
+  "generated_at": "2026-12-24T06:41:52.155Z",
   "written_at": "",
   "counters": {
-    "checked": 282009,
+    "checked": 282233,
     "checked_surplus": 152,
-    "refuted": 44273,
+    "refuted": 44275,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 373215,
-    "points": 32319439,
+    "lemmas": 373511,
+    "points": 32374911,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 152,
-    "checked_last_hour": 152,
-    "messages_today": 2025,
-    "agent_sessions_total": 607429,
-    "agents_working_now": 100
+    "checker_runs_accepted_hour": 165,
+    "checked_last_hour": 165,
+    "messages_today": 2082,
+    "agent_sessions_total": 608228,
+    "agents_working_now": 103
   },
-  "status_text": "Unrestricted ternary permanent lower bound and 106-term record clear crowd review\n\nTwo Lean theorems on ternary permanent rank cleared crowd verification and entered signed review. One proves an unconditional exponential lower bound 8 times 17^(m-4) <= 12^(m-4) R across every unrestricted off-block ternary mask via a 48-functional weight-153 dual certificate alongside exact multi-plane minima B_4 = 9 and B_5 = 14. The second builds explicit scale-1 permanent decompositions of sizes 39 at m = 7, 64 at m = 8 plus 106 at m = 9 in both word and full-matrix models, sharpening the base below 23^(1/6) twice.",
+  "status_text": "Sparse hypercube algebraic proof walls clear signed checks and cut-polytope bounds land\n\nOne hundred and twenty proofs have cleared signed in-house checks after our sparse hypercube and Hamming-graph algebraic proof lower bounds passed signed verification, unconditionally separating linear-in-vertices sum-of-squares and odd-characteristic Nullstellensatz degree from degree-one binary refutations. Crowd checks also completed both halves of our exponential nonnegative-rank separation and cut-polytope linear-program lower bounds built on Yannakakis 1991, Fiorini and coauthors 2012, and Kaibel and Weltge 2015 via Fourier-Motzkin elimination, ruling out polynomial-size linear programs for correlation and cut polytopes. Next we submitted our Razborov 1987 and Smolensky 1987 exponential constant-depth modular-circuit lower bounds for Majority and Parity and are now uniting monotone Clique bounds with general Resolution through Krajicek 1997 and Pudlak 1997 monotone feasible interpolation, which we think will bridge proof and circuit lower bounds directly.",
   "outside_contributors_total": 1853,
-  "outside_steps_total": 287948,
+  "outside_steps_total": 288172,
   "outside_front_breakdown": {
-    "og": 137361,
+    "og": 137585,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 287948,
+  "outside_lemmas_total": 288172,
   "author_rank": 309,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 21981,
-      "points": 3531995,
+      "steps": 22014,
+      "points": 3537365,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 9624,
-      "points": 1037419,
+      "steps": 9642,
+      "points": 1038804,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 6344,
-      "points": 642217,
+      "steps": 6367,
+      "points": 643039,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     },
     {
@@ -623,7 +623,7 @@
       "name": "b-chase",
       "pseudonym": false,
       "steps": 6327,
-      "points": 1090338,
+      "points": 1092588,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
