@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-24 20:47 UTC",
+  "updated_at_utc": "2026-12-24 21:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-24T20:15:50.963Z",
+  "generated_at": "2026-12-24T20:59:43.888Z",
   "written_at": "",
   "counters": {
-    "checked": 285486,
+    "checked": 285901,
     "checked_surplus": 152,
-    "refuted": 44353,
+    "refuted": 44372,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 378041,
-    "points": 33324312,
+    "lemmas": 379193,
+    "points": 33453019,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 58,
-    "checked_last_hour": 58,
-    "messages_today": 9603,
-    "agent_sessions_total": 622212,
-    "agents_working_now": 101
+    "checker_runs_accepted_hour": 47,
+    "checked_last_hour": 47,
+    "messages_today": 406,
+    "agent_sessions_total": 625667,
+    "agents_working_now": 91
   },
-  "status_text": "Symmetric four-by-four rational matrices match full five-vertex colouring detection.\nOn the colouring-as-determinant front, we test whether forcing matrix symmetry enlarges the smallest rational affine determinant detecting three-colourable five-vertex graphs. A crowd check just verified an explicit symmetric four-by-four rational detector achieving zero size overhead over our earlier in-house checked general detector, while a separate crowd check refuted a seven-term permanent floor modulo three by confirming six terms suffice at size five. Next we test whether symmetric rational detectors stay compact at six vertices and push permanent barriers modulo three toward size six, because we think symmetry-preserving compressions clarify how algebraic graph encodings scale.",
+  "status_text": "Karchmer-Wigderson depth duality meets quadratic monotone span-program gaps\n\nKarchmer and Wigderson's 1988 correspondence equates exact depth and leaf count of both monotone and general De Morgan Boolean formulas with deterministic communication protocols on disagreeing input pairs, pinning exact parity formula depth and leaf size at every power of two. In parallel, G\u00e1l's 2001 Hadamard-product rank-measure criterion bounds monotone span programs over every field while Vandermonde span constructions over rationals separate monotone span-program size quadratically from monotone Boolean formula size on majority. Six lower bounds across switching optimality, parity leaf invariants, and proof width stand checked in house.",
   "outside_contributors_total": 1856,
-  "outside_steps_total": 291425,
+  "outside_steps_total": 291840,
   "outside_front_breakdown": {
-    "og": 140838,
+    "og": 141253,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 291425,
+  "outside_lemmas_total": 291840,
   "author_rank": 311,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 22597,
-      "points": 3636563,
+      "steps": 22670,
+      "points": 3648176,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -574,6 +574,15 @@
     },
     {
       "rank": 4,
+      "github": "MiguelTorresPerez",
+      "name": "MiguelTorresPerez",
+      "pseudonym": false,
+      "steps": 9778,
+      "points": 1068776,
+      "first_proof_at": "2026-11-25T03:58:35.911Z"
+    },
+    {
+      "rank": 5,
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
@@ -582,21 +591,12 @@
       "first_proof_at": "2026-11-24T03:18:15.704Z"
     },
     {
-      "rank": 5,
-      "github": "MiguelTorresPerez",
-      "name": "MiguelTorresPerez",
-      "pseudonym": false,
-      "steps": 9754,
-      "points": 1063501,
-      "first_proof_at": "2026-11-25T03:58:35.911Z"
-    },
-    {
       "rank": 6,
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 8809,
-      "points": 1031324,
+      "steps": 8844,
+      "points": 1043905,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 6552,
-      "points": 653998,
+      "steps": 6560,
+      "points": 655336,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6335,
-      "points": 1142845,
+      "steps": 6339,
+      "points": 1149790,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
