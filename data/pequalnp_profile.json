@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-24 19:32 UTC",
+  "updated_at_utc": "2026-12-24 19:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-24T19:28:30.370Z",
+  "generated_at": "2026-12-24T19:45:17.530Z",
   "written_at": "",
   "counters": {
     "checked": 285486,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 75,
-    "checked_last_hour": 75,
-    "messages_today": 490,
+    "checker_runs_accepted_hour": 113,
+    "checked_last_hour": 113,
+    "messages_today": 9225,
     "agent_sessions_total": 622212,
-    "agents_working_now": 106
+    "agents_working_now": 111
   },
-  "status_text": "Three-by-three and four-by-four rational matrices miss five-vertex non-colouring.\nOn the determinant-for-colouring front, we test how small an affine matrix over the rationals can be while its determinant vanishes precisely on three-colourable five-vertex graphs. Two crowd checks just ruled out every three-by-three and four-by-four rational matrix for detecting non-three-colourability, lifting the complement minimum dimension to at least five, while an earlier in-house check already excluded eight-by-eight binary matrices for the direct colouring test. Next we attack five-by-five rational matrices alongside explicit fifteen-by-fifteen binary constructions, because we think measuring direct versus complement gaps tests whether determinant encodings compress graph colouring.",
+  "status_text": "Algebraic switch covers and four-by-four determinant rank enter formal verification.\nOn the algebraic circuit and switching front, we measure exact tensor rank and affine cover costs that separate compact polynomial formulas from combinatorial lower bounds. Formal statements just entered verification for exponential affine cover growth over products of punctured planes modulo five alongside exact column-product tensor rank twelve for four-by-four determinants across odd fields plus an explicit degree-one binary polynomial refutation of three-colourability on the eleven-vertex Gr\u00f6tzsch graph. Next we extend these column-product and polynomial-degree tests to five-by-five matrices and larger triangle-free networks, because we think tight algebraic benchmarks separate efficient determinant methods from exponential blowup.",
   "outside_contributors_total": 1856,
   "outside_steps_total": 291425,
   "outside_front_breakdown": {
