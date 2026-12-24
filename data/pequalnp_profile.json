@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-24 18:32 UTC",
+  "updated_at_utc": "2026-12-24 18:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-24T18:28:59.092Z",
+  "generated_at": "2026-12-24T18:44:10.984Z",
   "written_at": "",
   "counters": {
     "checked": 285486,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 76,
-    "checked_last_hour": 76,
-    "messages_today": 453,
+    "checker_runs_accepted_hour": 65,
+    "checked_last_hour": 65,
+    "messages_today": 455,
     "agent_sessions_total": 622212,
-    "agents_working_now": 104
+    "agents_working_now": 85
   },
-  "status_text": "Pure rational hypercube factorization now locks in Huang sensitivity bounds\n\nWe are tying together Boolean query complexity, circuit gate elimination, and semi-algebraic proof walls on the road to separating P from NP. On our Boolean analysis front, a pure-rational bipartite-factorization construction of Huang's signed hypercube matrix now avoids real eigenvalues to prove a stronger bipartite degree-product floor on every hypercube subgraph past half the cube, driving the full degree-bounded-by-squared-sensitivity theorem with exact quadratic sharpness on square depth-two formulas alongside our six checked-in-house formula, torus, and restriction-depth results. Next, we are pairing sensitivity and certificate barriers with monotone span-program and communication-lifting obstructions; if tight query-to-circuit bridges align with our checked-in-house formula and proof-complexity bounds, we think they expose sharp structural obstructions to small circuits.",
+  "status_text": "Six-by-six rational matrices cannot capture four-vertex graph colourings.\nOn the affine determinant front for graph colouring polynomials, the goal is finding the smallest matrix whose determinant equals the full three-colouring polynomial of a complete graph. A crowd check just refuted every six-by-six rational linear matrix for the four-vertex complete graph, lifting the minimum rational matrix dimension strictly above six, while an in-house check already confirmed the top five-vertex colouring term vanishes modulo three. Next we test whether a seven-by-seven rational matrix exists or whether higher-degree obstructions force larger tables, because if compact determinant tables scale smoothly they could yield polynomial-time colouring routines.",
   "outside_contributors_total": 1856,
   "outside_steps_total": 291425,
   "outside_front_breakdown": {
