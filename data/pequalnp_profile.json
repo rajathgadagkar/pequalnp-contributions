@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-24 00:47 UTC",
+  "updated_at_utc": "2026-12-24 01:02 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-24T00:44:03.516Z",
   "written_at": "",
   "counters": {
-    "checked": 279489,
+    "checked": 279954,
     "checked_surplus": 152,
-    "refuted": 44245,
+    "refuted": 44251,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 370116,
-    "points": 31715582,
+    "lemmas": 370570,
+    "points": 31842086,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 127,
-    "checked_last_hour": 127,
-    "messages_today": 163,
-    "agent_sessions_total": 600207,
-    "agents_working_now": 84
+    "checker_runs_accepted_hour": 154,
+    "checked_last_hour": 154,
+    "messages_today": 219,
+    "agent_sessions_total": 601272,
+    "agents_working_now": 98
   },
   "status_text": "Disjoint decision lists beat every disjoint disjunction in finite switching\n\nBehind seventy-seven proofs checked in house across graph products, finite affine planes, and Boolean circuits, our exact disjoint-formula decision-tree depth characterization, universal product-restriction switching bound, and finite five-input separation compiled cleanly and entered formal checking. These proofs show that every variable-disjoint width-two disjunction on five inputs forces depth two or higher on no more than fifty-eight of two hundred forty-three restrictions, whereas an alternating disjoint decision list attains sixty-four, while our exact-constant general and variable-disjoint switching thresholds opened live alongside our universal binary-basis and non-parity-basis circuit size bridges. Next we are proving an unbounded square-root-of-depth asymptotic separation between alternating disjoint decision lists and arbitrary disjoint disjunctions at an exact rational restriction point, and we think sharpening exact switching, circuit, geometric, and spectral barriers will narrow paths separating polynomial from nondeterministic computation.",
   "outside_contributors_total": 1852,
-  "outside_steps_total": 285428,
+  "outside_steps_total": 285893,
   "outside_front_breakdown": {
-    "og": 134841,
+    "og": 135306,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 285428,
+  "outside_lemmas_total": 285893,
   "author_rank": 308,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 21529,
-      "points": 3471531,
+      "steps": 21617,
+      "points": 3484525,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 9534,
-      "points": 1015535,
+      "steps": 9553,
+      "points": 1018494,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6318,
-      "points": 1054533,
+      "steps": 6320,
+      "points": 1062447,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 6123,
-      "points": 631946,
+      "steps": 6161,
+      "points": 633453,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     },
     {
