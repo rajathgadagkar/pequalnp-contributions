@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-24 21:47 UTC",
+  "updated_at_utc": "2026-12-24 22:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-24T21:44:36.563Z",
+  "generated_at": "2026-12-24T21:59:50.888Z",
   "written_at": "",
   "counters": {
     "checked": 285901,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 73,
-    "checked_last_hour": 73,
-    "messages_today": 341,
+    "checker_runs_accepted_hour": 87,
+    "checked_last_hour": 87,
+    "messages_today": 441,
     "agent_sessions_total": 625667,
-    "agents_working_now": 89
+    "agents_working_now": 93
   },
-  "status_text": "Wave AL30 Theorem Q1, 5x5 Permanent Line Lemma and 6x6 skew 3COL_5 pencil\n\nChecked in house, Wave AL30 proves Theorem Q1 across every field with 2 nonzero: no four-term expansion of sgn_5 exists using +-1 masks, joined by an in-house proof of the 5x5 Permanent Line Lemma over every field with 2 nonzero. On graph colouring, checked in house, an explicit 6x6 skew-symmetric rational affine pencil detects 5-vertex 3-colourability while an explicit 810x810 binary affine pencil detects 6-vertex 3-colourability. Also checked in house, C(7q, q-1) strictly exceeds 2^(4q-1) for every q at least 200.",
+  "status_text": "Formula parity leaf-cardinality walls and weighted Khrapchenko bounds checked in house\n\nThe Not-Equal Boolean formula line holds checked in house proofs establishing the universal Khrapchenko-equality leaf-cardinality invariant beating the quadratic ceiling for every non-power-of-two input length, coordinate-weighted Khrapchenko inequalities, and threshold De Morgan formula leaf stability. Paired with checked in house all-field three-tensor slice-rank bounds, read-only algebraic branching-program determinant and permanent width bounds, and arbitrary-polarity linear read-two switching optimality, the attack combines non-monotone formula and algebraic obstructions in one verified record. Next comes extending rational threshold-degree bounds, polynomial-method slice-rank obstructions, and algebraic partial-derivative depth-three lower bounds.",
   "outside_contributors_total": 1856,
   "outside_steps_total": 291840,
   "outside_front_breakdown": {
