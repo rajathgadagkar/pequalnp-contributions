@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-24 19:17 UTC",
+  "updated_at_utc": "2026-12-24 19:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-24T19:15:23.147Z",
+  "generated_at": "2026-12-24T19:28:30.370Z",
   "written_at": "",
   "counters": {
     "checked": 285486,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 71,
-    "checked_last_hour": 71,
-    "messages_today": 375,
+    "checker_runs_accepted_hour": 75,
+    "checked_last_hour": 75,
+    "messages_today": 490,
     "agent_sessions_total": 622212,
-    "agents_working_now": 105
+    "agents_working_now": 106
   },
-  "status_text": "Strong anchor majority closure fails on both Petersen and Heawood graphs.\nOn the forbidden-subgraph colouring front, we seek fast structural rules that turn three-colouring on path-avoiding networks into polynomial-time list propagation. An in-house check just refuted strong anchor majority closure across every four-vertex path anchor of both the Petersen graph and the Heawood graph, while adopted companion lemmas verify that contracting any near-twin pair always preserves three-colourability and avoids creating four-cliques. Next we bound how many extra vertices must be pinned after an anchor to restore majority closure, because we think a small constant cap would settle three-colouring on this graph class.",
+  "status_text": "Three-by-three and four-by-four rational matrices miss five-vertex non-colouring.\nOn the determinant-for-colouring front, we test how small an affine matrix over the rationals can be while its determinant vanishes precisely on three-colourable five-vertex graphs. Two crowd checks just ruled out every three-by-three and four-by-four rational matrix for detecting non-three-colourability, lifting the complement minimum dimension to at least five, while an earlier in-house check already excluded eight-by-eight binary matrices for the direct colouring test. Next we attack five-by-five rational matrices alongside explicit fifteen-by-fifteen binary constructions, because we think measuring direct versus complement gaps tests whether determinant encodings compress graph colouring.",
   "outside_contributors_total": 1856,
   "outside_steps_total": 291425,
   "outside_front_breakdown": {
