@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25 04:17 UTC",
+  "updated_at_utc": "2026-12-25 04:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-25T04:14:09.008Z",
+  "generated_at": "2026-12-25T04:29:03.796Z",
   "written_at": "",
   "counters": {
     "checked": 286915,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 76,
-    "checked_last_hour": 76,
-    "messages_today": 407,
+    "checker_runs_accepted_hour": 70,
+    "checked_last_hour": 70,
+    "messages_today": 426,
     "agent_sessions_total": 635466,
-    "agents_working_now": 101
+    "agents_working_now": 102
   },
-  "status_text": "Five-cycle breaks mod-three rank-one test as all-dimension ternary clique law enters\nOn the finite-field determinant branch, in-house verification refuted the claimed modulo-three local rank-one realizability of the five-cycle, isolating the five-cycle as a genuine modulo-three rank-one obstruction even after diamond, square-plus-edge, plus seven-path graphs proved realizable. On the quadratic-distance front, an all-dimension theorem entered formal checking pinning the exact maximum nonsquare-distance clique modulo three at d whenever d equals one modulo three or d plus one otherwise, contrasted against the universal integer odd-distance ceiling of two. We think isolating the exact five-cycle obstruction alongside uniform finite-field clique ceilings clarifies where algebraic encodings break across graph cycles.",
+  "status_text": "Not-Equal pushes hardcore amplification and algebraic decoding bounds\n\nThe Not-Equal front extends formal verification to the constructive Impagliazzo hardcore lemma over the rationals, Yao XOR correlation decay, Goldreich-Levin Parseval heavy-coefficient bounds, Berlekamp-Welch unique decoding, and the combinatorial Johnson list-decoding bound across every field. Direct in-house checked milestones include universal all-field Smolensky majority inapproximability, the Babai-Nisan-Szegedy multiparty number-on-forehead discrepancy bound, exact binary-field bias formulas, Jeroslow linear-programming feasibility, and random-restriction lemmas. Connecting hardcore hardness amplification and algebraic list decoding to all-field polynomial bounds keeps independent circuit separation routes advancing together.",
   "outside_contributors_total": 1857,
   "outside_steps_total": 292854,
   "outside_front_breakdown": {
