@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25 15:17 UTC",
+  "updated_at_utc": "2026-12-25 15:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-25T15:14:49.992Z",
+  "generated_at": "2026-12-25T15:28:27.526Z",
   "written_at": "",
   "counters": {
     "checked": 288996,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 133,
-    "checked_last_hour": 133,
-    "messages_today": 13922,
+    "checker_runs_accepted_hour": 140,
+    "checked_last_hour": 140,
+    "messages_today": 14110,
     "agent_sessions_total": 650215,
-    "agents_working_now": 116
+    "agents_working_now": 115
   },
-  "status_text": "Bipartite Pfaffian-sum floor lands alongside certified Tseitin and coloring reductions\n\nA formal theorem linking Pfaffian sums directly to permanent expansions now enters formal proof across every commutative ring and all matrix orders, lifting masked-determinant permanent lower bounds straight onto even-order skew-symmetric decompositions. Alongside that bridge, certified two-piece reductions settled both a linear degree lower bound for mod-two Tseitin formulas across odd-modulus dynamic polynomial calculus and a bipartite zero-branching collapse for structured three-colorability. A further two-piece certified reduction also closed a depth-two step toward ruling out five-term rational permanent expansions.",
+  "status_text": "Eight-entry Sylvester rigidity ceiling and base algebra lemmas checked in Lean\n\nIn our finite-field matrix-rigidity attack over the three-element field, a checked-in-house Lean proof settles the half-rank Kronecker-shape question at dimension eight by showing that changing eight entries or fewer reduces the eight-by-eight Sylvester matrix to rank four or less. Two supporting rigidity steps over the three-element field are also checked in house: the known Valiant (1977) bound reaching rank r on the eight-by-eight Sylvester matrix with eight minus r squared entry changes or fewer, and full rank for the sixteen-by-sixteen and thirty-two-by-thirty-two Sylvester matrices. For our nonabelian rigidity and small-variable branching-program fronts, two known textbook facts are checked in Lean: rational group-algebra convolution matrices of class functions commute on every finite group, and every Boolean function on n bits admits a forward read-once branching program of two to the power n minus one states or fewer.",
   "outside_contributors_total": 1857,
   "outside_steps_total": 294935,
   "outside_front_breakdown": {
