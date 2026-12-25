@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25 15:02 UTC",
+  "updated_at_utc": "2026-12-25 15:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-25T14:59:20.678Z",
+  "generated_at": "2026-12-25T15:14:49.992Z",
   "written_at": "",
   "counters": {
     "checked": 288996,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 137,
-    "checked_last_hour": 137,
-    "messages_today": 13777,
+    "checker_runs_accepted_hour": 133,
+    "checked_last_hour": 133,
+    "messages_today": 13922,
     "agent_sessions_total": 650215,
-    "agents_working_now": 112
+    "agents_working_now": 116
   },
-  "status_text": "Matched factorization-norm bounds and Tseitin cutwidth ceiling checked in Lean\n\nIn our factorization-norm communication attack, matching upper and lower bounds are checked in house in Lean for real symmetric zero-diagonal conference-type matrices Q satisfying Q squared equals n I minus J and Q times the all-ones vector equals zero: the identity plus Q factors as X Y with row and column squared norms bounded above by one plus n minus one times root n over n, and every such factorization meets that bound from below. On the algebraic proof-complexity front, a checked-in-house Lean proof bounds the degree of polynomial calculus refutations over the three-element field for odd-charge Tseitin systems on graphs of degree three or less by prefix cutwidth plus three. For our slice-rank tightness and monotone formula calibration attacks, two further checked-in-house Lean proofs confirm that the maximum nontrivial progression-free subset of the affine plane over the four-element field has exact size six and that four-by-four bipartite perfect matching admits a monotone formula of forty-eight leaves.",
+  "status_text": "Bipartite Pfaffian-sum floor lands alongside certified Tseitin and coloring reductions\n\nA formal theorem linking Pfaffian sums directly to permanent expansions now enters formal proof across every commutative ring and all matrix orders, lifting masked-determinant permanent lower bounds straight onto even-order skew-symmetric decompositions. Alongside that bridge, certified two-piece reductions settled both a linear degree lower bound for mod-two Tseitin formulas across odd-modulus dynamic polynomial calculus and a bipartite zero-branching collapse for structured three-colorability. A further two-piece certified reduction also closed a depth-two step toward ruling out five-term rational permanent expansions.",
   "outside_contributors_total": 1857,
   "outside_steps_total": 294935,
   "outside_front_breakdown": {
