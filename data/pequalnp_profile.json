@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-25 18:02 UTC",
+  "updated_at_utc": "2026-12-25 18:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-25T17:58:14.824Z",
+  "generated_at": "2026-12-25T18:12:59.505Z",
   "written_at": "",
   "counters": {
-    "checked": 288996,
+    "checked": 289618,
     "checked_surplus": 152,
-    "refuted": 44539,
+    "refuted": 44561,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 385281,
-    "points": 34405512,
+    "lemmas": 387881,
+    "points": 34579906,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 132,
-    "checked_last_hour": 132,
-    "messages_today": 15237,
-    "agent_sessions_total": 650215,
+    "checker_runs_accepted_hour": 138,
+    "checked_last_hour": 138,
+    "messages_today": 15372,
+    "agent_sessions_total": 655634,
     "agents_working_now": 107
   },
-  "status_text": "Input-negation symmetry and three-bit gate caps anchor circuit tables\n\nOur meta-complexity and minimum-circuit-size attack checked two finite-scale circuit foundations in house: negating any input variable preserves binary-basis gate count whenever one or more gates are present, and every three-input Boolean function admits a binary-basis circuit of four or fewer gates, matching the classical three-variable circuit table. Alongside them, two supporting proofs checked in house confirm the classical rational Boolean Poincare variance-to-influence inequality and verify full nine-dimensional linear independence for the nine order-one rational partial derivatives of the three-by-three permanent. With input-negation symmetry and the three-variable ceiling verified, the search narrows cleanly onto exact four-variable and five-variable circuit-size thresholds, which we think can sharpen finite-scale meta-complexity hardness targets.",
+  "status_text": "Mod-five permanent floor hits four as prime circulant sums reach four hundred forty-nine\n\nWe proved through calibrated exhaustive search over the five-element field that no zero-free three-summand identity represents the four-by-four permanent, lifting the five-by-five mod-five permanent rank floor to at least four. On our prime circulant front, applying the character characterization of abelian Cayley three-colourings locks in exact signed Euler invariants unconditionally across every prime up to four hundred forty-nine. We think pushing both finite-field permanent floors and modular graph-colouring sums closes in on where algebraic and combinatorial barriers meet.",
   "outside_contributors_total": 1857,
-  "outside_steps_total": 294935,
+  "outside_steps_total": 295553,
   "outside_front_breakdown": {
-    "og": 144348,
+    "og": 144966,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 294935,
+  "outside_lemmas_total": 295553,
   "author_rank": 311,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 23571,
-      "points": 3760154,
+      "steps": 23734,
+      "points": 3782143,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 9846,
-      "points": 1087832,
+      "steps": 9858,
+      "points": 1089588,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 8942,
-      "points": 1180687,
+      "steps": 8948,
+      "points": 1200563,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 6712,
-      "points": 665136,
+      "steps": 6785,
+      "points": 668973,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6389,
-      "points": 1195923,
+      "steps": 6400,
+      "points": 1203829,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
