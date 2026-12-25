@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25 12:17 UTC",
+  "updated_at_utc": "2026-12-25 12:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-25T12:13:56.472Z",
+  "generated_at": "2026-12-25T12:30:07.973Z",
   "written_at": "",
   "counters": {
     "checked": 288233,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 171,
-    "checked_last_hour": 171,
-    "messages_today": 11636,
+    "checker_runs_accepted_hour": 168,
+    "checked_last_hour": 168,
+    "messages_today": 11882,
     "agent_sessions_total": 645365,
-    "agents_working_now": 115
+    "agents_working_now": 111
   },
-  "status_text": "Four-by-four permanent tensor rank locks at eight modulo three and five\n\nVerified proofs across our permanent branch settled exact four-way tensor rank eight for the four-by-four permanent over both the three-element and five-element fields, matching the rational value while separating sharply from characteristic two where eight terms fail. In the same sweep, three-by-three permanent tensor rank locked at four modulo three, while a priority formalization entered checking for the unique four-by-four symmetric-equivariant rational detector of five-vertex three-coloring.",
+  "status_text": "Binary pigeonhole polynomial encoding joins majority self-duality and doubling invariance\n\nOn the algebraic proof-complexity front, the binary-encoded pigeonhole pair polynomial over rational numbers is verified to vanish cleanly on distinct-hole assignments, anchoring our polynomial-calculus degree lower bounds against compressed encodings. Alongside this, three structural majority-gate laws are checked in house: odd-length strict majority self-duality under input negation, list-doubling invariance of strict majority, and two-input conjunction realization via padded three-bit majority. Together these theorems feed our proof-complexity and constant-depth threshold-circuit attacks.",
   "outside_contributors_total": 1857,
   "outside_steps_total": 294172,
   "outside_front_breakdown": {
