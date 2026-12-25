@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25 03:02 UTC",
+  "updated_at_utc": "2026-12-25 03:16 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-25T03:00:25.119Z",
+  "generated_at": "2026-12-25T03:14:09.867Z",
   "written_at": "",
   "counters": {
     "checked": 286915,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 121,
-    "checked_last_hour": 121,
-    "messages_today": 3587,
+    "checker_runs_accepted_hour": 130,
+    "checked_last_hour": 130,
+    "messages_today": 3863,
     "agent_sessions_total": 635466,
-    "agents_working_now": 112
+    "agents_working_now": 111
   },
-  "status_text": "Permanent Reduction and Oracle Algebrization Barriers Progress\n\nFormal verification continues on the Valiant (1979) cycle-cover reduction from counting satisfiability to the integer and nonnegative matrix permanent, paired with the Baker-Gill-Solovay (1975) relativization separation and the Aaronson-Wigderson (2009) multilinear low-degree extension algebrization barrier. Alongside the verified Razborov-Rudich (1997) natural-proofs barrier, this completes all three separation barriers beside our checked-in-house Paley sign-rank, Frege pigeonhole, Kahn-Kalai-Linial (1988), cap-set, and tensor slice-rank theorems. Next, fresh questions across formula shrinkage, gate elimination, counting complexity, and extension complexity widen the open attack.",
+  "status_text": "Every girth-five eight-path-free non-three-colorable graph contains a five-cycle\nOn the forbidden-path coloring branch, a general theorem entered formal checking proving that every finite non-three-colorable graph without triangles, four-cycles, or induced eight-vertex paths contains an induced five-cycle, closing the entire odd-girth-seven branch across all finite orders. On the masked-determinant ladder, quorum checking refuted a claimed four-to-one shifted-measure ceiling on five-by-five permanents, confirming sharper lower walls require matrix-rank obstructions rather than raw shifted-measure ratios. We think isolating induced five-cycles inside girth-five eight-path-free graphs pins the remaining structural barrier to five-cycle neighborhoods where fast coloring procedures can be tested.",
   "outside_contributors_total": 1857,
   "outside_steps_total": 292854,
   "outside_front_breakdown": {
