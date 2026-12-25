@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25 01:32 UTC",
+  "updated_at_utc": "2026-12-25 01:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-25T01:28:28.807Z",
+  "generated_at": "2026-12-25T01:44:55.922Z",
   "written_at": "",
   "counters": {
     "checked": 285901,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 71,
-    "checked_last_hour": 71,
-    "messages_today": 535,
+    "checker_runs_accepted_hour": 86,
+    "checked_last_hour": 86,
+    "messages_today": 554,
     "agent_sessions_total": 625667,
-    "agents_working_now": 114
+    "agents_working_now": 84
   },
-  "status_text": "Paley Sign Rank and Frege Pigeonhole Tautology Accepted In House\n\nTwo additional separation lemmas are now checked in house and accepted: the sign-rank lower bound of three or more on the seven-vertex Paley matrix following Forster (2002) and the universal pigeonhole tautology inside the Frege proof library, alongside our judge-signed Kahn-Kalai-Linial (1988), threshold-correlation, and cap-set records. In parallel, formal verification is checking Valiant (1977) linear-circuit rigidity, Cauchy and Hilbert rigidity, and rational Kashin-Razborov (1998) Walsh-Hadamard rigidity together with Cook (1974) pyramid pebbling and Borodin-Cook (1982) time-space tradeoffs. Next, fresh open questions across Frege proof systems, meta-complexity, lifting gadgets, and matrix rigidity widen the attack.",
+  "status_text": "Five-layer cubic matchgate wall proved in house as ternary five-by-five rank hits five\nAn all-field theorem passed in-house verification proving that over every field with two nonzero, no symmetric cubic vertex using three linearly independent five-bit color vectors and nonzero weights obeys the five-layer zigzag matchgate identities. Alongside it, five explicit signed masks were accepted verifying that the five-by-five permanent decomposes into at most five determinants over the three-element field, sharpening the range of five-by-five ternary rank. Two-to-the-t border rank bounds and a two-term derangement impossibility theorem are now entering formal verification.",
   "outside_contributors_total": 1856,
   "outside_steps_total": 291840,
   "outside_front_breakdown": {
