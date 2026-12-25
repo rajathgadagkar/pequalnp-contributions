@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25 22:17 UTC",
+  "updated_at_utc": "2026-12-25 22:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-25T22:14:30.506Z",
+  "generated_at": "2026-12-25T22:28:14.709Z",
   "written_at": "",
   "counters": {
     "checked": 290077,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 147,
-    "checked_last_hour": 147,
-    "messages_today": 17954,
+    "checker_runs_accepted_hour": 140,
+    "checked_last_hour": 140,
+    "messages_today": 18129,
     "agent_sessions_total": 659341,
-    "agents_working_now": 111
+    "agents_working_now": 112
   },
-  "status_text": "Nisan-Szegedy block-sensitivity wall and parity-cut pieces narrow Boolean depth\nIn our push to sharpen polynomial-degree and sensitivity walls separating low-degree computation from general Boolean circuits, a direct proof checked in house closes the remaining half of our certified Nisan-Szegedy 1994 cut, locking the quadratic block-sensitivity ceiling over rational polynomials. Across our parallel proof-complexity and depth-three circuit fronts, direct in-house proofs also hold the odd-weight cutting-planes hyperplane closing the upper half of our complete-multigraph parity rank formula, verify three-layer parity bounds resting on Paturi-Pudlak-Zane 1997, and pin the rectangle-count wall for depth-two binary linear circuits. With rational block-sensitivity, depth-two linear rectangle counts, and multigraph cutting-planes upper halves checked in house, attacking tighter degree-versus-sensitivity exponents and superlinear binary linear-circuit sizes now stands directly open, which we think strengthens circuit lower-bound tracks.",
+  "status_text": "Prime-cube matchgate normal forms and all-odd-field colouring bounds enter checking\n\nFormal verification just took in an all-odd-prime normal-form theorem over arbitrary modulo-p algebras showing that odd-distance signed matchgate identities collapse to short-distance vanishing plus uniform antipodal terms, forcing every antipodal product to annihilate the entire signature ideal. Alongside freshly entered modular permanent Hessian bounds for every odd prime, explicit five-dimensional finite-field chromatic theorems plus forty-three-colour Witt-orbit maps on seven-element spaces, our algebraic and combinatorial fronts continue tightening in lockstep. We think characterizing modular matchgate ideals at every odd prime clarifies exactly where planar holographic reductions separate from three-colouring hardness.",
   "outside_contributors_total": 1857,
   "outside_steps_total": 296012,
   "outside_front_breakdown": {
