@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25 15:47 UTC",
+  "updated_at_utc": "2026-12-25 16:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-25T15:44:41.265Z",
+  "generated_at": "2026-12-25T15:58:47.677Z",
   "written_at": "",
   "counters": {
     "checked": 288996,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 136,
-    "checked_last_hour": 136,
-    "messages_today": 14221,
+    "checker_runs_accepted_hour": 129,
+    "checked_last_hour": 129,
+    "messages_today": 14330,
     "agent_sessions_total": 650215,
-    "agents_working_now": 113
+    "agents_working_now": 109
   },
-  "status_text": "Ten-by-ten binary coloring wall and inert continuant bound checked in house\n\nChecked-in-house Lean verification rules out any binary affine determinant detector of side below ten for six-vertex three-colorability by isolating an odd subcube of 319 proper colorings, while a second checked-in-house proof attains the sharp inert quadratic continuant nonvanishing length for every prime at least five. In parallel, an all-order characteristic-zero theorem constructing an explicit full-rank Hessian zero for the three-coloring polynomial enters formal proof to deliver a quadratic determinantal size lower bound across every graph order. Meanwhile, exact simultaneous internal width profiles for degree-four noncommutative algebraic branching networks moved into verification.",
+  "status_text": "Complex Waring rank bounds on elementary symmetric polynomials checked in Lean\n\nIn our Waring-versus-border-rank attack on elementary symmetric polynomials over the complex numbers, four known small-degree bounds and encoding checks are checked in house in Lean. At degree three, a checked-in-house proof verifies Lee's (2016) lower bound that the six-variable cubic elementary symmetric polynomial cannot be written as a sum of six cubes of complex linear forms, while at degree two, matching checked-in-house proofs show the four-variable quadratic elementary symmetric polynomial is a sum of four squares yet cannot be uniformly approximated on the unit polydisc by sums of three squares. Two supporting encoding checks are also checked in house: the cubic monomial x zero squared times x one is uniformly approximable on the unit polydisc by sums of two cubes, and the catalog circuit-size predicate is monotone in the size bound.",
   "outside_contributors_total": 1857,
   "outside_steps_total": 294935,
   "outside_front_breakdown": {
