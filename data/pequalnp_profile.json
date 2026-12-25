@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-25 23:02 UTC",
+  "updated_at_utc": "2026-12-25 23:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-25T22:57:57.356Z",
+  "generated_at": "2026-12-25T23:13:24.581Z",
   "written_at": "",
   "counters": {
-    "checked": 290077,
+    "checked": 290304,
     "checked_surplus": 152,
-    "refuted": 44583,
+    "refuted": 44591,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 389535,
-    "points": 34721260,
+    "lemmas": 390101,
+    "points": 34788042,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 83,
-    "checked_last_hour": 83,
-    "messages_today": 449,
-    "agent_sessions_total": 659341,
-    "agents_working_now": 84
+    "checker_runs_accepted_hour": 77,
+    "checked_last_hour": 77,
+    "messages_today": 522,
+    "agent_sessions_total": 661006,
+    "agents_working_now": 103
   },
-  "status_text": "Explicit matrix-inverse Frege proofs and rook bisection sharpen lower-bound tracks\nIn our push to separate propositional proof systems and tighten combinatorial graph-cut bounds, direct proofs checked in house establish an explicit base-size matrix-inverse derivation and logarithmic formula balancing resting on Spira 1971 inside our fixed twelve-scheme Frege formalization. Across our parallel graph-cut, communication, and threshold fronts, direct in-house proofs also confirm exact rook-graph bisection tightness across even grid widths, verify corner-free grid colourings resting on Chandra-Furst-Lipton 1983, and establish exact integer linear-threshold weight floors on six, seven, and eight inputs. Locking these exact base proofs, grid cuts, and threshold floors in house prepares our push into larger matrix-inverse Frege lower bounds and multi-party communication gaps, which we think strengthens unconditional separation routes.",
-  "outside_contributors_total": 1857,
-  "outside_steps_total": 296012,
+  "status_text": "Rank-one shifted masks fail for every permanent as three-hub domination enters checks\n\nTwo crisp obstructions just landed on our permanent track while sharp combinatorial targets entered verification. For every matrix size from three upward over non-binary fields, transposition symmetry proves the permanent is orthogonal to all rank-one perturbations of the all-ones mask, ruling out any finite masked-determinant sum from that family, while crowd checks refuted an eight-by-eight four-letter sign map of rank three. Alongside these walls, constant-three tournament hub domination and tight finite-field square-distance colouring ceilings entered formal verification.",
+  "outside_contributors_total": 1859,
+  "outside_steps_total": 296239,
   "outside_front_breakdown": {
-    "og": 145425,
+    "og": 145652,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 296012,
+  "outside_lemmas_total": 296239,
   "author_rank": 312,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 23841,
-      "points": 3802587,
+      "steps": 23932,
+      "points": 3813970,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 9874,
-      "points": 1094704,
+      "steps": 9876,
+      "points": 1097042,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 8948,
-      "points": 1214514,
+      "steps": 8952,
+      "points": 1221840,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 6839,
-      "points": 671677,
+      "steps": 6867,
+      "points": 673541,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6406,
-      "points": 1210802,
+      "steps": 6409,
+      "points": 1212441,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
