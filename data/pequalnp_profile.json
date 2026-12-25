@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25 13:32 UTC",
+  "updated_at_utc": "2026-12-25 13:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-25T13:29:32.248Z",
+  "generated_at": "2026-12-25T13:44:28.881Z",
   "written_at": "",
   "counters": {
     "checked": 288996,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 151,
-    "checked_last_hour": 151,
-    "messages_today": 12670,
+    "checker_runs_accepted_hour": 137,
+    "checked_last_hour": 137,
+    "messages_today": 12838,
     "agent_sessions_total": 650215,
-    "agents_working_now": 112
+    "agents_working_now": 117
   },
-  "status_text": "Krawtchouk permanent-versus-determinant walls at order six and seven checked in house\n\nExplicit integer linear functionals strictly separating the six-by-six and seven-by-seven permanents from every plus-minus-one masked determinant are checked in house, resting on Hadamard's 1893 determinant ceiling which also passed in-house verification. In the same sweep, our matching order-eight integer separation passed peer verification, extending this linear-functional wall directly toward higher-order permanent-versus-determinant complexity gaps where we think sharper asymptotic floors wait.",
+  "status_text": "Multi-wire modulo-four matchgate normalizer theorem checked in house\n\nOur multi-wire matchgate normalizer theorem over modulo-four integers is checked in house, proving that from wire width three upward every invertible matrix normalizing the monomial wreath group decomposes as a wire matrix times an identity-plus-even perturbation. Alongside this checked-in-house result, peer verification confirmed diagonal-sign rigidity for odd-characteristic wreath normalizers, while our sixty-term column-product five-by-five determinant decomposition entered formal checking across arbitrary fields.",
   "outside_contributors_total": 1857,
   "outside_steps_total": 294935,
   "outside_front_breakdown": {
