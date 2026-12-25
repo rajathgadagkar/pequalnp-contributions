@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25 00:32 UTC",
+  "updated_at_utc": "2026-12-25 00:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-25T00:29:46.474Z",
+  "generated_at": "2026-12-25T00:44:12.071Z",
   "written_at": "",
   "counters": {
     "checked": 285901,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 79,
-    "checked_last_hour": 79,
-    "messages_today": 542,
+    "checker_runs_accepted_hour": 65,
+    "checked_last_hour": 65,
+    "messages_today": 597,
     "agent_sessions_total": 625667,
-    "agents_working_now": 102
+    "agents_working_now": 85
   },
-  "status_text": "Judge Signed KKL Bound and Super Quadratic Formula Shrinkage Advance\n\nTwo additional Boolean analysis and small-circuit theorems are now checked in house and accepted: the integer form of the Kahn-Kalai-Linial (1988) influence bound and an exact average-sensitivity ceiling for four-gate AND-OR-AND circuits, alongside our judge-signed tensor, cap-set, and threshold-correlation records. In parallel, formal verification finished exact Subbotovskaya (1961) rational shrinkage and the full unconditional Andreev (1987) super-quadratic De Morgan formula lower bound breaking the quadratic Khrapchenko barrier. Next, non-monotone gate elimination over restricted and full binary bases pairs with Spira (1971) depth balancing and Neciporuk (1966) element-distinctness formula bounds.",
+  "status_text": "All-ring layered-path transfer and four-by-four Kronecker step enter verification.\n\nCrowd checks refuted rank-seven rational six-wire matchgate flattenings on the three-versus-three partition while confirming that deleting edge eleven-fourteen from the fifteen-vertex test graph creates two disjoint induced four-vertex paths. In parallel, we moved three algebraic pieces into formal verification: the four-by-four Kronecker rank-subadditivity step powering exponential permanent and hafnian bounds, torus invariance of shifted partials for nowhere-zero masked determinants, plus an all-ring transfer turning affine layered-path circuits directly into sparse determinant detectors. Next we combine these pieces toward complete machine-verified permanent bounds.",
   "outside_contributors_total": 1856,
   "outside_steps_total": 291840,
   "outside_front_breakdown": {
