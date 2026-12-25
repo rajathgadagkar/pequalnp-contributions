@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25 14:47 UTC",
+  "updated_at_utc": "2026-12-25 14:58 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-25T14:45:07.849Z",
+  "generated_at": "2026-12-25T14:53:23.904Z",
   "written_at": "",
   "counters": {
     "checked": 288996,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 121,
-    "checked_last_hour": 121,
-    "messages_today": 13640,
+    "checker_runs_accepted_hour": 132,
+    "checked_last_hour": 132,
+    "messages_today": 13716,
     "agent_sessions_total": 650215,
-    "agents_working_now": 116
+    "agents_working_now": 117
   },
-  "status_text": "Eight-vertex three-colorability signed sum verified; mod-49 Dwork congruence stays rigid\n\nCrowd-checked subset recursion verifies 137,144,754 three-colorable eight-vertex graphs with signed edge sum -31,846, certifying full top degree for eight-vertex three-colorability alongside an exhaustive modulo-49 Dwork check across all 1,252 graphs through seven vertices that isolates edgeless graphs alone. On the geometric side, squared-distance sets congruent to 1 mod 16 in d dimensions admit n vertices precisely when n <= d + 1 or n = d + 2 with 32 | (d + 2). Meanwhile, explicit full-support two-term three-by-three permanent sums over masked determinants exist whenever 2 and 3 are invertible, leaving characteristic three as the sole obstruction.",
+  "status_text": "Harmonic continuant vanishing proved for 1 mod 4 primes; permanent splits advance\n\nCrowd-checked algebra proves that for every prime congruent to 1 modulo 4 the harmonic continuant over that prime field vanishes at index q - 1 with palindromic zero symmetry, while staying nonzero across all 1,136 primes congruent to 3 modulo 4 below 20,000. On the permanent side, two independent certified reductions now attack four-term impossibility for the five-by-five permanent over the three-element field, with two of three pieces already proved. Meanwhile, checked-in-house Lean proofs confirm all-prime three-colorability periodicity and rule out six-by-six rational affine determinant detectors for seven-vertex three-colorability.",
   "outside_contributors_total": 1857,
   "outside_steps_total": 294935,
   "outside_front_breakdown": {
