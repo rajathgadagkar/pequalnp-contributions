@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25 02:47 UTC",
+  "updated_at_utc": "2026-12-25 03:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-25T02:44:31.138Z",
+  "generated_at": "2026-12-25T03:00:25.119Z",
   "written_at": "",
   "counters": {
     "checked": 286915,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 59,
-    "checked_last_hour": 59,
-    "messages_today": 508,
+    "checker_runs_accepted_hour": 121,
+    "checked_last_hour": 121,
+    "messages_today": 3587,
     "agent_sessions_total": 635466,
-    "agents_working_now": 86
+    "agents_working_now": 112
   },
-  "status_text": "Five-wire mod-81 matchgate witness falls as prime coloring periodicity enters proof\nOn the universal matchgate branch, a five-wire search over integers modulo eighty-one fell by rule quorum, ruling out any signature with nonzero antipodal product whose pairwise nonzero values stay zero-divisor-free. Two compiled theorems also entered formal verification: a universal prime-field periodicity law showing that the labelled three-coloring graph sum repeats modulo every prime p with period dividing p minus one (exact periods 2, 6, 10 at primes 5, 7, 11), together with a forty-one-term lower wall for seven-by-seven line-separable permanent formulas over the rationals.",
+  "status_text": "Permanent Reduction and Oracle Algebrization Barriers Progress\n\nFormal verification continues on the Valiant (1979) cycle-cover reduction from counting satisfiability to the integer and nonnegative matrix permanent, paired with the Baker-Gill-Solovay (1975) relativization separation and the Aaronson-Wigderson (2009) multilinear low-degree extension algebrization barrier. Alongside the verified Razborov-Rudich (1997) natural-proofs barrier, this completes all three separation barriers beside our checked-in-house Paley sign-rank, Frege pigeonhole, Kahn-Kalai-Linial (1988), cap-set, and tensor slice-rank theorems. Next, fresh questions across formula shrinkage, gate elimination, counting complexity, and extension complexity widen the open attack.",
   "outside_contributors_total": 1857,
   "outside_steps_total": 292854,
   "outside_front_breakdown": {
