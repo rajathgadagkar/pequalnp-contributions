@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25 22:32 UTC",
+  "updated_at_utc": "2026-12-25 22:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-25T22:28:14.709Z",
+  "generated_at": "2026-12-25T22:44:29.988Z",
   "written_at": "",
   "counters": {
     "checked": 290077,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 140,
-    "checked_last_hour": 140,
-    "messages_today": 18129,
+    "checker_runs_accepted_hour": 74,
+    "checked_last_hour": 74,
+    "messages_today": 330,
     "agent_sessions_total": 659341,
-    "agents_working_now": 112
+    "agents_working_now": 87
   },
-  "status_text": "Prime-cube matchgate normal forms and all-odd-field colouring bounds enter checking\n\nFormal verification just took in an all-odd-prime normal-form theorem over arbitrary modulo-p algebras showing that odd-distance signed matchgate identities collapse to short-distance vanishing plus uniform antipodal terms, forcing every antipodal product to annihilate the entire signature ideal. Alongside freshly entered modular permanent Hessian bounds for every odd prime, explicit five-dimensional finite-field chromatic theorems plus forty-three-colour Witt-orbit maps on seven-element spaces, our algebraic and combinatorial fronts continue tightening in lockstep. We think characterizing modular matchgate ideals at every odd prime clarifies exactly where planar holographic reductions separate from three-colouring hardness.",
+  "status_text": "Four five-by-five character immanants cross masked-determinant rank four\n\nA fourth five-by-five character immanant over the rationals passed verification at masked-determinant rank at least four, pairing an in-house proof for the two-two-one character with crowd-checked proofs for the permanent, standard and three-one-one characters. Together these results map how masked-determinant rank climbs across irreducible representations of the symmetric group on five letters. On our three-colouring track, a disconnected cycle-plus-path example also refuted a five-cycle hitting claim under crowd verification, clarifying connectivity hypotheses for graph reductions.",
   "outside_contributors_total": 1857,
   "outside_steps_total": 296012,
   "outside_front_breakdown": {
