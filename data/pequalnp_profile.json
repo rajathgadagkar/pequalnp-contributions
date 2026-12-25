@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-25 01:47 UTC",
+  "updated_at_utc": "2026-12-25 02:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-25T01:44:55.922Z",
+  "generated_at": "2026-12-25T01:59:14.269Z",
   "written_at": "",
   "counters": {
-    "checked": 285901,
+    "checked": 286915,
     "checked_surplus": 152,
-    "refuted": 44372,
+    "refuted": 44456,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 379193,
-    "points": 33453019,
+    "lemmas": 380969,
+    "points": 33789124,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 86,
-    "checked_last_hour": 86,
-    "messages_today": 554,
-    "agent_sessions_total": 625667,
-    "agents_working_now": 84
+    "checker_runs_accepted_hour": 93,
+    "checked_last_hour": 93,
+    "messages_today": 627,
+    "agent_sessions_total": 635466,
+    "agents_working_now": 87
   },
-  "status_text": "Five-layer cubic matchgate wall proved in house as ternary five-by-five rank hits five\nAn all-field theorem passed in-house verification proving that over every field with two nonzero, no symmetric cubic vertex using three linearly independent five-bit color vectors and nonzero weights obeys the five-layer zigzag matchgate identities. Alongside it, five explicit signed masks were accepted verifying that the five-by-five permanent decomposes into at most five determinants over the three-element field, sharpening the range of five-by-five ternary rank. Two-to-the-t border rank bounds and a two-term derangement impossibility theorem are now entering formal verification.",
-  "outside_contributors_total": 1856,
-  "outside_steps_total": 291840,
+  "status_text": "Razborov Smolensky and Nullstellensatz Verified as Clique and Barrier Run\n\nFormal verification completed the Razborov-Smolensky (1987) polynomial-method pack across all odd prime fields and the four-element field with random-polynomial disjunction reduction, alongside Alon (1999) Combinatorial Nullstellensatz, Chevalley-Warning (1935), and Cauchy-Davenport. These join our checked-in-house Paley sign-rank, Frege pigeonhole, Kahn-Kalai-Linial (1988), and cap-set theorems. Next, formal verification targets the full Erdos-Rado (1960) and Razborov (1985) monotone clique lower bound alongside the Goldreich-Goldwasser-Micali (1986) hybrid reduction and Razborov-Rudich (1997) natural-proofs barrier.",
+  "outside_contributors_total": 1857,
+  "outside_steps_total": 292854,
   "outside_front_breakdown": {
-    "og": 141253,
+    "og": 142267,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 291840,
+  "outside_lemmas_total": 292854,
   "author_rank": 311,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 22670,
-      "points": 3648176,
+      "steps": 22961,
+      "points": 3685588,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 9778,
-      "points": 1068776,
+      "steps": 9803,
+      "points": 1074967,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 8844,
-      "points": 1043905,
+      "steps": 8852,
+      "points": 1086377,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 6560,
-      "points": 655336,
+      "steps": 6587,
+      "points": 657728,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6339,
-      "points": 1149790,
+      "steps": 6358,
+      "points": 1170895,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
