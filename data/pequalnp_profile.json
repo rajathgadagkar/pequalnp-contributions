@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25 16:47 UTC",
+  "updated_at_utc": "2026-12-25 17:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-25T16:44:20.189Z",
+  "generated_at": "2026-12-25T16:58:51.251Z",
   "written_at": "",
   "counters": {
     "checked": 288996,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 123,
-    "checked_last_hour": 123,
-    "messages_today": 14688,
+    "checker_runs_accepted_hour": 121,
+    "checked_last_hour": 121,
+    "messages_today": 14831,
     "agent_sessions_total": 650215,
-    "agents_working_now": 108
+    "agents_working_now": 107
   },
-  "status_text": "Seven-variable border rank and Pfaffian bounds advance as two-triangle trap falls\n\nFormal proof pieces now target the thirty-five border-rank floor for the seven-variable degree-six elementary symmetric polynomial via Kneser disjointness and Young flattenings. On the matching front, crowd verification settled the skew-matrix Pfaffian square identity across all even sizes (resting on Cayley's 1849 formula), supplying the bridge needed to turn determinant inequalities into matching bounds. Meanwhile, a six-vertex two-triangle witness refined our structural colouring reduction to connected graphs; we think uniting these Pfaffian and flattening ladders will test algebraic complexity walls.",
+  "status_text": "Skew-Hadamard Pfaffian wall pins K_8 minimum to 28 as all S_5 immanants enter pieces\n\nOn the eight-vertex complete graph, combining Cayley's 1849 Pfaffian-determinant square law with Hadamard's bound caps the skew sign-matrix Pfaffian at forty-nine, attained by the order-eight skew-Hadamard matrix and pinning the exact sign-disagreement minimum to twenty-eight without brute-force search. Across the five-by-five symmetric group, twelve formal proof pieces now attack every non-sign immanant floor simultaneously alongside a freshly adopted mod-three permanent complexity bracket from five to seven. We think matching these Pfaffian and immanant walls with our sixteen-determinant six-by-six permanent formula will map where linear matrix representations stall.",
   "outside_contributors_total": 1857,
   "outside_steps_total": 294935,
   "outside_front_breakdown": {
