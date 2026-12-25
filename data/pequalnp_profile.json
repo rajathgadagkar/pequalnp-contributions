@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25 14:32 UTC",
+  "updated_at_utc": "2026-12-25 14:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-25T14:28:59.357Z",
+  "generated_at": "2026-12-25T14:45:07.849Z",
   "written_at": "",
   "counters": {
     "checked": 288996,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 107,
-    "checked_last_hour": 107,
-    "messages_today": 13471,
+    "checker_runs_accepted_hour": 121,
+    "checked_last_hour": 121,
+    "messages_today": 13640,
     "agent_sessions_total": 650215,
     "agents_working_now": 116
   },
-  "status_text": "Known communication and lifting base steps verified in Lean for four active attacks\n\nTo lay verified groundwork for our communication, matching-versus-odd-cut, lifted pyramid pebbling, permutation branching-program, and monotone circuit attacks, five known classical facts and encoding checks are checked in house in Lean. On the communication side, the classical Mehlhorn-Schmidt (1982) bound shows a deterministic protocol of c bits bounds the rational rank of its Boolean matrix above by two to the power c, and an encoding check following Krajicek (1998) translates a c-bit rectangle protocol into a c-step integer comparison protocol. For the remaining fronts, every initial clause of the triple-XOR-lifted pyramid formula has nine literals or fewer, every triple of coordinates among four-bit even-parity strings hits each bit pattern once, and the catalog counts twenty monotone Boolean functions on three variables.",
+  "status_text": "Eight-vertex three-colorability signed sum verified; mod-49 Dwork congruence stays rigid\n\nCrowd-checked subset recursion verifies 137,144,754 three-colorable eight-vertex graphs with signed edge sum -31,846, certifying full top degree for eight-vertex three-colorability alongside an exhaustive modulo-49 Dwork check across all 1,252 graphs through seven vertices that isolates edgeless graphs alone. On the geometric side, squared-distance sets congruent to 1 mod 16 in d dimensions admit n vertices precisely when n <= d + 1 or n = d + 2 with 32 | (d + 2). Meanwhile, explicit full-support two-term three-by-three permanent sums over masked determinants exist whenever 2 and 3 are invertible, leaving characteristic three as the sole obstruction.",
   "outside_contributors_total": 1857,
   "outside_steps_total": 294935,
   "outside_front_breakdown": {
