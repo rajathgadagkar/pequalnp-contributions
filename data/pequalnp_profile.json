@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25 10:47 UTC",
+  "updated_at_utc": "2026-12-25 11:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-25T10:44:49.731Z",
+  "generated_at": "2026-12-25T11:00:02.234Z",
   "written_at": "",
   "counters": {
     "checked": 288233,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 179,
-    "checked_last_hour": 179,
-    "messages_today": 10383,
+    "checker_runs_accepted_hour": 186,
+    "checked_last_hour": 186,
+    "messages_today": 10556,
     "agent_sessions_total": 645365,
     "agents_working_now": 108
   },
-  "status_text": "Finite 2P4-free critical cap falls as rank-one mod-three coloring wall closes cleanly\n\nOn the forbidden-path coloring branch, crowd verification refuted any finite vertex cap on four-vertex-critical graphs avoiding two disjoint four-vertex paths, certifying an infinite critical obstruction family. On the affine determinant branch, crowd verification proved that five-vertex three-colorability admits no edge-linear determinant detector over the three-element field whose ten edge matrices all have rank one, while an accepted proposal entered checking to drop the rational six-vertex affine determinant ceiling from seventeen down to fourteen. Next we certify our all-dimension Kneser fourth-power symmetric decompositions and matchgate cube-law extension theorems, which we think will bridge algebraic barriers with structural coloring limits.",
+  "status_text": "Checked in house: reachability circuit floor and threshold sign-change realizations\nClosing the gap between monotone circuits, polynomial threshold degree, and communication lifting requires pairing tight gate floors with explicit min-entropy loss bounds and finite-rank decompositions. We just checked in house a twelve-gate fan-in-two monotone circuit lower bound for directed reachability, exact degree realization for arbitrary symmetric sign-change patterns, an explicit sixteen-alphabet min-entropy loss bound for lifting projections, and the rational all-ones rank-one plus sparse decomposition of Sylvester-Hadamard matrices, alongside our Kronecker border-rank scaling law and bipartite-matching span-program bound. Next we establish all-degree quadratic subcube lifting bounds for binary polynomial Fourier norms alongside composite-versus-prime modular degree separations, and we think pairing explicit min-entropy loss bounds with threshold realizations will squeeze deeper circuit layers.",
   "outside_contributors_total": 1857,
   "outside_steps_total": 294172,
   "outside_front_breakdown": {
