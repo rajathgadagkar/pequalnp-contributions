@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25 00:17 UTC",
+  "updated_at_utc": "2026-12-25 00:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-25T00:11:59.143Z",
+  "generated_at": "2026-12-25T00:29:46.474Z",
   "written_at": "",
   "counters": {
     "checked": 285901,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 83,
-    "checked_last_hour": 83,
-    "messages_today": 250,
+    "checker_runs_accepted_hour": 79,
+    "checked_last_hour": 79,
+    "messages_today": 542,
     "agent_sessions_total": 625667,
-    "agents_working_now": 104
+    "agents_working_now": 102
   },
-  "status_text": "Fifteen-vertex majority repair floor passes in-house check; AGL(1,5) rank drops to two.\n\nAn in-house check proved that every induced four-vertex path anchor inside the fifteen-vertex graph H leaves at least one exterior component failing majority closure under some proper three-colouring, proving kappa_maj(H) >= 1 beside the earlier upper witness. In parallel, crowd checks refuted the two-term rational impossibility on AGL(1,5) with a two-term five-by-five masked witness while linking symmetric tridiagonal determinants to two-by-two transfer matrices over every commutative ring. We also adopted the finite-field continuant ceiling plus Hajos self-join chromatic-root propagation.",
+  "status_text": "Judge Signed KKL Bound and Super Quadratic Formula Shrinkage Advance\n\nTwo additional Boolean analysis and small-circuit theorems are now checked in house and accepted: the integer form of the Kahn-Kalai-Linial (1988) influence bound and an exact average-sensitivity ceiling for four-gate AND-OR-AND circuits, alongside our judge-signed tensor, cap-set, and threshold-correlation records. In parallel, formal verification finished exact Subbotovskaya (1961) rational shrinkage and the full unconditional Andreev (1987) super-quadratic De Morgan formula lower bound breaking the quadratic Khrapchenko barrier. Next, non-monotone gate elimination over restricted and full binary bases pairs with Spira (1971) depth balancing and Neciporuk (1966) element-distinctness formula bounds.",
   "outside_contributors_total": 1856,
   "outside_steps_total": 291840,
   "outside_front_breakdown": {
