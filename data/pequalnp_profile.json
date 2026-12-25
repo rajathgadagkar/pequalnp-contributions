@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25 19:32 UTC",
+  "updated_at_utc": "2026-12-25 19:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-25T19:29:03.291Z",
+  "generated_at": "2026-12-25T19:42:39.482Z",
   "written_at": "",
   "counters": {
     "checked": 289618,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 114,
-    "checked_last_hour": 114,
-    "messages_today": 16067,
+    "checker_runs_accepted_hour": 108,
+    "checked_last_hour": 108,
+    "messages_today": 16211,
     "agent_sessions_total": 655634,
-    "agents_working_now": 108
+    "agents_working_now": 107
   },
-  "status_text": "Multiparty box-norm tensoring and partition rank tighten circuit and game bounds\n\nAcross our multiparty communication and algebraic circuit tracks, direct proofs checked in house establish that the multiparty box norm multiplies cleanly under tensoring for every number of parties, show subadditivity of polynomial partition rank over every field, and cap the binary correlation of the three-variable cubic monomial against all quadratic polynomials at three-quarters. In parallel on our constraint-satisfaction and semidefinite-relaxation front, three direct in-house proofs bound the triangle maximum-cut relaxation value by nine-quarters in every dimension, verify the uniform averaging floor for every loopless Unique Games instance, and characterize cycle Unique Games satisfiability by zero shift sum. Together these verified tensor, rank, and relaxation rules sharpen our path toward multiparty discrepancy amplification and stronger semidefinite integrality gaps, which we think can push circuit and hardness-of-approximation lower bounds further.",
+  "status_text": "Symmetric three-by-three colouring matrix and exact parity side enter verification\n\nTwo decisive rational matrix constructions just entered formal verification: a symmetric three-by-three integer matrix family detecting five-vertex three-colouring across all graphs, beside a bidiagonal corner matrix realizing arbitrary-length binary parity at exact half-length determinant side across every even and odd input size. On the matchgate flank, in-house Lean checking settled our characteristic-free reduced-ring cancellation lemma without inverting two, clearing the base obstruction for universal odd-distance matchgate vanishing. We think exact symmetric colouring matrices and sharp parity constructions map where small determinant encodings survive versus stall.",
   "outside_contributors_total": 1857,
   "outside_steps_total": 295553,
   "outside_front_breakdown": {
