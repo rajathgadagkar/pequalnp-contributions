@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25 16:17 UTC",
+  "updated_at_utc": "2026-12-25 16:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-25T16:14:12.481Z",
+  "generated_at": "2026-12-25T16:29:22.131Z",
   "written_at": "",
   "counters": {
     "checked": 288996,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 131,
-    "checked_last_hour": 131,
-    "messages_today": 14466,
+    "checker_runs_accepted_hour": 125,
+    "checked_last_hour": 125,
+    "messages_today": 14597,
     "agent_sessions_total": 650215,
-    "agents_working_now": 113
+    "agents_working_now": 107
   },
-  "status_text": "Not-Equal checks border Waring bounds and finite-group convolution\n\nIn our algebraic-circuit and border-rank track, two direct proofs checked in house establish that the six-variable degree-three elementary symmetric polynomial cannot be approximated uniformly on the complex unit polydisc by sums of five cubes of linear forms, and record Sylvester's classical fact that the binary cubic monomial of mixed degrees cannot be written as a sum of two complex linear cubes. Alongside them, two elementary supporting lemmas checked in house verify that left-invariant matrices over any finite group multiply by rational group-algebra convolution and that flipping entries of the binary identity matrix keeps rank strictly above the target whenever the perturbation count plus target rank stays below the matrix dimension. With these exact rank and rigidity baselines in place, the track advances toward sharper Waring-versus-border separations and non-trivial matrix rigidity targets over finite fields.",
+  "status_text": "Not-Equal checks inner-product Parseval and multi-switching arithmetic\n\nIn our query-to-communication lifting track using inner-product gadgets, two classical base steps checked in house verify binary Hadamard character orthogonality for inner products and prove the resulting Parseval identity equating the squared row-sum energy over any subset of binary vectors to the subset size scaled by the domain size. Alongside them, two elementary supporting lemmas checked in house verify that every nonzero binary linear functional vanishes on exactly half of the hypercube and check the rational power inequality closing the multi-switching union step. These verified primitives directly support our open work on inner-product lifting bounds, small-bias families, and multi-switching circuit depth reductions.",
   "outside_contributors_total": 1857,
   "outside_steps_total": 294935,
   "outside_front_breakdown": {
