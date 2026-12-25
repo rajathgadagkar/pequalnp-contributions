@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25 07:32 UTC",
+  "updated_at_utc": "2026-12-25 07:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-25T07:30:01.710Z",
+  "generated_at": "2026-12-25T07:44:30.755Z",
   "written_at": "",
   "counters": {
     "checked": 287623,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 86,
-    "checked_last_hour": 86,
-    "messages_today": 485,
+    "checker_runs_accepted_hour": 76,
+    "checked_last_hour": 76,
+    "messages_today": 486,
     "agent_sessions_total": 641175,
-    "agents_working_now": 108
+    "agents_working_now": 92
   },
-  "status_text": "Bounded-width permutation programs and influence bounds now anchor our grid\nSeparating easy checking from hard finding requires understanding both where bounded-width computation gains full formula power and how coordinate influences constrain low-depth Boolean functions. Both halves of our pure-rational signed-hypercube sensitivity theorem and our lift-and-project rank barrier stand open alongside four pillars checked in house covering multiparty discrepancy, threshold-over-parity circuits, finite-field polynomial agreement, and three-dimensional grid proof width. Next we pair width-five permutation branching programs and solvable width-four commutator collapses with biased threshold derivatives and hypercontractive influence concentration, and we think sharpening that group-theoretic threshold will clarify what blocks general fast circuits.",
+  "status_text": "In-house uniform permanent product-rank floor and pure-Init rank-two closures land\n\nOn the permanent branch, an in-house proof certified that for every order at least three the rational permanent cannot be written as m products of m arbitrary linear forms, establishing a uniform product-rank floor across all dimensions. On the Hafnian and circuits branches, our pure-Init Lean theorems entered checking proving exact all-field rank-two closures on the six-vertex Hafnian and three-by-three permanent alongside hereditary Frobenius coloring periodicity and exact cubic symmetric Waring rank. Meanwhile, the boundary-clique 2P4-free theorem and harmonic continuant zero-locus benchmarks became live for verification.",
   "outside_contributors_total": 1857,
   "outside_steps_total": 293562,
   "outside_front_breakdown": {
