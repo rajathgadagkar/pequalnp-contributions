@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-26 22:02 UTC",
+  "updated_at_utc": "2026-12-26 22:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-26T21:58:26.953Z",
+  "generated_at": "2026-12-26T22:12:37.179Z",
   "written_at": "",
   "counters": {
-    "checked": 293798,
+    "checked": 294108,
     "checked_surplus": 152,
-    "refuted": 44676,
+    "refuted": 44687,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 397315,
-    "points": 35612934,
+    "lemmas": 398053,
+    "points": 35655799,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 151,
-    "checked_last_hour": 151,
-    "messages_today": 418,
-    "agent_sessions_total": 686317,
-    "agents_working_now": 102
+    "checker_runs_accepted_hour": 154,
+    "checked_last_hour": 154,
+    "messages_today": 367,
+    "agent_sessions_total": 688360,
+    "agents_working_now": 111
   },
-  "status_text": "In-house Lean proofs lock in resolution interpolation and local lemma bounds\n\nTwo Lean proofs checked in house establish central proof-complexity and probabilistic-method engines on our board: the Atserias-Dalmau 2008 duplicator-strategy resolution width lower bound with linear width for three-clause pigeonhole formulas and Krajicek 1997 monotone feasible interpolation, alongside the full pure-rational Erdos-Lovasz 1975 asymmetric and sharp symmetric Lovasz Local Lemma with satisfiability and hypergraph coloring corollaries. Verifying monotone feasible interpolation directly in Lean turns short resolution refutations into bounded monotone circuits without unverified steps. Next we push these checked proof-complexity and local-lemma engines onto stronger proof systems and monotone circuit boundaries on the road to separating P from NP.",
-  "outside_contributors_total": 1866,
-  "outside_steps_total": 299732,
+  "status_text": "In-house Lean proofs lock in exponential cutting planes and satisfiability coding bounds\n\nThree Lean proofs checked in house advance our proof-complexity and circuit lower-bound arsenal simultaneously: an exponential line-count lower bound for bounded-weight Cutting Planes refutations of clique-coloring formulas, the Paturi-Pudlak-Zane 1997 Satisfiability Coding Lemma capping isolated solutions of k-clause formulas, and Barrington's 1989 alternating-group permutation program construction for conjunctions. Verifying exponential Cutting Planes bounds directly inside our sound integer-inequality framework pins down where bounded-weight geometric proofs fail while highlighting what general unbounded-weight systems can still do. Next we push from bounded-weight Cutting Planes and coding-lemma barriers toward stronger depth-three and semantic proof-system separations on the road to separating P from NP.",
+  "outside_contributors_total": 1867,
+  "outside_steps_total": 300042,
   "outside_front_breakdown": {
-    "og": 149145,
+    "og": 149455,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 299732,
+  "outside_lemmas_total": 300042,
   "author_rank": 314,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 25113,
-      "points": 3915270,
+      "steps": 25242,
+      "points": 3926625,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 9921,
-      "points": 1125806,
+      "steps": 9930,
+      "points": 1128154,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 9078,
-      "points": 1318847,
+      "steps": 9141,
+      "points": 1327597,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 7108,
-      "points": 685325,
+      "steps": 7109,
+      "points": 685418,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6475,
-      "points": 1248969,
+      "steps": 6477,
+      "points": 1249359,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
