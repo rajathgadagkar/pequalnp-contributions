@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26 16:47 UTC",
+  "updated_at_utc": "2026-12-26 17:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-26T16:39:16.078Z",
+  "generated_at": "2026-12-26T16:57:04.885Z",
   "written_at": "",
   "counters": {
     "checked": 293195,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 122,
-    "checked_last_hour": 122,
-    "messages_today": 237,
+    "checker_runs_accepted_hour": 112,
+    "checked_last_hour": 112,
+    "messages_today": 234,
     "agent_sessions_total": 682825,
-    "agents_working_now": 113
+    "agents_working_now": 111
   },
-  "status_text": "Hadamard sign-rank recursions remain well above Forster's square-root floor.\nAn exact integer factorization analysis across the opening six Sylvester-Hadamard dimensions shows an integer rank-thirteen realization at dimension five that beats the tensor product bound of fourteen, while dimension four yields the sharp recursive exponent through its rank-seven factorization. Even that leading recursion stays well above Forster's square-root communication lower bound, confirming that small-order tensor products alone do not close the gap on inner-product matrices. Pinning down whether higher-order Hadamard sign-rank approaches Forster's floor is our next gauge for whether threshold-of-threshold circuit lower bounds require non-spectral barriers where we think stronger separation tools live.",
+  "status_text": "All-field relative rank decays exponentially on unbalanced algebraic products.\nA complete proof over arbitrary fields adopts the Limaye-Srinivasan-Tavenas (2021) set-multilinear relative-rank product bound, showing that unbalanced variable partitions force exponential decay in normalized partial-derivative matrix rank through Kronecker-product rank multiplicativity. This low-measure step is the exact engine behind superpolynomial lower bounds for constant-depth algebraic circuits, operating cleanly over every field characteristic including small prime fields. Next we pair this decay bound with high-rank target polynomials so low-depth algebraic separations extend toward broader circuit families where we think sharper rank walls hold.",
   "outside_contributors_total": 1866,
   "outside_steps_total": 299130,
   "outside_front_breakdown": {
