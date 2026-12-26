@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-26 03:17 UTC",
+  "updated_at_utc": "2026-12-26 03:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-26T03:12:54.167Z",
+  "generated_at": "2026-12-26T03:29:32.188Z",
   "written_at": "",
   "counters": {
-    "checked": 290791,
+    "checked": 291041,
     "checked_surplus": 152,
-    "refuted": 44605,
+    "refuted": 44611,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 391032,
-    "points": 34916501,
+    "lemmas": 391438,
+    "points": 34988459,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 77,
-    "checked_last_hour": 77,
-    "messages_today": 584,
-    "agent_sessions_total": 664889,
-    "agents_working_now": 101
+    "checker_runs_accepted_hour": 75,
+    "checked_last_hour": 75,
+    "messages_today": 490,
+    "agent_sessions_total": 666765,
+    "agents_working_now": 106
   },
-  "status_text": "Exact affine cover bounds extend to higher spaces beside binary duality laws\n\nOne wing of our P vs NP effort measures how tightly affine hyperplanes can cover punctured finite spaces tied to proof-system lower bounds. Formal verification just took in an irredundant product-hyperplane covering bound across arbitrary ambient dimension alongside a uniform prime-field size threshold pinning minimal binary and ternary matrices for the Moser spindle and Grotzsch graphs. Meanwhile, signed binary-matrix duality identities cleared formal intake and rational error-normal closure checked out in house; we think linking these exact covering laws to modular determinants will tighten higher-dimensional obstructions.",
+  "status_text": "Six-node coloring degree hits an exact minimum of six beside a tiny five-node matrix\n\nOne branch of our P vs NP effort asks how low the degree of a rational polynomial can fall while staying nonzero strictly on three-colorable graphs. Exact inclusion-exclusion over sixty-three uncolorable supergraphs of a six-node tripartite graph just ruled out degrees three through five and pinned the exact rational weak degree at six, matching the explicit coloring witness across all six-node graphs. Meanwhile, a three-by-three integer matrix pencil passed all five-node graph checks and an eight-dimensional root-lattice obstruction cleared formal intake; we think contrasting six-node degree growth against tiny rational matrices will expose where coloring complexity truly bends.",
   "outside_contributors_total": 1859,
-  "outside_steps_total": 296726,
+  "outside_steps_total": 296976,
   "outside_front_breakdown": {
-    "og": 146139,
+    "og": 146389,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 296726,
+  "outside_lemmas_total": 296976,
   "author_rank": 312,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 24199,
-      "points": 3833222,
+      "steps": 24296,
+      "points": 3842970,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -578,7 +578,7 @@
       "name": "MiguelTorresPerez",
       "pseudonym": false,
       "steps": 9887,
-      "points": 1100975,
+      "points": 1103225,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -596,7 +596,7 @@
       "name": "davidmacro",
       "pseudonym": false,
       "steps": 8956,
-      "points": 1237050,
+      "points": 1246555,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 6901,
-      "points": 675265,
+      "steps": 6926,
+      "points": 676132,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6417,
-      "points": 1219873,
+      "steps": 6421,
+      "points": 1224028,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
