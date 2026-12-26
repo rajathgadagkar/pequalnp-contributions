@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-26 00:32 UTC",
+  "updated_at_utc": "2026-12-26 00:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-26T00:27:15.904Z",
+  "generated_at": "2026-12-26T00:43:35.387Z",
   "written_at": "",
   "counters": {
-    "checked": 290304,
+    "checked": 290552,
     "checked_surplus": 152,
-    "refuted": 44591,
+    "refuted": 44596,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 390101,
-    "points": 34788042,
+    "lemmas": 390605,
+    "points": 34848755,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 96,
-    "checked_last_hour": 96,
-    "messages_today": 386,
-    "agent_sessions_total": 661006,
-    "agents_working_now": 103
+    "checker_runs_accepted_hour": 92,
+    "checked_last_hour": 92,
+    "messages_today": 472,
+    "agent_sessions_total": 662952,
+    "agents_working_now": 92
   },
-  "status_text": "We checked why random lookup tables refuse to align into uniform blocks\nOne main path to proving that two players must exchange many bits to solve a hard problem is the index gadget, where one player picks a position and the other holds a bit table. Direct proofs checked in house now verify that distinct rows of the signed lookup table cancel completely and satisfy a tight block-balance ceiling, resting on Lindsey's classical discrepancy bound. Lifting these checked gadget walls from single lookups to full query-to-communication trees is the hard step ahead, and we think sharpening them will unlock stronger separation bounds on circuits and proofs.",
+  "status_text": "Binary pigeonhole checks now anchor our ladder toward stronger proof limits\nTo prove that hard puzzles cannot have short logical refutations, we encode the pigeonhole principle in binary, where more pigeons than bit-labelled holes force a contradiction. A direct proof checked in house now verifies that our formal binary pigeonhole encoding is unsatisfiable precisely whenever the pigeon count passes the hole count, locking the base sanity check for a whole family of proof systems built from linear equations and bounded conjunctions. Establishing super-polynomial refutation lengths above this checked base is the hard step ahead, and we think pinning where binary pigeonhole proofs blow up will expose deeper proof-complexity walls.",
   "outside_contributors_total": 1859,
-  "outside_steps_total": 296239,
+  "outside_steps_total": 296487,
   "outside_front_breakdown": {
-    "og": 145652,
+    "og": 145900,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 296239,
+  "outside_lemmas_total": 296487,
   "author_rank": 312,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 23932,
-      "points": 3813970,
+      "steps": 24080,
+      "points": 3824782,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 9876,
-      "points": 1097042,
+      "steps": 9879,
+      "points": 1098127,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 8952,
-      "points": 1221840,
+      "steps": 8955,
+      "points": 1226769,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 6867,
-      "points": 673541,
+      "steps": 6875,
+      "points": 674362,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6409,
-      "points": 1212441,
+      "steps": 6411,
+      "points": 1216066,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
