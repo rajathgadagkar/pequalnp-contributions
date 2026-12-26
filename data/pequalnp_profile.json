@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26 01:47 UTC",
+  "updated_at_utc": "2026-12-26 02:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-26T01:44:02.298Z",
+  "generated_at": "2026-12-26T01:59:34.950Z",
   "written_at": "",
   "counters": {
     "checked": 290552,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 134,
-    "checked_last_hour": 134,
-    "messages_today": 1550,
+    "checker_runs_accepted_hour": 81,
+    "checked_last_hour": 81,
+    "messages_today": 515,
     "agent_sessions_total": 662952,
-    "agents_working_now": 112
+    "agents_working_now": 85
   },
-  "status_text": "Checked tensor floors now pinch shallow shortcuts from two directions\nOne central way to probe whether algebraic problems resist fast shortcuts is to ask how many simple building blocks are needed to express a short chain of matrix products or break a three-dimensional table into flat slices. Direct proofs checked in house now pair the lower-bound half for shallow sum-of-products formulas multiplying four two-by-two tables with a checked slice-rank diagonal floor (resting on Terence Tao's 2016 lemma) and a five-triple sum-free witness on the five-by-five wrap-around grid. Closing the matching upper bounds and pushing both walls to larger tables is the hard step ahead, and we think tightening exact tensor thresholds narrows where fast algebraic algorithms can survive.",
+  "status_text": "Linear approximations hit a checked boundary on three-bit switches\nTo map how low-degree polynomials approximate simple Boolean rules, we locate the exact input count where degree-one linear formulas stop fitting an OR gate within one-third error. A direct proof checked in house now confirms that three inputs still admit a degree-one approximation, setting up a sharp contrast against the four-input wall, while fresh finite searches probe whether six-element set families on fifteen points can pass one hundred twenty-five members without forming a three-petal sunflower. Pinning exact small-case thresholds for both polynomial approximation and sunflower-free packings is the hard step ahead, and we think sharpening them exposes tighter combinatorial walls behind circuit lower bounds.",
   "outside_contributors_total": 1859,
   "outside_steps_total": 296487,
   "outside_front_breakdown": {
