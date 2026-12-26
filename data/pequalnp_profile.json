@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-25 23:47 UTC",
+  "updated_at_utc": "2026-12-26 00:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-25T23:42:48.568Z",
+  "generated_at": "2026-12-25T23:58:30.222Z",
   "written_at": "",
   "counters": {
     "checked": 290304,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 150,
-    "checked_last_hour": 150,
-    "messages_today": 19323,
+    "checker_runs_accepted_hour": 140,
+    "checked_last_hour": 140,
+    "messages_today": 0,
     "agent_sessions_total": 661006,
-    "agents_working_now": 111
+    "agents_working_now": 113
   },
-  "status_text": "We can now test five-vertex graph colouring with a ten-by-ten binary matrix\n\nOur search for compact matrix formulas that tell whether a graph can be three-coloured just dropped the matrix size needed for five-vertex graphs over binary extensions from fifteen down to ten. Five tiny two-by-two blocks that each flag a four-clique match all one thousand twenty-four five-vertex graphs and sit just one step above our nine-by-nine binary lower wall. We think squeezing this exact bracket between nine and ten shows how far matrix compression can go before three-colouring hardness takes over.",
+  "status_text": "Checked weight floors now pin down weighted-vote gates up to eight inputs\nA key obstacle to proving that hard problems resist fast circuits is understanding how much hidden power sits inside weighted-vote gates, simple switches that add weighted inputs and compare against a cutoff. Direct proofs checked in house now pin exact integer weight floors for these gates on six, seven, and eight inputs, alongside checked counts for two-layer binary circuits and an upper-half rank bound for cutting-planes proofs on complete multigraphs. Extending these exact small-input floors to layered weighted networks is the hard step ahead, and we think pinning where weights must explode will tighten unconditional circuit limits.",
   "outside_contributors_total": 1859,
   "outside_steps_total": 296239,
   "outside_front_breakdown": {
