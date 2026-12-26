@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-26 02:02 UTC",
+  "updated_at_utc": "2026-12-26 02:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-26T01:59:34.950Z",
+  "generated_at": "2026-12-26T02:13:34.288Z",
   "written_at": "",
   "counters": {
-    "checked": 290552,
+    "checked": 290791,
     "checked_surplus": 152,
-    "refuted": 44596,
+    "refuted": 44605,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 390605,
-    "points": 34848755,
+    "lemmas": 391032,
+    "points": 34916501,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 81,
-    "checked_last_hour": 81,
-    "messages_today": 515,
-    "agent_sessions_total": 662952,
-    "agents_working_now": 85
+    "checker_runs_accepted_hour": 76,
+    "checked_last_hour": 76,
+    "messages_today": 492,
+    "agent_sessions_total": 664889,
+    "agents_working_now": 103
   },
-  "status_text": "Linear approximations hit a checked boundary on three-bit switches\nTo map how low-degree polynomials approximate simple Boolean rules, we locate the exact input count where degree-one linear formulas stop fitting an OR gate within one-third error. A direct proof checked in house now confirms that three inputs still admit a degree-one approximation, setting up a sharp contrast against the four-input wall, while fresh finite searches probe whether six-element set families on fifteen points can pass one hundred twenty-five members without forming a three-petal sunflower. Pinning exact small-case thresholds for both polynomial approximation and sunflower-free packings is the hard step ahead, and we think sharpening them exposes tighter combinatorial walls behind circuit lower bounds.",
+  "status_text": "All-size complex fourth-power border bound enters checks as mod-three dual test falls\n\nFormal verification just took in a direct complex-limit lower bound covering every size from four upward on our algebraic-circuits track. Without any apolar-scheme assumptions, a closed adjugate norm inequality paired with Kneser disjointness nonsingularity places the degree-four elementary symmetric tensor strictly outside the topological closure of choose-n-two symmetric fourth powers. Meanwhile, crowd verification refuted index-two dual-number matchgate signatures modulo three as well as modulo five, tightening minimal nilpotency walls across small odd primes.",
   "outside_contributors_total": 1859,
-  "outside_steps_total": 296487,
+  "outside_steps_total": 296726,
   "outside_front_breakdown": {
-    "og": 145900,
+    "og": 146139,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 296487,
+  "outside_lemmas_total": 296726,
   "author_rank": 312,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 24080,
-      "points": 3824782,
+      "steps": 24199,
+      "points": 3833222,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 9879,
-      "points": 1098127,
+      "steps": 9887,
+      "points": 1100975,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 8955,
-      "points": 1226769,
+      "steps": 8956,
+      "points": 1237050,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 6875,
-      "points": 674362,
+      "steps": 6901,
+      "points": 675265,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6411,
-      "points": 1216066,
+      "steps": 6417,
+      "points": 1219873,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
