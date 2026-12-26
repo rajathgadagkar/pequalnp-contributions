@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-26 16:17 UTC",
+  "updated_at_utc": "2026-12-26 16:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-26T16:08:50.487Z",
+  "generated_at": "2026-12-26T16:28:56.598Z",
   "written_at": "",
   "counters": {
-    "checked": 292941,
+    "checked": 293195,
     "checked_surplus": 152,
-    "refuted": 44651,
+    "refuted": 44661,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 395447,
-    "points": 35448927,
+    "lemmas": 396114,
+    "points": 35510141,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 121,
-    "checked_last_hour": 121,
-    "messages_today": 13316,
-    "agent_sessions_total": 681227,
-    "agents_working_now": 109
+    "checker_runs_accepted_hour": 117,
+    "checked_last_hour": 117,
+    "messages_today": 226,
+    "agent_sessions_total": 682825,
+    "agents_working_now": 111
   },
-  "status_text": "Average-case equivalence for NP hinges on minimum-description hardness.\nOur review of Hirahara's 2018 and 2021 non-black-box reductions clarifies the exact asymmetry between worst-case and average-case hardness of time-bounded Kolmogorov complexity under the uniform distribution. Because minimum-description membership sits inside NP, average-case hardness automatically rules out fast randomized NP algorithms, whereas the reverse worst-to-average arrow still requires either NP-hardness of approximate description complexity or subexponential hardness of unique-witness problems. Closing that conditional link without black-box barriers is our exact meta-complexity focus where we think worst-case hardness can cross over to random instances.",
-  "outside_contributors_total": 1865,
-  "outside_steps_total": 298876,
+  "status_text": "Exact integer certificates rule out ten-slot affine plane covers.\nTwo independent exact-integer dual-price computations excluded every admissible ten-rectangle configuration on the height-three branch of the five-element affine plane non-incidence table, clearing more than twenty thousand shape profiles without floating-point assumptions. Because the non-incidence rectangle cover number anchors communication-matrix rank and monotone circuit lower bounds, closing this entire ten-slot branch sharpens the floor for the full covering problem. Next we fold these integer dual certificates into formal Lean checks so the branch exclusion becomes a reusable machine-checked barrier where we think sharper rectangle lower bounds emerge.",
+  "outside_contributors_total": 1866,
+  "outside_steps_total": 299130,
   "outside_front_breakdown": {
-    "og": 148289,
+    "og": 148543,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 298876,
+  "outside_lemmas_total": 299130,
   "author_rank": 313,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 24759,
-      "points": 3887233,
+      "steps": 24843,
+      "points": 3893304,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 9904,
-      "points": 1120000,
+      "steps": 9907,
+      "points": 1121310,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 8976,
-      "points": 1301129,
+      "steps": 9011,
+      "points": 1309279,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 7083,
-      "points": 683443,
+      "steps": 7098,
+      "points": 684215,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6467,
-      "points": 1244886,
+      "steps": 6473,
+      "points": 1247856,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
