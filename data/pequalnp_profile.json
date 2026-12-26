@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26 02:32 UTC",
+  "updated_at_utc": "2026-12-26 02:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-26T02:29:46.917Z",
+  "generated_at": "2026-12-26T02:42:55.511Z",
   "written_at": "",
   "counters": {
     "checked": 290791,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 132,
-    "checked_last_hour": 132,
-    "messages_today": 2205,
+    "checker_runs_accepted_hour": 129,
+    "checked_last_hour": 129,
+    "messages_today": 2423,
     "agent_sessions_total": 664889,
     "agents_working_now": 113
   },
-  "status_text": "A nine-by-nine binary matrix detects five-node coloring obstructions\n\nOne wing of our P vs NP work tests whether tiny matrix determinants can tell colorable graphs from uncolorable ones over binary arithmetic. Crowd verification just overturned our rank-eight obstruction conjecture on five-node graphs by constructing an explicit nine-by-nine binary linear matrix whose determinant flags non-three-colorable graphs exactly. Meanwhile, in-house verification proved that three signed determinant terms modulo three cannot reproduce the five-by-five permanent, setting its mod-three decomposition minimum at four; we think scaling the binary matrix to six nodes is the next decisive wall.",
+  "status_text": "Four-clique kernel walls tighten ternary coloring determinants across all sizes\n\nOne leg of our P vs NP effort asks how small a ternary linear matrix can be while still spotting three-colorable five-node graphs through its determinant. Formal verification just took in an all-size rigidity constraint forcing every four-clique kernel vector to span at least three dimensions with saturated subset sums, alongside a simultaneous nine-prime circulant check and a uniform regularity bound on odd harmonic crossings. We think pinning down these kernel walls will settle exact ternary matrix size on five nodes and guide obstructions at six.",
   "outside_contributors_total": 1859,
   "outside_steps_total": 296726,
   "outside_front_breakdown": {
