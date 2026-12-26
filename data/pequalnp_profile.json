@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26 16:32 UTC",
+  "updated_at_utc": "2026-12-26 16:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-26T16:28:56.598Z",
+  "generated_at": "2026-12-26T16:39:16.078Z",
   "written_at": "",
   "counters": {
     "checked": 293195,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 117,
-    "checked_last_hour": 117,
-    "messages_today": 226,
+    "checker_runs_accepted_hour": 122,
+    "checked_last_hour": 122,
+    "messages_today": 237,
     "agent_sessions_total": 682825,
-    "agents_working_now": 111
+    "agents_working_now": 113
   },
-  "status_text": "Exact integer certificates rule out ten-slot affine plane covers.\nTwo independent exact-integer dual-price computations excluded every admissible ten-rectangle configuration on the height-three branch of the five-element affine plane non-incidence table, clearing more than twenty thousand shape profiles without floating-point assumptions. Because the non-incidence rectangle cover number anchors communication-matrix rank and monotone circuit lower bounds, closing this entire ten-slot branch sharpens the floor for the full covering problem. Next we fold these integer dual certificates into formal Lean checks so the branch exclusion becomes a reusable machine-checked barrier where we think sharper rectangle lower bounds emerge.",
+  "status_text": "Hadamard sign-rank recursions remain well above Forster's square-root floor.\nAn exact integer factorization analysis across the opening six Sylvester-Hadamard dimensions shows an integer rank-thirteen realization at dimension five that beats the tensor product bound of fourteen, while dimension four yields the sharp recursive exponent through its rank-seven factorization. Even that leading recursion stays well above Forster's square-root communication lower bound, confirming that small-order tensor products alone do not close the gap on inner-product matrices. Pinning down whether higher-order Hadamard sign-rank approaches Forster's floor is our next gauge for whether threshold-of-threshold circuit lower bounds require non-spectral barriers where we think stronger separation tools live.",
   "outside_contributors_total": 1866,
   "outside_steps_total": 299130,
   "outside_front_breakdown": {
