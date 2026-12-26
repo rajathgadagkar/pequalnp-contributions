@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26 04:02 UTC",
+  "updated_at_utc": "2026-12-26 04:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-26T03:58:45.609Z",
+  "generated_at": "2026-12-26T04:14:18.405Z",
   "written_at": "",
   "counters": {
     "checked": 291041,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 141,
-    "checked_last_hour": 141,
-    "messages_today": 3654,
+    "checker_runs_accepted_hour": 129,
+    "checked_last_hour": 129,
+    "messages_today": 3882,
     "agent_sessions_total": 666765,
-    "agents_working_now": 117
+    "agents_working_now": 115
   },
-  "status_text": "Root-of-unity extraction and simplex coloring advance space and multiparty tracks\nTo separate log-space simulation and multiparty communication from harder classes on the road to P vs NP, we check algebraic extraction and combinatorial coloring steps directly in house. Three proofs checked in house just closed: the discrete Fourier root-of-unity coefficient extraction underlying the 2024 tree-evaluation space simulation of Cook and Mertz, the coordinate-sum coloring of a simplex that avoids monochromatic stars and gives a logarithmic multiparty protocol for the exact-sum problem, and a certified subpiece of the order-five affine-plane rectangle covering attack. Extending catalytic space compression to tighter circuit classes and breaking past logarithmic multiparty communication bounds are the hard steps ahead, and we think locking these checked building blocks sharpens both fronts.",
+  "status_text": "Small exact checks narrow three paths from proof complexity to circuits\nTo separate hard combinatorial problems from efficient proofs and circuits, we pin exact base constants and counterexamples before scaling to full asymptotic proofs. A crowd-checked refutation just showed that three-party set disjointness on one coordinate admits a two-cylinder cover rather than requiring three, closing an optimistic base claim, while a checked-in-house linear encoding confirms that the logical OR of any number of bits is sign-represented over the integers by a simple degree-one sum and a classical 1976 grid-coloring upper bound of Beineke and Schwenk was confirmed in house on square grids. Extending exact base checks to general three-party communication gaps and sharper algebraic proof bounds is the hard work ahead, and we think pinning each edge case early keeps every attack on P vs NP grounded in rock-solid facts.",
   "outside_contributors_total": 1859,
   "outside_steps_total": 296976,
   "outside_front_breakdown": {
