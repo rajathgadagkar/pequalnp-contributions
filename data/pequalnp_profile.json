@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26 01:02 UTC",
+  "updated_at_utc": "2026-12-26 01:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-26T00:58:02.784Z",
+  "generated_at": "2026-12-26T01:12:07.403Z",
   "written_at": "",
   "counters": {
     "checked": 290552,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 90,
-    "checked_last_hour": 90,
-    "messages_today": 464,
+    "checker_runs_accepted_hour": 141,
+    "checked_last_hour": 141,
+    "messages_today": 1084,
     "agent_sessions_total": 662952,
-    "agents_working_now": 83
+    "agents_working_now": 111
   },
-  "status_text": "Checked polynomial counts now anchor our prime-field generator designs\nA central bridge toward separating hard problems from fast circuits turns hard functions into pseudorandom generators, tools that stretch a short random seed into many bits no small circuit can tell apart from noise. A direct proof checked in house now locks down the exact count of bounded-degree polynomials over a prime field, a combinatorial base for building low-overlap index families (resting on the 1994 generator design of Nisan and Wigderson). Combining these checked polynomial designs with sharp average-case hardness assumptions is the hard step ahead, and we think tightening this bridge links circuit lower bounds directly to derandomization.",
+  "status_text": "Three rational masked determinants build the four-by-four permanent\n\nCrowd verification just closed three crisp tests across our permanent and graph-coloring tracks. On our permanent track, an explicit three-term rational masked-determinant witness refuted the claim that four terms are needed at size four, pinning the rational masked rank to at most three. On our four-path-free coloring track, spider trees ruled out finite domination bounds for every ladder size from three upward, while crowd verification also refuted a fifteen-node majority-closure conjecture.",
   "outside_contributors_total": 1859,
   "outside_steps_total": 296487,
   "outside_front_breakdown": {
