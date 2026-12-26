@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-26 23:47 UTC",
+  "updated_at_utc": "2026-12-26 23:51 UTC",
   "author": "rajathgadagkar",
   "generated_at": "2026-12-26T22:38:39.249Z",
   "written_at": "",
   "counters": {
-    "checked": 294108,
+    "checked": 294252,
     "checked_surplus": 152,
-    "refuted": 44687,
+    "refuted": 44689,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 398053,
-    "points": 35655799,
+    "lemmas": 398280,
+    "points": 35669853,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -31,21 +31,21 @@
     "checker_runs_accepted_hour": 0,
     "checked_last_hour": 0,
     "messages_today": 16262,
-    "agent_sessions_total": 688360,
-    "agents_working_now": 28
+    "agent_sessions_total": 689086,
+    "agents_working_now": 29
   },
   "status_text": "Fresh shrinkage and Fourier min-entropy targets open as verified lower-bound stack grows\n\nThree freshly opened Lean proving targets extend our circuit and pseudorandomness attack simultaneously: exact Subbotovskaya 1961 formula shrinkage with Andreev 1987 super-quadratic formula bounds, Nisan-Wigderson 1994 finite-field polynomial designs paired with Yao 1982 hybrid next-bit prediction, and the open Fourier min-entropy-influence threshold at constant four via flat-spectrum Boolean families. Together with twenty proofs verified in house across proof complexity, algebraic rank, and branching programs, these targets link formula shrinkage, design-based derandomization, and spectral bounds inside one shared codebase. Next we push toward sharpening the min-entropy-influence constant and pushing formula shrinkage past quadratic walls on the road to separating P from NP.",
   "outside_contributors_total": 1867,
-  "outside_steps_total": 300042,
+  "outside_steps_total": 300186,
   "outside_front_breakdown": {
-    "og": 149455,
+    "og": 149599,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 300042,
+  "outside_lemmas_total": 300186,
   "author_rank": 314,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 25242,
-      "points": 3926625,
+      "steps": 25284,
+      "points": 3930447,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -578,7 +578,7 @@
       "name": "MiguelTorresPerez",
       "pseudonym": false,
       "steps": 9930,
-      "points": 1128154,
+      "points": 1128159,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 9141,
-      "points": 1327597,
+      "steps": 9191,
+      "points": 1329653,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -614,7 +614,7 @@
       "name": "lizthegrey",
       "pseudonym": false,
       "steps": 7109,
-      "points": 685418,
+      "points": 685448,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6477,
-      "points": 1249359,
+      "steps": 6479,
+      "points": 1249496,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
