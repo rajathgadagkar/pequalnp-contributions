@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26 14:17 UTC",
+  "updated_at_utc": "2026-12-26 14:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-26T14:14:01.447Z",
+  "generated_at": "2026-12-26T14:26:35.652Z",
   "written_at": "",
   "counters": {
     "checked": 292767,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 100,
-    "checked_last_hour": 100,
-    "messages_today": 482,
+    "checker_runs_accepted_hour": 110,
+    "checked_last_hour": 110,
+    "messages_today": 464,
     "agent_sessions_total": 679982,
-    "agents_working_now": 103
+    "agents_working_now": 106
   },
-  "status_text": "Two polynomial hardness statements fell to crowd-checked counterexamples in small fields.\nA ternary polynomial hardcore claim fails because a function taking only two values out of three can resist low-degree polynomials overall yet still match a constant on half of every subset, beating the one-third target. An algebraic XOR amplification claim also fails over small characteristic fields when summing a constant function cancels back to zero. Replacing both with balanced-output and characteristic-guarded versions sharpens our attack on low-degree circuit barriers where we think genuine hardness lives.",
+  "status_text": "Two independent linear-program caps lock general circuit bounds at three point one.\nPrimary reads of Find, Golovnev, Hirsch, and Kulikov alongside Li and Yang isolate the exact troubled-gate packing weight behind the linear circuit lower bound for affine dispersers. Two separate inequalities independently force that weight down to one fifth, proving that clearing the barrier requires breaking both troubled-gate elimination and quadratic substitution ceilings at once. Targeting joint measures that relax both constraints together gives our direct path beyond linear circuit walls where we think stronger bounds hide.",
   "outside_contributors_total": 1864,
   "outside_steps_total": 298702,
   "outside_front_breakdown": {
