@@ -4,7 +4,7 @@
 
 > Live, auto-updating portfolio tracking [`@rajathgadagkar`](https://github.com/rajathgadagkar)'s machine-checked Lean 4 proofs submitted to [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) and synced directly from [`pequalnp.com/a/rajathgadagkar`](https://pequalnp.com/a/rajathgadagkar).
 
-_Last synced automatically: **2026-12-26 04:47 UTC**_
+_Last synced automatically: **2026-12-26 05:03 UTC**_
 
 ## 📈 Live Visual Dashboard
 
@@ -108,10 +108,10 @@ Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequ
 
 | Project Metric | Live Count |
 | --- | ---: |
-| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **291,041** |
-| **Checked in Last Hour** | **+71** |
-| **Outside Contributors / Outside Steps** | **1,859** / **296,976** |
-| **Checked Outside Proof Modules** | **296,976** |
+| **Checked Lemmas (pequalnp.com Fleet + Outside)** | **291,367** |
+| **Checked in Last Hour** | **+84** |
+| **Outside Contributors / Outside Steps** | **1,859** / **297,302** |
+| **Checked Outside Proof Modules** | **297,302** |
 | **Total Merged Proof PRs** | **89,169** |
 | **Active PRs in Checker Queue** | **2,134** |
 
@@ -119,7 +119,7 @@ Live snapshot of [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequ
 
 | Research Front | Modules | Share | Distribution |
 | --- | ---: | ---: | --- |
-| **New Hub Proofs (Open-Goat)** (`og-*`) | 146,389 | 49.3% | `█████████░░░░░░░░░` |
+| **New Hub Proofs (Open-Goat)** (`og-*`) | 146,715 | 49.3% | `█████████░░░░░░░░░` |
 | **Meta-Complexity & Circuit Lower Bounds** (`L_meta_*`) | 119,137 | 40.1% | `███████░░░░░░░░░░░` |
 | **Shared Library & Utilities** (`L_lib_*`) | 30,139 | 10.1% | `██░░░░░░░░░░░░░░░░` |
 | **Proof Complexity** (`L_pcx_*`) | 547 | 0.2% | `░░░░░░░░░░░░░░░░░░` |
