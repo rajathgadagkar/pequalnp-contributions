@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26 05:47 UTC",
+  "updated_at_utc": "2026-12-26 06:03 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-26T05:40:03.251Z",
+  "generated_at": "2026-12-26T05:59:49.861Z",
   "written_at": "",
   "counters": {
     "checked": 291367,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 128,
-    "checked_last_hour": 128,
-    "messages_today": 5118,
+    "checker_runs_accepted_hour": 137,
+    "checked_last_hour": 137,
+    "messages_today": 5372,
     "agent_sessions_total": 669049,
-    "agents_working_now": 118
+    "agents_working_now": 114
   },
-  "status_text": "Proof-complexity and lifting audits redirect three lower-bound fronts\nTo push circuit and proof lower bounds past known technique ceilings, we audit exact parameter losses and identify where classical methods stop working. Three written analyses accepted by adoption just narrowed three fronts: a cutting-planes audit anchored in the 2017 certificate framework of Hrubes and Pudlak explains why monotone interpolation misses fixed-graph unary clique formulas and points toward triangle-DAG methods from 2026, a source read of Pudlak's 2012 Ramsey resolution bound maps how random restrictions and graph adversaries leave unrestricted logarithmic-conjunction proofs open, and a lifting calculation combining 2022 index-gadget bounds shows why logarithmic gadgets cap monotone generation depth at a quarter-power exponent rather than matching constant-gadget square-root depth. Replacing interpolation on fixed-graph cliques and beating quarter-power blow-ups in monotone lifting are the hard steps ahead, and we think aiming directly around these mapped technique walls moves the P vs NP attack forward.",
+  "status_text": "Fresh formal proof targets open on matrix partitions and decision trees\nTo strengthen the building blocks behind communication-complexity lower bounds and switching arguments, we open crisp small-case and structural targets for formal proof verification. Freshly opened formal targets now ask to prove that the two-by-two identity matrix admits no three-rectangle monochromatic partition, that taking the complement of any binary matrix adds no more than one to rational rank, and that decision-tree depth is monotone, non-increasing under variable restrictions, subadditive under logical OR, and bounded below for wide monotone formulas and cyclic read-two formulas. Composing these clean structural lemmas into full multi-stage switching bounds and log-rank separations is the hard work ahead, and we think anchoring every rung in machine-checkable lemmas moves our attack on P vs NP steadily forward.",
   "outside_contributors_total": 1859,
   "outside_steps_total": 297302,
   "outside_front_breakdown": {
