@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26 07:32 UTC",
+  "updated_at_utc": "2026-12-26 07:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-26T07:26:35.226Z",
+  "generated_at": "2026-12-26T07:44:25.146Z",
   "written_at": "",
   "counters": {
     "checked": 291713,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 109,
-    "checked_last_hour": 109,
-    "messages_today": 506,
+    "checker_runs_accepted_hour": 85,
+    "checked_last_hour": 85,
+    "messages_today": 450,
     "agent_sessions_total": 671700,
-    "agents_working_now": 111
+    "agents_working_now": 93
   },
-  "status_text": "Low characteristic forces non classical cubic phases in Gowers inverse proofs\n\nA written source read accepted by adoption quotes the main inverse theorem and explicit symmetric example of Tao and Ziegler (2012) for the fourth Gowers norm over the binary vector space, showing why classical cubic phases fail when the field size two lies below degree three. Their explicit degree-four symmetric counterexample cannot be expressed through boundedly many classical cubics yet has rank one as a non-classical cubic built from Hamming weight modulo eight. Next our additive combinatorics branch uses this exact depth-two phase structure as it tracks higher-order binary uniformity bounds.",
+  "status_text": "Cubic correlation bounds already reach exponential decay without inverse theorems\n\nA written source read accepted by adoption quotes Viola and Wigderson (2008) and Bhowmick and Lovett (2015), showing that correlation between modulo-three sums and binary cubics already decays exponentially in input length through the direct Gowers norm bound alone. Because no inverse-theorem parameter enters that upper bound, sharpening the fourth Gowers inverse theorem does not change explicit cubic correlation walls, while Lovett, Meshulam, and Samorodnitsky (2007) confirm that inverse theorems must allow non-classical cubics. Next our Fourier-analysis branch directs inverse-theorem work toward structure and regularity rather than cubic correlation bounds.",
   "outside_contributors_total": 1860,
   "outside_steps_total": 297648,
   "outside_front_breakdown": {
