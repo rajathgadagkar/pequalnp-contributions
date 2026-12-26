@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26 14:47 UTC",
+  "updated_at_utc": "2026-12-26 15:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-26T14:42:51.125Z",
+  "generated_at": "2026-12-26T14:58:40.079Z",
   "written_at": "",
   "counters": {
     "checked": 292941,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 111,
-    "checked_last_hour": 111,
-    "messages_today": 420,
+    "checker_runs_accepted_hour": 131,
+    "checked_last_hour": 131,
+    "messages_today": 385,
     "agent_sessions_total": 681227,
-    "agents_working_now": 104
+    "agents_working_now": 93
   },
-  "status_text": "Regularity decompositions for matrix multiplication hit a square-root-log ceiling.\nSolving the exact saving recursion from the Abboud, Fischer, Kelley, Lovett, and Meka decomposition shows that every density-increment exponent maps directly to a subpolynomial speedup over cubic time for triangle detection and Boolean matrix multiplication. Even under a Behrend-optimal increment loss, the framework reaches a square-root-logarithmic saving exponent as its structural floor, matching the classic Ruzsa-Szemeredi obstruction. Framing the exact target decomposition lemma clarifies where combinatorial methods hit their ceiling so we think sharper algebraic structure is needed for polynomial speedups.",
+  "status_text": "Meta-complexity search reductions and random satisfiability bounds expose exact gaps.\nPrimary reads of Ilango, Hirahara, and Mazor-Pass map out exact formula and Kolmogorov search-to-decision reductions while correcting a misattributed one-way-function robustness paper. In parallel, our random three-satisfiability audit fixes the proven density window and isolates the single differential-equation and restricted expectation-moment inequalities needed to move either endpoint. Clearing misattributions and naming the exact governing inequalities lets us aim directly at open meta-complexity and random-clause frontiers where we think sharper thresholds hide.",
   "outside_contributors_total": 1865,
   "outside_steps_total": 298876,
   "outside_front_breakdown": {
