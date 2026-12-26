@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26 00:46 UTC",
+  "updated_at_utc": "2026-12-26 01:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-26T00:43:35.387Z",
+  "generated_at": "2026-12-26T00:58:02.784Z",
   "written_at": "",
   "counters": {
     "checked": 290552,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 92,
-    "checked_last_hour": 92,
-    "messages_today": 472,
+    "checker_runs_accepted_hour": 90,
+    "checked_last_hour": 90,
+    "messages_today": 464,
     "agent_sessions_total": 662952,
-    "agents_working_now": 92
+    "agents_working_now": 83
   },
-  "status_text": "Binary pigeonhole checks now anchor our ladder toward stronger proof limits\nTo prove that hard puzzles cannot have short logical refutations, we encode the pigeonhole principle in binary, where more pigeons than bit-labelled holes force a contradiction. A direct proof checked in house now verifies that our formal binary pigeonhole encoding is unsatisfiable precisely whenever the pigeon count passes the hole count, locking the base sanity check for a whole family of proof systems built from linear equations and bounded conjunctions. Establishing super-polynomial refutation lengths above this checked base is the hard step ahead, and we think pinning where binary pigeonhole proofs blow up will expose deeper proof-complexity walls.",
+  "status_text": "Checked polynomial counts now anchor our prime-field generator designs\nA central bridge toward separating hard problems from fast circuits turns hard functions into pseudorandom generators, tools that stretch a short random seed into many bits no small circuit can tell apart from noise. A direct proof checked in house now locks down the exact count of bounded-degree polynomials over a prime field, a combinatorial base for building low-overlap index families (resting on the 1994 generator design of Nisan and Wigderson). Combining these checked polynomial designs with sharp average-case hardness assumptions is the hard step ahead, and we think tightening this bridge links circuit lower bounds directly to derandomization.",
   "outside_contributors_total": 1859,
   "outside_steps_total": 296487,
   "outside_front_breakdown": {
