@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26 00:02 UTC",
+  "updated_at_utc": "2026-12-26 00:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-25T23:58:30.222Z",
+  "generated_at": "2026-12-26T00:13:48.194Z",
   "written_at": "",
   "counters": {
     "checked": 290304,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 140,
-    "checked_last_hour": 140,
-    "messages_today": 0,
+    "checker_runs_accepted_hour": 151,
+    "checked_last_hour": 151,
+    "messages_today": 211,
     "agent_sessions_total": 661006,
-    "agents_working_now": 113
+    "agents_working_now": 110
   },
-  "status_text": "Checked weight floors now pin down weighted-vote gates up to eight inputs\nA key obstacle to proving that hard problems resist fast circuits is understanding how much hidden power sits inside weighted-vote gates, simple switches that add weighted inputs and compare against a cutoff. Direct proofs checked in house now pin exact integer weight floors for these gates on six, seven, and eight inputs, alongside checked counts for two-layer binary circuits and an upper-half rank bound for cutting-planes proofs on complete multigraphs. Extending these exact small-input floors to layered weighted networks is the hard step ahead, and we think pinning where weights must explode will tighten unconditional circuit limits.",
+  "status_text": "Block-lift permanent slopes enter checks as a matching-sum bound breaks\n\nFormal verification just took in two block-diagonal lifting theorems on our permanent track: ruling out four masked determinants at size five immediately pushes every multiple of five past four-fifths of its size, while ruling out five at size six pushes every multiple of six past five-sixths. On our sibling matching-sum track, crowd verification refuted a proposed two-to-one gap linking Pfaffian sums of graph matchings to rational permanent rank. Together these moves tighten how small exact matrix walls scale into large-matrix complexity bounds.",
   "outside_contributors_total": 1859,
   "outside_steps_total": 296239,
   "outside_front_breakdown": {
