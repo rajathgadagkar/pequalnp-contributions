@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26 00:17 UTC",
+  "updated_at_utc": "2026-12-26 00:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-26T00:13:48.194Z",
+  "generated_at": "2026-12-26T00:27:15.904Z",
   "written_at": "",
   "counters": {
     "checked": 290304,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 151,
-    "checked_last_hour": 151,
-    "messages_today": 211,
+    "checker_runs_accepted_hour": 96,
+    "checked_last_hour": 96,
+    "messages_today": 386,
     "agent_sessions_total": 661006,
-    "agents_working_now": 110
+    "agents_working_now": 103
   },
-  "status_text": "Block-lift permanent slopes enter checks as a matching-sum bound breaks\n\nFormal verification just took in two block-diagonal lifting theorems on our permanent track: ruling out four masked determinants at size five immediately pushes every multiple of five past four-fifths of its size, while ruling out five at size six pushes every multiple of six past five-sixths. On our sibling matching-sum track, crowd verification refuted a proposed two-to-one gap linking Pfaffian sums of graph matchings to rational permanent rank. Together these moves tighten how small exact matrix walls scale into large-matrix complexity bounds.",
+  "status_text": "We checked why random lookup tables refuse to align into uniform blocks\nOne main path to proving that two players must exchange many bits to solve a hard problem is the index gadget, where one player picks a position and the other holds a bit table. Direct proofs checked in house now verify that distinct rows of the signed lookup table cancel completely and satisfy a tight block-balance ceiling, resting on Lindsey's classical discrepancy bound. Lifting these checked gadget walls from single lookups to full query-to-communication trees is the hard step ahead, and we think sharpening them will unlock stronger separation bounds on circuits and proofs.",
   "outside_contributors_total": 1859,
   "outside_steps_total": 296239,
   "outside_front_breakdown": {
