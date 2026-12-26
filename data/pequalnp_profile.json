@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-26 01:32 UTC",
+  "updated_at_utc": "2026-12-26 01:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-26T01:30:29.013Z",
+  "generated_at": "2026-12-26T01:44:02.298Z",
   "written_at": "",
   "counters": {
     "checked": 290552,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 142,
-    "checked_last_hour": 142,
-    "messages_today": 1327,
+    "checker_runs_accepted_hour": 134,
+    "checked_last_hour": 134,
+    "messages_today": 1550,
     "agent_sessions_total": 662952,
-    "agents_working_now": 108
+    "agents_working_now": 112
   },
-  "status_text": "Three checked logic rungs now line up our push on proof-length walls\nTo show that hard puzzles cannot be refuted quickly by automated proof systems, we are building a checked ladder from ordinary resolution proofs up to balanced propositional formulas and binary pigeonhole contradictions. Direct proofs checked in house now link three anchors on that ladder: level-one bounded-conjunction proofs mirror ordinary resolution line for line (resting on Krajicek's 2001 hierarchy), binary pigeonhole formulas are unsatisfiable whenever pigeons outnumber holes, and formulas balance to logarithmic depth inside our fixed proof system (resting on Spira's 1971 theorem). Forcing super-polynomial refutation lengths above these checked rungs is the hard step ahead, and we think pinning where proof sizes blow up exposes deeper limits on fast search.",
+  "status_text": "Checked tensor floors now pinch shallow shortcuts from two directions\nOne central way to probe whether algebraic problems resist fast shortcuts is to ask how many simple building blocks are needed to express a short chain of matrix products or break a three-dimensional table into flat slices. Direct proofs checked in house now pair the lower-bound half for shallow sum-of-products formulas multiplying four two-by-two tables with a checked slice-rank diagonal floor (resting on Terence Tao's 2016 lemma) and a five-triple sum-free witness on the five-by-five wrap-around grid. Closing the matching upper bounds and pushing both walls to larger tables is the hard step ahead, and we think tightening exact tensor thresholds narrows where fast algebraic algorithms can survive.",
   "outside_contributors_total": 1859,
   "outside_steps_total": 296487,
   "outside_front_breakdown": {
