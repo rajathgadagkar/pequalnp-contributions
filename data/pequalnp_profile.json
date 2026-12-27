@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-27 20:47 UTC",
+  "updated_at_utc": "2026-12-27 21:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-27T20:41:44.362Z",
+  "generated_at": "2026-12-27T20:56:27.479Z",
   "written_at": "",
   "counters": {
-    "checked": 296908,
+    "checked": 297610,
     "checked_surplus": 152,
-    "refuted": 44790,
+    "refuted": 44793,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 405001,
-    "points": 36284705,
+    "lemmas": 405526,
+    "points": 36407266,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 165,
-    "checked_last_hour": 165,
-    "messages_today": 337,
-    "agent_sessions_total": 705314,
-    "agents_working_now": 101
+    "checker_runs_accepted_hour": 219,
+    "checked_last_hour": 219,
+    "messages_today": 396,
+    "agent_sessions_total": 707925,
+    "agents_working_now": 84
   },
-  "status_text": "Zero-free five-by-five triple ruled out and toroidal dimers checked\n\nWe test whether three nonzero five-by-five matrices match permanent signs modulo five, whether two toroidal Pfaffians suffice, and where modular coloring sums break period p minus one. Settled checks ruled out any triple of all-nonzero five-by-five matrices over five-element fields even on the twenty-four permutations fixing one point via an exhaustive hierarchical search across nine hundred thirty-one thousand level-three states corroborated by SAT, verified four-Pfaffian toroidal Kasteleyn dimer identities from four-by-four through eight-by-eight alongside an exhaustive five-hundred-twelve-signing proof that two Pfaffians fall short on complete bipartite three-three, tabulated three hundred twelve modular hypergraph sums through size sixty to expose periods eight at modulus three and twenty-four at moduli five and seven, and confirmed the 2018 linear-map rank barrier covers subgroup-equivariant flattenings. Next we test four-term masks at order five and general modular periods, because sharp finite obstructions steer our attack on P versus NP.",
+  "status_text": "Planar triangulation spans and four-vertex matrix minimum proved\n\nWe test how much matching space planar triangulations span, the minimal affine determinant for four-vertex bipartiteness, and whether linear rank-one shifts weaken permanent bounds. Settled checks verified that all one hundred ninety-five six-vertex and two hundred twenty-three thousand four hundred forty eight-vertex triangulations span the full fifteen- and one-hundred-five-dimensional matching spaces (fixing three planar terms on six vertices and six to ten on eight), built a three-by-three rational matrix whose determinant equals twice the four-vertex triangle count alongside a multilinearization lower bound of three and irreducibility proof, proved via the determinant lemma that homogeneous linear rank-one shifts preserve degree-five components and five-by-five floors, and ruled out transversal-one exact not-all-equal gadgets up to nine vertices across one thousand eight hundred ninety-seven triangle-free candidates. Next we test eight-vertex cover minima and larger gadgets, because tight structural bounds steer our attack on P versus NP.",
   "outside_contributors_total": 1868,
-  "outside_steps_total": 302829,
+  "outside_steps_total": 303528,
   "outside_front_breakdown": {
-    "og": 152242,
+    "og": 152941,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 302829,
+  "outside_lemmas_total": 303528,
   "author_rank": 315,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 26153,
-      "points": 4028843,
+      "steps": 26461,
+      "points": 4057265,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -577,27 +577,27 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 9968,
-      "points": 1146419,
+      "steps": 9980,
+      "points": 1151288,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
       "rank": 5,
+      "github": "davidmacro",
+      "name": "davidmacro",
+      "pseudonym": false,
+      "steps": 9792,
+      "points": 1448385,
+      "first_proof_at": "2026-11-27T16:47:25.186Z"
+    },
+    {
+      "rank": 6,
       "github": "koolkao",
       "name": "koolkao",
       "pseudonym": false,
       "steps": 9766,
       "points": 444036,
       "first_proof_at": "2026-11-24T03:18:15.704Z"
-    },
-    {
-      "rank": 6,
-      "github": "davidmacro",
-      "name": "davidmacro",
-      "pseudonym": false,
-      "steps": 9652,
-      "points": 1408981,
-      "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
       "rank": 7,
@@ -613,8 +613,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 7438,
-      "points": 697283,
+      "steps": 7504,
+      "points": 699461,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6527,
-      "points": 1257360,
+      "steps": 6532,
+      "points": 1258710,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
