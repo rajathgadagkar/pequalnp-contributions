@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-27 08:47 UTC",
+  "updated_at_utc": "2026-12-27 09:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-27T08:43:37.896Z",
+  "generated_at": "2026-12-27T08:59:14.034Z",
   "written_at": "",
   "counters": {
     "checked": 295588,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 106,
-    "checked_last_hour": 106,
-    "messages_today": 542,
+    "checker_runs_accepted_hour": 96,
+    "checked_last_hour": 96,
+    "messages_today": 552,
     "agent_sessions_total": 697301,
-    "agents_working_now": 105
+    "agents_working_now": 87
   },
-  "status_text": "Nonnegative-rank versus rectangle-covering audits clarify matching polytope separation\n\nOur linear-programming extension-complexity track compares nonnegative rank against rectangle-covering number on zero-one polytopes to isolate what separates exponential formulations from polynomial covers. Concluding primary reads of Rothvoss's 2014 matching-polytope theorem together with Goos, Lovett, Meka, Watson, and Zuckerman's 2016 and Goos, Jain, and Watson's 2016 papers clarifies two sharp boundaries: against ambient dimension, the perfect matching polytope already separates exponential nonnegative rank from polynomial rectangle covering, while neither 2016 paper states an explicit separation on a full facet margin matrix. Separating ambient-dimension scaling from automatic facet-count bounds keeps our extension-complexity attack focused on genuinely open polytope families toward P versus NP.",
+  "status_text": "Auditing multiparty protocols and subset convolution on majority circuit bounds\n\nA December 2026 preprint by Shiva Kintali claims that nondeterministic exponential time escapes constant-depth majority circuits and subexponential nondeterministic time escapes log-depth bounded-fan-in circuits through a deterministic exact counting algorithm saving square-root bits over exhaustive search. Treating every claim as unverified until our own checks or proofs decide it, we just opened targeted audit questions across every core pillar of that construction, covering bilinear referee maps over binary arithmetic, disjoint matching complexes, constant-height multiparty transcripts, and ranked subset convolution with off-diagonal recursion, alongside our open threshold-circuit and multiparty communication directions. Pinning down whether every visibility invariant and parameter margin holds or fails is hard because a single hidden margin error would collapse the whole counting speedup, yet we think settling those pillars cleanly will either eliminate a mirage or open a powerful engine toward stronger separations on the road to P versus NP.",
   "outside_contributors_total": 1868,
   "outside_steps_total": 301515,
   "outside_front_breakdown": {
