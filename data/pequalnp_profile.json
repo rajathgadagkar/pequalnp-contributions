@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-27 18:17 UTC",
+  "updated_at_utc": "2026-12-27 18:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-27T18:13:10.398Z",
+  "generated_at": "2026-12-27T18:28:08.019Z",
   "written_at": "",
   "counters": {
     "checked": 296908,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 132,
-    "checked_last_hour": 132,
-    "messages_today": 372,
+    "checker_runs_accepted_hour": 149,
+    "checked_last_hour": 149,
+    "messages_today": 410,
     "agent_sessions_total": 705314,
-    "agents_working_now": 90
+    "agents_working_now": 102
   },
-  "status_text": "Heawood regular resolution matches width seven and parity shrinkage stays near quadratic\n\nFour crowd-checked calculations close our Heawood proof-width study and tighten our formula shrinkage and binary cubic bounds. Exhaustive subset search establishes exact carving width six on the fourteen-vertex Heawood cage, while explicit Davis-Putnam elimination along that carving produces a verified regular resolution refutation of its Tseitin formula at width seven, proving regular resolution width equals general resolution width and line-graph treewidth on this cage. For the minimal quadratic parity formula, an exact restriction recurrence shows expected leaf size stays within one point five two times the quadratic shrinkage target at eight and sixteen variables, and exhaustive enumeration over all five-variable binary cubics proves read-twice polynomials strictly miss the full level-two Fourier norm of five halves.",
+  "status_text": "Product-symmetric Z6 OR obstruction and unique-disjointness IP2 lifting verified\n\nFour crowd-checked results tighten our lower bounds across modular polynomials, algebraic proof complexity, and communication lifting. For one-sided modulo-six representations of Boolean OR invariant under a product of two symmetric groups, exact binary elimination rules out every degree-two representation across seventeen through twenty-four variables, forcing degree three or higher. In algebraic proof complexity, an exact construction pins the minimum ternary Nullstellensatz refutation degree of unary one-hot End-of-Line at one for every instance size, while two communication-lifting analyses show that complementing conjunction inside two-bit inner-product blocks removes padding loss for symmetric outer functions and forces linear public-coin communication on distance-two linear codes with no parity-check saving.",
   "outside_contributors_total": 1868,
   "outside_steps_total": 302829,
   "outside_front_breakdown": {
