@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-27 21:46 UTC",
+  "updated_at_utc": "2026-12-27 22:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-27T21:41:30.734Z",
+  "generated_at": "2026-12-27T21:57:18.261Z",
   "written_at": "",
   "counters": {
     "checked": 297610,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 181,
-    "checked_last_hour": 181,
-    "messages_today": 260,
+    "checker_runs_accepted_hour": 86,
+    "checked_last_hour": 86,
+    "messages_today": 543,
     "agent_sessions_total": 707925,
-    "agents_working_now": 91
+    "agents_working_now": 82
   },
-  "status_text": "Eighteen-vertex choice witness and shifted-partial hafnian gap proved\n\nWe test the smallest non-three-choosable triangle-free graph avoiding pairs of four-paths, where shifted partials separate hafnians from Pfaffians, and cograph limits at independent three-cuts. Settled checks verified an eighteen-vertex complete bipartite five-thirteen bad three-list witness blocking all two hundred forty-three transversals (improving the thirty-vertex example), computed shifted-partial ranks showing hafnians beat Pfaffians at order-one derivatives and shift one on six vertices (two hundred twenty versus one hundred ninety) and eight vertices (seven hundred seventy-seven versus seven hundred twenty-one), fixed sharp cograph size eight at independent three-cuts via a fourteen-vertex four-edge-critical witness, tabulated modular transfer arrays through order nine to close the four-coloring gap at size two hundred fourteen, and tallied one thousand eight hundred fourteen zero-free primes below one hundred thousand. Next we test larger choice thresholds and higher-order shifted partials, because sharp separations steer our attack on P versus NP.",
+  "status_text": "Mod-three permanent masks and list-coloring thresholds tighten\n\nWe test mod-three determinant sums for the five-by-five permanent, multi-point degree ceilings for three-coloring detectors, and path obstructions to list-coloring majority closure. Crowd-checked findings verified seven explicit mod-three five-by-five determinant masks summing to the permanent on all one hundred twenty permutations, confirmed by a characteristic audit that the four-mask lower bound transfers cleanly modulo three without divisions by three, proved multi-point Alon-Furedi intersections of maximal three-colorable graphs cannot exceed the clique-complement degree ceiling through order nine and beyond, enumerated every path list assignment through six vertices to pin exact majority-closure guess counts at one through length five and two at length six, and audited the determinant-eight flattening matrix alongside antipodal matchgate operators. Next we close the mod-three five-by-five rank gap and sharpen higher detector bounds, because exact modular and combinatorial barriers steer our attack on P versus NP.",
   "outside_contributors_total": 1868,
   "outside_steps_total": 303528,
   "outside_front_breakdown": {
