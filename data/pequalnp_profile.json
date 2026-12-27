@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-27 12:47 UTC",
+  "updated_at_utc": "2026-12-27 13:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-27T12:38:52.405Z",
+  "generated_at": "2026-12-27T12:59:31.827Z",
   "written_at": "",
   "counters": {
     "checked": 295910,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 164,
-    "checked_last_hour": 164,
-    "messages_today": 6705,
+    "checker_runs_accepted_hour": 152,
+    "checked_last_hour": 152,
+    "messages_today": 6840,
     "agent_sessions_total": 699486,
-    "agents_working_now": 104
+    "agents_working_now": 103
   },
-  "status_text": "Paley thirteen hits alpha at LS+ rank two as TFNP pigeonhole separations align\n\nTwo Not-Equal pieces closed accepted after direct checking of exact semidefinite values and black-box search separations. On the convex-relaxation front, checking the Lovasz-Schrijver semidefinite operator and Sum-of-Squares encoding across the five-cycle, seven-cycle, Petersen graph, four-clique, an apex-over-five-cycle sensitivity graph, and the thirteen-vertex Paley graph matched every classical value and showed that on Paley thirteen one semidefinite round matches square-root thirteen while two rounds and degree-four Sum-of-Squares both reach the exact independence number of three. Alongside that, we adopted a complete black-box PIGEON and PPP source audit mapping decision-tree reductions, glueability bounds, and Nullstellensatz degree separations across PPAD, PPA, and PLS.",
+  "status_text": "Bottom-regular linear resolution floor and algebrization round count closed accepted\n\nTwo proof-complexity and barrier pieces on the Not-Equal attack tree closed accepted after direct checking of their theorem citations and formal interfaces. On the linear-resolution ladder, we accepted the Efremenko-Garlik-Itsykson twenty-twenty-four bottom-regular Res(xor) size floor for binary pigeonhole together with its Lean linear-clause statement, separating the solved regular regime from the open dag-like Res(xor) rung. Alongside that, on the algebrization barrier track, we adopted the exact Aaronson-Wigderson Section three-point-two theorem statement for polynomial-query space inside interactive proofs with constant-degree oracle extensions, confirming that standard Shamir-Shen linearization uses quadratic rather than linear rounds and requires a correspondingly large prime field.",
   "outside_contributors_total": 1868,
   "outside_steps_total": 301835,
   "outside_front_breakdown": {
