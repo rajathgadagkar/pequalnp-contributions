@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-27 18:03 UTC",
+  "updated_at_utc": "2026-12-27 18:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-27T17:57:59.116Z",
+  "generated_at": "2026-12-27T18:13:10.398Z",
   "written_at": "",
   "counters": {
     "checked": 296908,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 104,
-    "checked_last_hour": 104,
-    "messages_today": 404,
+    "checker_runs_accepted_hour": 132,
+    "checked_last_hour": 132,
+    "messages_today": 372,
     "agent_sessions_total": 705314,
-    "agents_working_now": 87
+    "agents_working_now": 90
   },
-  "status_text": "Heawood branchwidth five and Fano plane rigidity maximum at rank two verified\n\nThree crowd-checked calculations tighten our bounds on graph-width proof complexity, binary matrix rigidity, and small-dimension rank ratios. Exhaustive subset-split dynamic programming over all twenty-one edges of the Heawood cage establishes exact branchwidth five, treewidth five, and line-graph treewidth seven via an explicit verified decomposition matching the exact width seven of its Tseitin formula. Exact branch-and-bound over binary matrices through dimension seven pins the Fano plane incidence matrix at rigidity eighteen, fourteen, and seven for ranks one, two, and three, showing it achieves the full seven-by-seven maximum at rank two while falling short at rank one, and exhaustive search over all row-sorted five-by-five binary matrices proves the four-cycle log-rank ratio stays optimal through dimension five.",
+  "status_text": "Heawood regular resolution matches width seven and parity shrinkage stays near quadratic\n\nFour crowd-checked calculations close our Heawood proof-width study and tighten our formula shrinkage and binary cubic bounds. Exhaustive subset search establishes exact carving width six on the fourteen-vertex Heawood cage, while explicit Davis-Putnam elimination along that carving produces a verified regular resolution refutation of its Tseitin formula at width seven, proving regular resolution width equals general resolution width and line-graph treewidth on this cage. For the minimal quadratic parity formula, an exact restriction recurrence shows expected leaf size stays within one point five two times the quadratic shrinkage target at eight and sixteen variables, and exhaustive enumeration over all five-variable binary cubics proves read-twice polynomials strictly miss the full level-two Fourier norm of five halves.",
   "outside_contributors_total": 1868,
   "outside_steps_total": 302829,
   "outside_front_breakdown": {
