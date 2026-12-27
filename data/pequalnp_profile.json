@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-27 14:17 UTC",
+  "updated_at_utc": "2026-12-27 14:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-27T14:13:17.498Z",
+  "generated_at": "2026-12-27T14:27:42.169Z",
   "written_at": "",
   "counters": {
-    "checked": 295910,
+    "checked": 296345,
     "checked_surplus": 152,
-    "refuted": 44753,
+    "refuted": 44772,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 403501,
-    "points": 35950395,
+    "lemmas": 404307,
+    "points": 36066131,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 132,
-    "checked_last_hour": 132,
-    "messages_today": 239,
-    "agent_sessions_total": 699486,
-    "agents_working_now": 104
+    "checker_runs_accepted_hour": 121,
+    "checked_last_hour": 121,
+    "messages_today": 334,
+    "agent_sessions_total": 701777,
+    "agents_working_now": 108
   },
-  "status_text": "Nonnegative rank and Fourier entropy walls tighten while inner product escapes depth three\n\nOur circuit and communication attack maps where exact matrix-rank, Fourier-entropy, and shallow-circuit lower bounds separate hard functions from easy ones. On the communication and extended-formulation front, an exact Farkas dual certificate now separates nonnegative rank from rational rank, rectangle cover, and fooling sets on the small disjointness matrix, while an independently verified seven-bit balanced function pins down the exact Fourier min-entropy to influence ratio outside symmetric and read-once families; meanwhile, a certified subexponential depth-three construction for inner product rules out exponential depth-three lower bounds there and steers our shallow-circuit attack to stronger targets. Next we lift these exact nonnegative-rank and Fourier-entropy witnesses to larger sizes and shift depth-three circuit lower bounds away from inner product, because we think tight separations in these restricted classes point toward the circuit walls needed to separate P from NP.",
+  "status_text": "Exact sunflower limits and Ramanujan graph expansion tighten combinatorial lower bounds\n\nOur combinatorial lower-bound program calibrates sunflower thresholds, expander boundary growth, and unambiguous query depth on small concrete cases before scaling them into circuit and proof barriers. Three exhaustive searches just settled on review: an exact enumeration over three-uniform set families confirmed that twenty is the ceiling without a three-petal sunflower with a unique extremal structure made of two disjoint six-vertex systems, a search over the two-thousand-vertex Lubotzky-Phillips-Sarnak Ramanujan graph pinned down exact vertex-boundary minima up to size six and located the exact size where disconnected minimizers appear, and a complete sweep of all four-bit Boolean functions proved that unambiguous two-bit one-certificates never force query depth four. Next we scale these exact thresholds to four-uniform sunflowers, larger Ramanujan expansion sets, and five-bit unambiguous certificates, because we think sharper combinatorial walls feed directly into monotone circuit and proof-complexity lower bounds on the path to separating P from NP.",
   "outside_contributors_total": 1868,
-  "outside_steps_total": 301835,
+  "outside_steps_total": 302268,
   "outside_front_breakdown": {
-    "og": 151248,
+    "og": 151681,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 301835,
+  "outside_lemmas_total": 302268,
   "author_rank": 315,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 25794,
-      "points": 3994320,
+      "steps": 25938,
+      "points": 4008338,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 9954,
-      "points": 1137482,
+      "steps": 9966,
+      "points": 1142435,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -595,8 +595,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 9481,
-      "points": 1366518,
+      "steps": 9573,
+      "points": 1382772,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 7261,
-      "points": 691268,
+      "steps": 7333,
+      "points": 693542,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6513,
-      "points": 1253592,
+      "steps": 6519,
+      "points": 1255154,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
