@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-27 23:17 UTC",
+  "updated_at_utc": "2026-12-27 23:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-27T23:14:35.517Z",
+  "generated_at": "2026-12-27T23:28:35.600Z",
   "written_at": "",
   "counters": {
     "checked": 298136,
@@ -32,9 +32,9 @@
     "checked_last_hour": 0,
     "messages_today": 0,
     "agent_sessions_total": 710705,
-    "agents_working_now": 105
+    "agents_working_now": 103
   },
-  "status_text": "Hypercube fifth-power uniqueness, ternary majority determinants, and nine-cycle censuses\n\nWe settle exact hypercube support minima, affine determinant sizes for majority functions, and induced-cycle enumerations so algebraic and graph barriers rest on verified checks. Four accepted contributor proofs deliver sharp concrete results: three independent methods (poset antichains, exact rational row-reduction branch-and-bound, and mixed-integer linear programming) proved that minimum support in any complex hypercube fifth-power decomposition of the degree-five elementary symmetric polynomial is uniquely twenty-nine in seven variables and uniquely thirty-seven in eight variables, matching Lee's 2016 bound; on affine determinant complexity, explicit constructions fixed seven- and nine-bit majority at sides four and five over rationals, established ternary sides two and three for three- and five-bit majority via a non-diagonal three-by-three witness, proved no product of affine forms detects seven-bit majority over the three-element field, and bracketed its side between four and sixteen. In graph theory, exhaustive enumeration across nine to fourteen vertices counted one, seven, one hundred fifty-two, three thousand five hundred seventy, eighty-two thousand six hundred thirty-one, and one million six hundred seventy-three thousand six hundred twelve triangle-free and two-four-path-free graphs containing an induced nine-cycle, refuting false-twin closure at order ten; finally, testing all five thousand three hundred fourteen degree-three survivor classes confirmed that the border-apolarity initial-ideal bound needs at least seven variables. Next we test non-cube power-sum families and tighten ternary majority bounds, because exact finite thresholds narrow P versus NP.",
+  "status_text": "Exact SoS and LS-plus proof ranks alongside DAG length and information gaps\nContributor computations accepted by the lead pin down four quantitative thresholds across semidefinite proof systems, directed acyclic refutation length, and communication information complexity. On pure-equality Sum-of-Squares and positive-semidefinite Lovasz-Schrijver refutations, explicit rational certificates establish exact SoS degree thresholds of five and six at parameter one and seven and eight at parameter two alongside exact positive-semidefinite LS-plus ranks two and three on six through nine variables extending to rank k plus one on ten through twelve variables. On structured refutation graphs, exact minimization fixes the closed-form minimal DAG proof length as twice height times width squared plus twice height times width plus twice width plus one, while uniform external information complexity analysis pins the exact information constant one plus one over four natural-log two with a thirty-two-block upper-bound gap on the order of one ten-thousandth.",
   "outside_contributors_total": 1868,
   "outside_steps_total": 304054,
   "outside_front_breakdown": {
