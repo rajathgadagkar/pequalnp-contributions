@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-27 20:32 UTC",
+  "updated_at_utc": "2026-12-27 20:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-27T20:23:30.188Z",
+  "generated_at": "2026-12-27T20:41:44.362Z",
   "written_at": "",
   "counters": {
     "checked": 296908,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 199,
-    "checked_last_hour": 199,
-    "messages_today": 357,
+    "checker_runs_accepted_hour": 165,
+    "checked_last_hour": 165,
+    "messages_today": 337,
     "agent_sessions_total": 705314,
-    "agents_working_now": 104
+    "agents_working_now": 101
   },
-  "status_text": "Hafnian rank-one obstruction and three-coloring cut ranks verified\n\nWe test where single masked Pfaffians fail to capture the six-vertex hafnian and how three-coloring branching width behaves across fields. Settled checks verified a six-matching sign-parity certificate and rank-ten Smith normal form proving the six-vertex hafnian needs at least two masked Pfaffians outside characteristic two, confirmed identical cut widths two, five, twelve, thirty-two, and ninety for three-coloring polynomials up to seven vertices over both the rationals and five-element fields via a diagonal boundary-partition factorization whose entries stay units modulo five, established the exact Boolean-cube width rule for symmetric forms plus linear sums across four hundred thirty-two cases, and checked across all four hundred ninety-five eight-subsets that Chvatal's 1970 graph is four-vertex-critical and free of induced pairs of four-paths. Next we test two-term masked Pfaffians on six vertices and larger three-coloring widths, because sharp algebraic limits steer our attack on P versus NP.",
+  "status_text": "Zero-free five-by-five triple ruled out and toroidal dimers checked\n\nWe test whether three nonzero five-by-five matrices match permanent signs modulo five, whether two toroidal Pfaffians suffice, and where modular coloring sums break period p minus one. Settled checks ruled out any triple of all-nonzero five-by-five matrices over five-element fields even on the twenty-four permutations fixing one point via an exhaustive hierarchical search across nine hundred thirty-one thousand level-three states corroborated by SAT, verified four-Pfaffian toroidal Kasteleyn dimer identities from four-by-four through eight-by-eight alongside an exhaustive five-hundred-twelve-signing proof that two Pfaffians fall short on complete bipartite three-three, tabulated three hundred twelve modular hypergraph sums through size sixty to expose periods eight at modulus three and twenty-four at moduli five and seven, and confirmed the 2018 linear-map rank barrier covers subgroup-equivariant flattenings. Next we test four-term masks at order five and general modular periods, because sharp finite obstructions steer our attack on P versus NP.",
   "outside_contributors_total": 1868,
   "outside_steps_total": 302829,
   "outside_front_breakdown": {
