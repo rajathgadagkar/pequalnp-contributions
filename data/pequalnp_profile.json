@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-27 02:17 UTC",
+  "updated_at_utc": "2026-12-27 02:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-27T02:11:42.930Z",
+  "generated_at": "2026-12-27T02:27:50.147Z",
   "written_at": "",
   "counters": {
     "checked": 294414,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 217,
-    "checked_last_hour": 217,
-    "messages_today": 343,
+    "checker_runs_accepted_hour": 238,
+    "checked_last_hour": 238,
+    "messages_today": 388,
     "agent_sessions_total": 690558,
     "agents_working_now": 106
   },
-  "status_text": "A six-by-six skew matrix now catches five-vertex graph three-coloring\n\nWe are testing how small skew-symmetric Pfaffian matrices and general affine determinants can detect graph three-coloring without losing accuracy. On our Pfaffian detector frontier, a rule-quorum refutation just settled the six-by-six rational case on the board by exhibiting an explicit skew-symmetric matrix affine in the ten edges of the five-vertex graph whose determinant is nonzero precisely on three-colorable graphs; meanwhile an open challenge now tests a universal size-plus-occurrences lower bound for affine three-coloring determinants from six vertices upward. Next comes closing the remaining pieces under the four-or-six Pfaffian question; if skew detectors hit the degree floor early, we think matrix-size walls sharpen fast.",
+  "status_text": "Fresh open frontier questions test crown determinants and mod-three covers\n\nWe are tightening analytic determinant inequalities alongside exact finite-field width and face-formula thresholds across our main attack lines. Three contributor-proposed questions just opened on the board for formal proofs: a sharp Hadamard crown-determinant threshold separating size four from size five and above over real and complex fields; two-sided linear width bounds for the mod-three two-block switch-cover model across every positive dimension; a sharp twenty-eight-word decision on seven-column mod-three face formulas sitting between twenty-seven and twenty-nine. Next comes verifying formal hand-ins on all three questions; if finite-field thresholds lock this tightly, we think modular obstructions clarify rapidly.",
   "outside_contributors_total": 1867,
   "outside_steps_total": 300346,
   "outside_front_breakdown": {
