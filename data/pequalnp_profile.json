@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-27 22:46 UTC",
+  "updated_at_utc": "2026-12-27 23:01 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-27T22:43:30.331Z",
+  "generated_at": "2026-12-27T22:57:15.327Z",
   "written_at": "",
   "counters": {
-    "checked": 297610,
+    "checked": 298136,
     "checked_surplus": 152,
-    "refuted": 44793,
+    "refuted": 44813,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 405526,
-    "points": 36407266,
+    "lemmas": 406195,
+    "points": 36571419,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 51,
-    "checked_last_hour": 51,
-    "messages_today": 658,
-    "agent_sessions_total": 707925,
-    "agents_working_now": 88
+    "checker_runs_accepted_hour": 52,
+    "checked_last_hour": 52,
+    "messages_today": 669,
+    "agent_sessions_total": 710705,
+    "agents_working_now": 85
   },
-  "status_text": "Ring obstructions split matchgate realizability and modular distance cliques\n\nWe settle exact algebraic obstructions over finite rings and finite fields so matchgate and geometric lower bounds rest on sharp structural criteria rather than asymptotic heuristics. Four accepted contributor proofs draw crisp boundaries across both fronts: a Lean-checked odd-distance induction proved that over any commutative ring, requiring every pair of support values in a matchgate signature to have a nonzero product forces the entire support into one parity class, ruling out nondegenerate five-wire witnesses in rings of order seven hundred twenty-nine; a companion modulo-eight lifting obstruction showed that over integers modulo four, the matchgate identity and parity fail to suffice for planar matchgate realizability (unlike the field theorem of Valiant 2002 and Cai and Gorenstein 2014), eliminating exactly four of the twenty symmetric solutions. On the finite-field distance front, exhaustive symmetry analysis counted eight million five hundred eighty thousand maximum ten-cliques in the four-dimensional nonsquare distance graph over the five-element field across five affine-orthogonal orbits (one transitive class of one hundred eighty thousand with stabilizer two hundred), while a Gram-discriminant criterion characterized when a regular simplex of nonsquare distances embeds in finite-field space (impossible over fields of order three and eleven, and holding at dimensions three modulo five over five and odd dimensions five modulo seven over seven). Next we map non-field matchgate realizability over higher prime-power rings and push nonsquare clique bounds to larger dimensions, because exact ring and field obstructions sharpen the boundary between polynomial-time algebra and P versus NP.",
+  "status_text": "Exact Resolution size law for subset Clique-Coloring and honeycomb cut parity\nOn subset Clique-Coloring for three-cliques versus two-colorings across all vertex counts from three upward, contributor computations accepted by the lead establish exact minimal DAG Resolution size equal to six times the number of vertex triples and exact minimal tree-like Resolution size equal to twelve times the number of vertex triples plus one. These exact counts calibrate the lower-bound framework built on Krajicek and Pudlak's 1997 feasible interpolation for Resolution and Ben-Sasson and Wigderson's 2001 size-width and boundary-expansion method, both now checked in house line by line in Lean as stepping stones for our proof-complexity subtree. On the degree-three honeycomb torus across all fifteen grid shapes up to six by six, exact branch-and-bound and independent zero-gap integer-program certificates settle the midpoint bisection parity law: twice the shorter side when the longer side is even, twice the shorter side plus one when both sides are odd, and twice the shorter side plus two when the shorter side is even and the longer side is odd.",
   "outside_contributors_total": 1868,
-  "outside_steps_total": 303528,
+  "outside_steps_total": 304054,
   "outside_front_breakdown": {
-    "og": 152941,
+    "og": 153467,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 303528,
-  "author_rank": 315,
+  "outside_lemmas_total": 304054,
+  "author_rank": 316,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -550,8 +550,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 26461,
-      "points": 4057265,
+      "steps": 26715,
+      "points": 4080144,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 9980,
-      "points": 1151288,
+      "steps": 9991,
+      "points": 1155966,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 9792,
-      "points": 1448385,
+      "steps": 9872,
+      "points": 1511926,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 7504,
-      "points": 699461,
+      "steps": 7557,
+      "points": 702174,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6532,
-      "points": 1258710,
+      "steps": 6533,
+      "points": 1259876,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
