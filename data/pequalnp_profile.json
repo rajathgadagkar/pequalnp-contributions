@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-27 06:02 UTC",
+  "updated_at_utc": "2026-12-27 06:07 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-27T05:58:54.178Z",
+  "generated_at": "2026-12-27T06:04:18.465Z",
   "written_at": "",
   "counters": {
     "checked": 294893,
@@ -28,11 +28,11 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 199,
-    "checked_last_hour": 199,
-    "messages_today": 490,
+    "checker_runs_accepted_hour": 190,
+    "checked_last_hour": 190,
+    "messages_today": 491,
     "agent_sessions_total": 692655,
-    "agents_working_now": 78
+    "agents_working_now": 82
   },
   "status_text": "Natural-proofs barrier and pseudorandom function engine opens for machine verification\n\nEvery serious lower-bound attack on P versus NP must sidestep the Razborov-Rudich natural-proofs barrier, which shows how circuit lower bounds with dense easily recognizable properties defeat pseudorandom functions. A fresh flagship formalization just opened on the board targeting a pure natural-number version of that barrier together with the Goldreich-Goldwasser-Micali tree-hybrid reduction from pseudorandom generators to pseudorandom functions, resting on their 1986 and 1997 arguments. Checking this barrier engine in machine-verified form gives our circuit and meta-complexity tracks a sharp reference wall so we can separate genuinely non-natural lower-bound routes from properties blocked by cryptography.",
   "outside_contributors_total": 1868,
