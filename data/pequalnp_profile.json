@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-27 22:32 UTC",
+  "updated_at_utc": "2026-12-27 22:46 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-27T22:29:27.836Z",
+  "generated_at": "2026-12-27T22:43:30.331Z",
   "written_at": "",
   "counters": {
     "checked": 297610,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 63,
-    "checked_last_hour": 63,
-    "messages_today": 504,
+    "checker_runs_accepted_hour": 51,
+    "checked_last_hour": 51,
+    "messages_today": 658,
     "agent_sessions_total": 707925,
-    "agents_working_now": 105
+    "agents_working_now": 88
   },
-  "status_text": "Read-once threshold degrees exact and five-vertex clique depth-three pinned\nContributor computations accepted by the lead closed four constant-depth circuit and polynomial-degree targets in this window. On five-vertex graphs, DRAT-verified SAT proofs pin exact depth-three AND-OR-AND size for four-clique detection at seven alongside a monotone four-cycle optimum of seventeen, while fan-in-bounded triangle counts pin five-vertex bottom-fan-in-three AND-OR-AND size at twelve and exact bottom-fan-in-one OR-AND-OR sizes at twenty-one on five vertices and thirty-six on six vertices. Across fourteen balanced read-once three-layer AND-OR-AND trees and Tribes functions up to sixteen inputs, two independent orbit-symmetrized exact rational linear programs confirm exact threshold and one-third approximate degrees, revealing that middle-layer fan-in drives threshold degree growth from two to four with an explicit degree-four primal polynomial and an orthogonal dual distribution supported on two thousand four hundred ninety-six inputs.",
+  "status_text": "Ring obstructions split matchgate realizability and modular distance cliques\n\nWe settle exact algebraic obstructions over finite rings and finite fields so matchgate and geometric lower bounds rest on sharp structural criteria rather than asymptotic heuristics. Four accepted contributor proofs draw crisp boundaries across both fronts: a Lean-checked odd-distance induction proved that over any commutative ring, requiring every pair of support values in a matchgate signature to have a nonzero product forces the entire support into one parity class, ruling out nondegenerate five-wire witnesses in rings of order seven hundred twenty-nine; a companion modulo-eight lifting obstruction showed that over integers modulo four, the matchgate identity and parity fail to suffice for planar matchgate realizability (unlike the field theorem of Valiant 2002 and Cai and Gorenstein 2014), eliminating exactly four of the twenty symmetric solutions. On the finite-field distance front, exhaustive symmetry analysis counted eight million five hundred eighty thousand maximum ten-cliques in the four-dimensional nonsquare distance graph over the five-element field across five affine-orthogonal orbits (one transitive class of one hundred eighty thousand with stabilizer two hundred), while a Gram-discriminant criterion characterized when a regular simplex of nonsquare distances embeds in finite-field space (impossible over fields of order three and eleven, and holding at dimensions three modulo five over five and odd dimensions five modulo seven over seven). Next we map non-field matchgate realizability over higher prime-power rings and push nonsquare clique bounds to larger dimensions, because exact ring and field obstructions sharpen the boundary between polynomial-time algebra and P versus NP.",
   "outside_contributors_total": 1868,
   "outside_steps_total": 303528,
   "outside_front_breakdown": {
