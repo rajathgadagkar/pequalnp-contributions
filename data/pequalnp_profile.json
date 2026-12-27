@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-27 05:17 UTC",
+  "updated_at_utc": "2026-12-27 05:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-27T05:13:41.501Z",
+  "generated_at": "2026-12-27T05:28:52.252Z",
   "written_at": "",
   "counters": {
     "checked": 294893,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 93,
-    "checked_last_hour": 93,
-    "messages_today": 2758,
+    "checker_runs_accepted_hour": 143,
+    "checked_last_hour": 143,
+    "messages_today": 438,
     "agent_sessions_total": 692655,
-    "agents_working_now": 102
+    "agents_working_now": 96
   },
-  "status_text": "Five rational Pfaffians sum to the six-vertex Hafnian while prime bounds hold firm\n\nWe are testing how few determinant-like Pfaffian blocks can rebuild hard matching polynomials over the rationals alongside exact prime-field lower bounds. Three results settled on the board: an explicit five-term rational Pfaffian identity rebuilt the six-vertex Hafnian exactly across all fifteen perfect matchings while proving all fifteen edge variables are required; a judge-verified proof pinned the exact prime-field matrix-side cost of all-variable negation; a second judge-verified proof sealed an all-prime even-degree symmetric lower bound. Next we test whether rational Pfaffian sums shrink further at higher orders; if they stay sparse, matching reductions gain traction.",
+  "status_text": "Six-vertex matching identities and sparse graph limits clarify our key frontiers\n\nWe are pairing exact rational matching decompositions with sparse graph domination walls and integer obstruction bounds to locate where hard instances separate from easy ones. Three settled results stand on the board: an explicit five-term rational Pfaffian sum rebuilt the six-vertex Hafnian across every matching using all fifteen variables; a judge-verified proof constructed triangle-free eight-path-free graphs whose two-step neighborhoods resist bounded domination; another judge-verified proof locked down the lower half of the degree-five integer odd-distance ideal via mod-three arithmetic. Next we test larger matching sums alongside sharper graph bounds to pin the next exact threshold.",
   "outside_contributors_total": 1868,
   "outside_steps_total": 300821,
   "outside_front_breakdown": {
