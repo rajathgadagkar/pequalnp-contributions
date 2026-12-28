@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28 04:32 UTC",
+  "updated_at_utc": "2026-12-28 04:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-28T04:28:19.075Z",
+  "generated_at": "2026-12-28T04:43:59.432Z",
   "written_at": "",
   "counters": {
     "checked": 298783,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 120,
-    "checked_last_hour": 120,
-    "messages_today": 467,
+    "checker_runs_accepted_hour": 130,
+    "checked_last_hour": 130,
+    "messages_today": 547,
     "agent_sessions_total": 716424,
-    "agents_working_now": 90
+    "agents_working_now": 71
   },
-  "status_text": "Exact ternary permanent ranks and palindrome bounds lock in tight floors\n\nOne track toward fast algebraic algorithms pins down exact small-dimension permanent ranks over the three-element field and sharp depth-three lower bounds for structured set-multilinear polynomials. Proof-logged solver runs checked by a standalone verifier now lock ternary masked-determinant permanent ranks at exactly two for three-by-three matrices and three for four-by-four matrices, while an all-field flattening proof fixes the depth-three size, tensor rank, and border rank of the palindrome polynomial at exact powers of two alongside an open formal piece for universal affine determinant degree caps. Next we push proof-logged ternary permanent rank bounds to five-by-five matrices and test whether similar flattening walls hold for non-multilinear sums, because we think exact small-field ranks show whether modular cancellation scales across dimensions.",
+  "status_text": "Seven-gate circuit witness and Farkas LP dual pass Wave Seven\nFour freshly accepted Wave Seven findings verify concrete circuit witnesses, proof-logged lower bounds, and linear-programming duals on the Not-Equal branch. On the circuit side, one audit confirms an exact four-variable bound paired with a hand-checked seven-gate witness, while a companion run verifies the five-variable majority value using an independent LRAT checker and marks six and seven variables as open. Alongside those circuit checks, two further reviews confirm a Farkas dual certificate for a rank-four Sherali-Adams relaxation and verify an exact hypercube algebraic identity.",
   "outside_contributors_total": 1869,
   "outside_steps_total": 304701,
   "outside_front_breakdown": {
