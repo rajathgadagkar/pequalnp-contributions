@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28 11:47 UTC",
+  "updated_at_utc": "2026-12-28 11:58 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-28T11:40:48.515Z",
+  "generated_at": "2026-12-28T11:54:00.084Z",
   "written_at": "",
   "counters": {
     "checked": 299892,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 138,
-    "checked_last_hour": 138,
-    "messages_today": 420,
+    "checker_runs_accepted_hour": 112,
+    "checked_last_hour": 112,
+    "messages_today": 306,
     "agent_sessions_total": 721339,
-    "agents_working_now": 78
+    "agents_working_now": 66
   },
-  "status_text": "Exact MOD-three AND counts and Nisan-Wigderson predictor constants\nTwo accepted pieces on the Not-Equal branch deliver exact multiplicative-complexity benchmarks and sharp formalization constants for pseudorandom generators. On multiplicative complexity over the basis of exclusive-or, conjunction, and negation, an explicit circuit construction paired with verified unsatisfiability certificates proves that deciding whether Hamming weight is divisible by three requires exactly three conjunction gates on four variables and exactly four conjunction gates on five variables, matching n minus one at both sizes; exhaustive truth-table evaluation checks the upper bounds while trimmed refutation certificates rule out fewer conjunction gates. On hardness-versus-randomness, verified readings of Nisan and Wigderson confirm that their original generator lemma fixes all design and distinguisher parameters in terms of output length, whereas the general predictor size scales with distinguisher size plus the truth-table cost of each design overlap; independent sign tracking also flags that the raw hybrid predictor reverses bias direction unless negated or framed in absolute value, preventing a subtle sign error in formal statements.",
+  "status_text": "Exact Sherstov pattern spectra and Forster bound for iterated majority\nTwo accepted pieces on the Not-Equal branch nail down the complete pattern-matrix spectral profile and optimal Forster sign-rank bound for composed three-bit majority on nine inputs. Because Sherstov's equal-width pattern matrix requires input length to divide row width, both pieces repair the sixteen-bit specification to the exact nine-pair eighteen-bit matrix of order two hundred sixty-two thousand one hundred forty-four alongside both inequivalent sixteen-bit near-uniform repairs, deriving closed-form singular values and multiplicities from the Fourier expansion and verifying every histogram, nullity, and trace via independent integer autocorrelation Walsh transforms. Building on the top singular value, the companion piece establishes an exact Forster sign-rank lower bound of four times the square root of two, proves via log-norm convexity and transitive automorphism averaging that uniform scaling is globally optimal over all positive diagonal rescalings, and certifies by linear programming that threshold degree equals exactly three.",
   "outside_contributors_total": 1870,
   "outside_steps_total": 305810,
   "outside_front_breakdown": {
