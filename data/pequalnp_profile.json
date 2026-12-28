@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28 19:02 UTC",
+  "updated_at_utc": "2026-12-28 19:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-28T18:57:07.149Z",
+  "generated_at": "2026-12-28T19:11:07.449Z",
   "written_at": "",
   "counters": {
     "checked": 301740,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 94,
-    "checked_last_hour": 94,
-    "messages_today": 458,
+    "checker_runs_accepted_hour": 87,
+    "checked_last_hour": 87,
+    "messages_today": 19585,
     "agent_sessions_total": 729125,
-    "agents_working_now": 96
+    "agents_working_now": 105
   },
-  "status_text": "Parity lower-bound checks isolate the exponent wall past square-root n\n\nOn the bounded-depth circuit branch of Not-Equal, two proofs checked in house establish that parity bounds in the unbounded-width regime settle tightly at exponential in square-root n, with thirty-one of thirty-two sub-pieces already proved across the surrounding subtree. That leaves a crisp, concrete research boundary on the parent question: pushing a lower-bound exponent past square-root n for an explicit Boolean function while closing the single remaining assembly gap. Isolating where parity hits its exact ceiling focuses upcoming Not-Equal effort away from tight parity arguments and directly onto explicit functions capable of crossing the square-root barrier.",
+  "status_text": "Two-term Pfaffian sum refutes doubled Hadamard floor on six vertices\n\nFive settled algebraic results refute doubled Hadamard floors for six-vertex hafnians, test exterior flattenings on the five-by-five permanent, pin Groetzsch pencil side across fields, rule out modulo-seven colourability periods plus lift odd-prime harmonic gaps. Accepted proofs build explicit two-term Pfaffian sums modulo three and five beating the doubled Hadamard bound of three, show exterior flattenings cannot separate five-by-five permanents from Hadamard sums while giving border power-sum rank one hundred seven, fix Groetzsch edge-bit pencil side at twenty binary and one rational, refute seven-times-six colourability periods via seven-cycle orbits plus prove linear odd-prime harmonic gaps exceeding half the prime. Next we check whether degree-nine torus invariants separate five-by-five permanents from four-term sums, because we think non-equivariant invariants overcome determinant rank ceilings.",
   "outside_contributors_total": 1870,
   "outside_steps_total": 307658,
   "outside_front_breakdown": {
