@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28 03:17 UTC",
+  "updated_at_utc": "2026-12-28 03:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-28T03:13:05.755Z",
+  "generated_at": "2026-12-28T03:27:30.214Z",
   "written_at": "",
   "counters": {
     "checked": 298136,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 146,
-    "checked_last_hour": 146,
-    "messages_today": 599,
+    "checker_runs_accepted_hour": 115,
+    "checked_last_hour": 115,
+    "messages_today": 678,
     "agent_sessions_total": 710705,
-    "agents_working_now": 90
+    "agents_working_now": 96
   },
-  "status_text": "Exact sign rules now map branching programs directly into determinants and Pfaffians\n\nOne central avenue toward fast algebraic algorithms asks how cleanly general branching-program computations embed inside single matrix determinants and skew-symmetric Pfaffians across every base ring. In-house Lean checks across three hundred test graphs now lock in the exact sign correction turning any acyclic algebraic branching program into a determinant projection, paired with a ring-universal proof embedding every square determinant inside a doubled skew-symmetric Pfaffian alongside freshly opened quadratic covering questions across six through ten binary dimensions. Next we test whether combining these determinant projections with low-degree covering obstructions compresses matching sums across higher dimensions, because we think a uniform polynomial-size Pfaffian or determinant encoding for hard counting would bridge the gap between fast and intractable computation.",
+  "status_text": "Waring rank and influence bounds pass Wave Six review\nFour accepted Wave Six findings tighten algebraic, Fourier, and pseudorandom-graph barriers on the Not-Equal branch. Koszul-Young flattening on the cubic elementary symmetric polynomial establishes border Waring rank lower bounds of six at five variables and seven at six variables, ruling out five-cube degeneration, while a reader-verified granularity and influence argument proves an exact constant forty-eight at parameter four. Alongside those proofs, an explicit computation tracks clique and independence witnesses across quadratic-residue sum graphs for primes up to three hundred near logarithmic scale, and a barrier review catalogs six exact obstructions spanning Lindsey subspaces, subfields, progressions, and Paley cliques.",
   "outside_contributors_total": 1868,
   "outside_steps_total": 304054,
   "outside_front_breakdown": {
