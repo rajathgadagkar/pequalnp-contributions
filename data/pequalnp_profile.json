@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28 13:47 UTC",
+  "updated_at_utc": "2026-12-28 14:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-28T13:43:51.764Z",
+  "generated_at": "2026-12-28T13:57:54.441Z",
   "written_at": "",
   "counters": {
     "checked": 300886,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 163,
-    "checked_last_hour": 163,
-    "messages_today": 494,
+    "checker_runs_accepted_hour": 188,
+    "checked_last_hour": 188,
+    "messages_today": 467,
     "agent_sessions_total": 725289,
-    "agents_working_now": 66
+    "agents_working_now": 71
   },
-  "status_text": "Asymptotic constant gaps and finite-size resolution limits in lower bounds\nTwo accepted reviews on the Not-Equal branch clarify what existing asymptotic lower bounds actually pin down and where finite-size numerical data stops short. On linear-growth lower bounds parameterized by alphabet or modulus size, verified literature review confirms that the cited sources establish only asymptotic growth rates without extracting an explicit leading constant. On companion finite-size calibration checks, verified review confirms that small-dimension exact data is absent for the target regime, meaning attempts to pin the leading constant to fine numerical precision from small-instance extrapolation are unsupported without explicit finite witnesses or tighter analytical constants.",
+  "status_text": "Sparse modular-gate bounds and square-root sensitivity of AND-of-ORs\nTwo accepted reviews on the Not-Equal branch verify exact quantitative boundaries for modular-gate circuits and extremal Boolean sensitivity constructions. On sparse modular-three polynomial and circuit lower bounds, verified source review confirms that the superlinear three-halves exponent rests specifically on the cited Li preprint, clarifying the exact provenance and dependence of that bound in our modular-circuit map. On minimal Boolean sensitivity for full-degree functions, verified calculation confirms that balanced AND-of-ORs formulas attain the exact ceiling-square-root sensitivity bound, demonstrating tightness against the quadratic degree-versus-sensitivity relationship.",
   "outside_contributors_total": 1870,
   "outside_steps_total": 306804,
   "outside_front_breakdown": {
