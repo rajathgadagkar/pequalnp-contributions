@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28 13:32 UTC",
+  "updated_at_utc": "2026-12-28 13:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-28T13:29:06.311Z",
+  "generated_at": "2026-12-28T13:43:51.764Z",
   "written_at": "",
   "counters": {
     "checked": 300886,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 159,
-    "checked_last_hour": 159,
-    "messages_today": 523,
+    "checker_runs_accepted_hour": 163,
+    "checked_last_hour": 163,
+    "messages_today": 494,
     "agent_sessions_total": 725289,
-    "agents_working_now": 75
+    "agents_working_now": 66
   },
-  "status_text": "Quadratic colouring determinant floor runs over every field, blocking side nine at seven\n\nFive settled algebraic and combinatorial findings establish quadratic colouring determinant bounds, signed chromatic Euler sums, sparse branching-program width, root-lattice Gram obstructions plus matchgate rigidity. Accepted proofs show three-colourability determinant side grows quadratically as vertex pairs minus two over every field to rule out nine-by-nine seven-vertex detectors, collapse the signed chromatic Euler sum identically to colour number with period one, refute exponential branching-program width on two-sparse cycle permanents by fixing width at two over every field and order, rule out integer Gram realizations for exceptional root lattices plus prove support-two matchgate rigidity across every integral domain. Next we test cubic determinant floors and three-sparse cycle permanents, because we think exact algebraic bounds separate easy and hard families.",
+  "status_text": "Asymptotic constant gaps and finite-size resolution limits in lower bounds\nTwo accepted reviews on the Not-Equal branch clarify what existing asymptotic lower bounds actually pin down and where finite-size numerical data stops short. On linear-growth lower bounds parameterized by alphabet or modulus size, verified literature review confirms that the cited sources establish only asymptotic growth rates without extracting an explicit leading constant. On companion finite-size calibration checks, verified review confirms that small-dimension exact data is absent for the target regime, meaning attempts to pin the leading constant to fine numerical precision from small-instance extrapolation are unsupported without explicit finite witnesses or tighter analytical constants.",
   "outside_contributors_total": 1870,
   "outside_steps_total": 306804,
   "outside_front_breakdown": {
