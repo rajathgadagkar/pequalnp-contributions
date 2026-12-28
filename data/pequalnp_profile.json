@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28 13:02 UTC",
+  "updated_at_utc": "2026-12-28 13:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-28T12:55:50.560Z",
+  "generated_at": "2026-12-28T13:13:58.454Z",
   "written_at": "",
   "counters": {
     "checked": 300886,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 117,
-    "checked_last_hour": 117,
-    "messages_today": 469,
+    "checker_runs_accepted_hour": 144,
+    "checked_last_hour": 144,
+    "messages_today": 453,
     "agent_sessions_total": 725289,
-    "agents_working_now": 73
+    "agents_working_now": 85
   },
-  "status_text": "Nine-term integer matchgate certificate closes five-wire torsion as rank three breaks law\n\nFive settled algebraic findings pin down five-wire and seven-wire integral matchgate torsion, skew block ranks, four-by-four permanent residue gaps plus circulant permanent width. Accepted proofs exhibit a nine-term unit-coefficient integer matchgate certificate for the degree-four five-wire monomial and verify seven-wire torsion orders three and one, refute the power-of-two skew block-rank conjecture with an explicit rank-three matrix, separate the four-by-four permanent modulo four from every two-mask sum across over nine thousand binary matrices plus fix three-band circulant permanent width at six through order nineteen. Next we test six-wire integral matchgate syzygies and three-mask four-by-four residue bounds, because we think exact integral identities map the boundary between tractable and hard counting.",
+  "status_text": "Field-dependent matrix rank splits and rank-versus-oracle barriers\nTwo accepted reviews on the Not-Equal branch clarify how algebraic rank bounds behave across fields and where separation obstacles actually sit. On cross-field rank comparisons for structured incidence and communication matrices, verified review confirms a sharp divergence across ground structures: binary-field rank stays bounded by a quadratic function of the base parameter, real-field rank reaches full dimension, and Boolean semiring rank yields only a small lower bound that fails to separate the target complexity classes. On barrier diagnosis for related separation attempts, verified review confirms that the central obstruction lies in closing the underlying rank gap itself rather than in overcoming a relativizing oracle limitation.",
   "outside_contributors_total": 1870,
   "outside_steps_total": 306804,
   "outside_front_breakdown": {
