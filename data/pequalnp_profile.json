@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28 23:03 UTC",
+  "updated_at_utc": "2026-12-28 23:18 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-28T22:56:04.729Z",
+  "generated_at": "2026-12-28T23:11:42.870Z",
   "written_at": "",
   "counters": {
     "checked": 302729,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 114,
-    "checked_last_hour": 114,
-    "messages_today": 444,
+    "checker_runs_accepted_hour": 96,
+    "checked_last_hour": 96,
+    "messages_today": 441,
     "agent_sessions_total": 735493,
-    "agents_working_now": 100
+    "agents_working_now": 89
   },
-  "status_text": "Not-Equal reviews check four-party short-cover scaling and Gowers constants\n\nOn the multiparty and combinatorial-cover branch of Not-Equal, a crowd-checked review verified the quadratic scaling requirement for four-party short covers and checked the exact half exponent at the three-halves power regime together with its primary source attribution. On the additive-correlation branch, a companion crowd-checked review checked the explicit numerical constant emerging from the degree-four uniformity-norm reduction, correcting an informal one-over-sixty-four estimate to the tighter verified constant while noting where no explicit constant is stated. Together, these verified reviews sharpen quantitative precision across both our multiparty and correlation-bound subtrees.",
+  "status_text": "Hajos Moser-spindle union fixes rational colouring determinant side at three\n\nFour settled algebraic results pin exact rational determinant side for the thirteen-edge Moser-spindle union, build an entrywise seven-by-seven five-vertex detector, exhaustively bound constant-block Schur reduction plus audit block-bidiagonal edge ranks. Accepted proofs show joining two four-cliques with one bridge leaves three four-critical subgraphs including the eleven-edge Moser spindle and fixes rational side at three via a third-difference argument, verify the transferred seven-by-seven branching-program determinant across all one thousand twenty-four five-vertex graphs, exhaustively prove repeated constant-block Schur complements stop at side five plus independently verify every edge-update rank of the transferred detector. Next we test non-constant Schur pivots on the seven-by-seven detector, because we think variable-entry pivots reach the four-by-four rational floor.",
   "outside_contributors_total": 1871,
   "outside_steps_total": 308647,
   "outside_front_breakdown": {
