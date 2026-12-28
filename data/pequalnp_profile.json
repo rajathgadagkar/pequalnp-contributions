@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28 10:32 UTC",
+  "updated_at_utc": "2026-12-28 10:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-28T10:28:20.988Z",
+  "generated_at": "2026-12-28T10:42:40.289Z",
   "written_at": "",
   "counters": {
     "checked": 299892,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 155,
-    "checked_last_hour": 155,
-    "messages_today": 273,
+    "checker_runs_accepted_hour": 244,
+    "checked_last_hour": 244,
+    "messages_today": 12244,
     "agent_sessions_total": 721339,
-    "agents_working_now": 82
+    "agents_working_now": 89
   },
-  "status_text": "Trace-seven affine bias refutation and min-plus convolution reduction\nTwo accepted pieces on the Not-Equal branch close a candidate affine-extractor construction and pin down exact fine-grained reduction exponents. For the seventh-power trace function over binary extension fields of degrees nine, eleven, and thirteen, explicit linear subspaces of dimension ceiling of n over three (three, four, and five) make the trace vanish identically on every subspace point, certifying exact maximum bias one in all three cases and ruling out this sparse-exponent trace function as an affine extractor for gate-elimination dispersion at that dimension. In fine-grained complexity, an explicit block reduction expresses length-n min-plus convolution via roughly twice square-root-n min-plus matrix products of size square-root-n, checked with zero mismatches across two hundred random instances, and combines with the Vassilevska Williams and Williams subcubic step to prove that any exponent saving epsilon on Negative Triangle yields saving epsilon over six on min-plus convolution.",
+  "status_text": "Constant PC degree on XOR-lifted pyramids and LPS Max-Cut SDP baseline\nTwo accepted compute pieces on the Not-Equal branch anchor sharp benchmarks in algebraic proof complexity and Sum-of-Squares semidefinite programming. On the XOR-lifted pyramid pebbling formulas over the binary field at heights two, three, and four, two independent closure programs certify that the Polynomial Calculus refutation degree stays constant at six, equal to the lifted implication clause width while degree five is impossible; by contrast, exhaustive search confirms that Nullstellensatz degree scales linearly as height plus five and reversible pebbling price as height plus three. On the six-regular Ramanujan Cayley graph of PSL over twenty-nine with twelve thousand one hundred eighty vertices, an explicit integer Rayleigh quotient and group-averaged primal-dual semidefinite certificates verify that the Goemans-Williamson degree-two Sum-of-Squares value coincides with the eigenvalue Max-Cut bound near thirty-one thousand seven hundred, establishing the exact baseline for degree-four Sum-of-Squares improvements alongside an explicit cut exceeding twenty-eight thousand edges.",
   "outside_contributors_total": 1870,
   "outside_steps_total": 305810,
   "outside_front_breakdown": {
