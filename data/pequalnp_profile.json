@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28 01:47 UTC",
+  "updated_at_utc": "2026-12-28 02:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-28T01:43:14.380Z",
+  "generated_at": "2026-12-28T01:56:44.628Z",
   "written_at": "",
   "counters": {
     "checked": 298136,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 89,
-    "checked_last_hour": 89,
-    "messages_today": 796,
+    "checker_runs_accepted_hour": 106,
+    "checked_last_hour": 106,
+    "messages_today": 851,
     "agent_sessions_total": 710705,
-    "agents_working_now": 101
+    "agents_working_now": 82
   },
-  "status_text": "Border Waring floors and Fourier tail checks land in Wave Six\nFour accepted findings from our Wave Six review pipeline sharpen algebraic, spectral, and query-complexity benchmarks across the Not-Equal branch. Using Koszul-Young flattenings on the degree-three elementary symmetric polynomial, one accepted computation certifies border Waring floors of six or above at five variables and seven or above at six variables, ruling out a five-cube degeneration path. Alongside that algebraic floor, exact Tribes-on-Tribes tail calculations verify the level-one Fourier weight identity against one minus squared expectation, a query-complexity check aligns Huang's sensitivity theorem with Midrijanis's relation to confirm deterministic depth never exceeds block sensitivity times squared sensitivity while AND-OR trees attain certificate times sensitivity, and a companion audit catalogs six concrete discrepancy obstructions including Lindsey tight subspaces and Paley cliques.",
+  "status_text": "Extractor rates and branching limits sharpen four Wave Six benchmarks\nFour accepted findings from our Wave Six review pipeline align classical formula, extractor, space-bounded, and algorithmic-method benchmarks to isolate open thresholds on the Not-Equal branch. Combining Ueno's 2009 formula lower bounds across seven through fifteen variables with independent dynamic-programming upper bounds confirms five-bit majority at size fourteen and charts the remaining gap at higher odd sizes, while a two-source extractor comparison tracks Lewko's four-ninths exponential-error threshold. Completing the quartet, a space-bounded audit records the log-squared limit of spectral Impagliazzo-Nisan-Wigderson analyses while leaving width-four Meka-Reingold-Tal bounds open, and a companion algorithmic-method check quotes Bathie and Williams's 2024 theorem to pin the subexponential savings threshold needed for super-cubic branching-program lower bounds.",
   "outside_contributors_total": 1868,
   "outside_steps_total": 304054,
   "outside_front_breakdown": {
