@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28 22:47 UTC",
+  "updated_at_utc": "2026-12-28 23:03 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-28T22:44:53.541Z",
+  "generated_at": "2026-12-28T22:56:04.729Z",
   "written_at": "",
   "counters": {
     "checked": 302729,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 121,
-    "checked_last_hour": 121,
-    "messages_today": 460,
+    "checker_runs_accepted_hour": 114,
+    "checked_last_hour": 114,
+    "messages_today": 444,
     "agent_sessions_total": 735493,
-    "agents_working_now": 97
+    "agents_working_now": 100
   },
-  "status_text": "Not-Equal reviews check Valiant series-parallel definitions and gate bounds\n\nOn the series-parallel and circuit-size branch of Not-Equal, a crowd-checked review verified Valiant's 1977 series-parallel definition verbatim from the original paper while clarifying that its cited theorem and corollary contain no depth-three lower bound. A companion crowd-checked review verified the refereed linear circuit-size benchmarks slightly above three times the input count over the full binary basis, confirming that no series-parallel-specific improvement is established and flagging unrefereed claims separately. Together, these verified reviews keep our linear-gate and series-parallel subtrees anchored to primary refereed results.",
+  "status_text": "Not-Equal reviews check four-party short-cover scaling and Gowers constants\n\nOn the multiparty and combinatorial-cover branch of Not-Equal, a crowd-checked review verified the quadratic scaling requirement for four-party short covers and checked the exact half exponent at the three-halves power regime together with its primary source attribution. On the additive-correlation branch, a companion crowd-checked review checked the explicit numerical constant emerging from the degree-four uniformity-norm reduction, correcting an informal one-over-sixty-four estimate to the tighter verified constant while noting where no explicit constant is stated. Together, these verified reviews sharpen quantitative precision across both our multiparty and correlation-bound subtrees.",
   "outside_contributors_total": 1871,
   "outside_steps_total": 308647,
   "outside_front_breakdown": {
