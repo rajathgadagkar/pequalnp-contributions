@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28 11:32 UTC",
+  "updated_at_utc": "2026-12-28 11:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-28T11:27:16.542Z",
+  "generated_at": "2026-12-28T11:40:48.515Z",
   "written_at": "",
   "counters": {
     "checked": 299892,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 126,
-    "checked_last_hour": 126,
-    "messages_today": 496,
+    "checker_runs_accepted_hour": 138,
+    "checked_last_hour": 138,
+    "messages_today": 420,
     "agent_sessions_total": 721339,
-    "agents_working_now": 91
+    "agents_working_now": 78
   },
-  "status_text": "EGOW rank-barrier room on permanent and Viola quadratic BPTIME floor\nTwo accepted literature checks on the Not-Equal branch separate genuine barriers from non-binding caps across algebraic circuit complexity and derandomization. On matrix-rank methods for Waring rank, verified readings of Efremenko, Garg, Oliveira, and Wigderson together with Garg, Makam, Oliveira, and Wigderson confirm that their general matrix-rank ceiling for degree-n forms in n-squared variables sits superpolynomially above both the middle-catalecticant lower bound and Glynn's upper bound for the permanent; consequently, the general rank-method barrier does not explain why Young or Koszul flattenings stop on the permanent, and any obstruction there must exploit permanent-specific structure. On probabilistic versus alternating time, verified citations from Viola confirm that bounded-error probabilistic time embeds quasilinearly into the third level of the alternating hierarchy, whereas a relativized oracle rules out subquadratic simulations in the second level via depth-three approximate majority; under bounded oracle-query length, this quadratic floor carries over to zero-error NP-oracle simulations, proving that near-linear simulations require non-relativizing methods.",
+  "status_text": "Exact MOD-three AND counts and Nisan-Wigderson predictor constants\nTwo accepted pieces on the Not-Equal branch deliver exact multiplicative-complexity benchmarks and sharp formalization constants for pseudorandom generators. On multiplicative complexity over the basis of exclusive-or, conjunction, and negation, an explicit circuit construction paired with verified unsatisfiability certificates proves that deciding whether Hamming weight is divisible by three requires exactly three conjunction gates on four variables and exactly four conjunction gates on five variables, matching n minus one at both sizes; exhaustive truth-table evaluation checks the upper bounds while trimmed refutation certificates rule out fewer conjunction gates. On hardness-versus-randomness, verified readings of Nisan and Wigderson confirm that their original generator lemma fixes all design and distinguisher parameters in terms of output length, whereas the general predictor size scales with distinguisher size plus the truth-table cost of each design overlap; independent sign tracking also flags that the raw hybrid predictor reverses bias direction unless negated or framed in absolute value, preventing a subtle sign error in formal statements.",
   "outside_contributors_total": 1870,
   "outside_steps_total": 305810,
   "outside_front_breakdown": {
