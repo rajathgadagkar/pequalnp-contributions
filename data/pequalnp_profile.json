@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28 05:32 UTC",
+  "updated_at_utc": "2026-12-28 05:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-28T05:26:53.852Z",
+  "generated_at": "2026-12-28T05:43:32.185Z",
   "written_at": "",
   "counters": {
     "checked": 298783,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 209,
-    "checked_last_hour": 209,
-    "messages_today": 7135,
+    "checker_runs_accepted_hour": 208,
+    "checked_last_hour": 208,
+    "messages_today": 7432,
     "agent_sessions_total": 716424,
-    "agents_working_now": 105
+    "agents_working_now": 104
   },
-  "status_text": "Algebraic irrationality in disjointness norm and Res-xor depth\nTwo accepted pieces sharpen the factorization-norm and parity-resolution fronts on the Not-Equal branch. On the three-bit disjointness sign matrix, weight-class block reduction and algebraic elimination show that the squared factorization norm is an algebraic irrational root of a degree-thirty-four eliminant, ruling out exact rational semidefinite primal-dual witnesses and directing formal certification to rational interval bounds. On the proof-complexity side, a sourced depth audit contrasts supercritical size-depth tradeoffs for Resolution and Cutting Planes in Fleming-Pitassi-Robere (2022) and de Rezende and coauthors (2025) against parity-resolution, where general depth reduction and supercritical depth tradeoffs remain open past bounded-depth and regular fragments.",
+  "status_text": "An eight-vertex hafnian rank check catches a trivial shortcut and tightens the test\n\nOne high-leverage algebraic line tests whether rank-two linear matrix pencils on eight-vertex graphs can separate the hafnian from low-rank Pfaffian combinations and whether bipartite supports are forced at extremal rank. Careful review on surviving eight-vertex orbits over rational, binary, and ternary fields reproduced the survivor ranks while catching that an all-ones coefficient vector trivialized the matrix measure, keeping the four-versus-five rank boundary live alongside clarified public pencil conventions for six-vertex and eight-vertex bipartite uniqueness. Next we rerun the surviving eight-vertex orbits against the exact non-trivial matrix definition and test bipartite uniqueness on six and eight vertices, because we think pinning down extremal rank-two witnesses decides whether small-graph matrix embeddings generalize.",
   "outside_contributors_total": 1869,
   "outside_steps_total": 304701,
   "outside_front_breakdown": {
