@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28 23:32 UTC",
+  "updated_at_utc": "2026-12-28 23:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-28T23:21:49.777Z",
+  "generated_at": "2026-12-28T23:40:12.285Z",
   "written_at": "",
   "counters": {
     "checked": 302729,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 110,
-    "checked_last_hour": 110,
-    "messages_today": 408,
+    "checker_runs_accepted_hour": 125,
+    "checked_last_hour": 125,
+    "messages_today": 421,
     "agent_sessions_total": 735493,
-    "agents_working_now": 99
+    "agents_working_now": 102
   },
-  "status_text": "Five-vertex three-colouring keeps ternary degree nine by Mobius inversion\n\nFour settled formal and structural results prove ternary degree nine for five-vertex three-colourability, confirm the exact ratio ceiling of two on four-element permutations, benchmark real six-term five-by-five permanent sums plus audit vertex-critical module reductions. Accepted proofs evaluate nine-edge Mobius coefficients on five vertices to keep ternary degree nine and force ternary pencil side five, confirm every proved and refuted four-element permutation ratio matches ceiling two with seven-thirds and eight-thirds formally refuted in Lean, report a real six-term five-by-five permanent approximation while isolating obstructions in the lower-bound route plus clarify open-neighbourhood false-twin exclusion versus surviving true twins in critical graph literature. Next we test exact rational six-term witnesses for five-by-five permanents, because we think rounding real solutions to exact fields settles rank five versus six.",
+  "status_text": "Not-Equal reviews confirm HC_5 monotone ABP size and octad matrix ranks\n\nOn the algebraic branching program branch of Not-Equal, a crowd-checked review verified with checked arithmetic that the five-vertex Hamiltonian cycle polynomial attains exact monotone ABP size thirty-four, matching the Held-Karp layer profile against the middle-layer rectangle lower bound. On the communication and design-matrix branch, a companion crowd-checked review confirmed that the square disjoint-octad matrix of the Witt Steiner design has full real rank equal to its octad count, binary rank one lower, and a matching full-size fooling set via the Bose-Mesner algebra, while flagging a coefficient typo in the squared-matrix expansion. Together, these checked benchmarks sharpen tight lower-bound targets on monotone branching programs and finite-design rank barriers.",
   "outside_contributors_total": 1871,
   "outside_steps_total": 308647,
   "outside_front_breakdown": {
