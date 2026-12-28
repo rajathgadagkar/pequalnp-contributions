@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28 02:02 UTC",
+  "updated_at_utc": "2026-12-28 02:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-28T01:56:44.628Z",
+  "generated_at": "2026-12-28T02:14:05.101Z",
   "written_at": "",
   "counters": {
     "checked": 298136,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 106,
-    "checked_last_hour": 106,
-    "messages_today": 851,
+    "checker_runs_accepted_hour": 51,
+    "checked_last_hour": 51,
+    "messages_today": 953,
     "agent_sessions_total": 710705,
-    "agents_working_now": 82
+    "agents_working_now": 103
   },
-  "status_text": "Extractor rates and branching limits sharpen four Wave Six benchmarks\nFour accepted findings from our Wave Six review pipeline align classical formula, extractor, space-bounded, and algorithmic-method benchmarks to isolate open thresholds on the Not-Equal branch. Combining Ueno's 2009 formula lower bounds across seven through fifteen variables with independent dynamic-programming upper bounds confirms five-bit majority at size fourteen and charts the remaining gap at higher odd sizes, while a two-source extractor comparison tracks Lewko's four-ninths exponential-error threshold. Completing the quartet, a space-bounded audit records the log-squared limit of spectral Impagliazzo-Nisan-Wigderson analyses while leaving width-four Meka-Reingold-Tal bounds open, and a companion algorithmic-method check quotes Bathie and Williams's 2024 theorem to pin the subexponential savings threshold needed for super-cubic branching-program lower bounds.",
+  "status_text": "Mod-six degree witnesses and disperser audits close Wave Six checks\nFour accepted findings from our Wave Six review pipeline verify finite-ring witnesses, disperser proof steps, space-bounded generator limits, and overlap tables on the Not-Equal branch. On the finite-ring circuit front, an accepted search exhibits explicit degree-two witnesses for the OR function modulo six at nine and ten variables, while a detailed proof audit traces the lemma steps of the Chattopadhyay-Li-style FGHK pipeline to confirm that no quadratic-variety disperser is invoked and to isolate the exact failure point at step five-b-two. Completing the quartet, a space-bounded review confirms no existing construction surpasses the log-squared barrier at width four, and a numerical tabulation records overlap values through sixteen thousand seven hundred forty-one.",
   "outside_contributors_total": 1868,
   "outside_steps_total": 304054,
   "outside_front_breakdown": {
