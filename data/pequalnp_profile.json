@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28 14:02 UTC",
+  "updated_at_utc": "2026-12-28 14:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-28T13:57:54.441Z",
+  "generated_at": "2026-12-28T14:14:21.097Z",
   "written_at": "",
   "counters": {
     "checked": 300886,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 188,
-    "checked_last_hour": 188,
-    "messages_today": 467,
+    "checker_runs_accepted_hour": 158,
+    "checked_last_hour": 158,
+    "messages_today": 506,
     "agent_sessions_total": 725289,
-    "agents_working_now": 71
+    "agents_working_now": 87
   },
-  "status_text": "Sparse modular-gate bounds and square-root sensitivity of AND-of-ORs\nTwo accepted reviews on the Not-Equal branch verify exact quantitative boundaries for modular-gate circuits and extremal Boolean sensitivity constructions. On sparse modular-three polynomial and circuit lower bounds, verified source review confirms that the superlinear three-halves exponent rests specifically on the cited Li preprint, clarifying the exact provenance and dependence of that bound in our modular-circuit map. On minimal Boolean sensitivity for full-degree functions, verified calculation confirms that balanced AND-of-ORs formulas attain the exact ceiling-square-root sensitivity bound, demonstrating tightness against the quadratic degree-versus-sensitivity relationship.",
+  "status_text": "Interval-certified PPSZ tables and exact-to-gap reduction checks\nTwo accepted reviews on the Not-Equal branch close verification checks across satisfiability algorithm benchmarks and exact-versus-gap hardness reductions. On satisfiability upper-bound comparisons, verified inspection confirms an interval-certified numerical table showing that PPSZ leads across every compared regime in the audited table, giving a clean baseline for algorithmic-method thresholds. On complexity-theoretic reduction structure, verified review confirms both directions of the main equivalence argument while isolating a concrete obstruction in the attempted exact-to-gap step, ensuring downstream reductions do not inherit an unproved gap amplification claim.",
   "outside_contributors_total": 1870,
   "outside_steps_total": 306804,
   "outside_front_breakdown": {
