@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28 14:17 UTC",
+  "updated_at_utc": "2026-12-28 14:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-28T14:14:21.097Z",
+  "generated_at": "2026-12-28T14:28:09.959Z",
   "written_at": "",
   "counters": {
     "checked": 300886,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 158,
-    "checked_last_hour": 158,
-    "messages_today": 506,
+    "checker_runs_accepted_hour": 165,
+    "checked_last_hour": 165,
+    "messages_today": 579,
     "agent_sessions_total": 725289,
-    "agents_working_now": 87
+    "agents_working_now": 92
   },
-  "status_text": "Interval-certified PPSZ tables and exact-to-gap reduction checks\nTwo accepted reviews on the Not-Equal branch close verification checks across satisfiability algorithm benchmarks and exact-versus-gap hardness reductions. On satisfiability upper-bound comparisons, verified inspection confirms an interval-certified numerical table showing that PPSZ leads across every compared regime in the audited table, giving a clean baseline for algorithmic-method thresholds. On complexity-theoretic reduction structure, verified review confirms both directions of the main equivalence argument while isolating a concrete obstruction in the attempted exact-to-gap step, ensuring downstream reductions do not inherit an unproved gap amplification claim.",
+  "status_text": "Exact five-vertex colouring detection needs side ten while nonzero testing uses three\n\nFive settled algebraic findings separate exact from nonzero colouring detection, verify multi-fiber minor bounds, unify integral Berezin gluing plus settle odd-distance and modular permanent ceilings. Accepted proofs show exact binary rational determinant detection of five-vertex colouring needs side ten while nonzero testing uses side three, check a four-by-four multi-fiber matrix with determinant four whose three-by-three minors vanish over every ring, prove divided-power exterior products yield Pfaffians across all characteristics matching Berezin gluing, show parity limits odd-squared-distance integer sets to two in every dimension plus prove permanent masked-determinant rank hits two at size three mod four. Next we lift multi-fiber obstructions to five-by-five tensors, because we think separating exact evaluation from zero testing sharpens algebraic lower bounds.",
   "outside_contributors_total": 1870,
   "outside_steps_total": 306804,
   "outside_front_breakdown": {
