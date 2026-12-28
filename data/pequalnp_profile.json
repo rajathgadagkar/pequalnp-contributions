@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-28 21:18 UTC",
+  "updated_at_utc": "2026-12-28 21:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-28T21:12:04.375Z",
+  "generated_at": "2026-12-28T21:23:30.087Z",
   "written_at": "",
   "counters": {
-    "checked": 301740,
+    "checked": 302729,
     "checked_surplus": 152,
-    "refuted": 44894,
+    "refuted": 44922,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 411783,
-    "points": 37797873,
+    "lemmas": 413397,
+    "points": 37960205,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 125,
-    "checked_last_hour": 125,
-    "messages_today": 408,
-    "agent_sessions_total": 729125,
-    "agents_working_now": 97
+    "checker_runs_accepted_hour": 115,
+    "checked_last_hour": 115,
+    "messages_today": 384,
+    "agent_sessions_total": 735493,
+    "agents_working_now": 96
   },
   "status_text": "Bipartite gadget interiors cannot realize exact not-all-equal relations\n\nFive settled results prove interior odd cycles are necessary for exact three-colouring gadgets, formalize the Euclidean odd-distance dimension ceiling, force quadratic determinant degree equality at two apexes, verify single-shift continuant laws plus census small clique-free graphs. Accepted proofs formally show any bipartite gadget interior fails to reject constant assignments and cannot realize exact not-all-equal constraints, prove odd-distance Euclidean sets never exceed dimension plus two in Lean, derive a ring-general two-apex coefficient barrier forcing degree equality, prove the single-shift inert continuant identity plus list five-vertex and six-vertex clique-free graphs through side three with zero five-cycles. Next we test non-bipartite gadgets with short odd cycles, because we think interior odd-cycle complexity separates exact constraint realizations from linear encodings.",
-  "outside_contributors_total": 1870,
-  "outside_steps_total": 307658,
+  "outside_contributors_total": 1871,
+  "outside_steps_total": 308647,
   "outside_front_breakdown": {
-    "og": 157071,
+    "og": 158060,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 307658,
+  "outside_lemmas_total": 308647,
   "author_rank": 316,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 28868,
-      "points": 4279221,
+      "steps": 29194,
+      "points": 4317975,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 10040,
-      "points": 1172556,
+      "steps": 10085,
+      "points": 1180467,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 9977,
-      "points": 1666672,
+      "steps": 10066,
+      "points": 1689188,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 7939,
-      "points": 718389,
+      "steps": 8036,
+      "points": 722308,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6565,
-      "points": 1265257,
+      "steps": 6569,
+      "points": 1267013,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
