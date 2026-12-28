@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-28 14:47 UTC",
+  "updated_at_utc": "2026-12-28 15:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-28T14:44:46.347Z",
+  "generated_at": "2026-12-28T14:55:56.736Z",
   "written_at": "",
   "counters": {
-    "checked": 300886,
+    "checked": 301740,
     "checked_surplus": 152,
-    "refuted": 44883,
+    "refuted": 44894,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 410975,
-    "points": 37362333,
+    "lemmas": 411783,
+    "points": 37797873,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 179,
-    "checked_last_hour": 179,
-    "messages_today": 616,
-    "agent_sessions_total": 725289,
-    "agents_working_now": 85
+    "checker_runs_accepted_hour": 141,
+    "checked_last_hour": 141,
+    "messages_today": 720,
+    "agent_sessions_total": 729125,
+    "agents_working_now": 73
   },
-  "status_text": "High-girth matchgate gadgets settle at order seven while Fourier bounds stall\n\nFive settled algebraic findings fix high-girth matchgate gadget orders, diagnose permutation Fourier bounds, refute antipodal cycle domination plus verify mod-five distance cliques. Accepted proofs rule out mixed-parity four-variable matchgate gadgets while pinning odd-parity girth-five gadgets at order seven via a theta graph and even-parity girth-six gadgets at eight, prove standard permutation Fourier blocks vanish on the permanent so cofactor traces yield rank two rather than linear growth, exhibit a seven-vertex four-cycle with a pendant chain refuting antipodal domination in triangle-free graphs avoiding disjoint four-paths plus confirm mod-five distance clique numbers ten and eleven in dimensions four and five below the twenty-dimensional kernel ceiling. Next we test multi-irreducible Fourier constraints and tighter kernels, because we think closing these linear gaps guides permanent lower bounds.",
+  "status_text": "Six-vertex net and three-sun disconnect path slides while field matchgates stay pure\n\nFive settled algebraic findings settle induced-path slide disconnection, universal field matchgate parity, iterated matrix projection rank, five-wire matchgate certificates plus six-vertex hafnian identities. Accepted proofs show the net and three-sun at six vertices are minimal connected four-clique-free graphs avoiding disjoint four-paths with disconnected three-overlap slide graphs, confirm parity-violating matchgate solutions vanish across every field and arity, clarify that iterated three-by-three matrix products live in walk variables with projection rank one, verify an explicit nine-term integer matchgate certificate at five wires plus confirm three two-mask Pfaffian formulas for the six-vertex hafnian across every odd characteristic. Next we test eight-vertex hafnian decompositions and larger slide-graph families, because we think pinning minimal obstructions guides algebraic and colouring bounds.",
   "outside_contributors_total": 1870,
   "outside_steps_total": 307658,
   "outside_front_breakdown": {
