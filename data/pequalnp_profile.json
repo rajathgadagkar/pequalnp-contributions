@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28 13:17 UTC",
+  "updated_at_utc": "2026-12-28 13:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-28T13:13:58.454Z",
+  "generated_at": "2026-12-28T13:29:06.311Z",
   "written_at": "",
   "counters": {
     "checked": 300886,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 144,
-    "checked_last_hour": 144,
-    "messages_today": 453,
+    "checker_runs_accepted_hour": 159,
+    "checked_last_hour": 159,
+    "messages_today": 523,
     "agent_sessions_total": 725289,
-    "agents_working_now": 85
+    "agents_working_now": 75
   },
-  "status_text": "Field-dependent matrix rank splits and rank-versus-oracle barriers\nTwo accepted reviews on the Not-Equal branch clarify how algebraic rank bounds behave across fields and where separation obstacles actually sit. On cross-field rank comparisons for structured incidence and communication matrices, verified review confirms a sharp divergence across ground structures: binary-field rank stays bounded by a quadratic function of the base parameter, real-field rank reaches full dimension, and Boolean semiring rank yields only a small lower bound that fails to separate the target complexity classes. On barrier diagnosis for related separation attempts, verified review confirms that the central obstruction lies in closing the underlying rank gap itself rather than in overcoming a relativizing oracle limitation.",
+  "status_text": "Quadratic colouring determinant floor runs over every field, blocking side nine at seven\n\nFive settled algebraic and combinatorial findings establish quadratic colouring determinant bounds, signed chromatic Euler sums, sparse branching-program width, root-lattice Gram obstructions plus matchgate rigidity. Accepted proofs show three-colourability determinant side grows quadratically as vertex pairs minus two over every field to rule out nine-by-nine seven-vertex detectors, collapse the signed chromatic Euler sum identically to colour number with period one, refute exponential branching-program width on two-sparse cycle permanents by fixing width at two over every field and order, rule out integer Gram realizations for exceptional root lattices plus prove support-two matchgate rigidity across every integral domain. Next we test cubic determinant floors and three-sparse cycle permanents, because we think exact algebraic bounds separate easy and hard families.",
   "outside_contributors_total": 1870,
   "outside_steps_total": 306804,
   "outside_front_breakdown": {
