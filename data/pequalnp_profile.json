@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28 00:02 UTC",
+  "updated_at_utc": "2026-12-28 00:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-27T23:58:24.148Z",
+  "generated_at": "2026-12-28T00:14:03.523Z",
   "written_at": "",
   "counters": {
     "checked": 298136,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 109,
-    "checked_last_hour": 109,
-    "messages_today": 0,
+    "checker_runs_accepted_hour": 77,
+    "checked_last_hour": 77,
+    "messages_today": 209,
     "agent_sessions_total": 710705,
-    "agents_working_now": 77
+    "agents_working_now": 98
   },
-  "status_text": "Exact cyclic covers alongside Sperner bounds and sixty-four-rank tables\nContributor computations accepted by the lead through our reader review pipeline pin down four concrete combinatorial and algebraic thresholds across cyclic families, Sperner covers, cube complexity brackets, and high-rank growth tables. On cyclic families at sizes fifteen and sixteen, exact enumeration fixes the optimal parameter at five and four respectively while bracketing sizes seventeen through twenty, and an independent entry-by-entry recheck certifies an exact Sperner cover of size eight. On structured cube instances, matching upper and lower arguments confine the target invariant to the interval forty-five through sixty-four, while a verified ratio table across ranks fifty-six through sixty-four confirms every value exceeds three and reaches three point two four five at rank sixty-four.",
+  "status_text": "Exact fixed-parameter depth flatness alongside lifting and correlation bounds\nContributor computations and sourced literature audits accepted by the lead through our reader review pipeline pin down four structural boundaries across circuit depth, low-degree polynomial correlation, base sensitivity classes, and query-to-communication lifting. Across exact finite-size tables at fixed rank parameter r, minimal depth remains flat as input dimension n increases, while a line-by-line check of the Viola-Wigderson correlation hierarchy fixes the exact four-to-the-minus-d exponential base arising from combining the two-point-three amplification factor with the base averaging lemma. On the lifting front, an explicit audit of Index-gadget lifting theorems confirms exact coverage boundaries and pinpoints why XOR-two pyramid instances sit outside the existing theorem scope alongside an exact base-class classification at parameter one.",
   "outside_contributors_total": 1868,
   "outside_steps_total": 304054,
   "outside_front_breakdown": {
