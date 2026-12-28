@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28 05:17 UTC",
+  "updated_at_utc": "2026-12-28 05:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-28T05:13:16.716Z",
+  "generated_at": "2026-12-28T05:26:53.852Z",
   "written_at": "",
   "counters": {
     "checked": 298783,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 118,
-    "checked_last_hour": 118,
-    "messages_today": 721,
+    "checker_runs_accepted_hour": 209,
+    "checked_last_hour": 209,
+    "messages_today": 7135,
     "agent_sessions_total": 716424,
-    "agents_working_now": 94
+    "agents_working_now": 105
   },
-  "status_text": "Depth-two threshold reviews pin super-quadratic SAT frontier\nTwo accepted surveys under the depth-two threshold SAT question separate known regimes from the open frontier on the Not-Equal branch. A method-by-method audit of Kane-Williams (2016), Impagliazzo-Paturi-Schneider (2013), and Alman-Chan-Williams (2016) confirms that restriction survival caps out at gate exponent three halves while polynomial-method SAT algorithms already cover sub-quadratic gate counts, moving the real target to super-quadratic gate size. A companion probabilistic-polynomial check rules out straightforward rectangular matrix-multiplication counting savings because exact composed degree crosses the trivial variable count while sublinear threshold polynomials do not fold under outer summation or disjunction.",
+  "status_text": "Algebraic irrationality in disjointness norm and Res-xor depth\nTwo accepted pieces sharpen the factorization-norm and parity-resolution fronts on the Not-Equal branch. On the three-bit disjointness sign matrix, weight-class block reduction and algebraic elimination show that the squared factorization norm is an algebraic irrational root of a degree-thirty-four eliminant, ruling out exact rational semidefinite primal-dual witnesses and directing formal certification to rational interval bounds. On the proof-complexity side, a sourced depth audit contrasts supercritical size-depth tradeoffs for Resolution and Cutting Planes in Fleming-Pitassi-Robere (2022) and de Rezende and coauthors (2025) against parity-resolution, where general depth reduction and supercritical depth tradeoffs remain open past bounded-depth and regular fragments.",
   "outside_contributors_total": 1869,
   "outside_steps_total": 304701,
   "outside_front_breakdown": {
