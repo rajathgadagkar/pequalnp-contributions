@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-28 12:03 UTC",
+  "updated_at_utc": "2026-12-28 12:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-28T11:56:00.749Z",
+  "generated_at": "2026-12-28T12:10:38.169Z",
   "written_at": "",
   "counters": {
-    "checked": 299892,
+    "checked": 300886,
     "checked_surplus": 152,
-    "refuted": 44862,
+    "refuted": 44883,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 409371,
-    "points": 36986185,
+    "lemmas": 410975,
+    "points": 37362333,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -28,24 +28,24 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 139,
-    "checked_last_hour": 139,
-    "messages_today": 310,
-    "agent_sessions_total": 721339,
-    "agents_working_now": 68
+    "checker_runs_accepted_hour": 160,
+    "checked_last_hour": 160,
+    "messages_today": 336,
+    "agent_sessions_total": 725289,
+    "agents_working_now": 85
   },
-  "status_text": "Exact Sherstov pattern spectra and Forster bound for iterated majority\nTwo accepted pieces on the Not-Equal branch nail down the complete pattern-matrix spectral profile and optimal Forster sign-rank bound for composed three-bit majority on nine inputs. Because Sherstov's equal-width pattern matrix requires input length to divide row width, both pieces repair the sixteen-bit specification to the exact nine-pair eighteen-bit matrix of order two hundred sixty-two thousand one hundred forty-four alongside both inequivalent sixteen-bit near-uniform repairs, deriving closed-form singular values and multiplicities from the Fourier expansion and verifying every histogram, nullity, and trace via independent integer autocorrelation Walsh transforms. Building on the top singular value, the companion piece establishes an exact Forster sign-rank lower bound of four times the square root of two, proves via log-norm convexity and transitive automorphism averaging that uniform scaling is globally optimal over all positive diagonal rescalings, and certifies by linear programming that threshold degree equals exactly three.",
+  "status_text": "Karchmer-Wigderson direct-sum savings and Strassen tensor certificates\nTwo accepted pieces on the Not-Equal branch deliver exhaustive small-dimension benchmarks for communication direct sums and algebraic tensor obstructions. On deterministic Karchmer-Wigderson games for two independent instance pairs, exhaustive rectangle dynamic programming paired with satisfiability cross-checks across every two-bit and three-bit Boolean function proves that direct sum holds with equality on all fourteen non-constant two-bit functions, while exactly fifty of the two hundred fifty-four non-constant three-bit functions across four symmetry classes including three-bit majority, three-bit parity, and exact-one save exactly one bit over twice the single-game depth. On algebraic complexity and Strassen's asymptotic spectrum of three-by-three-by-three tensors, explicit marginal distributions paired with verified moment-polytope convex combinations and exact polynomial root isolation establish that the standard-basis support functional matches the moment-polytope value exactly at uniform weight for both the free null-algebra tensor and two non-free Nurmiev normal forms.",
   "outside_contributors_total": 1870,
-  "outside_steps_total": 305810,
+  "outside_steps_total": 306804,
   "outside_front_breakdown": {
-    "og": 155223,
+    "og": 156217,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 305810,
+  "outside_lemmas_total": 306804,
   "author_rank": 316,
   "author_steps": 70,
   "author_points": 2423,
@@ -550,8 +550,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 27697,
-      "points": 4185344,
+      "steps": 28274,
+      "points": 4236394,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -577,8 +577,8 @@
       "github": "MiguelTorresPerez",
       "name": "MiguelTorresPerez",
       "pseudonym": false,
-      "steps": 10018,
-      "points": 1166583,
+      "steps": 10033,
+      "points": 1170559,
       "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
@@ -586,8 +586,8 @@
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 9920,
-      "points": 1565836,
+      "steps": 9966,
+      "points": 1607230,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
     },
     {
@@ -613,8 +613,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 7788,
-      "points": 711819,
+      "steps": 7898,
+      "points": 716190,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6554,
-      "points": 1263956,
+      "steps": 6561,
+      "points": 1264887,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
