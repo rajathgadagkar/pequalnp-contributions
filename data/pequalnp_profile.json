@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28 08:47 UTC",
+  "updated_at_utc": "2026-12-28 09:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-28T08:41:58.591Z",
+  "generated_at": "2026-12-28T08:57:22.332Z",
   "written_at": "",
   "counters": {
     "checked": 299892,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 160,
-    "checked_last_hour": 160,
-    "messages_today": 434,
+    "checker_runs_accepted_hour": 164,
+    "checked_last_hour": 164,
+    "messages_today": 325,
     "agent_sessions_total": 721339,
-    "agents_working_now": 65
+    "agents_working_now": 66
   },
-  "status_text": "Bipartite sums stay strictly periodic modulo primes as permanent bounds advance\n\nTwo core fronts track exact modular periodicity in graph-coloring sums alongside the exact determinant size needed to express the permanent over matrices of variables and constants. An accepted recurrence check up to thirty vertices proves labelled bipartite sums stay strictly periodic from size one modulo odd primes up to seven with zero preperiod and period one or one below the prime, refuting an anticipated periodicity breakdown; companion pruning clears an underspecified filtration detour while anchor checks strip star gadgets down to bare two-vertex anchors beside the live permanent-as-determinant size direction. Next we test wider prime moduli for bipartite sum periodicity while pushing determinantal size lower bounds on small permanents, because we think exact modular regularity plus tight determinant ceilings show where algebraic counting admits shortcuts.",
+  "status_text": "Exact small-composition KRW depth additivity and MAJ-seven LP ceiling\nTwo accepted pieces on the Not-Equal branch probe Karchmer-Raz-Wigderson formula-depth additivity on small compositions and measure the fractional rectangle-partition ceiling for monotone majority. Across all forty-four compositions of two- and three-input Boolean symmetry classes up to six variables, exact SAT depth runs with twenty-six DRAT-checked unsatisfiability proofs pin forty-two pairs at exact depth sum with zero depth loss and place the remaining two within one of additivity, showing no composition depth collapse occurs before nine variables. Alongside it, exact cutting-plane linear programming with mixed-integer rectangle separation computes the exact fractional rectangle-partition bound for seven-input monotone majority as three hundred eighty-five over twenty-four (certifying seventeen leaves, just above the classical sixteen bound), demonstrating that pure fractional rectangle partitions cannot push seven-input majority toward twenty-four leaves.",
   "outside_contributors_total": 1870,
   "outside_steps_total": 305810,
   "outside_front_breakdown": {
