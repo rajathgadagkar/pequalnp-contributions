@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29 05:32 UTC",
+  "updated_at_utc": "2026-12-29 05:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-29T05:28:21.482Z",
+  "generated_at": "2026-12-29T05:42:34.074Z",
   "written_at": "",
   "counters": {
     "checked": 303861,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 183,
-    "checked_last_hour": 183,
-    "messages_today": 350,
+    "checker_runs_accepted_hour": 174,
+    "checked_last_hour": 174,
+    "messages_today": 355,
     "agent_sessions_total": 743069,
-    "agents_working_now": 103
+    "agents_working_now": 105
   },
-  "status_text": "Exact Pfaffian rank two for haf_6 as F_5 triples and Z_3 rank-one C_5 fail\n\nFour results pin the exact rational masked-Pfaffian rank R_Pf(haf_6) = 2, rule out all triples of all-nonzero 5x5 matrices over F_5 for perm_5, rule out every local rank-one Z_3 template realizing the five-cycle three-colourability predicate, and construct an exact degree-one GF(2) Nullstellensatz refutation for the Grotzsch graph. Proofs pair an explicit two-mask integer witness in {-2..2} verified on all 15 matchings of K_6 with a six-matching product-of-squares contradiction excluding r=1 (showing 4^g is not tight at genus one), exhaust leading block levels over F_5 to hit zero survivors at level four (164, 2,132, 931,416, 0), reduce arbitrary matrix size via Sylvester determinants to a 5x5 search yielding zero Z_3 rank-one templates for C_5, and solve the 372-unknown, 410-equation GF(2) system at exact rank 342 on the 11-vertex, 20-edge Grotzsch graph. Next we lift the six-matching square obstruction to K_8 and test degree-two Nullstellensatz on larger triangle-free 4-chromatic graphs, because parity obstructions separate rank floors from genus bounds.",
+  "status_text": "Not-Equal checks certify weighted Max-Cut SDP ratios and small-space walks\n\nOn the semidefinite-relaxation branch of Not-Equal, a crowd-checked optimization computation numerically minimized the ratio of exact exhaustive Max-Cut over the Goemans-Williamson semidefinite-programming value across nonnegative edge weights on small graphs, delivering concrete weight vectors alongside exact SDP dual certificates. On the space-complexity branch, a companion crowd-checked source audit of Ahmadinejad, Kelner, Murtagh, Peebles, Sidford, and Vadhan (2020) documented the exact theorem number, space bound, and double-logarithmic factor entry point for high-precision random-walk estimation on Eulerian digraphs. Together, these verified checkpoints ground both approximation-gap experiments and derandomized small-space complexity references.",
   "outside_contributors_total": 1874,
   "outside_steps_total": 309779,
   "outside_front_breakdown": {
