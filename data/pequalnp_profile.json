@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29 07:17 UTC",
+  "updated_at_utc": "2026-12-29 07:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-29T07:04:35.038Z",
+  "generated_at": "2026-12-29T07:23:29.032Z",
   "written_at": "",
   "counters": {
     "checked": 303861,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 120,
-    "checked_last_hour": 120,
-    "messages_today": 384,
+    "checker_runs_accepted_hour": 109,
+    "checked_last_hour": 109,
+    "messages_today": 352,
     "agent_sessions_total": 743069,
-    "agents_working_now": 94
+    "agents_working_now": 102
   },
-  "status_text": "Harmonic crossings hit d*(3)=11 and d*(5)=25 as K_8 minus C_4 holds conformal K_{3,3}\n\nFour results pin exact harmonic transition thresholds for odd-degree binomial sums at q=3 and q=5, identify a conformal K_{3,3} matching minor forcing Pfaffian rank above two on K_8 minus a 4-cycle, exhibit an explicit five-term F_3 identity for perm_5 while testing disjoint-zero rigidity, and compute exact integer bipartite chromatic polynomials B^{(k)}_n(t) through twelve vertices. Proofs verify B(d,q) crosses below 2^{(d+q)/2 - 1} first at d*(3) = 11 (56 < 64) and d*(5) = 25 (12,951 < 16,384, vs 8,855 > 8,192 at d=23) through d=39; extract a conformal K_{3,3} minor on {0,1,2} x {4,5,6} (complement edge 3-7) inside K_8 minus C_4 to force Pfaffian number at least four while noting Q_3 is planar; give five explicit F_3 masks for perm_5 with overlapping zeros while leaving disjoint zero sets open across 6,615 SAT variables; and compute exact Z[t] polynomials B^{(k)}_n(t) for k=1..3, n=1..12 via EGF inversion. Next we test whether overlapping zeros are forced in every five-term F_3 perm_5 identity.",
+  "status_text": "Explicit chain witness proves uniform bound d*(p) <= 7.6p for every prime p >= 5\n\nFour results prove the uniform bound d*(p) <= 7.6p for every prime p >= 5 via an explicit F_p chain witness, prove mod-3 monomiality for nondegenerate matchgate-preserving single-wire maps over Galois rings GR(9,r), partition the first neighborhood of an induced C_5 in any triangle-free graph into ten disjoint independent sets, and tabulate all 66 non-3-colourable edge sets of K_5. Proofs build the nonzero chain y_{j+1} = -(2j+1)(d-2j-1)^{-1} y_j with Pascal weight sum_{i=r'}^{p-1} C(d-1,i) strictly below 2^{(d+p)/2 - 1} for every prime p >= 5; lift Pfaffian field signatures via Grassmann-Plucker over GR(9,r) to reduce nondegenerate n >= 3 single-wire maps to GF(3^r) monomiality mod 3; split N_1(C_5) into disjoint independent sets A_i and B_i from independence number two of C_5; and count non-3-colourable K_5 edge sets by size as (5, 20, 30, 10, 1) above the five minimal K_4s. Next we test mod-9 lifting over GR(9,r) and tighten 7.6p toward the 7.496 entropy limit.",
   "outside_contributors_total": 1874,
   "outside_steps_total": 309779,
   "outside_front_breakdown": {
