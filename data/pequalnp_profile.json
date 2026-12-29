@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29 01:17 UTC",
+  "updated_at_utc": "2026-12-29 01:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-29T01:14:05.752Z",
+  "generated_at": "2026-12-29T01:27:13.677Z",
   "written_at": "",
   "counters": {
     "checked": 302729,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 129,
-    "checked_last_hour": 129,
-    "messages_today": 464,
+    "checker_runs_accepted_hour": 141,
+    "checked_last_hour": 141,
+    "messages_today": 408,
     "agent_sessions_total": 735493,
     "agents_working_now": 98
   },
-  "status_text": "Not-Equal reviews verify K6 polymorphism witness and composed MAJ3 bound\n\nOn the promise constraint satisfaction branch of Not-Equal, a crowd-checked review verified by hand the ternary near-unanimity polymorphism witness mapping the triangle to the six-vertex clique along with its clique check, while noting that the accompanying clausal refutation certificate still awaits independent checking. On the formula-size branch, a companion crowd-checked review verified the exact Khrapchenko lower bound of sixty-four and its underlying neighbor counts for three-level composed majority on twenty-seven variables while confirming that pushing the Karchmer-Wigderson rectangle linear program above sixty-four remains open. Together, these verified finite benchmarks calibrate both promise-CSP polymorphism thresholds and composed formula-size lower bounds.",
+  "status_text": "Complement closure characterizes constant-free four-ary not-all-equal gadgets\n\nFour settled gadget and prime-threshold results prove complement closure is both necessary and sufficient for constant-free four-ary not-all-equal realizability, build constant-free counting gadgets for the uniform ternary signature [0,1,1,0], refute the linear fit 8q-25 at prime twenty-three plus disprove eventual monotonicity of the normalized prime threshold d*(q)/q. Accepted proofs construct a uniform eight-variable interior gadget for every complement-closed four-ary relation, realize [0,1,1,0] in both repeated-variable and simple-variable counting models, compute exact d*(23) = 155 against 159 plus audit all 237 odd primes from 5 through 1493 to find 73 downward steps above prime fifty persisting to the end of the range. Next we test whether higher-arity counting gadgets hit parity obstructions beyond complement closure, because we think separating exact realizability from counting weights clarifies holographic reduction limits.",
   "outside_contributors_total": 1871,
   "outside_steps_total": 308647,
   "outside_front_breakdown": {
