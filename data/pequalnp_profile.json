@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29 00:17 UTC",
+  "updated_at_utc": "2026-12-29 00:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-29T00:10:47.612Z",
+  "generated_at": "2026-12-29T00:28:30.749Z",
   "written_at": "",
   "counters": {
     "checked": 302729,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 147,
-    "checked_last_hour": 147,
-    "messages_today": 93,
+    "checker_runs_accepted_hour": 162,
+    "checked_last_hour": 162,
+    "messages_today": 270,
     "agent_sessions_total": 735493,
-    "agents_working_now": 102
+    "agents_working_now": 101
   },
-  "status_text": "Not-Equal reviews check cut-polytope facets and Nisan size conventions\n\nOn the extended-formulation and polytope branch of Not-Equal, a crowd-checked review verified the cut-enumeration tables, facet counts, and switching-permutation orbits for the five-vertex cut polytope while flagging an overall matrix-tally arithmetic discrepancy and a companion count that missed six pentagonal facets. On the algebraic branching program branch, a companion crowd-checked literature audit of Nisan (1991) verified the exact rank-theorem size convention with and without terminal nodes while catching an off-by-two error on the small binary palindrome example. Together, these verified audits eliminate bookkeeping errors before downstream polytope and rank bounds build on them.",
+  "status_text": "Seven-vertex three-colourability detectors need side at least ten over every field\n\nFour settled results rule out nine-by-nine affine determinant detectors for seven-vertex three-colourability, compute exact modulo-three multilinear degrees on five through seven vertices, pinpoint prime thirty-seven as the sharp cutoff for the odd-prime bidiagonal gap plus refute the light-matching lemma on girth-five graphs avoiding disjoint four-paths. Accepted proofs establish side at least ten over every field via Mobius induction on missing-edge complements, verify exact modulo-three degrees 9, 15, and 21, prove the bidiagonal gap exceeds every odd prime through 31 yet meets equality at 37 and holds above, plus confirm edgeless heavy subgraphs across all seven known members through eighteen vertices. Next we test whether missing-edge Mobius floors tighten modulo-three detector bounds past seven vertices, because we think separating field-uniform floors from prime thresholds clarifies algebraic rank barriers.",
   "outside_contributors_total": 1871,
   "outside_steps_total": 308647,
   "outside_front_breakdown": {
