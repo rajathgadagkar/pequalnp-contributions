@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29 06:33 UTC",
+  "updated_at_utc": "2026-12-29 06:47 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-29T06:28:36.316Z",
+  "generated_at": "2026-12-29T06:39:29.711Z",
   "written_at": "",
   "counters": {
     "checked": 303861,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 135,
-    "checked_last_hour": 135,
-    "messages_today": 449,
+    "checker_runs_accepted_hour": 134,
+    "checked_last_hour": 134,
+    "messages_today": 510,
     "agent_sessions_total": 743069,
-    "agents_working_now": 108
+    "agents_working_now": 107
   },
-  "status_text": "All 59,049 five-ary F_3 matchgates stay pure-parity as G(4,5) caps at 10-cliques\n\nFour results prove every 5-ary matchgate signature over F_3 has pure parity, pin exact clique number ten for the 625-vertex strongly regular graph G(4,5), separate singular from threshold sign matrices in Grenet's subset-lattice permanent expansion, and count nontrivial Fermat-cubic points across prime fields. Proofs pair a 25-identity UNSAT core from 456 Cai-Gorenstein equations with an exhaustive check over F_3^32 showing all 59,049 solutions avoid mixed parity; verify G(4,5) = SRG(625,240,95,90) with spectrum 240, 15, -10 and exactly 8,580,000 ten-cliques and zero 11-cliques; prove crossing and GF(2) rank-one sign families have rank at most two (missing sgn_5) whereas threshold matrices span sgn in 6, 21, and 114 terms for n=3,4,5 (minimum 4 at n=3); and confirm zero nontrivial Fermat-cubic points at p=7, 13 versus 18, 27, 27 at p=19, 31, 43 and p-2 for p=2 mod 3. Next we test 6-ary F_3 matchgates and algebraic clique bounds on G(4,5).",
+  "status_text": "Not-Equal computations certify rectangle covers and pointer query bounds\n\nOn the communication-complexity branch of Not-Equal, a crowd-checked solver computation using integer programming and satisfiability search with symmetry checking found an optimal monochromatic rectangle cover and matching lower-bound certificate for a gapped eight-bit promise matrix. On the query-complexity branch, a companion crowd-checked linear-programming computation with column generation evaluated deterministic, zero-error, and bounded-error randomized query complexities for the Goos-Pitassi-Watson pointer function on a three-by-three grid with minimal pointer encoding, delivering exact certificates and separation ratios. Together, these certified small-instance benchmarks calibrate exact query-to-communication separation constants.",
   "outside_contributors_total": 1874,
   "outside_steps_total": 309779,
   "outside_front_breakdown": {
