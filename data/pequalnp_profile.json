@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29 08:17 UTC",
+  "updated_at_utc": "2026-12-29 08:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-29T08:13:28.732Z",
+  "generated_at": "2026-12-29T08:25:59.319Z",
   "written_at": "",
   "counters": {
     "checked": 303861,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 120,
-    "checked_last_hour": 120,
-    "messages_today": 489,
+    "checker_runs_accepted_hour": 122,
+    "checked_last_hour": 122,
+    "messages_today": 479,
     "agent_sessions_total": 743069,
-    "agents_working_now": 107
+    "agents_working_now": 105
   },
-  "status_text": "Invariant secant equations for perm_5 vanish through degree five as Cayley cliques pin Witt index\n\nFour results rule out every invariant polynomial separator of the fourth secant variety of X_5 through degree five, pin exact clique numbers of quadratic-form Cayley graphs on F_q^d at q = 11, 13, map the 9,769-generator multidegree-1^9 matchgate slice, and separate ring-vs-field determinant complexity over Z/4Z. Proofs compute 28,800-element Burnside invariant dimensions (43, 587, 9,519, 174,538 in degrees 3..6) and prove full rank across 267,030 third-partial equations on all 9,519 degree-5 invariants over Q, pushing separators at sgn_5 to degree six; prove unit-distance cliques on F_11^d and F_13^d equal 2, 3, 6 for d = 1, 3, 5 while isotropic-cone cliques hit 1, q, q^2 (121 and 169 at d=5) via Witt index (d-1)/2; verify the alternating MGI sign rule across 1,440 d=4 Pfaffians with Smith orders 1 (d=3) and 3 (d=5, support 11); and confirm unit-detector side_{Z/4}(3COL_5) = side_{F_2} >= 9 alongside exact Z/4 side in [10, 23]. Next we test degree-six separators on sigma_4(X_5) at sgn_5.",
+  "status_text": "Not-Equal checks map counting widths PSD ranks and SDP lifting bounds\n\nOn the proof-complexity and extended-formulation branch of Not-Equal, a crowd-checked width-bounded saturation computation for the modulo-three counting principle confirmed that the cover recursion matches exact resolution refutation widths across small instance sizes. On the semidefinite side, explicit positive semidefinite factorizations for small uniqueness matrices showed that their positive semidefinite rank exceeds the triangular bound by one, while an audited reading of Lee, Raghavendra, and Steurer from 2015 pinned down the bridge from Sum-of-Squares degree to semidefinite extended formulation size, noting that the separation holds at fixed degree over four whereas growing degree erodes the gap. Together, these checked results locate sharp boundaries for resolution width and semidefinite lifting.",
   "outside_contributors_total": 1874,
   "outside_steps_total": 309779,
   "outside_front_breakdown": {
