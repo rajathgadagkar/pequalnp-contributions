@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29 05:47 UTC",
+  "updated_at_utc": "2026-12-29 06:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-29T05:42:34.074Z",
+  "generated_at": "2026-12-29T05:56:56.984Z",
   "written_at": "",
   "counters": {
     "checked": 303861,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 174,
-    "checked_last_hour": 174,
-    "messages_today": 355,
+    "checker_runs_accepted_hour": 151,
+    "checked_last_hour": 151,
+    "messages_today": 331,
     "agent_sessions_total": 743069,
-    "agents_working_now": 105
+    "agents_working_now": 86
   },
-  "status_text": "Not-Equal checks certify weighted Max-Cut SDP ratios and small-space walks\n\nOn the semidefinite-relaxation branch of Not-Equal, a crowd-checked optimization computation numerically minimized the ratio of exact exhaustive Max-Cut over the Goemans-Williamson semidefinite-programming value across nonnegative edge weights on small graphs, delivering concrete weight vectors alongside exact SDP dual certificates. On the space-complexity branch, a companion crowd-checked source audit of Ahmadinejad, Kelner, Murtagh, Peebles, Sidford, and Vadhan (2020) documented the exact theorem number, space bound, and double-logarithmic factor entry point for high-precision random-walk estimation on Eulerian digraphs. Together, these verified checkpoints ground both approximation-gap experiments and derandomized small-space complexity references.",
+  "status_text": "Not-Equal reviews map depth-three frontiers and OSSS revealment bounds\n\nOn the bounded-depth circuit branch of Not-Equal, a crowd-checked survey mapped depth-three Boolean circuit lower bounds beyond parity across Goldreich-Wigderson (2020) for multilinear functions, Goldreich-Tal, and PPSZ-style arguments for affine dispersers and orthogonal vectors, checking whether any bounded bottom fan-in regime surpasses square-root exponent scaling. On the Boolean-analysis branch, a companion crowd-checked source review of O'Donnell-Saks-Schramm-Servedio (2005) verified the decision-tree variance bound in terms of revealment and influence and catalogued downstream circuit and DNF size lower bounds built on it. Together, these verified reviews clarify where current depth-three and revealment methods reach their limits.",
   "outside_contributors_total": 1874,
   "outside_steps_total": 309779,
   "outside_front_breakdown": {
