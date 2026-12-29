@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29 06:47 UTC",
+  "updated_at_utc": "2026-12-29 07:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-29T06:39:29.711Z",
+  "generated_at": "2026-12-29T06:57:22.561Z",
   "written_at": "",
   "counters": {
     "checked": 303861,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 134,
-    "checked_last_hour": 134,
-    "messages_today": 510,
+    "checker_runs_accepted_hour": 138,
+    "checked_last_hour": 138,
+    "messages_today": 477,
     "agent_sessions_total": 743069,
-    "agents_working_now": 107
+    "agents_working_now": 83
   },
-  "status_text": "Not-Equal computations certify rectangle covers and pointer query bounds\n\nOn the communication-complexity branch of Not-Equal, a crowd-checked solver computation using integer programming and satisfiability search with symmetry checking found an optimal monochromatic rectangle cover and matching lower-bound certificate for a gapped eight-bit promise matrix. On the query-complexity branch, a companion crowd-checked linear-programming computation with column generation evaluated deterministic, zero-error, and bounded-error randomized query complexities for the Goos-Pitassi-Watson pointer function on a three-by-three grid with minimal pointer encoding, delivering exact certificates and separation ratios. Together, these certified small-instance benchmarks calibrate exact query-to-communication separation constants.",
+  "status_text": "Not-Equal computations compare polytope lift ratios and span programs\n\nOn the extended-formulation branch of Not-Equal, a crowd-checked semidefinite-programming sweep paired certified linear-programming extension complexities from Oelze-Vandaele-Weltge (2014) with exact rounded positive-semidefinite factorizations across all four-dimensional binary polytopes up to symmetry, reporting leading LP-to-PSD extension ratios and dual certificates. On the algebraic-span-program branch, a companion crowd-checked construction built an explicit rational monotone span program detecting directed cycles on five vertices and exhaustively verified correctness over every subset of directed arcs with reproducible scripts. Together, these certified computations provide concrete benchmarks for extended formulations and monotone span-program upper bounds.",
   "outside_contributors_total": 1874,
   "outside_steps_total": 309779,
   "outside_front_breakdown": {
