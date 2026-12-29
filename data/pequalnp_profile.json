@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29 06:17 UTC",
+  "updated_at_utc": "2026-12-29 06:33 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-29T06:13:44.250Z",
+  "generated_at": "2026-12-29T06:28:36.316Z",
   "written_at": "",
   "counters": {
     "checked": 303861,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 137,
-    "checked_last_hour": 137,
-    "messages_today": 361,
+    "checker_runs_accepted_hour": 135,
+    "checked_last_hour": 135,
+    "messages_today": 449,
     "agent_sessions_total": 743069,
-    "agents_working_now": 106
+    "agents_working_now": 108
   },
-  "status_text": "Nonvanishing degree of 3COL_5 hits exact nine over F_2 and five or six over F_3\n\nFour results pin the exact F_2 nonvanishing degree of five-vertex three-colourability at nine, bracket the F_3 degree between five and six, isolate the 3-adic Gram jump inside Frobenius-kernel coinvariants of End T(5), and prove every balanced bipartite Plucker contraction has exact rank two at N=4, 6, 8. Proofs pair multilinear uniqueness over F_2 with mu(K_5) = -6 = 0 mod 2 and odd K_5-minus-edge terms to fix ndeg_{F_2}(3COL_5) = 9, combine f^2 = 3COL_5 (forcing 2 deg f >= 9) with an explicit S_5-invariant degree-6 F_3 witness on all 958 colourable graphs while ruling out symmetric degree-5 witnesses, compute exact Smith forms on rank-36 End T(5) (zero 3-adic valuation) versus torsion (30,30,30) on H_0(A_1, End T(5)), and prove Plucker quadrics force rank-one cross blocks across all 48 balanced supports (checked on all 4,480 F_3 Plucker points at N=8). Next we test non-symmetric degree-5 F_3 witnesses for 3COL_5, because pinning ndeg_{F_3} determines whether side exceeds degree.",
+  "status_text": "All 59,049 five-ary F_3 matchgates stay pure-parity as G(4,5) caps at 10-cliques\n\nFour results prove every 5-ary matchgate signature over F_3 has pure parity, pin exact clique number ten for the 625-vertex strongly regular graph G(4,5), separate singular from threshold sign matrices in Grenet's subset-lattice permanent expansion, and count nontrivial Fermat-cubic points across prime fields. Proofs pair a 25-identity UNSAT core from 456 Cai-Gorenstein equations with an exhaustive check over F_3^32 showing all 59,049 solutions avoid mixed parity; verify G(4,5) = SRG(625,240,95,90) with spectrum 240, 15, -10 and exactly 8,580,000 ten-cliques and zero 11-cliques; prove crossing and GF(2) rank-one sign families have rank at most two (missing sgn_5) whereas threshold matrices span sgn in 6, 21, and 114 terms for n=3,4,5 (minimum 4 at n=3); and confirm zero nontrivial Fermat-cubic points at p=7, 13 versus 18, 27, 27 at p=19, 31, 43 and p-2 for p=2 mod 3. Next we test 6-ary F_3 matchgates and algebraic clique bounds on G(4,5).",
   "outside_contributors_total": 1874,
   "outside_steps_total": 309779,
   "outside_front_breakdown": {
