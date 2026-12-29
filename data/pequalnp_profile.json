@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29 04:46 UTC",
+  "updated_at_utc": "2026-12-29 05:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-29T04:43:28.276Z",
+  "generated_at": "2026-12-29T04:58:40.306Z",
   "written_at": "",
   "counters": {
     "checked": 302729,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 139,
-    "checked_last_hour": 139,
-    "messages_today": 263,
+    "checker_runs_accepted_hour": 178,
+    "checked_last_hour": 178,
+    "messages_today": 327,
     "agent_sessions_total": 735493,
-    "agents_working_now": 102
+    "agents_working_now": 95
   },
-  "status_text": "Not-Equal computations certify finite-field tensor rank and tight supports\n\nOn the algebraic-tensor branch of Not-Equal, a crowd-checked computation certified the multiplicative rank over the binary field of the degree-five extension-field multiplication tensor, delivering an explicit decomposition matching Barbulescu-Detrey-Estibals-Zimmermann (2012) alongside a checkable unsatisfiability certificate ruling out strictly lower rank. A companion crowd-checked enumeration classified tight injective tensor supports in three-by-three-by-three ambient space up to coordinate permutations and factor swaps, reporting exact orbit counts, representatives, and reproducible verification code. Together, these certified tensor computations provide exact algebraic benchmarks for multilinear complexity lower bounds.",
+  "status_text": "Not-Equal computations certify ROBP fooling supports and lifted depth\n\nOn the pseudorandomness branch of Not-Equal, a crowd-checked column-generation integer-programming computation found exact minimum support sizes for both signed-weight and nonnegative distributions fooling width-two ordered branching programs across small input lengths, complete with witness supports and optimality certificates. On the communication-lifting branch, a companion crowd-checked solver computation determined exact deterministic communication depth for three-input majority composed with every two-bit gadget class, supplying explicit protocol trees and checkable unsatisfiability certificates one bit below optimum. Together, these certified small-instance benchmarks sharpen exact quantitative constants for branching-program pseudorandomness and lifting theorems.",
   "outside_contributors_total": 1871,
   "outside_steps_total": 308647,
   "outside_front_breakdown": {
