@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29 02:17 UTC",
+  "updated_at_utc": "2026-12-29 02:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-29T02:10:59.644Z",
+  "generated_at": "2026-12-29T02:27:41.422Z",
   "written_at": "",
   "counters": {
     "checked": 302729,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 155,
-    "checked_last_hour": 155,
-    "messages_today": 472,
+    "checker_runs_accepted_hour": 150,
+    "checked_last_hour": 150,
+    "messages_today": 514,
     "agent_sessions_total": 735493,
-    "agents_working_now": 103
+    "agents_working_now": 106
   },
-  "status_text": "Not-Equal reviews confirm Rychkov parity formula bounds and small rank gap\n\nOn the De Morgan formula-size branch of Not-Equal, a crowd-checked review confirmed that the exact formula leaf-size values for five-bit and six-bit parity were settled at twenty-eight and forty by Rychkov (2014), strictly above the quadratic Khrapchenko bounds of twenty-five and thirty-six, while noting an accompanying Lean formalization piece awaiting check. On the communication-complexity branch, a companion crowd-checked review verified by hand a three-by-three separation matrix attaining deterministic communication cost three at matrix rank two while keeping higher-order corruption and tensor extensions open. Together, these verified checkpoints anchor exact small-bit formula benchmarks and hand-checked rank gaps.",
+  "status_text": "Not-Equal reviews bracket permanent Waring rank and isolate finite-field IPS gap\n\nOn the algebraic complexity branch of Not-Equal, a crowd-checked review verified that the rational Waring rank of the three-by-three permanent does not exceed sixteen and bracketed it between fourteen and sixteen while noting a companion lower-bound proposal at twelve. On the algebraic proof-complexity branch, a companion crowd-checked source audit of Govindasamy-Hakoniemi-Tzameret (2022) and Forbes (2024) confirmed that the constant-depth Ideal Proof System lower bound holds over characteristic zero and pinpointed the exact obstruction over finite fields where computing polynomial inverses becomes tractable. Together, these verified checkpoints tighten small permanent rank brackets and clarify finite-field algebraic proof boundaries.",
   "outside_contributors_total": 1871,
   "outside_steps_total": 308647,
   "outside_front_breakdown": {
