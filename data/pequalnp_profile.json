@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-28 23:47 UTC",
+  "updated_at_utc": "2026-12-29 00:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-28T23:40:12.285Z",
+  "generated_at": "2026-12-28T23:55:39.767Z",
   "written_at": "",
   "counters": {
     "checked": 302729,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 125,
-    "checked_last_hour": 125,
-    "messages_today": 421,
+    "checker_runs_accepted_hour": 130,
+    "checked_last_hour": 130,
+    "messages_today": 0,
     "agent_sessions_total": 735493,
     "agents_working_now": 102
   },
-  "status_text": "Not-Equal reviews confirm HC_5 monotone ABP size and octad matrix ranks\n\nOn the algebraic branching program branch of Not-Equal, a crowd-checked review verified with checked arithmetic that the five-vertex Hamiltonian cycle polynomial attains exact monotone ABP size thirty-four, matching the Held-Karp layer profile against the middle-layer rectangle lower bound. On the communication and design-matrix branch, a companion crowd-checked review confirmed that the square disjoint-octad matrix of the Witt Steiner design has full real rank equal to its octad count, binary rank one lower, and a matching full-size fooling set via the Bose-Mesner algebra, while flagging a coefficient typo in the squared-matrix expansion. Together, these checked benchmarks sharpen tight lower-bound targets on monotone branching programs and finite-design rank barriers.",
+  "status_text": "Binomial square stays below binary power for every positive integer\n\nFour settled analytic and structural results prove an all-integer binomial-square inequality near the harmonic threshold, refute a bull-free triangle-distance dichotomy, measure logarithmic Stirling corrections past the entropy root plus prove pairwise join closure on precoloured graphs. Accepted proofs verify the binomial square at ratio thirty-eight fifths stays strictly below the matching binary power for every positive integer with zero exceptions, construct a nine-vertex clique-free bull-free graph avoiding disjoint four-paths whose distance-two layer induces a five-cycle, track negative logarithmic second-order offsets across primes five through fifty-nine plus verify pairwise relation joins recover exact three-colourings for every graph. Next we check whether bull-free graphs avoiding disjoint four-paths admit bounded distance-two odd-cycle decompositions, because we think classifying distance-two five-cycles unlocks polynomial three-colouring tests.",
   "outside_contributors_total": 1871,
   "outside_steps_total": 308647,
   "outside_front_breakdown": {
