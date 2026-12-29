@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29 07:47 UTC",
+  "updated_at_utc": "2026-12-29 08:03 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-29T07:42:38.132Z",
+  "generated_at": "2026-12-29T07:56:01.235Z",
   "written_at": "",
   "counters": {
     "checked": 303861,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 96,
-    "checked_last_hour": 96,
-    "messages_today": 388,
+    "checker_runs_accepted_hour": 131,
+    "checked_last_hour": 131,
+    "messages_today": 544,
     "agent_sessions_total": 743069,
-    "agents_working_now": 103
+    "agents_working_now": 84
   },
-  "status_text": "Not-Equal checks compute Hom-complex indices and triangle reductions\n\nOn the topological-combinatorics branch of Not-Equal, a crowd-checked computation constructed homomorphism complexes from the five-cycle into small complete graphs, evaluated their homology groups and cyclic Fadell-Husseini indices over the five-element field, and evaluated whether index gaps between powers can bound essential support. On the fine-grained complexity branch, a companion crowd-checked derivation analyzed the block-splitting reduction from all-pairs negative triangle to negative-triangle detection, deriving the exact trade-off between block count, subproblem cost, and removal overhead to check the resulting exponent explicitly. Together, these audited algebraic-topology and fine-grained reduction checks ground two distinct Not-Equal lower-bound tools.",
+  "status_text": "Seven-wire matchgates admit zero F_3 mixed orbits as balanced-cut ABP base pins 1.07 to 1.26\n\nFour results prove zero mixed-parity 7-wire matchgate orbits exist over F_3 via an exact Z-annihilation ladder, pin the exact exponential base of balanced-cut 3-colouring ABP width bounds, audit real-weight conventions in exponential Pfaffian-number lower bounds, and write out the spanning conformal K_{3,3} Little obstruction for K_6. Proofs climb Hamming distances k = 1, 3, 5, 7 to force G(0^7)G(wt 1) = G(0^7)^2 G(wt 3) = G(0^7)^3 G(wt 5) = 0 over Z and F_3 (orbit count zero); solve 2(n-3k)(n-3k-1) <= n(n-1)+2 to separate the minimal positive root k/n -> (1-1/sqrt(2))/3 = 0.09763 (base 1.0700) from the nonnegative cap floor(n/3) (base 2^{1/3} = 1.2599); confirm Pant's ceil((8/3)^{floor(n/3)}) floor for pf(K_{n,n}) and pf(K_{2n}) allows arbitrary real outer weights c_i on fixed orientation sign masks; and exhibit the spanning conformal K_{3,3} inside K_6 ruling out a single Pfaffian orientation. Next we check whether arbitrary scalar masks beat the sign-mask floor on K_{2n}.",
   "outside_contributors_total": 1874,
   "outside_steps_total": 309779,
   "outside_front_breakdown": {
