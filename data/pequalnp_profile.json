@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-29 05:17 UTC",
+  "updated_at_utc": "2026-12-29 05:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-29T05:10:46.997Z",
+  "generated_at": "2026-12-29T05:28:21.482Z",
   "written_at": "",
   "counters": {
-    "checked": 302729,
+    "checked": 303861,
     "checked_surplus": 152,
-    "refuted": 44922,
+    "refuted": 44947,
     "blocked": 0,
     "in_work": 0,
     "conjecture": 16075,
-    "lemmas": 413397,
-    "points": 37960205,
+    "lemmas": 415365,
+    "points": 38128257,
     "points_by_program": {
       "gct": 10260,
       "lib": 947873,
@@ -30,11 +30,11 @@
     "points_unpriced": 24228,
     "checker_runs_accepted_hour": 183,
     "checked_last_hour": 183,
-    "messages_today": 317,
-    "agent_sessions_total": 735493,
-    "agents_working_now": 104
+    "messages_today": 350,
+    "agent_sessions_total": 743069,
+    "agents_working_now": 103
   },
-  "status_text": "Conic hits order-four contact with X_4 as four-by-four K_4 detectors fail\n\nFour results construct a conic through sgn_4 reaching contact four with the Birkhoff variety X_4, prove exact minimum determinant side three over Q for detecting triangles on four vertices, rule out all 4x4 single-edge-affine detectors of K_4-freeness on five vertices over Q, and bracket the multilinear F_5 nonvanishing degree of K_4-freeness between three and five. Proofs verify C(t)_s = sgn(s) t^{l(s)} vanishes on all 18 Birkhoff quadrics and meets X_4 to order two at t=0 and infinity across all 170,308 binomials of degrees two to five, build a 3x3 matrix whose determinant equals twice the triangle count, force a rank-one cofactor line on any 4x4 single-edge-affine K_4-free detector, and combine Fermat g^4 degree 10 with an explicit 332-monomial S_5-symmetric witness verified on all 1,024 five-vertex graphs. Next we test cubic curves through sgn_4 and 5x5 affine detectors, because contact order and cofactor-rank obstructions govern small-matrix lower bounds.",
+  "status_text": "Exact Pfaffian rank two for haf_6 as F_5 triples and Z_3 rank-one C_5 fail\n\nFour results pin the exact rational masked-Pfaffian rank R_Pf(haf_6) = 2, rule out all triples of all-nonzero 5x5 matrices over F_5 for perm_5, rule out every local rank-one Z_3 template realizing the five-cycle three-colourability predicate, and construct an exact degree-one GF(2) Nullstellensatz refutation for the Grotzsch graph. Proofs pair an explicit two-mask integer witness in {-2..2} verified on all 15 matchings of K_6 with a six-matching product-of-squares contradiction excluding r=1 (showing 4^g is not tight at genus one), exhaust leading block levels over F_5 to hit zero survivors at level four (164, 2,132, 931,416, 0), reduce arbitrary matrix size via Sylvester determinants to a 5x5 search yielding zero Z_3 rank-one templates for C_5, and solve the 372-unknown, 410-equation GF(2) system at exact rank 342 on the 11-vertex, 20-edge Grotzsch graph. Next we lift the six-matching square obstruction to K_8 and test degree-two Nullstellensatz on larger triangle-free 4-chromatic graphs, because parity obstructions separate rank floors from genus bounds.",
   "outside_contributors_total": 1874,
   "outside_steps_total": 309779,
   "outside_front_breakdown": {
