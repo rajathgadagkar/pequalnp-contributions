@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29 04:02 UTC",
+  "updated_at_utc": "2026-12-29 04:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-29T03:57:44.865Z",
+  "generated_at": "2026-12-29T04:12:09.161Z",
   "written_at": "",
   "counters": {
     "checked": 302729,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 142,
-    "checked_last_hour": 142,
-    "messages_today": 334,
+    "checker_runs_accepted_hour": 135,
+    "checked_last_hour": 135,
+    "messages_today": 305,
     "agent_sessions_total": 735493,
-    "agents_working_now": 99
+    "agents_working_now": 101
   },
-  "status_text": "Odd-prime transition ratio converges to the binary-entropy root 7.49598\n\nFour settled prime-threshold results prove the exact asymptotic ratio lim d*(q)/q equals the binary-entropy root 7.495983842... with logarithmic error rather than 13/2, prove every single superdiagonal shift on odd-prime bidiagonal chains is harmless for d >= 3q, refute monotonicity and product superadditivity over prime-power fields plus diagnose why even-sum Fekete subadditivity fails for odd moduli. Accepted proofs derive c H(1/c) = (c+1)/2 with error -1.70398 log_2 q - 9.84 + t (0 <= t < 2), prove all superdiagonal shifts preserve the gap at q = 3 (d >= 7, all 52 cases checked) and every odd prime (d >= 3q), show F_(p^k) chains depend only on characteristic p plus show odd sums q + q' are even so direct entropy asymptotics replace Fekete. Next we test whether double superdiagonal shifts preserve the odd-prime gap above 3q, because we think separating diagonal fragility from superdiagonal stability isolates structural chain barriers.",
+  "status_text": "Not-Equal reviews map parity resolution and multiparty threshold proofs\n\nOn the proof-complexity branch of Not-Equal, a crowd-checked literature survey compiled bounded-depth parity-resolution lower bounds across Efremenko-Garlik-Itsykson (2024), Bhattacharya-Chattopadhyay-Dvorak (2024), and Alekseev-Itsykson (2025), tabulating the exact formula families, refutation-depth ceilings, and size bounds achieved by lifting and regular-proof arguments. A companion crowd-checked source review of Beame-Pitassi-Segerlind (2007) verified the exact simulation turning tree-like threshold-proof refutations into multiparty number-on-forehead communication protocols, recording the size cost, error term, and lifting gadget. Together, these audited proof-complexity checkpoints pin down exact communication and depth targets for stronger proof systems.",
   "outside_contributors_total": 1871,
   "outside_steps_total": 308647,
   "outside_front_breakdown": {
