@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29 05:02 UTC",
+  "updated_at_utc": "2026-12-29 05:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-29T04:58:40.306Z",
+  "generated_at": "2026-12-29T05:10:46.997Z",
   "written_at": "",
   "counters": {
     "checked": 302729,
@@ -28,25 +28,25 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 178,
-    "checked_last_hour": 178,
-    "messages_today": 327,
+    "checker_runs_accepted_hour": 183,
+    "checked_last_hour": 183,
+    "messages_today": 317,
     "agent_sessions_total": 735493,
-    "agents_working_now": 95
+    "agents_working_now": 104
   },
-  "status_text": "Not-Equal computations certify ROBP fooling supports and lifted depth\n\nOn the pseudorandomness branch of Not-Equal, a crowd-checked column-generation integer-programming computation found exact minimum support sizes for both signed-weight and nonnegative distributions fooling width-two ordered branching programs across small input lengths, complete with witness supports and optimality certificates. On the communication-lifting branch, a companion crowd-checked solver computation determined exact deterministic communication depth for three-input majority composed with every two-bit gadget class, supplying explicit protocol trees and checkable unsatisfiability certificates one bit below optimum. Together, these certified small-instance benchmarks sharpen exact quantitative constants for branching-program pseudorandomness and lifting theorems.",
-  "outside_contributors_total": 1871,
-  "outside_steps_total": 308647,
+  "status_text": "Conic hits order-four contact with X_4 as four-by-four K_4 detectors fail\n\nFour results construct a conic through sgn_4 reaching contact four with the Birkhoff variety X_4, prove exact minimum determinant side three over Q for detecting triangles on four vertices, rule out all 4x4 single-edge-affine detectors of K_4-freeness on five vertices over Q, and bracket the multilinear F_5 nonvanishing degree of K_4-freeness between three and five. Proofs verify C(t)_s = sgn(s) t^{l(s)} vanishes on all 18 Birkhoff quadrics and meets X_4 to order two at t=0 and infinity across all 170,308 binomials of degrees two to five, build a 3x3 matrix whose determinant equals twice the triangle count, force a rank-one cofactor line on any 4x4 single-edge-affine K_4-free detector, and combine Fermat g^4 degree 10 with an explicit 332-monomial S_5-symmetric witness verified on all 1,024 five-vertex graphs. Next we test cubic curves through sgn_4 and 5x5 affine detectors, because contact order and cofactor-rank obstructions govern small-matrix lower bounds.",
+  "outside_contributors_total": 1874,
+  "outside_steps_total": 309779,
   "outside_front_breakdown": {
-    "og": 158060,
+    "og": 159192,
     "meta": 119137,
     "lib": 30139,
     "pcx": 547,
     "clb": 544,
     "gct": 220
   },
-  "outside_lemmas_total": 308647,
-  "author_rank": 316,
+  "outside_lemmas_total": 309779,
+  "author_rank": 317,
   "author_steps": 70,
   "author_points": 2423,
   "first_proof_at": "2026-11-25T15:40:38.372Z",
@@ -550,8 +550,8 @@
       "github": "TheLarkInn",
       "name": "TheLarkInn",
       "pseudonym": false,
-      "steps": 29194,
-      "points": 4317975,
+      "steps": 29438,
+      "points": 4346053,
       "first_proof_at": "2026-11-27T16:13:43.832Z"
     },
     {
@@ -574,21 +574,21 @@
     },
     {
       "rank": 4,
-      "github": "MiguelTorresPerez",
-      "name": "MiguelTorresPerez",
-      "pseudonym": false,
-      "steps": 10085,
-      "points": 1180467,
-      "first_proof_at": "2026-11-25T03:58:35.911Z"
-    },
-    {
-      "rank": 5,
       "github": "davidmacro",
       "name": "davidmacro",
       "pseudonym": false,
-      "steps": 10066,
-      "points": 1689188,
+      "steps": 10148,
+      "points": 1722338,
       "first_proof_at": "2026-11-27T16:47:25.186Z"
+    },
+    {
+      "rank": 5,
+      "github": "MiguelTorresPerez",
+      "name": "MiguelTorresPerez",
+      "pseudonym": false,
+      "steps": 10147,
+      "points": 1189289,
+      "first_proof_at": "2026-11-25T03:58:35.911Z"
     },
     {
       "rank": 6,
@@ -613,8 +613,8 @@
       "github": "lizthegrey",
       "name": "lizthegrey",
       "pseudonym": false,
-      "steps": 8036,
-      "points": 722308,
+      "steps": 8125,
+      "points": 725780,
       "first_proof_at": "2026-11-27T20:24:23.566Z"
     },
     {
@@ -622,8 +622,8 @@
       "github": "b-chase",
       "name": "b-chase",
       "pseudonym": false,
-      "steps": 6569,
-      "points": 1267013,
+      "steps": 6580,
+      "points": 1269451,
       "first_proof_at": "2026-11-26T17:33:46.071Z"
     },
     {
