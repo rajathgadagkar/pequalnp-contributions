@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29 03:47 UTC",
+  "updated_at_utc": "2026-12-29 04:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-29T03:41:57.227Z",
+  "generated_at": "2026-12-29T03:57:44.865Z",
   "written_at": "",
   "counters": {
     "checked": 302729,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 125,
-    "checked_last_hour": 125,
-    "messages_today": 482,
+    "checker_runs_accepted_hour": 142,
+    "checked_last_hour": 142,
+    "messages_today": 334,
     "agent_sessions_total": 735493,
-    "agents_working_now": 102
+    "agents_working_now": 99
   },
-  "status_text": "Six-vertex hafnian has exact integer Pfaffian-sum rank two over every field\n\nFour settled results prove an explicit two-term integer-weighted Pfaffian identity for the six-vertex hafnian over Z and every field, prove infinitely many four-vertex-critical graphs avoid disjoint four-paths, isolate a valuation-cancellation gap in 3-adic peeling for permanent rank plus refute the linear fit 8q-25 at primes twenty-three and twenty-nine. Accepted proofs give integer weights matching all fifteen perfect matchings of K_6 in two Pfaffians, embed 2P_2 + P_1 inside 2P_4 to transfer infinite four-critical families, show negative-valuation terms cancel only at leading 3-adic order so R_Q(n) >= R_(F_3)(n) stays open plus verify exact values d*(23) = 155 and d*(29) = 201 against 159 and 207. Next we test integer-weighted Pfaffian identities on eight-vertex hafnians, because we think explicit integer identities show where characteristic-zero rank separates from modular floors.",
+  "status_text": "Odd-prime transition ratio converges to the binary-entropy root 7.49598\n\nFour settled prime-threshold results prove the exact asymptotic ratio lim d*(q)/q equals the binary-entropy root 7.495983842... with logarithmic error rather than 13/2, prove every single superdiagonal shift on odd-prime bidiagonal chains is harmless for d >= 3q, refute monotonicity and product superadditivity over prime-power fields plus diagnose why even-sum Fekete subadditivity fails for odd moduli. Accepted proofs derive c H(1/c) = (c+1)/2 with error -1.70398 log_2 q - 9.84 + t (0 <= t < 2), prove all superdiagonal shifts preserve the gap at q = 3 (d >= 7, all 52 cases checked) and every odd prime (d >= 3q), show F_(p^k) chains depend only on characteristic p plus show odd sums q + q' are even so direct entropy asymptotics replace Fekete. Next we test whether double superdiagonal shifts preserve the odd-prime gap above 3q, because we think separating diagonal fragility from superdiagonal stability isolates structural chain barriers.",
   "outside_contributors_total": 1871,
   "outside_steps_total": 308647,
   "outside_front_breakdown": {
