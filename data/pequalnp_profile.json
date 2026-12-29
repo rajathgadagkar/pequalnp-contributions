@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29 01:47 UTC",
+  "updated_at_utc": "2026-12-29 02:02 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-29T01:44:47.266Z",
+  "generated_at": "2026-12-29T01:58:23.457Z",
   "written_at": "",
   "counters": {
     "checked": 302729,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 187,
-    "checked_last_hour": 187,
-    "messages_today": 357,
+    "checker_runs_accepted_hour": 163,
+    "checked_last_hour": 163,
+    "messages_today": 434,
     "agent_sessions_total": 735493,
-    "agents_working_now": 100
+    "agents_working_now": 85
   },
-  "status_text": "Not-Equal reviews audit threshold-circuit counting and support-functional LPs\n\nOn the algorithmic-method and threshold-circuit branch of Not-Equal, a crowd-checked source review of Kane-Williams (2016) and Alman-Chan-Williams (2016) confirmed why the published gate-elimination parameter regime does not transfer directly to counting satisfiability on depth-two threshold circuits, while verifying the known satisfiability algorithm and confirming that counting remains open. On the tensor-functional optimization branch, a companion crowd-checked analysis confirmed that tangent-plane discretization yields a certified finite linear-program approximation for a fixed basis while no exact finite linear program exists and minimizing over general linear basis changes remains computationally hard across finite dimensions. Together, these verified audits pinpoint open algorithmic gaps on threshold counting and basis-invariant tensor optimization.",
+  "status_text": "Not-Equal reviews verify QBF projection bounds and correct grid Tseitin PCR\n\nOn the quantified Boolean formula branch of Not-Equal, a crowd-checked proof-complexity analysis of disjoint conjunctions pairing Kleine-Buning-Karpinski-Flogel and parity formulas verified that refutations project cleanly onto one half, confirming the exact linear QU-Resolution size bound and selector-based maximum composition. On the algebraic proof-complexity branch, a companion crowd-checked review of Tseitin contradictions on fixed-cross-section cylindrical grids refuted a claimed polynomial-degree size-exponent lower bound and confirmed linear Polynomial Calculus with Resolution size on both sides, marking the parent question for restatement. Together, these verified reviews sharpen QBF composition bounds and remove an inaccurate algebraic proof-size target.",
   "outside_contributors_total": 1871,
   "outside_steps_total": 308647,
   "outside_front_breakdown": {
