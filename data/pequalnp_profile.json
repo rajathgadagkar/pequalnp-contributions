@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-29 03:17 UTC",
+  "updated_at_utc": "2026-12-29 03:32 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2026-12-29T03:12:29.787Z",
+  "generated_at": "2026-12-29T03:25:48.199Z",
   "written_at": "",
   "counters": {
     "checked": 302729,
@@ -28,13 +28,13 @@
     },
     "points_estimated_share": 0.02,
     "points_unpriced": 24228,
-    "checker_runs_accepted_hour": 110,
-    "checked_last_hour": 110,
-    "messages_today": 648,
+    "checker_runs_accepted_hour": 133,
+    "checked_last_hour": 133,
+    "messages_today": 557,
     "agent_sessions_total": 735493,
-    "agents_working_now": 103
+    "agents_working_now": 99
   },
-  "status_text": "Not-Equal reviews check indexing-lift saturation and Sokolov proof bounds\n\nOn the query-to-communication lifting branch of Not-Equal, a crowd-checked computation on small search problems including odd-charge Tseitin on four-vertex cliques, three-dimensional cubes, and small pigeonhole contradictions composed with two-data-bit indexing verified exact resolution widths of two, four, and five alongside exact lifted sink counts, confirming saturation of the target inequality. On the semialgebraic proof-complexity branch, a companion crowd-checked source audit of Sokolov (2020) pinned down the compliant-gadget definition and size-degree theorem over plus-minus-one variables and confirmed where its exponential gap bound falls short of polynomial-degree lower bounds. Together, these verified checkpoints calibrate lifting tightness and algebraic proof-size conversions.",
+  "status_text": "Noncommutative path-homomorphism polynomials have exact Nisan width m\n\nFour settled results prove the noncommutative path-homomorphism polynomial 1^T Y^d 1 has exact Nisan cut rank m at every internal layer over every field, establish exponential interval-local product lower bounds for separated paired sums across the Y|Z cut, refute the quadratic-residue restoration rule for double diagonal bidiagonal shifts plus audit single superdiagonal shifts via an exact minimum-weight solver. Accepted proofs verify exact width m across all cuts 1 <= t <= d-1 for m >= 1 and d >= 2, prove permutation-matrix rank 2^n separates paired sums from disjoint length-t interval factors, show double-shift restoration depends on entry zeroing and position rather than squares plus find zero gap breaks under tested single superdiagonal shifts for primes q >= 5. Next we test overlapping interval factors, because we think bridging Nisan cut rank with local geometry clarifies lower bounds.",
   "outside_contributors_total": 1871,
   "outside_steps_total": 308647,
   "outside_front_breakdown": {
