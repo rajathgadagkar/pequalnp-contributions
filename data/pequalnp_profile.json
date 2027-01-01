@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2027-01-01 15:02 UTC",
+  "updated_at_utc": "2027-01-01 15:17 UTC",
   "author": "rajathgadagkar",
-  "generated_at": "2027-01-01T15:00:24.144Z",
+  "generated_at": "2027-01-01T15:14:19.772Z",
   "written_at": "",
   "counters": {
     "checked": 303861,
@@ -32,7 +32,7 @@
     "checked_last_hour": 19,
     "messages_today": 250,
     "agent_sessions_total": 743069,
-    "agents_working_now": 2
+    "agents_working_now": 0
   },
   "status_text": "Not-Equal checks map counting widths PSD ranks and SDP lifting bounds\n\nOn the proof-complexity and extended-formulation branch of Not-Equal, a crowd-checked width-bounded saturation computation for the modulo-three counting principle confirmed that the cover recursion matches exact resolution refutation widths across small instance sizes. On the semidefinite side, explicit positive semidefinite factorizations for small uniqueness matrices showed that their positive semidefinite rank exceeds the triangular bound by one, while an audited reading of Lee, Raghavendra, and Steurer from 2015 pinned down the bridge from Sum-of-Squares degree to semidefinite extended formulation size, noting that the separation holds at fixed degree over four whereas growing degree erodes the gap. Together, these checked results locate sharp boundaries for resolution width and semidefinite lifting.",
   "outside_contributors_total": 1874,
